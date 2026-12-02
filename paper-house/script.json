@@ -1,0 +1,110 @@
+{
+    "title":  "The Kid Who Noticed",
+    "voice":  "af_heart",
+    "speed":  0.9,
+    "lead":  0.8,
+    "outro":  4,
+    "gap":  0.8,
+    "music":  "ethereal",
+    "lines":  [
+                  {
+                      "text":  "You were the kid who noticed everything.",
+                      "caps":  "YOU WERE THE KID | WHO *NOTICED | *EVERYTHING."
+                  },
+                  {
+                      "text":  "You knew who was angry at dinner before anyone said a word.",
+                      "caps":  "YOU KNEW WHO WAS | *ANGRY AT DINNER | BEFORE ANYONE | SAID A *WORD."
+                  },
+                  {
+                      "text":  "You could tell by how a fork was set down.",
+                      "caps":  "YOU COULD TELL | BY HOW A *FORK | WAS SET *DOWN.",
+                      "gap":  1.4
+                  },
+                  {
+                      "text":  "Somebody said \"I\u0027m fine,\" a little too quickly, and you knew.",
+                      "caps":  "SOMEBODY SAID | *\"I\u0027M FINE,\" | A LITTLE TOO *QUICKLY, | AND YOU *KNEW.",
+                      "gap":  1.2
+                  },
+                  {
+                      "text":  "A laugh that arrived half a second late.",
+                      "caps":  "A *LAUGH THAT ARRIVED | HALF A SECOND | *LATE.",
+                      "gap":  1.2
+                  },
+                  {
+                      "text":  "And then someone told you,",
+                      "caps":  "AND THEN | SOMEONE *TOLD YOU,"
+                  },
+                  {
+                      "text":  "\"You\u0027re too sensitive.\"",
+                      "caps":  "\"YOU\u0027RE TOO | *SENSITIVE.\"",
+                      "gap":  2.2
+                  },
+                  {
+                      "text":  "So you learned to look fine, too.",
+                      "caps":  "SO YOU LEARNED | TO LOOK *FINE, | TOO.",
+                      "gap":  1.2
+                  },
+                  {
+                      "text":  "You cried in the car, over things you couldn\u0027t explain.",
+                      "caps":  "YOU *CRIED | IN THE CAR, | OVER THINGS | YOU COULDN\u0027T *EXPLAIN.",
+                      "gap":  1.6
+                  },
+                  {
+                      "text":  "Because a tense room doesn\u0027t stay in the room.",
+                      "caps":  "BECAUSE A *TENSE ROOM | DOESN\u0027T STAY | IN THE *ROOM."
+                  },
+                  {
+                      "text":  "It moves into you.",
+                      "caps":  "IT MOVES | INTO *YOU.",
+                      "gap":  1.2
+                  },
+                  {
+                      "text":  "For years, you carried the weather of every place you walked into.",
+                      "caps":  "FOR YEARS, | YOU CARRIED | THE *WEATHER | OF EVERY *PLACE.",
+                      "gap":  1.4
+                  },
+                  {
+                      "text":  "That was never weakness.",
+                      "caps":  "THAT WAS NEVER | *WEAKNESS."
+                  },
+                  {
+                      "text":  "That was attention. Trained young, and never switched off.",
+                      "caps":  "THAT WAS *ATTENTION. | TRAINED *YOUNG, | AND NEVER | SWITCHED *OFF.",
+                      "gap":  1.4
+                  },
+                  {
+                      "text":  "And nobody showed you how to put it down.",
+                      "caps":  "AND *NOBODY | SHOWED YOU | HOW TO PUT | IT *DOWN.",
+                      "gap":  1.8
+                  },
+                  {
+                      "text":  "But think about the last time it got too loud inside you.",
+                      "caps":  "BUT *THINK ABOUT | THE LAST TIME | IT GOT TOO *LOUD | INSIDE YOU.",
+                      "gap":  1.2
+                  },
+                  {
+                      "text":  "Maybe you sat alone until it passed.",
+                      "caps":  "MAYBE YOU | SAT *ALONE | UNTIL IT *PASSED.",
+                      "gap":  1.8
+                  },
+                  {
+                      "text":  "Maybe you slept it off.",
+                      "caps":  "MAYBE YOU | *SLEPT | IT OFF.",
+                      "gap":  1.8
+                  },
+                  {
+                      "text":  "Maybe you turned a song up.",
+                      "caps":  "MAYBE YOU | TURNED A *SONG UP.",
+                      "gap":  1.8
+                  },
+                  {
+                      "text":  "Nobody showed you that, either. You found it yourself.",
+                      "caps":  "NOBODY SHOWED | YOU THAT, EITHER. | YOU FOUND IT | *YOURSELF.",
+                      "gap":  2.2
+                  },
+                  {
+                      "text":  "What was yours?",
+                      "caps":  "WHAT WAS | *YOURS?"
+                  }
+              ]
+}

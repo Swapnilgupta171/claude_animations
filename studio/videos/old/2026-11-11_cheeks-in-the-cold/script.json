@@ -1,0 +1,29 @@
+{
+  "title": "Why Your Cheeks Turn Red in the Cold",
+  "voice": "af_heart",
+  "speed": 0.94,
+  "lead": 0.6,
+  "outro": 1.6,
+  "gap": 0.4,
+  "music": "felt",
+  "palette": "red",
+  "lines": [
+    { "text": "Ever notice your cheeks turn rosy", "caps": "EVER NOTICE | YOUR CHEEKS | TURN *ROSY" },
+    { "text": "the moment you step out into the cold?", "caps": "THE MOMENT | YOU STEP OUT | INTO THE *COLD?", "gap": 0.55 },
+    { "text": "It starts with your body trying to keep you warm.", "caps": "IT STARTS | WITH YOUR BODY | TRYING TO KEEP | YOU *WARM.", "gap": 0.45 },
+    { "text": "Tiny blood vessels under your skin squeeze shut,", "caps": "TINY BLOOD *VESSELS | UNDER YOUR SKIN | *SQUEEZE SHUT," },
+    { "text": "so the warm blood stays deep inside you.", "caps": "SO THE WARM BLOOD | STAYS DEEP *INSIDE | YOU.", "gap": 0.5 },
+    { "text": "But skin can't stay cold for long,", "caps": "BUT SKIN CAN'T | STAY *COLD | FOR LONG," },
+    { "text": "so after a few minutes, those vessels flash open again,", "caps": "SO AFTER | A FEW MINUTES, | THOSE VESSELS | FLASH *OPEN AGAIN," },
+    { "text": "and a rush of warm blood floods back in.", "caps": "AND A RUSH | OF WARM BLOOD | FLOODS *BACK IN.", "gap": 0.5 },
+    { "text": "Your cheeks are packed with those vessels,", "caps": "YOUR CHEEKS | ARE *PACKED | WITH THOSE VESSELS," },
+    { "text": "and they sit really close to the surface,", "caps": "AND THEY SIT | REALLY *CLOSE | TO THE SURFACE," },
+    { "text": "so that warm rush shows up as a soft red glow.", "caps": "SO THAT WARM RUSH | SHOWS UP | AS A SOFT | RED *GLOW.", "gap": 0.6 },
+    { "text": "That blush is just your body, keeping you safe.", "caps": "THAT BLUSH | IS JUST YOUR BODY, | KEEPING YOU *SAFE." }
+  ],
+  "sources": [
+    "Daanen HA. Finger cold-induced vasodilation: a review. Eur J Appl Physiol. 2003;89(5):411-426 (cold makes skin vessels constrict; after about 5-10 minutes they cyclically reopen, the 'hunting reaction')",
+    "Cleveland Clinic Health Essentials, 'Why Do Your Cheeks Get Red When It's Cold?' (vasoconstriction then vasodilation; facial skin is thin and rich in surface blood vessels)",
+    "Lewis T. Observations upon the reactions of the vessels of the human skin to cold. Heart. 1930;15:177-208 (first description of cold-induced vasodilation)"
+  ]
+}

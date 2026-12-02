@@ -1,0 +1,10 @@
+{
+ "duration": 42.068,
+ "problems": [
+  {
+   "shot": "S8",
+   "issue": "dots covers a face for 4.0 s around 37.8-41.3 s",
+   "fix": "give the symbol another \"at\" (an area like \"top\", \"left\", \"right\") or \"place\", or use another scene with more empty wall (stage)"
+  }
+ ]
+}

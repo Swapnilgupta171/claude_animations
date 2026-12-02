@@ -1,0 +1,41 @@
+{
+  "title": "The Friend Everyone Calls at 2 AM",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.3,
+  "outro": 2.8,
+  "gap": 0.4,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "series": "why_you",
+  "lines": [
+    { "text": "It's 2 AM, and you're the one they call.", "caps": "IT'S 2 AM, | AND YOU'RE | THE ONE | THEY *CALL.", "speed": 1.0, "gap": 0.5 },
+    { "text": "You listen. You stay. You make it better.", "caps": "YOU LISTEN. | YOU STAY. | YOU MAKE IT | *BETTER.", "speed": 0.95, "gap": 0.4 },
+    { "text": "But when you're hurting, you say nothing.", "caps": "BUT WHEN | YOU'RE HURTING, | YOU SAY | *NOTHING.", "speed": 0.92, "gap": 0.6 },
+    { "text": "Because as a child, you learned your sadness was a burden.", "caps": "BECAUSE | AS A CHILD, | YOU LEARNED | YOUR SADNESS | WAS A *BURDEN.", "speed": 0.9, "gap": 0.4 },
+    { "text": "Every tear seemed to make things heavier at home.", "caps": "EVERY *TEAR | SEEMED TO MAKE | THINGS HEAVIER | AT HOME.", "speed": 0.9, "gap": 0.5 },
+    { "text": "So you kept it in. Quietly. For years.", "caps": "SO YOU | KEPT IT IN. | QUIETLY. | FOR *YEARS.", "speed": 0.88, "gap": 0.6 },
+    { "text": "And it builds, slowly, until it breaks you down.", "caps": "AND IT BUILDS, | SLOWLY, | UNTIL IT | *BREAKS YOU | DOWN.", "speed": 0.88, "gap": 0.5 },
+    { "text": "Now you're surrounded by friends, and you still feel alone.", "caps": "NOW YOU'RE | SURROUNDED | BY FRIENDS, | AND YOU STILL | FEEL *ALONE.", "speed": 0.9, "gap": 0.7 },
+    { "text": "Some call it hyper-independence: holding everyone, needing no one.", "caps": "SOME CALL IT | *HYPER-INDEPENDENCE: | HOLDING EVERYONE, | NEEDING NO ONE.", "speed": 0.95, "gap": 0.5 },
+    { "text": "But your feelings were never too much.", "caps": "BUT YOUR | FEELINGS | WERE NEVER | TOO *MUCH.", "speed": 0.88, "gap": 0.5 },
+    { "text": "Tonight, be the one who texts: can I talk too?", "caps": "TONIGHT, | BE THE ONE | WHO TEXTS: | CAN I *TALK TOO?", "speed": 0.9, "gap": 0.6 },
+    { "text": "The people who love you want to hold it with you.", "caps": "THE PEOPLE | WHO LOVE YOU | WANT TO *HOLD IT | WITH YOU.", "speed": 0.86, "gap": 0.7 },
+    { "text": "You were never a burden. You were just never asked.", "caps": "YOU WERE NEVER | A BURDEN. | YOU WERE JUST | NEVER *ASKED.", "speed": 0.82 }
+  ],
+  "hook_card": "THEIR 2 AM *FRIEND. | NOBODY ASKS.",
+  "hook_card_t": 2.2,
+  "cover": "You Were Never|a *Burden.",
+  "cover_t": 37.4,
+  "cover_soft": true,
+  "cover_sub": "for the friend who holds everyone",
+  "sources": [
+    "Hyper-independence is a popular-psychology term (not a diagnosis) for relying only on yourself, often linked to feeling like a burden early on: https://www.verywellmind.com/hyper-independence-5323467",
+    "Lived experience (paraphrased): being everyone's 2 AM friend while nobody asks back, r/hsp and r/empaths threads"
+  ],
+  "post": {
+    "caption": "You answer every 2 AM call, and you never make one. Maybe you learned early that your sadness was too heavy for anyone to hold. It wasn't. You were just never asked. 🤍\n\nWho is the friend you'd call at 2 AM? Send this to them.",
+    "hashtags": ["feltsense", "empath", "hyperindependence", "highlysensitiveperson", "innerchild"]
+  }
+}

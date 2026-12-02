@@ -1,0 +1,160 @@
+{
+ "duration": 35.127,
+ "cues": [
+  {
+   "t": 1.4,
+   "type": "whoosh",
+   "gain": 0.35
+  },
+  {
+   "t": 1.78,
+   "type": "heartbeat",
+   "gain": 0.45
+  },
+  {
+   "t": 2.792,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 3.24,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 3.94,
+   "type": "heartbeat",
+   "gain": 0.4
+  },
+  {
+   "t": 4.536,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 5.02,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 5.86,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 7.06,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 7.564,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 8.02,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 8.02,
+   "type": "swish",
+   "gain": 0.3
+  },
+  {
+   "t": 9.66,
+   "type": "tap",
+   "gain": 0.35
+  },
+  {
+   "t": 10.462,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 12.44,
+   "type": "heartbeat",
+   "gain": 0.4
+  },
+  {
+   "t": 13.24,
+   "type": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 15.98,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 15.98,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 17.228,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 20.54,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 20.54,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 21.459,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 23.4,
+   "type": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 23.62,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 24.547,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 25.72,
+   "type": "heartbeat",
+   "gain": 0.4
+  },
+  {
+   "t": 26.769,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 27.28,
+   "type": "chime",
+   "gain": 0.55
+  },
+  {
+   "t": 28.88,
+   "type": "chime",
+   "gain": 0.35
+  },
+  {
+   "t": 29.36,
+   "type": "chime",
+   "gain": 0.45
+  },
+  {
+   "t": 31.64,
+   "type": "chime",
+   "gain": 0.3
+  }
+ ]
+}

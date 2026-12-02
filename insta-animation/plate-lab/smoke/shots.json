@@ -1,0 +1,5 @@
+{"project": "../../projects/R01_strong_one", "out": "smoke.mp4",
+ "shots": [
+  {"line": 0, "pal": "dusk", "capY": 1560, "layers": [{"img": "../../assets/gpt_2026-11-29/fs_set1_02.png", "plate": true, "depth": 1}], "cam": [[0, 540, 960, 1.0], [1, 600, 900, 1.15]]},
+  {"line": 1, "pal": "olive", "capY": 1560, "layers": [{"img": "../../assets/gpt_2026-11-29/fs_set1_03.png", "plate": true, "depth": 1}], "cam": [[0, 540, 960, 1.1], [1, 500, 1000, 1.0]]}
+ ]}

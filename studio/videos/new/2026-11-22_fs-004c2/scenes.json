@@ -1,0 +1,292 @@
+{
+  "kit": 3,
+  "palette": "teal",
+  "warm_turn": {
+    "from_line": 7,
+    "to": "amber",
+    "over_lines": 3
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "mirror",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "no",
+          "do": "step_back",
+          "key": true
+        },
+        {
+          "on": "boss",
+          "do": "fog"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "yourself",
+          "label": "shrinking"
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "stressed",
+          "do": "cloud_in",
+          "who": "other"
+        },
+        {
+          "on": "ask",
+          "do": "lean_away",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "cost",
+      "scene": "pinboard",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "raise",
+          "do": "pin"
+        },
+        {
+          "on": "project",
+          "do": "pin2"
+        },
+        {
+          "on": "help",
+          "do": "pin3",
+          "key": true
+        }
+      ],
+      "options": {
+        "cards": [
+          "light",
+          "house",
+          "heart"
+        ]
+      },
+      "chapter": "what you don't ask for"
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "cost",
+      "scene": "room",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "softer",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "sorry",
+          "label": "sorry to bother you"
+        },
+        {
+          "show": "bubble",
+          "on": "checking",
+          "label": "just checking in"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "scales",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "room",
+          "do": "weigh_theirs",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "no",
+          "label": "no"
+        }
+      ],
+      "options": {
+        "left": "heart",
+        "right": "cloud"
+      }
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "memory",
+      "cast": {
+        "me": "child",
+        "other": {
+          "preset": "woman",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "calm",
+          "do": "thread_draw"
+        },
+        {
+          "on": "safe",
+          "do": "light_on",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "response",
+          "label": "fawn response",
+          "at": "top"
+        }
+      ],
+      "chapter": "where it comes from",
+      "at": "scene",
+      "move": "rest",
+      "capY": 1560
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "help",
+      "scene": "stage",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "send",
+          "do": "straighten",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "card",
+          "on": "email",
+          "label": "one email"
+        },
+        {
+          "show": "card",
+          "on": "sorry",
+          "label": "no sorry"
+        },
+        {
+          "show": "card",
+          "on": "just",
+          "label": "no just"
+        }
+      ],
+      "chapter": "what helps"
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "ask",
+          "do": "step_in",
+          "key": true
+        },
+        {
+          "on": "themselves",
+          "do": "halo"
+        }
+      ],
+      "chapter": "what helps"
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "gift",
+          "do": "light_on"
+        },
+        {
+          "on": "small",
+          "do": "straighten",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "room",
+          "label": "shrinking"
+        },
+        {
+          "show": "tag",
+          "on": "small",
+          "label": "shrinking",
+          "cross": true
+        }
+      ]
+    }
+  ]
+}

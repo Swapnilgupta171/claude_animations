@@ -1,0 +1,31 @@
+{
+ "duration": 10.535,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "So in November, Skims drops an advent calendar.",
+   "start": 0.1,
+   "end": 3.256
+  },
+  {
+   "i": 1,
+   "text": "A hundred and forty-eight dollars.",
+   "start": 3.606,
+   "end": 5.67
+  },
+  {
+   "i": 2,
+   "text": "Twelve days of surprises.",
+   "start": 6.07,
+   "end": 7.79
+  },
+  {
+   "i": 3,
+   "text": "And then people actually opened it.",
+   "start": 8.24,
+   "end": 10.085
+  }
+ ]
+}

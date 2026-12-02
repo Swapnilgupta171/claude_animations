@@ -1,0 +1,180 @@
+{
+ "duration": 35.41,
+ "cues": [
+  {
+   "t": 0.32,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 0.32,
+   "type": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 2.56,
+   "type": "heartbeat",
+   "gain": 0.4
+  },
+  {
+   "t": 3.107,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 3.78,
+   "type": "tap",
+   "gain": 0.5
+  },
+  {
+   "t": 4.76,
+   "type": "tap",
+   "gain": 0.5
+  },
+  {
+   "t": 6.842,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 7.5,
+   "type": "tap",
+   "gain": 0.35
+  },
+  {
+   "t": 8.28,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 8.869,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 9.66,
+   "type": "chime",
+   "gain": 0.5
+  },
+  {
+   "t": 11.22,
+   "type": "chime",
+   "gain": 0.4
+  },
+  {
+   "t": 11.66,
+   "type": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 12.155,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 12.68,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 13.78,
+   "type": "tap",
+   "gain": 0.4
+  },
+  {
+   "t": 14.32,
+   "type": "rustle",
+   "gain": 0.5
+  },
+  {
+   "t": 16.78,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 17.828,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 18.4,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 19.74,
+   "type": "tap",
+   "gain": 0.35
+  },
+  {
+   "t": 20.333,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 20.96,
+   "type": "thud",
+   "gain": 0.45
+  },
+  {
+   "t": 22.54,
+   "type": "chime",
+   "gain": 0.45
+  },
+  {
+   "t": 23.443,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 24.2,
+   "type": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 27.16,
+   "type": "tap",
+   "gain": 0.4
+  },
+  {
+   "t": 27.623,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 29.62,
+   "type": "swish",
+   "gain": 0.3
+  },
+  {
+   "t": 30.06,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 30.06,
+   "type": "chime",
+   "gain": 0.4
+  },
+  {
+   "t": 30.762,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 31.3,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 31.3,
+   "type": "chime",
+   "gain": 0.45
+  },
+  {
+   "t": 32.86,
+   "type": "chime",
+   "gain": 0.35
+  }
+ ]
+}

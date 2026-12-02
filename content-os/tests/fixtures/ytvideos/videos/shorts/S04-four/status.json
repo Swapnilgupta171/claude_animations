@@ -1,0 +1,23 @@
+{
+ "_doc": "docs/pipeline.md#statusjson",
+ "id": "S04-four",
+ "kind": "short",
+ "stage": "published",
+ "batch": "fixture",
+ "gates": {
+  "batch": {
+   "date": null,
+   "evidence": "fixture"
+  }
+ },
+ "upload": {
+  "date": "2026-11-12",
+  "time_et": "11:00",
+  "slot": "B",
+  "by": "user"
+ },
+ "points_to": null,
+ "blocked_by": null,
+ "next": "the user checks",
+ "updated": "2026-11-14"
+}

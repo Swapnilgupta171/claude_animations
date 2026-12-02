@@ -1,0 +1,361 @@
+<title>Alo Video Teardown</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one study column in the Shelf Talk language. Each video is a "case" card: thumbnail + numbers
+   on top, then four labelled rows (intent, script pattern, visuals, thumbnail promise). Lessons and our
+   thumbnail mock close the page. */
+:root{
+  --bg:#EEF0F2; --paper:#FFFFFF; --fg:#0F1F38; --muted:#56637A; --line:#D3D8DF; --tag:#E5501A; --tag-soft:#FFE6DB; --ok:#1F7A4D; --warn:#A86A00;
+  --wall:#D7DBDF; --ink:#0F1F38; --orange:#FF5A1F; --shelf:#B9C0C7; --white:#FFFFFF;
+  --f-head:"Barlow Condensed","Arial Narrow",sans-serif;
+  --f-body:"Inter","Segoe UI",system-ui,sans-serif;
+  --f-mono:"DM Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E1420; --paper:#161E2D; --fg:#E6EBF3; --muted:#9AA6BA; --line:#2A3446; --tag:#FF7A45; --tag-soft:#3A2218; --ok:#5CC68E; --warn:#E5B04A; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1420; --paper:#161E2D; --fg:#E6EBF3; --muted:#9AA6BA; --line:#2A3446; --tag:#FF7A45; --tag-soft:#3A2218; --ok:#5CC68E; --warn:#E5B04A; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg); color:var(--fg); font:16px/1.65 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); padding-block:36px 80px}
+.wrap{max-width:900px; margin:0 auto; display:flex; flex-direction:column; gap:44px}
+h1,h2,h3{font-family:var(--f-head); text-transform:uppercase; line-height:1; margin:0; text-wrap:balance}
+h1{font-size:clamp(40px,7vw,62px); font-weight:800}
+h2{font-size:clamp(26px,4.2vw,34px); font-weight:800}
+h3{font-size:22px; font-weight:800}
+p,li{max-width:70ch}
+p{margin:0}
+ul,ol{margin:0; padding-left:20px; display:flex; flex-direction:column; gap:6px}
+a{color:var(--tag); text-underline-offset:2px}
+a:focus-visible{outline:2px solid var(--tag); outline-offset:2px}
+.eyebrow{font:500 12px/1 var(--f-mono); letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+.muted{color:var(--muted)}
+.lede{font-size:18px}
+header{display:flex; flex-direction:column; gap:14px}
+.sec{display:flex; flex-direction:column; gap:16px}
+.label{display:flex; align-items:baseline; gap:12px; border-top:6px solid var(--tag); padding-top:12px}
+.label .no{font:500 12px/1 var(--f-mono); letter-spacing:.12em; color:var(--tag)}
+.alert{border-left:6px solid var(--tag); background:var(--tag-soft); border-radius:6px; padding:16px 18px; display:flex; flex-direction:column; gap:8px}
+
+.tbl{overflow-x:auto; background:var(--paper); border:1px solid var(--line); border-radius:6px}
+table{border-collapse:collapse; width:100%; min-width:680px; font-size:14px}
+th,td{text-align:left; vertical-align:top; padding:9px 12px; border-bottom:1px solid var(--line)}
+th{font:500 11px/1.2 var(--f-mono); letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+td.n{font-family:var(--f-mono); font-variant-numeric:tabular-nums; white-space:nowrap; text-align:right}
+td.hot{color:var(--tag); font-weight:600}
+
+.case{background:var(--paper); border:1px solid var(--line); border-radius:8px; overflow:hidden; display:flex; flex-direction:column}
+.case-top{display:grid; grid-template-columns:240px minmax(0,1fr); gap:18px; padding:16px; border-bottom:1px solid var(--line)}
+.case-top img{width:100%; max-width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:4px; display:block; background:var(--line)}
+.case-top img.vert{object-fit:contain}
+.case-top > div{display:flex; flex-direction:column; gap:8px; min-width:0}
+.stats{display:flex; flex-wrap:wrap; gap:6px 14px; font:500 13px/1.4 var(--f-mono); color:var(--muted)}
+.stats b{color:var(--fg); font-weight:500}
+.ratio{display:inline-block; font:500 12px/1 var(--f-mono); padding:5px 8px; border-radius:3px; background:var(--tag-soft); color:var(--tag); width:max-content}
+.ratio.low{background:transparent; border:1px solid var(--line); color:var(--muted)}
+.rows{display:flex; flex-direction:column}
+.row{display:grid; grid-template-columns:150px minmax(0,1fr); gap:16px; padding:12px 16px; border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row > span{font:500 11px/1.6 var(--f-mono); letter-spacing:.1em; text-transform:uppercase; color:var(--tag)}
+.row > div{min-width:0; font-size:15px; display:flex; flex-direction:column; gap:6px}
+.beats{list-style:none; padding:0; gap:4px}
+.beats li{display:grid; grid-template-columns:62px minmax(0,1fr); gap:8px}
+.beats time{font:500 12px/1.65 var(--f-mono); color:var(--muted)}
+.take{font-size:14px; background:var(--bg); border-radius:4px; padding:8px 10px}
+
+.lessons{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
+.lesson{background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:16px 18px; display:flex; flex-direction:column; gap:6px; min-width:0}
+.lesson .k{font:500 11px/1 var(--f-mono); letter-spacing:.12em; text-transform:uppercase; color:var(--tag)}
+.lesson p{font-size:15px}
+
+/* Thumbnail mock, Shelf Talk */
+.mocks{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px}
+.mocks figure{margin:0; display:flex; flex-direction:column; gap:8px; min-width:0}
+.mocks figcaption{font-size:14px}
+.th{position:relative; aspect-ratio:16/9; width:100%; max-width:100%; overflow:hidden; border-radius:6px; container-type:inline-size;
+  background:var(--wall); color:var(--ink); font-family:var(--f-head)}
+.th .shelf{position:absolute; left:0; right:0; bottom:17cqw; height:2.4cqw; background:var(--shelf)}
+.th .item{position:absolute; bottom:19.4cqw; width:12cqw; height:22cqw; background:#7E8794; clip-path:polygon(8% 0,92% 0,100% 100%,62% 100%,50% 30%,38% 100%,0 100%)}
+.th .item.win{width:17cqw; height:31cqw; background:var(--ink)}
+.th .nm{position:absolute; bottom:12.2cqw; font:600 2.6cqw/1 var(--f-mono); letter-spacing:.06em; color:#5E6875; text-transform:uppercase; transform:translateX(-50%)}
+.th .nm.win{color:var(--ink); font-weight:500}
+.th .sticker{position:absolute; background:var(--orange); color:var(--white); font-weight:800; line-height:1; padding:1.4cqw 2.2cqw; transform:rotate(-7deg); text-transform:uppercase}
+.th .grey{position:absolute; background:#9AA2AD; color:var(--white); font:600 2.4cqw/1 var(--f-mono); padding:1cqw 1.4cqw; transform:rotate(5deg)}
+.th .hl{position:absolute; font-weight:800; text-transform:uppercase; line-height:.9}
+.th .vs{position:absolute; top:0; bottom:0; width:50%}
+</style>
+
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">Video 01 · competitor teardown · 29 Nov 2026</span>
+  <h1>Alo Video Teardown</h1>
+  <p class="lede">Eight videos about Alo, taken apart: why each was made, how its script is built, how the pictures follow the words, and what its thumbnail promises before anyone clicks.</p>
+  <p class="muted">Method: full transcripts (YouTube captions via yt-dlp; Martiboard via vidIQ), storyboard frames sampled across each video, thumbnails, and views and subscribers from YouTube, all checked 29 Nov 2026. "Multiple" is views ÷ subscribers: how far a video beat its own channel.</p>
+</header>
+
+<section class="sec" aria-labelledby="sum-h">
+  <div class="label"><span class="no">00</span><h2 id="sum-h">The scoreboard</h2></div>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Video</th><th>Type</th><th style="text-align:right">Views</th><th style="text-align:right">Subs</th><th style="text-align:right">Multiple</th><th>Thumbnail promise in a few words</th></tr></thead>
+      <tbody>
+        <tr><td>Martiboard · The Rise of the Alo Girl</td><td>Face + research essay</td><td class="n">249k</td><td class="n">2.5k</td><td class="n hot">100×</td><td>"The hidden cult behind Alo"</td></tr>
+        <tr><td>BORN TO BRAND · Billion-Dollar Brand Without Ads</td><td>Faceless, stock + captions</td><td class="n">17k</td><td class="n">545</td><td class="n hot">31×</td><td>"The most genius marketing move"</td></tr>
+        <tr><td>Probably Something · Why Alo is Beating Lululemon</td><td>Face + strategy case study</td><td class="n">31k</td><td class="n">11k</td><td class="n hot">2.8×</td><td>"Why Alo wins over Lululemon and Nike"</td></tr>
+        <tr><td>Amyinnewport · Why doesn't my mom get it? (Short)</td><td>Comedy skit</td><td class="n">400k</td><td class="n">221k</td><td class="n">1.8×</td><td>Generation gap, Alo vs Lululemon</td></tr>
+        <tr><td>Adelaines Camera Roll · Alo's gym (Short)</td><td>Secret + reveal</td><td class="n">800k</td><td class="n">1.4M</td><td class="n">0.6×</td><td>"The gym money can't buy"</td></tr>
+        <tr><td>understitch · The Inevitable Fall of Alo</td><td>Face + brand history critique</td><td class="n">78k</td><td class="n">156k</td><td class="n">0.5×</td><td>Founder in front of celebrities (no tension shown)</td></tr>
+        <tr><td>CNBC · How Vuori Is Taking On Lululemon And Alo</td><td>News explainer</td><td class="n">869k</td><td class="n">4.2M</td><td class="n">0.2×</td><td>"Is Vuori the new Lululemon?"</td></tr>
+        <tr><td>Forbes · Inside Alo Yoga (billionaires)</td><td>News brief</td><td class="n">28k</td><td class="n">2.2M</td><td class="n">0.01×</td><td>A headline, no question</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">The big channels' raw views come mostly from their size. The small channels' multiples show which ideas travelled on their own.</p>
+</section>
+
+<section class="sec" aria-labelledby="c-h">
+  <div class="label"><span class="no">01</span><h2 id="c-h">Video by video</h2></div>
+
+  <!-- Martiboard -->
+  <article class="case" aria-labelledby="m-h">
+    <div class="case-top">
+      <img src="thumbs/8B2uJsFBMpI.jpg" alt="Thumbnail: a woman with arms crossed and a sceptical look, the words THE ALO CULT, and rows of identical women in pink Alo bras behind three celebrities">
+      <div>
+        <h3 id="m-h"><a href="https://www.youtube.com/watch?v=8B2uJsFBMpI">The Rise of the Alo Girl</a></h3>
+        <div class="stats"><span>Martiboard</span><span><b>249k</b> views</span><span><b>2.5k</b> subs</span><span><b>16:35</b></span><span>16 Nov 2026</span></div>
+        <span class="ratio">100× its channel</span>
+      </div>
+    </div>
+    <div class="rows">
+      <div class="row"><span>Intent</span><div><p>To answer "what are you really paying for?" Prove the $128 legging is ordinary polyester, then explain why people pay anyway: they're buying a lifestyle. It's a consumer-sceptic essay with original evidence.</p></div></div>
+      <div class="row"><span>Script pattern</span><div>
+        <ol class="beats">
+          <li><time>0:00</time><span><strong>Paradox hook:</strong> celebrities wear it, it sits next to Hermès in Seoul, "but look inside… 82% polyester, $128".</span></li>
+          <li><time>0:34</time><span><strong>Promise:</strong> "By the end, you'll see that what Alo really sells has nothing to do with clothing."</span></li>
+          <li><time>1:00</time><span>Channel intro (a weak spot), then <strong>receipts:</strong> fabric labels, factories from US customs records, wages, a cost estimate of $20–40.</span></li>
+          <li><time>4:47</time><span><strong>Original research:</strong> she downloads Alo's UK company accounts. Nobody else did this.</span></li>
+          <li><time>6:57</time><span><strong>Twist:</strong> the founders also make Bella+Canvas blank T-shirts, "the most basic tees and the most expensive leggings".</span></li>
+          <li><time>8:35</time><span><strong>Mechanism:</strong> celebrity seeding, influencers, sanctuaries, the "Alo-sphere".</span></li>
+          <li><time>12:21</time><span><strong>Psychology:</strong> quiet luxury, where habits are invisible so you wear them instead; price as part of the product.</span></li>
+          <li><time>14:15</time><span><strong>Tension and future:</strong> Burberry overexposure, Alo's push into luxury.</span></li>
+          <li><time>15:34</time><span><strong>Callback close</strong> to the opening campaign line ("the most valuable things are the intangibles"), then a plug for her Hermès video.</span></li>
+        </ol>
+      </div></div>
+      <div class="row"><span>Visuals vs script</span><div><p>A 30-second cinematic cold open of brand footage (Alo HQ, Kendall Jenner campaign). Then a cream, serif-styled set of title cards ("$128 · What are you really paying for?", "Follow the steps"), product and article screenshots, and a lot of talking head with a pink mic in a styled bedroom. The visuals change mainly when there's a document to show.</p></div></div>
+      <div class="row"><span>Thumbnail promise</span><div><p>Her sceptical face plus "THE ALO CULT" plus three celebrities in front of an army of identical clones. The promise: <strong>"I'll expose the cult you're part of."</strong> The thumbnail word ("cult") is spicier than the title ("rise"), so the two work together without repeating each other.</p><p class="take"><strong>For us:</strong> she owns "price vs value" and the receipts angle now. Our sample frame line "What are you actually paying for?" is almost her card, so we drop it.</p></div></div>
+    </div>
+  </article>
+
+  <!-- Probably Something -->
+  <article class="case" aria-labelledby="p-h">
+    <div class="case-top">
+      <img src="thumbs/9AVmH2Xpyqk.jpg" alt="Thumbnail: a model in Alo walking, a big alo logo, a woman in a yoga pose, the caption Why they're so successful, with small Lululemon and Nike logos">
+      <div>
+        <h3 id="p-h"><a href="https://www.youtube.com/watch?v=9AVmH2Xpyqk">Why Alo Yoga is Beating Lululemon</a></h3>
+        <div class="stats"><span>Probably Something</span><span><b>31k</b> views</span><span><b>11k</b> subs</span><span><b>15:52</b></span><span>Jan 2024</span></div>
+        <span class="ratio">2.8× its channel</span>
+      </div>
+    </div>
+    <div class="rows">
+      <div class="row"><span>Intent</span><div><p>A strategy case study: name the three strategies behind Alo and the business "powers" behind them, for viewers who like business frameworks.</p></div></div>
+      <div class="row"><span>Script pattern</span><div>
+        <ol class="beats">
+          <li><time>0:00</time><span><strong>Bold claim:</strong> "beating Lululemon and Nike at their own game".</span></li>
+          <li><time>0:21</time><span><strong>Underdog stakes:</strong> 78 stores vs Lululemon's 686, Nike's 1,000.</span></li>
+          <li><time>1:05</time><span><strong>Credibility:</strong> "I spent hours talking to insiders". <strong>Twist teaser:</strong> "what made it successful might break it".</span></li>
+          <li><time>1:26</time><span><strong>Story cold open:</strong> a 2013 Milan study, the "red sneakers effect" (gym clothes signal status).</span></li>
+          <li><time>2:30</time><span>A short history of workout clothes, then Lululemon, then Alo's founding.</span></li>
+          <li><time>6:24</time><span><strong>Three strategies:</strong> yoga-first, digital-first, fashion-first, each with evidence.</span></li>
+          <li><time>13:40</time><span><strong>Frameworks:</strong> counter-positioning, low switching costs, network effects, and why they cut both ways.</span></li>
+          <li><time>15:29</time><span>Close on a quote from Lululemon's founder.</span></li>
+        </ol>
+      </div></div>
+      <div class="row"><span>Visuals vs script</span><div><p>The most visually varied of the long videos: a talking head in blue light, alternating with maps of store counts, a revenue bar chart, logo walls, website screenshots, podcast clips and brand footage. Almost every number gets a graphic.</p></div></div>
+      <div class="row"><span>Thumbnail promise</span><div><p>An Alo girl, the Alo logo, "Why they're so successful", and <strong>small Lululemon and Nike logos</strong>. The promise: <strong>"the winner, and why the giants lost."</strong> This is your idea, already used, and it did well for a small channel.</p></div></div>
+    </div>
+  </article>
+
+  <!-- CNBC -->
+  <article class="case" aria-labelledby="cn-h">
+    <div class="case-top">
+      <img src="thumbs/Y97-OQjhhU4.jpg" alt="Thumbnail: a Vuori storefront with the text IS VUORI THE NEW LULULEMON?">
+      <div>
+        <h3 id="cn-h"><a href="https://www.youtube.com/watch?v=Y97-OQjhhU4">How Vuori Is Taking On Lululemon And Alo Yoga</a></h3>
+        <div class="stats"><span>CNBC</span><span><b>869k</b> views</span><span><b>4.2M</b> subs</span><span><b>9:38</b></span><span>Jan 2025</span></div>
+        <span class="ratio low">0.2× its channel</span>
+      </div>
+    </div>
+    <div class="rows">
+      <div class="row"><span>Intent</span><div><p>A news explainer pegged to Vuori's $825M raise: is a challenger strong enough to take on the leader?</p></div></div>
+      <div class="row"><span>Script pattern</span><div><p><strong>News peg</strong> ($825M, $5.5B), then the <strong>question</strong> ("is that enough to take on Lululemon?"), then chapters (origin → "a laser-focused strategy"), with each claim backed by an analyst clip, then <strong>risks</strong> (quality, sameness, low awareness), then an open ending. It's built around one question, not a story.</p></div></div>
+      <div class="row"><span>Visuals vs script</span><div><p>Branded motion cards for every number ($825M, $5.5B), a wall of competitor logos, stock charts, Reuters headline screenshots, an illustrated explainer for "secondary tender offer", store footage and expert interviews over video calls. Concepts get a drawing; numbers get a card.</p></div></div>
+      <div class="row"><span>Thumbnail promise</span><div><p>"IS VUORI THE NEW LULULEMON?" over a Vuori store. <strong>It borrows a famous brand to sell an unknown one.</strong> Many people don't know Vuori; everybody knows Lululemon. That's exactly your logic: put the brand people already know in the promise.</p></div></div>
+    </div>
+  </article>
+
+  <!-- BORN TO BRAND -->
+  <article class="case" aria-labelledby="b-h">
+    <div class="case-top">
+      <img src="thumbs/2-CW3pjHapo.jpg" alt="Thumbnail: three blurred models, a giant alo logo and the words THE MOST GENIUS MARKETING MOVE IN FASHION">
+      <div>
+        <h3 id="b-h"><a href="https://www.youtube.com/watch?v=2-CW3pjHapo">How Alo Yoga Became a Billion-Dollar Brand Without Traditional Advertising</a></h3>
+        <div class="stats"><span>BORN TO BRAND</span><span><b>17k</b> views</span><span><b>545</b> subs</span><span><b>11:54</b></span><span>Oct 2025</span></div>
+        <span class="ratio">31× its channel</span>
+      </div>
+    </div>
+    <div class="rows">
+      <div class="row"><span>Intent</span><div><p>A general "how they got rich without ads" story for a broad, curious audience. The <strong>closest format to ours</strong>: faceless, narrated, stock footage.</p></div></div>
+      <div class="row"><span>Script pattern</span><div><p>A relatable hook ("here we go again, another company after my money"), then a twist promise, then hype ("you've never seen a strategy like this"), then <strong>a subscribe ask at 0:44</strong>, then a chronology full of teasers ("a trick you won't believe… we'll circle back"), a competitor roundup, Gen Z and TikTok, and a question close.</p></div></div>
+      <div class="row"><span>Visuals vs script</span><div><p>A new stock clip roughly every line, with burned-in captions, plus a few grid motion graphics (logos with arrows). The pictures illustrate the words literally ("beach" means a beach shot), so they add atmosphere but no information.</p></div></div>
+      <div class="row"><span>Thumbnail promise</span><div><p>Blurred models, a huge logo and "THE MOST GENIUS MARKETING MOVE IN FASHION". The promise is a secret strategy. It's vague, but the topic was strong enough to reach 31×.</p><p class="take"><strong>For us:</strong> faceless works for this topic. But it has errors (it says Kendall wasn't paid, while Forbes reports she is) and filler hype. That's exactly where a researched, accurate faceless channel can beat it.</p></div></div>
+    </div>
+  </article>
+
+  <!-- understitch -->
+  <article class="case" aria-labelledby="u-h">
+    <div class="case-top">
+      <img src="thumbs/O4GXgkmKiz4.jpg" alt="Thumbnail: a smiling man in a black T-shirt in front of a giant alo yoga wordmark and black-and-white celebrity faces">
+      <div>
+        <h3 id="u-h"><a href="https://www.youtube.com/watch?v=O4GXgkmKiz4">The Inevitable Fall of Alo</a></h3>
+        <div class="stats"><span>understitch,</span><span><b>78k</b> views</span><span><b>156k</b> subs</span><span><b>26:14</b></span><span>Feb 2026</span></div>
+        <span class="ratio low">0.5× its channel</span>
+      </div>
+    </div>
+    <div class="rows">
+      <div class="row"><span>Intent</span><div><p>A fashion-business critic's history of the brand, ending in a prediction: overexposure will hurt Alo.</p></div></div>
+      <div class="row"><span>Script pattern</span><div><p>A provocative thesis in 20 seconds ("stopped selling clothing… risking everything"), then a sponsor, then <strong>four chronological chapters</strong> (Launch, Reposition, Rise, Potential Fall), then a SWOT analysis, then a witty close with a song lyric. A strong personal voice (dry jokes), but a slow, history-first middle.</p></div></div>
+      <div class="row"><span>Visuals vs script</span><div><p>An editorial collage look: cut-outs over black-and-white celebrity collages, archival screenshots and old campaign videos, <strong>a year stamp on every frame</strong> (1992, 2007, 2020…), and a SWOT grid. Clear and consistent, but static.</p></div></div>
+      <div class="row"><span>Thumbnail promise</span><div><p>A man (the founder) grinning in front of the logo and celebrity faces. The title promises a "fall", but the thumbnail shows success, so the tension isn't visible. That may explain why it got half its usual views.</p></div></div>
+    </div>
+  </article>
+
+  <!-- Forbes -->
+  <article class="case" aria-labelledby="f-h">
+    <div class="case-top">
+      <img src="thumbs/2HtQIZW-a48.jpg" alt="Thumbnail: news-style text boxes reading Celebrity favorite Alo Yoga mints new billionaires over an alo store sign, with Forbes Daily Briefing">
+      <div>
+        <h3 id="f-h"><a href="https://www.youtube.com/watch?v=2HtQIZW-a48">Inside Alo Yoga: The Brand Celebrities Love Mints Two New Billionaires</a></h3>
+        <div class="stats"><span>Forbes</span><span><b>28k</b> views</span><span><b>2.2M</b> subs</span><span><b>4:55</b></span><span>Apr 2025</span></div>
+        <span class="ratio low">0.01× its channel</span>
+      </div>
+    </div>
+    <div class="rows">
+      <div class="row"><span>Intent</span><div><p>To report a news fact (the founders are billionaires) and point readers to the Forbes article.</p></div></div>
+      <div class="row"><span>Script pattern</span><div><p>Newspaper structure: an anecdote lede (Hailey Bieber photographed in new leggings → Page Six runs an affiliate link three days later), then the nut graf, the numbers, the risks, and the origin. Accurate and dense, with no open question.</p></div></div>
+      <div class="row"><span>Visuals vs script</span><div><p>Very little variety: the founders' portrait looped, one paparazzi clip, one class clip and article screenshots. The pictures repeat while the facts change.</p></div></div>
+      <div class="row"><span>Thumbnail promise</span><div><p>A headline in boxes. It tells you everything, so there's no reason to click. <strong>A thumbnail that answers the question kills the click.</strong></p><p class="take"><strong>For us:</strong> it's our best <em>source</em> (it's where the Page Six anecdote and the "paid vs unpaid" quote come from), even though it's the weakest video.</p></div></div>
+    </div>
+  </article>
+
+  <!-- Shorts -->
+  <article class="case" aria-labelledby="s1-h">
+    <div class="case-top">
+      <img class="vert" src="thumbs/CpOLy7CDTsg.jpg" alt="Thumbnail of the Short about Alo's private gym">
+      <div>
+        <h3 id="s1-h"><a href="https://www.youtube.com/watch?v=CpOLy7CDTsg">What Alo Yoga's Gym is REALLY like</a> (Short)</h3>
+        <div class="stats"><span>Adelaines Camera Roll</span><span><b>800k</b> views</span><span><b>1.4M</b> subs</span><span><b>1:01</b></span></div>
+        <span class="ratio low">0.6× its channel</span>
+      </div>
+    </div>
+    <div class="rows">
+      <div class="row"><span>Pattern</span><div><p><strong>Secret</strong> ("a gym no amount of money can buy") → <strong>perks list</strong> (studio, music studio, IVs, facials, all free) → <strong>question</strong> ("how do they make money?") → <strong>reveal</strong>: they trade services for celebrities' posts and likeness. A full business concept (barter for earned media) in 60 seconds.</p><p class="take"><strong>For us:</strong> a ready-made template for our Concept Shorts: secret, then question, then the business answer.</p></div></div>
+    </div>
+  </article>
+
+  <article class="case" aria-labelledby="s2-h">
+    <div class="case-top">
+      <img class="vert" src="thumbs/VyNuIBquFrA.jpg" alt="Thumbnail of the Short where a daughter and mother compare Alo and Lululemon">
+      <div>
+        <h3 id="s2-h"><a href="https://www.youtube.com/watch?v=VyNuIBquFrA">Why doesn't my mom get it?</a> (Short)</h3>
+        <div class="stats"><span>Amyinnewport</span><span><b>400k</b> views</span><span><b>221k</b> subs</span><span><b>0:44</b></span></div>
+        <span class="ratio">1.8× its channel</span>
+      </div>
+    </div>
+    <div class="rows">
+      <div class="row"><span>Pattern</span><div><p>A skit: the mom says Alo is "exactly the same as Lululemon", has fewer colours, and that the same thing was $5 at Target. The joke is that she can't see the identity the daughter is buying. <strong>Comparison plus a generation gap</strong>, with no facts at all, still gets 400k.</p><p class="take"><strong>For us:</strong> proof that "Alo vs the brand you know" is a tension the audience feels, not just a business idea.</p></div></div>
+    </div>
+  </article>
+</section>
+
+<section class="sec" aria-labelledby="l-h">
+  <div class="label"><span class="no">02</span><h2 id="l-h">What the winners share</h2></div>
+  <div class="lessons">
+    <div class="lesson"><span class="k">Hook</span><h3>Open on a paradox or a secret</h3><p>"Polyester next to Hermès." "A gym money can't buy." "A tiny brand beating Nike." None of the winners opens with "Alo was founded in 2007".</p></div>
+    <div class="lesson"><span class="k">Promise</span><h3>Say the payoff out loud by 0:45</h3><p>"By the end, you'll see what Alo really sells has nothing to do with clothing." It's a contract the viewer stays for.</p></div>
+    <div class="lesson"><span class="k">Comparison</span><h3>A rival makes the story</h3><p>Vuori vs Lululemon (869k), Alo vs Lululemon and Nike (2.8×), mom's Target leggings (400k). A known rival gives viewers a side to pick.</p></div>
+    <div class="lesson"><span class="k">Evidence</span><h3>Original receipts beat summaries</h3><p>Martiboard's customs records and UK accounts are why her video feels new. Summaries of the same blog facts (BORN TO BRAND, Forbes) feel interchangeable.</p></div>
+    <div class="lesson"><span class="k">Visuals</span><h3>A graphic for every number and concept</h3><p>CNBC and Probably Something give each figure a card and each concept a drawing. The weaker videos loop the same footage while the facts change.</p></div>
+    <div class="lesson"><span class="k">Packaging</span><h3>Thumbnail and title split the job</h3><p>Title: "The Rise of the Alo Girl". Thumbnail: "THE ALO CULT". The thumbnail adds the emotion; the title adds the search words. Forbes put the whole story in the thumbnail and got 0.01×.</p></div>
+    <div class="lesson"><span class="k">Weak spots</span><h3>Where they lose people</h3><p>A channel intro at 1:00 (Martiboard), a subscribe ask at 0:44 (BORN TO BRAND), a sponsor before the story (understitch), a history-first middle (understitch). We skip all four.</p></div>
+    <div class="lesson"><span class="k">Gap</span><h3>What nobody has done</h3><p>No one compared the aesthetics: why the Alo look became a status symbol while Lululemon, Gymshark, Vuori and Set Active didn't, shown side by side. That's our Moodboard section, and it's open.</p></div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="t-h">
+  <div class="label"><span class="no">03</span><h2 id="t-h">Your thumbnail idea, tested</h2></div>
+  <p><strong>Your idea:</strong> make Alo look like the winner, with logos of other famous brands around it (Gymshark, Lululemon…). Anyone who knows or wears one of those brands clicks to find out "is something wrong with mine?", and Alo fans click out of curiosity.</p>
+  <p><strong>Verdict: it's the strongest pattern in this set.</strong> CNBC sold Vuori by borrowing Lululemon's name, and Probably Something did nearly your exact layout and beat its channel by 2.8×. It widens the audience from "people who know Alo" to "people who know any of these brands".</p>
+  <div class="alert">
+    <span class="eyebrow">One correction to keep it honest</span>
+    <p>Alo isn't the winner on sales: Lululemon sells many times more (Alo is ~1% of US athleisure spend vs Lululemon's ~21%, by one estimate). If the thumbnail says the others "failed", the comments will tear it apart. Alo won something specific: <strong>status, the look, the conversation.</strong> So the promise is "why only Alo became the status symbol", not "why the others lost money".</p>
+  </div>
+  <h3>Two mock-ups in our Shelf Talk look</h3>
+  <div class="mocks">
+    <figure>
+      <div class="th" role="img" aria-label="Mock thumbnail: a shelf of leggings, one large navy pair labelled Alo with an orange It girl sticker, smaller grey pairs labelled Lululemon, Gymshark and Vuori, and the headline Why only her?">
+        <div class="hl" style="left:5cqw; top:5cqw; font-size:9cqw">Why only<br><span style="color:var(--orange)">her?</span></div>
+        <div class="shelf"></div>
+        <div class="item" style="left:40cqw"></div><div class="nm" style="left:46cqw">Lululemon</div>
+        <div class="item win" style="left:57cqw"></div><div class="nm win" style="left:65.5cqw">alo</div>
+        <div class="item" style="left:78cqw"></div><div class="nm" style="left:84cqw">Gymshark</div>
+        <div class="item" style="left:24cqw; opacity:.7"></div><div class="nm" style="left:30cqw">Vuori</div>
+        <div class="sticker" style="left:60cqw; top:6cqw; font-size:5cqw">Status</div>
+        <div class="grey" style="left:41cqw; top:22cqw">JUST LEGGINGS</div>
+      </div>
+      <figcaption><strong>A · The shelf.</strong> Alo is the big, lit item with the status sticker; the others stand smaller and grey. The text asks a question instead of answering it. Title pairing: <em>"Why Alo Became a Status Symbol (and Lululemon Didn't)"</em>.</figcaption>
+    </figure>
+    <figure>
+      <div class="th" role="img" aria-label="Mock thumbnail split in two: left side grey with the word Lululemon and the label $98 workout, right side navy with alo and the label $128 identity, headline same pants?">
+        <div class="vs" style="left:0; background:#C9CED5"></div>
+        <div class="vs" style="right:0; background:var(--ink)"></div>
+        <div class="hl" style="left:6cqw; top:7cqw; font-size:5cqw; color:#5E6875">LULULEMON</div>
+        <div class="hl" style="right:6cqw; top:7cqw; font-size:7cqw; color:var(--white); text-transform:lowercase">alo</div>
+        <div class="item" style="left:18cqw; bottom:16cqw"></div>
+        <div class="item win" style="right:16cqw; bottom:16cqw; background:var(--white)"></div>
+        <div class="grey" style="left:7cqw; bottom:7cqw; transform:none; font-size:3cqw">WORKOUT</div>
+        <div class="sticker" style="right:7cqw; bottom:6cqw; font-size:4.4cqw; transform:rotate(-4deg)">IDENTITY</div>
+        <div class="hl" style="left:50%; top:40%; transform:translate(-50%,-50%); font-size:7cqw; background:var(--orange); color:var(--white); padding:1.4cqw 2.4cqw">Same pants?</div>
+      </div>
+      <figcaption><strong>B · Versus.</strong> Two brands, one question. Simpler at feed size, but it only borrows one rival's audience. Title pairing: <em>"Alo vs Lululemon: Why Gen Z Pays More for Less"</em>.</figcaption>
+    </figure>
+  </div>
+  <ul class="muted">
+    <li>At most three rival names: a fourth turns into noise at phone size.</li>
+    <li>Real brand logos are fine in commentary, but they can't look like an endorsement or an ad. Our own drawn style (names in our font, not their logo files) is the safer default.</li>
+    <li>We'll write 10 title + thumbnail pairs and score them with <span class="eyebrow" style="letter-spacing:.06em">/yt-package</span> in step 1.</li>
+  </ul>
+</section>
+
+<section class="sec" aria-labelledby="a-h">
+  <div class="label"><span class="no">04</span><h2 id="a-h">What this means for our angle</h2></div>
+  <ul>
+    <li><strong>Already taken:</strong> price vs value and the receipts angle (Martiboard), the three strategies plus business frameworks (Probably Something), the founders' history and the fall (understitch), the billionaire news (Forbes).</li>
+    <li><strong>Open:</strong> the side-by-side aesthetic comparison, i.e. why one look became a status symbol and the others didn't. It fits your thumbnail idea, our Moodboard mode and the concept (identity marketing and positioning).</li>
+    <li><strong>Shorts to steal the shape of:</strong> the secret-and-reveal gym Short and the comparison skit.</li>
+  </ul>
+</section>
+
+<section class="sec" aria-labelledby="src-h">
+  <div class="label"><span class="no">05</span><h2 id="src-h">Sources</h2></div>
+  <ul style="font-size:14px">
+    <li>The eight videos linked above. Views and subscribers from YouTube metadata (yt-dlp), 29 Nov 2026.</li>
+    <li>Transcripts: YouTube auto-captions via yt-dlp; Martiboard via the vidIQ transcript tool.</li>
+    <li>Frames: YouTube storyboard images sampled at the start, middle and end of each long video.</li>
+    <li>Sales-share estimate: Earnest Analytics via RetailBoss (see the study pack's sources).</li>
+  </ul>
+</section>
+
+</div>

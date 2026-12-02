@@ -1,0 +1,316 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "olive",
+ "warm_turn": {
+  "from_line": 9,
+  "to": "red",
+  "over_lines": 1
+ },
+ "shots": [
+  {
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "role": "hook",
+   "scene": "office",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "bearded",
+     "mood": "happy"
+    }
+   },
+   "options": {
+    "cards": [
+     "heart",
+     "light",
+     "face"
+    ]
+   },
+   "beats": [
+    {
+     "on": "proof",
+     "do": "look_up",
+     "key": true
+    },
+    {
+     "on": "loved",
+     "do": "pin"
+    },
+    {
+     "on": "helpful",
+     "do": "pin2"
+    },
+    {
+     "on": "hand",
+     "do": "pin3"
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "close"
+    },
+    {
+     "on": "loved",
+     "at": "board",
+     "size": "mid",
+     "dur": 1.1
+    },
+    {
+     "on": "hand",
+     "at": "card3",
+     "size": "close",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "role": "feel",
+   "scene": "office",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "bearded",
+     "mood": "happy"
+    }
+   },
+   "options": {
+    "cards": [
+     "heart",
+     "light",
+     "face"
+    ]
+   },
+   "start": {
+    "pin": 1,
+    "pin2": 1,
+    "pin3": 1
+   },
+   "beats": [
+    {
+     "on": "smiled",
+     "do": "smile",
+     "who": "other"
+    },
+    {
+     "on": "quiet",
+     "do": "light_dim",
+     "key": true
+    },
+    {
+     "on": "quiet",
+     "do": "blush"
+    },
+    {
+     "on": "distance",
+     "do": "turn_away"
+    }
+   ],
+   "path": [
+    {
+     "at": "office",
+     "size": "mid"
+    },
+    {
+     "on": "quiet",
+     "at": "me",
+     "size": "close",
+     "dur": 0.9,
+     "ease": "snap"
+    },
+    {
+     "on": "distance",
+     "at": "desk",
+     "size": "mid",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "role": "fact",
+   "scene": "split",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "bearded",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "came",
+     "do": "cloud_in",
+     "who": "other"
+    },
+    {
+     "on": "work",
+     "do": "calm",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "at": "top",
+     "on": "taking",
+     "label": "my idea!"
+    },
+    {
+     "show": "bubble",
+     "at": "top",
+     "on": "work",
+     "cross": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "feel",
+   "scene": "circle",
+   "cast": {
+    "me": "girl",
+    "f1": {
+     "preset": "woman",
+     "mood": "sad"
+    },
+    "f2": {
+     "preset": "bob",
+     "mood": "calm"
+    },
+    "f3": {
+     "preset": "man",
+     "mood": "sad"
+    },
+    "f4": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "asked",
+     "do": "thread_draw"
+    },
+    {
+     "on": "know",
+     "do": "look_up",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "at": "top",
+     "on": "know",
+     "label": "how did you know?"
+    }
+   ],
+   "path": [
+    {
+     "at": "table",
+     "size": "wide"
+    },
+    {
+     "on": "know",
+     "at": "me",
+     "size": "mid",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "fact",
+   "scene": "portrait",
+   "cast": {
+    "me": "girl"
+   },
+   "beats": [
+    {
+     "on": "know",
+     "do": "eyes_close"
+    },
+    {
+     "on": "felt",
+     "do": "light_on",
+     "key": true
+    },
+    {
+     "on": "felt",
+     "do": "blush"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "role": "cost",
+   "scene": "wide",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    }
+   },
+   "options": {
+    "frost": true
+   },
+   "beats": [
+    {
+     "on": "alone",
+     "do": "cloud_in",
+     "key": true
+    },
+    {
+     "on": "believes",
+     "do": "sad"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "role": "warm",
+   "scene": "road",
+   "cast": {
+    "me": "girl"
+   },
+   "options": {
+    "mist": 0.8,
+    "sun": 0.2
+   },
+   "beats": [
+    {
+     "on": "trust",
+     "do": "walk"
+    },
+    {
+     "on": "feeling",
+     "do": "sunrise"
+    },
+    {
+     "on": "lied",
+     "do": "clear",
+     "key": true
+    }
+   ]
+  }
+ ]
+}

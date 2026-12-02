@@ -1,0 +1,50 @@
+{
+  "title": "You Can't Fool an Overthinker",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "series": "intuition",
+  "lead": 0.15,
+  "outro": 2.8,
+  "gap": 0.35,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "hook_card": "YOU CAN'T FOOL | AN *OVERTHINKER",
+  "hook_card_t": 2.2,
+  "cover": "You Can't Fool an *Overthinker",
+  "cover_t": 2.0,
+  "lines": [
+    { "text": "Almost anyone can be fooled. Except an overthinker.",
+      "caps": "ALMOST ANYONE | CAN BE FOOLED. | EXCEPT AN | *OVERTHINKER.", "speed": 1.02, "gap": 0.4 },
+    { "text": "While they think they're playing games, you're already ten steps ahead.",
+      "caps": "WHILE THEY THINK | THEY'RE PLAYING GAMES, | YOU'RE ALREADY | TEN STEPS *AHEAD.", "speed": 1.0, "gap": 0.3 },
+    { "text": "You've seen every ending before anything has even happened.",
+      "caps": "YOU'VE SEEN | EVERY *ENDING | BEFORE ANYTHING | HAS EVEN HAPPENED.", "speed": 0.97, "gap": 0.45 },
+    { "text": "You don't just hear their words.",
+      "caps": "YOU DON'T JUST | HEAR THEIR *WORDS.", "speed": 0.96, "gap": 0.3 },
+    { "text": "You catch the pause, the smile that stayed too long, the story that changed.",
+      "caps": "YOU CATCH | THE *PAUSE, | THE SMILE THAT | STAYED TOO LONG, | THE STORY THAT CHANGED.", "speed": 0.95, "gap": 0.45 },
+    { "text": "It isn't paranoia. It's awareness.",
+      "caps": "IT ISN'T PARANOIA. | IT'S *AWARENESS.", "speed": 0.92, "gap": 0.7 },
+    { "text": "But that awareness has a price.",
+      "caps": "BUT THAT AWARENESS | HAS A *PRICE.", "speed": 0.93, "gap": 0.4 },
+    { "text": "You live through fights that never happen, and hurt over things that never came.",
+      "caps": "YOU LIVE THROUGH | *FIGHTS | THAT NEVER HAPPEN, | AND HURT OVER THINGS | THAT NEVER CAME.", "speed": 0.94, "gap": 0.45 },
+    { "text": "So when something feels off, you don't argue.",
+      "caps": "SO WHEN SOMETHING | FEELS OFF, | YOU DON'T *ARGUE.", "speed": 0.95, "gap": 0.3 },
+    { "text": "You just go quiet, and slowly step away.",
+      "caps": "YOU JUST | GO *QUIET, | AND SLOWLY | STEP AWAY.", "speed": 0.9, "gap": 0.8 },
+    { "text": "The right people won't make you read between the lines.",
+      "caps": "THE RIGHT PEOPLE | WON'T MAKE YOU | READ BETWEEN | THE *LINES.", "speed": 0.88, "gap": 0.6 },
+    { "text": "You were never paranoid. You just notice what others hide.",
+      "caps": "YOU WERE NEVER | PARANOID. | YOU JUST *NOTICE | WHAT OTHERS HIDE.", "speed": 0.84, "gap": 0.3, "vol": 0.95 }
+  ],
+  "sources": [
+    "Adapted from a reference reel the owner sent: instagram.com/reel/DgF8SH6Mz0z (minddecoded.official0, 'a manipulator can manipulate anyone except an overthinker'). Rewritten into the Felt Sense arc; no fact claims, framed as lived experience."
+  ],
+  "post": {
+    "caption": "You were never paranoid. You notice the pause, the smile that stayed too long, the story that changed.\n\nSend this to the one who always knows before you say it.",
+    "hashtags": ["feltsense", "overthinker", "empath", "intuition", "highlysensitive"]
+  },
+  "reel_lab": { "variant": "REF-overthinker", "hook_type": "verdict", "pillar": "1 personality", "funnel": "describe me", "target_action": "share" }
+}

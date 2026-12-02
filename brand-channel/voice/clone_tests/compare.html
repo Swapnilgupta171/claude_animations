@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Voice clone test · round 1</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink:#1D1B19; --orange:#FF5A1F; --paper:#F4F2EE; --soft:#8C857C; --line:#E2DED8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 32px 24px 64px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .sub { color: var(--soft); margin: 0 0 24px; }
+  .you { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 24px; display: flex; gap: 24px; flex-wrap: wrap; align-items: center; }
+  .you b { display: block; margin-bottom: 4px; }
+  table { width: 100%; border-collapse: separate; border-spacing: 0; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--soft); background: #FAF9F7; }
+  tr:last-child td { border-bottom: 0; }
+  td.line { width: 30%; font-weight: 600; }
+  td.line small { display: block; font-weight: 400; color: var(--soft); }
+  audio { width: 100%; height: 36px; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 99px; background: #EEE9E2; color: var(--ink); margin-left: 4px; }
+  .tag.o { background: var(--orange); color: #fff; }
+  .notes { margin-top: 24px; color: #4A4540; }
+  .notes li { margin: 4px 0; }
+</style></head>
+<body><main>
+  <h1>Voice clone test, round 1</h1>
+  <p class="sub">Your Part 1 recording (3 Dec) cloned by two free, commercial-use models. Same 6 intro lines, same reference clip, all levelled to the same loudness. Use headphones.</p>
+
+  <div class="you">
+    <div><b>Your real voice (the reference the clones copied)</b><audio controls src="compare/you_refA.wav"></audio></div>
+    <div><b>Your real voice (another bit)</b><audio controls src="compare/you_strange.wav"></audio></div>
+  </div>
+
+  <table>
+    <thead><tr><th>Line</th><th>Chatterbox <span class="tag">MIT</span></th><th>Qwen3-TTS 0.6B <span class="tag">Apache 2.0</span></th><th>Current placeholder <span class="tag">Kokoro</span></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <ul class="notes">
+    <li>Both clones said every word right (checked by transcribing them back).</li>
+    <li>Speed on this laptop: Chatterbox about 12x real time, Qwen about 9x once it had the processor to itself. A 2-minute intro takes about 20-25 minutes either way.</li>
+    <li>This is round 1 with default settings. Once you pick an engine, I can tune it (more or less expressive, slower pacing, a different reference clip) and try again.</li>
+  </ul>
+</main>
+<script>
+const L = [["v1_01", "So in November, Skims drops an advent calendar.", "calm opener"],
+           ["v1_02", "A hundred and forty-eight dollars.", "a number"],
+           ["v2_02", "The internet said scam. Like, loudly.", "punchline"],
+           ["v5_01", "Except... be so for real.", "slow reveal"],
+           ["v5_12", "And nobody got a refund for any of those. Nobody.", "landing a point"],
+           ["v7_04", "Then eight brands that tried the same move: who got away with it, and who got cooked.", "energetic list"]];
+document.getElementById("rows").innerHTML = L.map(([id, text, kind]) =>
+  `<tr><td class="line">${text}<small>${kind}</small></td>` +
+  ["chatterbox", "qwen06", "kokoro"].map(e => `<td><audio controls preload="none" src="compare/${e}_${id}.wav"></audio></td>`).join("") + "</tr>").join("");
+</script>
+</body></html>

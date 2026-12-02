@@ -1,0 +1,79 @@
+{
+ "duration": 43.939,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "By the end, you'll know why every fight hurts you the most.",
+   "start": 0.15,
+   "end": 3.103
+  },
+  {
+   "i": 1,
+   "text": "The fight ends. He falls asleep in minutes.",
+   "start": 3.553,
+   "end": 5.964
+  },
+  {
+   "i": 2,
+   "text": "And you're awake at 2 AM, thinking, did I say it too harshly?",
+   "start": 6.364,
+   "end": 9.999
+  },
+  {
+   "i": 3,
+   "text": "You replay his face. Maybe he had a point.",
+   "start": 10.449,
+   "end": 12.947
+  },
+  {
+   "i": 4,
+   "text": "By morning, you're arguing his side better than he did.",
+   "start": 13.397,
+   "end": 16.31
+  },
+  {
+   "i": 5,
+   "text": "You rewrite one text five times. Sorry if I overreacted.",
+   "start": 16.76,
+   "end": 20.681
+  },
+  {
+   "i": 6,
+   "text": "He reads it, says it's fine, and never asks how you are.",
+   "start": 21.181,
+   "end": 24.511
+  },
+  {
+   "i": 7,
+   "text": "So why does it always land on you?",
+   "start": 25.261,
+   "end": 27.063
+  },
+  {
+   "i": 8,
+   "text": "Because your strongest weapon is feeling everything.",
+   "start": 27.763,
+   "end": 30.32
+  },
+  {
+   "i": 9,
+   "text": "And you've never once turned it toward yourself.",
+   "start": 30.77,
+   "end": 32.89
+  },
+  {
+   "i": 10,
+   "text": "Tonight, put the phone down. Feel your own side for once.",
+   "start": 33.49,
+   "end": 36.844
+  },
+  {
+   "i": 11,
+   "text": "You've understood everyone. It's your turn to be understood.",
+   "start": 37.444,
+   "end": 40.839
+  }
+ ]
+}

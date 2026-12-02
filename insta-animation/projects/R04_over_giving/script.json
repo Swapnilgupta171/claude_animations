@@ -1,0 +1,112 @@
+{
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 2.8,
+  "gap": 0.35,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "hook_card_t": 1.25,
+  "cover_t": 2.0,
+  "title": "The Over-Giving Empath",
+  "series": "two_hearts",
+  "script_method": "classic",
+  "hook_card": "SHE GIVES *FIRST. | ALWAYS.",
+  "cover": "The Over-Giving | *Empath",
+  "lines": [
+    {
+      "text": "There's a rare kind of person: the over-giving empath.",
+      "caps": "THERE'S A RARE | KIND OF PERSON: | THE OVER-GIVING *EMPATH.",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "She texts first. She plans the birthday. She remembers the hard day.",
+      "caps": "SHE TEXTS *FIRST. | SHE PLANS THE BIRTHDAY. | SHE REMEMBERS | THE HARD DAY.",
+      "speed": 1.0,
+      "gap": 0.4
+    },
+    {
+      "text": "And when nothing comes back, she asks what she did wrong.",
+      "caps": "AND WHEN *NOTHING | COMES BACK, | SHE ASKS WHAT | SHE DID WRONG.",
+      "speed": 0.95,
+      "gap": 0.45
+    },
+    {
+      "text": "So she gives a little more. And a little more.",
+      "caps": "SO SHE GIVES | A LITTLE *MORE. | AND A LITTLE MORE.",
+      "speed": 0.93,
+      "gap": 0.5
+    },
+    {
+      "text": "Because she can feel what people need, before they ask.",
+      "caps": "BECAUSE SHE CAN *FEEL | WHAT PEOPLE NEED, | BEFORE THEY ASK.",
+      "speed": 0.95,
+      "gap": 0.6
+    },
+    {
+      "text": "But here's what makes it hurt. They're not cruel. They're empty.",
+      "caps": "BUT HERE'S WHAT | MAKES IT HURT. | THEY'RE NOT CRUEL. | THEY'RE *EMPTY.",
+      "speed": 0.9,
+      "gap": 0.7
+    },
+    {
+      "text": "People can only give what they have, not what you deserve.",
+      "caps": "PEOPLE CAN ONLY GIVE | WHAT THEY *HAVE, | NOT WHAT | YOU DESERVE.",
+      "speed": 0.9,
+      "gap": 0.5
+    },
+    {
+      "text": "You were pouring into a cup with no bottom, and calling yourself not enough.",
+      "caps": "YOU WERE POURING | INTO A CUP | WITH NO *BOTTOM, | AND CALLING YOURSELF | NOT ENOUGH.",
+      "speed": 0.92,
+      "gap": 0.7
+    },
+    {
+      "text": "Your giving was never the problem.",
+      "caps": "YOUR *GIVING | WAS NEVER | THE PROBLEM.",
+      "speed": 0.88,
+      "gap": 0.5
+    },
+    {
+      "text": "You just kept handing your heart to empty hands.",
+      "caps": "YOU JUST KEPT | HANDING YOUR *HEART | TO EMPTY HANDS.",
+      "speed": 0.88,
+      "gap": 0.6
+    },
+    {
+      "text": "Give to the ones who give back. Keep some for yourself.",
+      "caps": "GIVE TO THE ONES | WHO GIVE *BACK. | KEEP SOME | FOR YOURSELF.",
+      "speed": 0.86,
+      "gap": 0.7,
+      "vol": 0.9
+    },
+    {
+      "text": "Send this to the one who always gives first.",
+      "caps": "SEND THIS | TO THE ONE | WHO ALWAYS | GIVES *FIRST.",
+      "speed": 0.86,
+      "gap": 0.3,
+      "vol": 0.9
+    }
+  ],
+  "sources": [
+    "Felt Sense lived-experience framing (re-make #8 of RECREATE-30). 'People can only give what they have' is a common relationship saying, not a study. No clinical claims."
+  ],
+  "post": {
+    "caption": "You text first, plan the birthday, remember the hard day, and still ask what you did wrong. They're not cruel. They're empty. Your giving was never the problem. 🤍\n\nSend this to the one who always gives first.",
+    "hashtags": [
+      "feltsense",
+      "empath",
+      "peoplepleaser",
+      "selfworth",
+      "highlysensitiveperson"
+    ]
+  },
+  "reel_lab": {
+    "variant": "recreate-30 top5-pattern",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "share"
+  }
+}

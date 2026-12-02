@@ -1,0 +1,20 @@
+{
+ "duration": 40.129,
+ "problems": [
+  {
+   "shot": "S2",
+   "issue": "a face is cut by the frame edge for 1.0 s around 10.8-12.3 s",
+   "fix": "frame the person fully (size mid/close on them) or keep them fully out of frame"
+  },
+  {
+   "shot": "S3",
+   "issue": "bubble covers a face for 6.0 s around 14.8-17.3 s",
+   "fix": "give the symbol another \"at\" (an area like \"top\", \"left\", \"right\") or \"place\", or use another scene with more empty wall (stage)"
+  },
+  {
+   "shot": "S1",
+   "issue": "shot is 9.2 s long",
+   "fix": "split it into two shots"
+  }
+ ]
+}

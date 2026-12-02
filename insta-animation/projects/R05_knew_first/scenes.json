@@ -1,0 +1,518 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "dusk",
+ "warm_turn": {
+  "from_line": 10,
+  "to": "red",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "office",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "bearded",
+     "mood": "happy"
+    }
+   },
+   "options": {
+    "cards": [
+     "face",
+     "heart",
+     "light"
+    ]
+   },
+   "beats": [
+    {
+     "on": "charmer",
+     "do": "pin"
+    },
+    {
+     "on": "whole",
+     "do": "pin2"
+    },
+    {
+     "on": "office",
+     "do": "pin3"
+    },
+    {
+     "on": "empath",
+     "do": "light_on",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    },
+    {
+     "on": "whole",
+     "at": "board",
+     "size": "mid",
+     "dur": 0.9
+    },
+    {
+     "on": "empath",
+     "at": "me",
+     "size": "close",
+     "dur": 0.8,
+     "ease": "snap"
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "role": "feel",
+   "scene": "circle",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "f1": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f2": {
+     "preset": "bob",
+     "mood": "happy"
+    },
+    "f3": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f4": {
+     "preset": "bearded",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "laughed",
+     "do": "laugh",
+     "key": true,
+     "who": "f4"
+    },
+    {
+     "on": "jokes",
+     "do": "laugh",
+     "who": "f1"
+    },
+    {
+     "on": "name",
+     "do": "laugh",
+     "who": "f3"
+    }
+   ],
+   "path": [
+    {
+     "at": "table",
+     "size": "wide"
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "role": "feel",
+   "scene": "cafe",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "bearded",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "quiet",
+     "do": "light_dim",
+     "key": true
+    },
+    {
+     "on": "smiled",
+     "do": "smile",
+     "who": "other"
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    },
+    {
+     "on": "smiled",
+     "at": "other",
+     "size": "mid",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "role": "cost",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "night": true
+   },
+   "beats": [
+    {
+     "on": "like",
+     "do": "look_down"
+    },
+    {
+     "on": "jealous",
+     "do": "sad",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "jealous",
+     "label": "JEALOUS?"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "role": "cost",
+   "scene": "office",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "bearded",
+     "mood": "happy"
+    }
+   },
+   "options": {
+    "cards": [
+     "face",
+     "heart",
+     "light"
+    ]
+   },
+   "start": {
+    "pin": 1,
+    "pin2": 1,
+    "pin3": 1
+   },
+   "beats": [
+    {
+     "on": "polite",
+     "do": "forced_smile"
+    },
+    {
+     "on": "distance",
+     "do": "turn_away",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "office",
+     "size": "mid"
+    },
+    {
+     "on": "distance",
+     "at": "me",
+     "size": "close",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "role": "feel",
+   "scene": "split",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "bearded",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "caught",
+     "do": "cloud_in",
+     "key": true,
+     "who": "other"
+    },
+    {
+     "on": "work",
+     "do": "calm"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "at": "top",
+     "on": "credit",
+     "label": "my idea!"
+    },
+    {
+     "show": "bubble",
+     "at": "top",
+     "on": "work",
+     "cross": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "feel",
+   "scene": "circle",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "f1": {
+     "preset": "woman",
+     "mood": "sad"
+    },
+    "f2": {
+     "preset": "bob",
+     "mood": "calm"
+    },
+    "f3": {
+     "preset": "man",
+     "mood": "sad"
+    },
+    "f4": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "asked",
+     "do": "thread_draw"
+    },
+    {
+     "on": "know",
+     "do": "look_up",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "at": "top",
+     "on": "know",
+     "label": "how did you know?"
+    }
+   ],
+   "path": [
+    {
+     "at": "table",
+     "size": "wide"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "fact",
+   "scene": "inner_window",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "bearded",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "researchers",
+     "do": "open"
+    },
+    {
+     "on": "seconds",
+     "do": "bubbles",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "role": "fact",
+   "scene": "details",
+   "cast": {
+    "other": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "items": [
+     "heart",
+     "light"
+    ]
+   },
+   "beats": [
+    {
+     "on": "body",
+     "do": "open"
+    },
+    {
+     "on": "mind",
+     "do": "open2",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "close"
+    },
+    {
+     "on": "body",
+     "at": "clue",
+     "size": "detail",
+     "dur": 0.8
+    },
+    {
+     "on": "mind",
+     "at": "clue2",
+     "size": "detail",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "role": "cost",
+   "scene": "wide",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    }
+   },
+   "options": {
+    "frost": true
+   },
+   "beats": [
+    {
+     "on": "hard",
+     "do": "look_down"
+    },
+    {
+     "on": "alone",
+     "do": "cloud_in",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "role": "help",
+   "scene": "road",
+   "cast": {
+    "me": "girl"
+   },
+   "options": {
+    "mist": 0.8,
+    "sun": 0.2
+   },
+   "beats": [
+    {
+     "on": "time",
+     "do": "walk"
+    },
+    {
+     "on": "proof",
+     "do": "clear",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "role": "warm",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "first",
+     "do": "smile"
+    },
+    {
+     "on": "know",
+     "do": "light_bright",
+     "key": true
+    },
+    {
+     "on": "know",
+     "do": "halo"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "intuition",
+     "label": "JEALOUS?"
+    },
+    {
+     "show": "tag",
+     "on": "jealousy",
+     "cross": true
+    }
+   ]
+  }
+ ]
+}

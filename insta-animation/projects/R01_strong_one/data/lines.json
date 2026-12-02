@@ -1,0 +1,79 @@
+{
+ "duration": 45.721,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You're not sleepy. You're tired in a way no nap can fix.",
+   "start": 0.15,
+   "end": 3.373
+  },
+  {
+   "i": 1,
+   "text": "Stay till the end. You'll know why, and what to do tonight.",
+   "start": 3.973,
+   "end": 7.053
+  },
+  {
+   "i": 2,
+   "text": "At every function: see, she never complains.",
+   "start": 7.553,
+   "end": 10.06
+  },
+  {
+   "i": 3,
+   "text": "So you serve everyone first. Your own plate goes cold by the stove.",
+   "start": 10.46,
+   "end": 14.453
+  },
+  {
+   "i": 4,
+   "text": "You hide the burn on your finger. It's nothing.",
+   "start": 14.903,
+   "end": 17.314
+  },
+  {
+   "i": 5,
+   "text": "You sit down for one minute. Who's handling the food?",
+   "start": 17.764,
+   "end": 20.395
+  },
+  {
+   "i": 6,
+   "text": "They clap for what you do. From across the room.",
+   "start": 20.895,
+   "end": 23.35
+  },
+  {
+   "i": 7,
+   "text": "So why does nobody ever ask if you're okay?",
+   "start": 24.15,
+   "end": 26.531
+  },
+  {
+   "i": 8,
+   "text": "Because you taught them you're the strong one. And the strong one never needs.",
+   "start": 27.331,
+   "end": 31.013
+  },
+  {
+   "i": 9,
+   "text": "But being useful was never the same as being loved.",
+   "start": 31.563,
+   "end": 34.705
+  },
+  {
+   "i": 10,
+   "text": "Tonight, sit down first. Eat while it's still warm.",
+   "start": 35.455,
+   "end": 38.354
+  },
+  {
+   "i": 11,
+   "text": "You don't have to earn rest. You were loved before you did anything.",
+   "start": 39.054,
+   "end": 42.621
+  }
+ ]
+}

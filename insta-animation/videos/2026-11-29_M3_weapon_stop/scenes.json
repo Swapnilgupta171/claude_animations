@@ -1,0 +1,489 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "plum",
+ "warm_turn": {
+  "from_line": 10,
+  "to": "red",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "bench",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "fight",
+     "do": "thread_tangle"
+    },
+    {
+     "on": "most",
+     "do": "sad",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "gap",
+     "size": "wide"
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "role": "feel",
+   "scene": "split",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "asleep",
+     "do": "eyes_close",
+     "key": true,
+     "who": "other"
+    },
+    {
+     "on": "minutes",
+     "do": "calm",
+     "who": "other"
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "role": "feel",
+   "scene": "home",
+   "options": {
+    "mode": "call",
+    "dark": true,
+    "chat": {
+     "time": "2:07",
+     "from": "AM · Dev",
+     "in": [
+      "fine.",
+      "whatever you think"
+     ],
+     "out": [
+      "",
+      ""
+     ],
+     "typed": "did i say it"
+    }
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "awake",
+     "do": "weary"
+    },
+    {
+     "on": "harshly",
+     "do": "clouds_stack",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "close"
+    },
+    {
+     "on": "harshly",
+     "at": "room",
+     "size": "mid",
+     "dur": 1.2,
+     "ease": "soft"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "role": "cost",
+   "scene": "scales",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "left": "heart",
+    "right": "cloud"
+   },
+   "beats": [
+    {
+     "on": "face",
+     "do": "look_down"
+    },
+    {
+     "on": "point",
+     "do": "weigh_theirs",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "beam",
+     "size": "wide"
+    },
+    {
+     "on": "point",
+     "at": "theirs",
+     "size": "mid",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "role": "cost",
+   "scene": "inner_window",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "arguing",
+     "do": "thread_tangle"
+    },
+    {
+     "on": "side",
+     "do": "transfer",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "role": "cost",
+   "scene": "home",
+   "options": {
+    "mode": "call",
+    "dark": true,
+    "chat": {
+     "time": "2:31",
+     "from": "AM · Dev",
+     "in": [
+      "fine.",
+      "whatever you think"
+     ],
+     "out": [
+      "",
+      ""
+     ],
+     "typed": "sorry if i overreacted"
+    }
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "rewrite",
+     "do": "type_delete",
+     "key": true
+    },
+    {
+     "on": "overreacted",
+     "do": "look_down"
+    }
+   ],
+   "path": [
+    {
+     "at": "phone",
+     "size": "detail"
+    },
+    {
+     "on": "overreacted",
+     "at": "me",
+     "size": "close",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "fact",
+   "scene": "circle",
+   "cast": {
+    "me": {
+     "preset": "man",
+     "mood": "happy"
+    },
+    "f1": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f3": {
+     "preset": "bearded",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "reads",
+     "do": "laugh"
+    },
+    {
+     "on": "fine",
+     "do": "laugh",
+     "who": "f1"
+    },
+    {
+     "on": "asks",
+     "do": "laugh",
+     "key": true,
+     "who": "f3"
+    }
+   ],
+   "path": [
+    {
+     "at": "table",
+     "size": "wide"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "fact",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    }
+   },
+   "options": {
+    "night": true
+   },
+   "beats": [
+    {
+     "on": "land",
+     "do": "thread_in",
+     "key": true
+    },
+    {
+     "on": "you",
+     "do": "sad"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "role": "fact",
+   "scene": "split",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "weapon",
+     "do": "light_on"
+    },
+    {
+     "on": "everything",
+     "do": "light_bright",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "heart",
+     "on": "weapon",
+     "at": "top"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "role": "fact",
+   "scene": "mirror",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "never",
+     "do": "fog"
+    },
+    {
+     "on": "yourself",
+     "do": "tear",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "role": "help",
+   "scene": "home",
+   "options": {
+    "mode": "call",
+    "blanket": true,
+    "chat": {
+     "time": "2:40",
+     "from": "AM · Dev",
+     "in": [
+      "fine.",
+      "whatever you think"
+     ],
+     "out": [
+      "",
+      ""
+     ],
+     "typed": ""
+    }
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "down",
+     "do": "phone_flip",
+     "key": true
+    },
+    {
+     "on": "down",
+     "do": "lamp_on"
+    },
+    {
+     "on": "side",
+     "do": "eyes_close"
+    },
+    {
+     "on": "once",
+     "do": "calm"
+    }
+   ],
+   "path": [
+    {
+     "at": "phone",
+     "size": "detail"
+    },
+    {
+     "on": "down",
+     "at": "lamp",
+     "size": "mid",
+     "dur": 1.0
+    },
+    {
+     "on": "side",
+     "at": "me",
+     "size": "close",
+     "dur": 1.0,
+     "ease": "settle"
+    }
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "role": "warm",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "turn",
+     "do": "smile"
+    },
+    {
+     "on": "understood",
+     "do": "light_bright",
+     "key": true
+    },
+    {
+     "on": "understood",
+     "do": "halo"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "heart",
+     "on": "turn",
+     "to": 0
+    },
+    {
+     "show": "heart",
+     "on": "understood",
+     "mend": true
+    }
+   ]
+  }
+ ]
+}

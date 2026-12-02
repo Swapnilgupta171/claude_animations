@@ -1,0 +1,85 @@
+{
+ "duration": 51.277,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "They call you the strong one. That's why nobody checks on you.",
+   "start": 0.15,
+   "end": 3.268
+  },
+  {
+   "i": 1,
+   "text": "At every function, you're the example: see, she never complains.",
+   "start": 3.718,
+   "end": 7.285
+  },
+  {
+   "i": 2,
+   "text": "So you learned the rule early. Do more, and they smile more.",
+   "start": 7.735,
+   "end": 10.866
+  },
+  {
+   "i": 3,
+   "text": "You serve everyone first. Your own plate goes cold by the stove.",
+   "start": 11.316,
+   "end": 15.104
+  },
+  {
+   "i": 4,
+   "text": "You hide the burn on your finger. The strong one doesn't flinch.",
+   "start": 15.604,
+   "end": 18.728
+  },
+  {
+   "i": 5,
+   "text": "You sit down for one minute, and someone asks who's handling the food?",
+   "start": 19.228,
+   "end": 22.951
+  },
+  {
+   "i": 6,
+   "text": "They clap for what you do. From across the room.",
+   "start": 23.451,
+   "end": 25.907
+  },
+  {
+   "i": 7,
+   "text": "But being useful was never the same as being loved.",
+   "start": 26.507,
+   "end": 29.598
+  },
+  {
+   "i": 8,
+   "text": "An old verse says it: the king didn't praise his tired hero. He held him.",
+   "start": 30.198,
+   "end": 34.511
+  },
+  {
+   "i": 9,
+   "text": "A hug doesn't ask what you did. It asks, did you eat?",
+   "start": 35.111,
+   "end": 38.442
+  },
+  {
+   "i": 10,
+   "text": "Someone will see the cold plate, not the clean kitchen.",
+   "start": 39.042,
+   "end": 42.102
+  },
+  {
+   "i": 11,
+   "text": "You were loved before you did anything.",
+   "start": 42.702,
+   "end": 44.543
+  },
+  {
+   "i": 12,
+   "text": "You don't have to perform to belong. Put it down now.",
+   "start": 45.193,
+   "end": 48.177
+  }
+ ]
+}

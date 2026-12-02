@@ -1,0 +1,112 @@
+{
+  "title": "He Just Had It Hard",
+  "series": "why_you",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 2.0,
+  "gap": 0.35,
+  "music": "felt",
+  "hook_card": "\"HE JUST | HAD IT *HARD.\"",
+  "hook_card_t": 2.2,
+  "cover": "He Just Had It *Hard",
+  "cover_t": 2.0,
+  "lines": [
+    {
+      "text": "He just had it hard. You say it for him every time.",
+      "caps": "\"HE JUST | HAD IT *HARD.\" | YOU SAY IT | FOR HIM EVERY TIME.",
+      "speed": 1.02,
+      "gap": 0.4,
+      "vol": 1.0
+    },
+    {
+      "text": "You know why he goes quiet.",
+      "caps": "YOU KNOW WHY | HE GOES *QUIET.",
+      "speed": 0.95,
+      "gap": 0.35,
+      "vol": 1.0
+    },
+    {
+      "text": "His childhood. His stress. His bad week.",
+      "caps": "HIS CHILDHOOD. | HIS *STRESS. | HIS BAD WEEK.",
+      "speed": 0.92,
+      "gap": 0.45,
+      "vol": 1.0
+    },
+    {
+      "text": "You explain him before he explains himself.",
+      "caps": "YOU *EXPLAIN HIM | BEFORE HE EXPLAINS HIMSELF.",
+      "speed": 0.95,
+      "gap": 0.5,
+      "vol": 1.0
+    },
+    {
+      "text": "Maybe as a child, reading moods kept you safe.",
+      "caps": "MAYBE AS A CHILD, | READING MOODS | KEPT YOU *SAFE.",
+      "speed": 0.92,
+      "gap": 0.35,
+      "vol": 1.0
+    },
+    {
+      "text": "Psychologists call this emotional parentification.",
+      "caps": "PSYCHOLOGISTS CALL THIS | EMOTIONAL *PARENTIFICATION.",
+      "speed": 0.93,
+      "gap": 0.5,
+      "vol": 1.0
+    },
+    {
+      "text": "So a cold person doesn't feel wrong. He feels like your job.",
+      "caps": "SO A COLD PERSON | DOESN'T FEEL WRONG. | HE FEELS LIKE | YOUR *JOB.",
+      "speed": 0.93,
+      "gap": 0.75,
+      "vol": 1.0
+    },
+    {
+      "text": "Next time you explain him, ask one more thing.",
+      "caps": "NEXT TIME YOU | EXPLAIN HIM, | ASK *ONE MORE THING.",
+      "speed": 0.9,
+      "gap": 0.4,
+      "vol": 1.0
+    },
+    {
+      "text": "And how did it make me feel?",
+      "caps": "\"AND HOW DID | IT MAKE *ME | FEEL?\"",
+      "speed": 0.86,
+      "gap": 0.7,
+      "vol": 1.0
+    },
+    {
+      "text": "Your understanding is not a promise to stay.",
+      "caps": "YOUR UNDERSTANDING IS | NOT A *PROMISE | TO STAY.",
+      "speed": 0.86,
+      "gap": 0.5,
+      "vol": 1.0
+    },
+    {
+      "text": "Send this to someone who always explains him.",
+      "caps": "SEND THIS TO | SOMEONE WHO *ALWAYS | EXPLAINS HIM.",
+      "speed": 0.92,
+      "gap": 0.3,
+      "vol": 1.0
+    }
+  ],
+  "sources": [
+    "Parentification (instrumental vs emotional, Jurkovic) and adult anxiety/depression: meta-analysis of 12 studies, small effect. Simply Psychology: https://www.simplypsychology.org/eldest-daughter-syndrome-in-adults.html (said with 'maybe')",
+    "Background, not spoken as a stat: Kirkpatrick, L. A. & Davis, K. E. (1994). Attachment style, gender, and relationship stability. JPSP 66(3), 502-512 (anxious women and avoidant men pair up more than chance; stable but less happy).",
+    "Lived experience: Felt Sense persona.md comments and inner sentences ('He's not a bad person, he just had it hard', 'Maybe I'm overreacting')."
+  ],
+  "post": {
+    "caption": "You can understand why he is cold and still choose warmth for yourself. Seeing him clearly was never the same as owing him.\n\nType 🫂 if you've said \"he just had it hard.\"",
+    "hashtags": [
+      "feltsense",
+      "empath",
+      "emotionallyunavailable",
+      "peoplepleaser",
+      "relationships"
+    ]
+  },
+  "reel_lab": {
+    "variant": "FS-002A2",
+    "hook_type": "sting"
+  }
+}

@@ -1,0 +1,6 @@
+# lang=en duration=11.3s
+[   0.0-   2.9] Mirror your video, turn speed to 1.1, change the song,
+[   2.9-   4.8] change the font, add some b-roll,
+[   4.8-   6.8] cut a part of the video in the very beginning,
+[   6.8-   9.6] add an overlay, re-export the video in another app,
+[   9.6-  11.5] add a sticker, adjust the brightness.

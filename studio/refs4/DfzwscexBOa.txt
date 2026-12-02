@@ -1,0 +1,9 @@
+# lang=en duration=37.8s
+[   0.0-   5.4] Claude can't hear, so its sound effects were terrible until I added these three free tools.
+[   5.4-   9.7] The first is real sound effects, and it finds moments in my edit that need a sound
+[   9.7-  14.5] and lands one on the exact frame. And the second is openverse. So when I don't have the right sound
+[  14.5-  18.9] effect, Claude searches there for free ones and grabs the license for every sound it finds.
+[  18.9-  23.8] And the last one is earshot, which basically gives Claude ears. So it listens to any sound
+[  23.8-  28.6] it picked and throws out any that sound fake or don't fit. So on one test it pulled out
+[  28.6-  33.5] four sounds from openverse and all four passed the ears check, so they all went in the edit.
+[  33.5-  37.7] Comment sound down below and I'll send you all three plus how I set them up in Claude code.

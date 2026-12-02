@@ -1,0 +1,54 @@
+{
+ "duration": 31.162,
+ "estimated": true,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The following footage was recovered from residential monitor seven.",
+   "start": 0.5,
+   "end": 3.883
+  },
+  {
+   "i": 1,
+   "text": "At one ten in the morning, the living room lights failed.",
+   "start": 4.233,
+   "end": 8.529
+  },
+  {
+   "i": 2,
+   "text": "Subject Seven moved into the hallway.",
+   "start": 8.879,
+   "end": 11.134
+  },
+  {
+   "i": 3,
+   "text": "The door at the end of the corridor had been locked from the inside.",
+   "start": 11.484,
+   "end": 16.748
+  },
+  {
+   "i": 4,
+   "text": "When he stepped inside the bedroom, something was wrong.",
+   "start": 17.098,
+   "end": 20.641
+  },
+  {
+   "i": 5,
+   "text": "His shadow was falling directly toward the light.",
+   "start": 20.991,
+   "end": 23.999
+  },
+  {
+   "i": 6,
+   "text": "The security feed cut three seconds later.",
+   "start": 24.349,
+   "end": 26.98
+  },
+  {
+   "i": 7,
+   "text": "Subject Seven was not in the room.",
+   "start": 27.33,
+   "end": 29.962
+  }
+ ]
+}

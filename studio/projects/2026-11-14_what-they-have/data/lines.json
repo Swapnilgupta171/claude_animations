@@ -1,0 +1,55 @@
+{
+ "duration": 19.728,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "People can only give you what they have.",
+   "start": 0.15,
+   "end": 2.093
+  },
+  {
+   "i": 1,
+   "text": "Not what you deserve.",
+   "start": 2.393,
+   "end": 3.567
+  },
+  {
+   "i": 2,
+   "text": "You keep holding out your heart to people who are empty,",
+   "start": 4.167,
+   "end": 6.687
+  },
+  {
+   "i": 3,
+   "text": "then blaming yourself when nothing comes back.",
+   "start": 7.117,
+   "end": 9.433
+  },
+  {
+   "i": 4,
+   "text": "It was never about your worth.",
+   "start": 9.983,
+   "end": 11.446
+  },
+  {
+   "i": 5,
+   "text": "They just didn't have it to give.",
+   "start": 11.746,
+   "end": 13.2
+  },
+  {
+   "i": 6,
+   "text": "So give yourself what you deserve first.",
+   "start": 13.75,
+   "end": 15.745
+  },
+  {
+   "i": 7,
+   "text": "And let the right people add to it.",
+   "start": 16.145,
+   "end": 17.778
+  }
+ ]
+}

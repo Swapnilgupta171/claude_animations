@@ -1,0 +1,72 @@
+{
+ "title": "You're Not Staying For Them",
+ "series": "two_hearts",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lead": 0.15,
+ "outro": 2.0,
+ "gap": 0.35,
+ "music": "felt",
+ "format": "short",
+ "look": "kinetic",
+ "cover": "You're Not Staying For *Them",
+ "cover_t": 2.0,
+ "lines": [
+  {
+   "text": "You keep going back to someone who hurts you.",
+   "caps": "YOU KEEP | GOING *BACK | TO SOMEONE | WHO HURTS YOU.",
+   "speed": 0.98,
+   "gap": 0.3,
+   "vol": 1.0
+  },
+  {
+   "text": "Not because you're weak.",
+   "caps": "NOT BECAUSE | YOU'RE *WEAK.",
+   "speed": 0.98,
+   "gap": 0.3,
+   "vol": 1.0
+  },
+  {
+   "text": "You see the child hiding inside them.",
+   "caps": "YOU SEE | THE *CHILD | HIDING | INSIDE THEM.",
+   "speed": 0.98,
+   "gap": 0.3,
+   "vol": 1.0
+  },
+  {
+   "text": "The anger that's really fear.",
+   "caps": "THE *ANGER | THAT'S REALLY | FEAR.",
+   "speed": 0.98,
+   "gap": 0.3,
+   "vol": 1.0
+  },
+  {
+   "text": "The silence that's really shame.",
+   "caps": "THE *SILENCE | THAT'S REALLY | SHAME.",
+   "speed": 0.98,
+   "gap": 0.3,
+   "vol": 1.0
+  },
+  {
+   "text": "The joke that hides a kid nobody listened to.",
+   "caps": "THE JOKE | THAT HIDES | A *KID | NOBODY | LISTENED TO.",
+   "speed": 0.98,
+   "gap": 0.3,
+   "vol": 1.0
+  },
+  {
+   "text": "You can love the child, and still leave the adult.",
+   "caps": "YOU CAN | *LOVE | THE CHILD, | AND STILL | LEAVE THE ADULT.",
+   "speed": 0.98,
+   "gap": 0.3,
+   "vol": 1.0
+  },
+  {
+   "text": "He was never yours to raise.",
+   "caps": "HE WAS | NEVER | YOURS | TO *RAISE.",
+   "speed": 0.98,
+   "gap": 0.3,
+   "vol": 1.0
+  }
+ ]
+}

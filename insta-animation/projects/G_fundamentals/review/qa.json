@@ -1,0 +1,10 @@
+{
+ "duration": 42.068,
+ "problems": [
+  {
+   "shot": "S2",
+   "issue": "the caption sits on a face for 1.5 s around 7.3-8.3 s",
+   "fix": "raise the framing (smaller size) or set capY"
+  }
+ ]
+}

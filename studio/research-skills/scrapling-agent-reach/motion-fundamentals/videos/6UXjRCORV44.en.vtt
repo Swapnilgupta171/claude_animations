@@ -1,0 +1,650 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.400
+Timing and spacing is the most important principle of animation.
+
+00:00:04.400 --> 00:00:10.080
+In fact, I'd say that out of all the 12 principles of animation, this is the only one that is
+
+00:00:10.080 --> 00:00:14.560
+truly fundamental to the art of telling stories with motion.
+
+00:00:14.560 --> 00:00:19.120
+Once I became fully aware of how to manipulate time and space in my animations, so many
+
+00:00:19.120 --> 00:00:24.360
+things that I thought were difficult to animate, I realized were actually very simple.
+
+00:00:24.360 --> 00:00:29.020
+So let's jump right in and break down the details of timing and spacing.
+
+00:00:29.020 --> 00:00:31.020
+Be sure to leave me a like and let's get started.
+
+00:01:01.930 --> 00:01:37.420
+So why is timing and spacing fundamental to animation?
+
+00:01:37.420 --> 00:01:41.820
+Well, because without time and without space, you can't move.
+
+00:01:41.820 --> 00:01:45.580
+We need those two ingredients in order to make motion possible.
+
+00:01:45.580 --> 00:01:51.900
+So in terms of 2D animation, timing refers to when a drawing occurs in a sequence.
+
+00:01:51.900 --> 00:01:55.740
+And spacing refers to where a drawing occurs in a sequence.
+
+00:01:55.740 --> 00:02:00.780
+The standard frame rate for film and animation is 24 frames per second.
+
+00:02:00.780 --> 00:02:02.300
+So we'll use that in this video.
+
+00:02:02.380 --> 00:02:08.380
+That means we can show the audience or the viewer a maximum of 24 pictures or drawings
+
+00:02:08.380 --> 00:02:09.100
+every second.
+
+00:02:09.100 --> 00:02:15.500
+So since there are 24 frames per every second, we know that we'll see frame 1 before we see frame 24.
+
+00:02:15.500 --> 00:02:17.900
+Because these frames are numbered with respect to time.
+
+00:02:17.900 --> 00:02:22.860
+The spacing in an animation is where on the canvas your drawing appears.
+
+00:02:22.860 --> 00:02:26.460
+Whether it's on the right or on the left, up in the corner, etc.
+
+00:02:26.460 --> 00:02:31.100
+For example, say we have an object spaced to the left on frame 1,
+
+00:02:31.100 --> 00:02:34.220
+but then spaced to the right on frame 24.
+
+00:02:34.220 --> 00:02:37.180
+Frames 1 and 24 are the timing.
+
+00:02:37.180 --> 00:02:39.180
+Left and right is the spacing.
+
+00:02:39.180 --> 00:02:43.180
+And when we hit play, what results is an object that looks like it's moving
+
+00:02:43.180 --> 00:02:44.380
+from the left to the right.
+
+00:02:44.380 --> 00:02:50.540
+So as animators, we use a combination of timing and spacing to describe when an object moves,
+
+00:02:50.540 --> 00:02:53.340
+where it moves, and especially how it moves.
+
+00:02:53.340 --> 00:02:56.860
+This is why timing and spacing is so principal to animation.
+
+00:02:56.860 --> 00:03:00.460
+Okay, now that we know how timing and spacing work together,
+
+00:03:00.540 --> 00:03:01.820
+we can delve a little deeper.
+
+00:03:01.820 --> 00:03:02.860
+Let's start with timing.
+
+00:03:02.860 --> 00:03:05.580
+Remember, timing is when your drawings occur.
+
+00:03:05.580 --> 00:03:08.540
+Basically, what frames do your images appear on?
+
+00:03:08.540 --> 00:03:13.180
+First of all, to understand timing, we need to distinguish the difference between frames
+
+00:03:13.180 --> 00:03:14.380
+and drawings.
+
+00:03:14.380 --> 00:03:16.220
+There's two things we have to focus on.
+
+00:03:16.220 --> 00:03:18.060
+FPS and DPS.
+
+00:03:18.060 --> 00:03:20.860
+FPS is your frames per second.
+
+00:03:20.860 --> 00:03:25.740
+Meaning the number of images that your viewer is seeing every single second.
+
+00:03:25.740 --> 00:03:29.340
+And DPS is your drawings per second.
+
+00:03:29.420 --> 00:03:33.020
+How many drawings you actually make per every second.
+
+00:03:33.020 --> 00:03:37.180
+So if we make one drawing per every frame, which is animating on ones,
+
+00:03:37.180 --> 00:03:41.100
+our FPS equals 24 and our DPS equals 24.
+
+00:03:41.100 --> 00:03:47.660
+So if we make one drawing every other frame or animating on twos, our FPS is still 24,
+
+00:03:47.660 --> 00:03:49.820
+but our DPS is 12.
+
+00:03:49.820 --> 00:03:53.100
+We're still at 24 FPS, we just made half of the drawings.
+
+00:03:53.100 --> 00:03:56.700
+You can animate on ones twos or 17th if you like,
+
+00:03:56.700 --> 00:03:59.980
+and you can still be at the same 24 FPS.
+
+00:03:59.980 --> 00:04:05.340
+The FPS, the frames per second, sets the maximum DPS, the drawings per second.
+
+00:04:05.340 --> 00:04:09.500
+So just look at the FPS as the maximum amount of pictures per second.
+
+00:04:09.500 --> 00:04:11.500
+You don't always have to animate on ones.
+
+00:04:11.500 --> 00:04:15.260
+So before we move on, why animate on different timings?
+
+00:04:15.260 --> 00:04:17.019
+Ones twos, threes, fourteenths.
+
+00:04:17.019 --> 00:04:17.899
+Here are some tips.
+
+00:04:17.899 --> 00:04:21.339
+Ones are best when it comes to animating fast actions.
+
+00:04:21.339 --> 00:04:24.860
+For example, if you only have five frames to animate a run cycle,
+
+00:04:24.860 --> 00:04:28.220
+it may look strange if you tried to animate it on twos.
+
+00:04:28.220 --> 00:04:30.140
+You're only drawing on one, three, and five.
+
+00:04:30.140 --> 00:04:31.260
+That's only three poses.
+
+00:04:31.260 --> 00:04:35.660
+If you animate on ones, you have a total of five poses or five drawings you can make.
+
+00:04:35.660 --> 00:04:40.060
+So that'll let you get in all your necessary run poses so your animation looks natural.
+
+00:04:40.060 --> 00:04:44.300
+Beyond animating fast actions, twos cut your maximum workload in half
+
+00:04:44.300 --> 00:04:47.740
+while still providing a very smooth animation experience.
+
+00:04:47.740 --> 00:04:49.820
+I usually animate on twos because of this.
+
+00:04:49.820 --> 00:04:52.060
+Animating on threes is economic.
+
+00:04:52.060 --> 00:04:54.620
+Again, you can still achieve smooth animation on threes.
+
+00:04:54.620 --> 00:04:56.860
+As long as you space your drawings wisely.
+
+00:04:56.860 --> 00:04:58.060
+We'll cover that later on.
+
+00:04:58.060 --> 00:04:59.420
+The point I'm trying to make is this.
+
+00:04:59.420 --> 00:05:04.220
+Higher drawings per second does not automatically mean smoother, better looking animation.
+
+00:05:04.220 --> 00:05:07.100
+In order to achieve smooth, appealing animation,
+
+00:05:07.100 --> 00:05:11.100
+we also need to get familiar with some basic spacing principles.
+
+00:05:11.100 --> 00:05:14.060
+We know that timing is when an object moves.
+
+00:05:14.060 --> 00:05:18.140
+Now spacing is where your object moves on the canvas.
+
+00:05:18.140 --> 00:05:21.900
+Objects that move in space obey the laws of motion physics called mechanics.
+
+00:05:21.900 --> 00:05:23.580
+Now this video isn't about mechanics.
+
+00:05:23.660 --> 00:05:26.780
+So without getting too deep, there are two basic ways
+
+00:05:26.780 --> 00:05:31.660
+an object can move in the universe via constant motion or acceleration.
+
+00:05:31.660 --> 00:05:36.700
+Constant motion or uniform motion means that an object moves at a consistent rate.
+
+00:05:36.700 --> 00:05:40.940
+When you're animating this, the distance between each frame is the same.
+
+00:05:40.940 --> 00:05:46.940
+Now acceleration or easing motion means an object is speeding up, slowing down or turning.
+
+00:05:46.940 --> 00:05:49.900
+So when you're animating this, that means the distance between
+
+00:05:49.900 --> 00:05:52.940
+each frame is increasing or decreasing.
+
+00:05:52.940 --> 00:05:57.100
+For simplicity though, I like to break down movement into four types.
+
+00:05:57.100 --> 00:05:59.500
+This helps simplify the animation process for me.
+
+00:05:59.500 --> 00:06:04.380
+Using these individually and in combination with one another will allow you to animate
+
+00:06:04.380 --> 00:06:06.460
+any motion you can possibly think of.
+
+00:06:06.460 --> 00:06:09.420
+If you'd like to learn how, click the video linked above in the card.
+
+00:06:09.420 --> 00:06:12.460
+So those are some of the basic ways that objects can move,
+
+00:06:12.460 --> 00:06:15.180
+but there's a lot more to learn about spacing.
+
+00:06:15.180 --> 00:06:17.980
+For example, in a typical animation workflow,
+
+00:06:17.980 --> 00:06:21.580
+you'll start by drawing your keys, extremes, and breakdowns.
+
+00:06:21.580 --> 00:06:23.580
+Then using your types of motion knowledge,
+
+00:06:23.580 --> 00:06:26.860
+you'll figure out which type of motion would go best between each point.
+
+00:06:26.860 --> 00:06:32.380
+Say you have and ease in, ease out from A to B using the breakdown C as a midpoint.
+
+00:06:32.380 --> 00:06:35.500
+You're animating on twos and you have 17 frames total.
+
+00:06:35.500 --> 00:06:41.820
+Point A is on frame one, point B is on frame 17, and point C is on frame nine.
+
+00:06:41.820 --> 00:06:43.340
+So let's start with the ease in portion.
+
+00:06:43.340 --> 00:06:46.540
+We draw frame seven between A and C,
+
+00:06:46.540 --> 00:06:51.340
+frame five between A and seven, and three between A and five.
+
+00:06:51.340 --> 00:06:53.100
+And now you have an ease in.
+
+00:06:53.100 --> 00:06:56.780
+So we just go and do the opposite for the ease out portion and voila,
+
+00:06:56.780 --> 00:06:58.380
+we have an ease in, ease out.
+
+00:06:58.380 --> 00:06:59.980
+But hey, did you notice something?
+
+00:06:59.980 --> 00:07:02.540
+Every time we drew our in-betweens,
+
+00:07:02.540 --> 00:07:05.980
+we measured half of the space between one point and another.
+
+00:07:05.980 --> 00:07:08.220
+But we can divide up the space in other ways too.
+
+00:07:08.220 --> 00:07:11.260
+Here are three common ways to divide up space between drawings.
+
+00:07:11.260 --> 00:07:13.580
+The first way is halves, which is what we just did.
+
+00:07:13.580 --> 00:07:16.220
+Taking half of the space between each point.
+
+00:07:16.220 --> 00:07:19.900
+Haves are great for when you have a ton of frames to fill
+
+00:07:19.900 --> 00:07:22.220
+because your brain's pretty good at measuring
+
+00:07:22.220 --> 00:07:23.900
+an equal amount of space on either side.
+
+00:07:23.900 --> 00:07:24.940
+At least my brain is.
+
+00:07:24.940 --> 00:07:26.380
+The second way is thirds.
+
+00:07:26.380 --> 00:07:30.940
+Taking a third of the space is great for increasing momentum quickly
+
+00:07:30.940 --> 00:07:32.780
+or decreasing momentum quickly.
+
+00:07:32.780 --> 00:07:34.540
+Thirds have a snappiness to them.
+
+00:07:34.540 --> 00:07:37.820
+And finally, the third common way is by favors.
+
+00:07:37.820 --> 00:07:40.300
+Now favors are by far the snappiest.
+
+00:07:40.300 --> 00:07:43.660
+Instead of providing a specific measurement, such as a half or a third,
+
+00:07:43.660 --> 00:07:46.300
+you just make the drawing favor another drawing,
+
+00:07:46.380 --> 00:07:49.980
+meaning it's just moving a little bit towards its destination.
+
+00:07:49.980 --> 00:07:54.060
+Favors are the best when it comes to increasing momentum quickly
+
+00:07:54.060 --> 00:07:55.740
+and decreasing momentum quickly.
+
+00:07:55.740 --> 00:07:58.060
+So if you're in a pinch and you only got four frames
+
+00:07:58.060 --> 00:08:00.860
+to make an ease in, ease out, just favor both keyframes.
+
+00:08:00.860 --> 00:08:01.820
+And there you go.
+
+00:08:01.820 --> 00:08:06.700
+That sounds great, but how do you put this timing and spacing knowledge to use?
+
+00:08:06.700 --> 00:08:11.420
+Well, after you draw your keys, extremes, and breakdowns,
+
+00:08:11.420 --> 00:08:16.060
+you can identify what you want to happen in between these core drawings.
+
+00:08:16.060 --> 00:08:18.220
+So I'm using Clip Studio to animate today.
+
+00:08:18.220 --> 00:08:22.460
+First, we have to decide how much time we want our action to take.
+
+00:08:22.460 --> 00:08:25.580
+So if you don't already have a time slot for your animation,
+
+00:08:25.580 --> 00:08:29.740
+try acting out the motion in real life and then time yourself while doing it.
+
+00:08:29.740 --> 00:08:31.420
+So I have a stopwatch here.
+
+00:08:31.420 --> 00:08:35.900
+And as I click this stopwatch, I'm just going to imitate the action I'm animating
+
+00:08:35.900 --> 00:08:37.419
+to see how much time it will take.
+
+00:08:37.419 --> 00:08:39.820
+Okay, so I got just under one second.
+
+00:08:40.380 --> 00:08:44.059
+And now you can take the amount of seconds that you end up with
+
+00:08:44.140 --> 00:08:48.620
+and multiply it by your FPS in order to find out how many frames
+
+00:08:48.620 --> 00:08:50.540
+your motion will take to complete.
+
+00:08:50.540 --> 00:08:52.780
+So in our case, we have 24 FPS.
+
+00:08:52.780 --> 00:08:54.380
+I got just under a second.
+
+00:08:54.380 --> 00:08:57.980
+So that means I could choose my timing just to be 24 frames total.
+
+00:08:57.980 --> 00:09:00.620
+But since I got just under, I think 17,
+
+00:09:00.620 --> 00:09:03.980
+which is what mine is set to right now, will work just fine.
+
+00:09:03.980 --> 00:09:07.260
+So next in the timing phase, we have to space out our frames
+
+00:09:07.260 --> 00:09:11.340
+on the timeline according to how we want the motion to appear
+
+00:09:11.340 --> 00:09:12.940
+within the time slot we came up with.
+
+00:09:13.020 --> 00:09:14.540
+Happened slowly.
+
+00:09:14.540 --> 00:09:15.740
+It looks good.
+
+00:09:15.740 --> 00:09:21.980
+When he slams this hammer down, I want this to be relatively quick.
+
+00:09:21.980 --> 00:09:28.720
+This frame that maybe I'll turn off the colors for now.
+
+00:09:30.160 --> 00:09:31.520
+Just focus on the line work.
+
+00:09:31.520 --> 00:09:33.760
+So I plan to animate this on twos.
+
+00:09:34.400 --> 00:09:37.600
+So we have one frame to draw in between one and one a.
+
+00:09:38.960 --> 00:09:42.720
+And then between one a and two, we actually have two frames to draw.
+
+00:09:42.720 --> 00:09:46.960
+So I want this to wind up to be a little slower.
+
+00:09:46.960 --> 00:09:51.840
+Maybe just one in between between this extreme and this key frame.
+
+00:09:51.840 --> 00:09:54.000
+So I think that timing looks really good.
+
+00:09:54.000 --> 00:09:55.040
+I'm going to go with this.
+
+00:09:55.040 --> 00:09:58.480
+Okay, now that we've come up with a time slot for our animation,
+
+00:09:58.480 --> 00:10:02.320
+and we spaced out our frames according to the way we want the motion to occur,
+
+00:10:02.320 --> 00:10:05.440
+we can now plan our in-betweens using a timing chart.
+
+00:10:05.440 --> 00:10:08.480
+A timing chart basically describes the transitions
+
+00:10:08.480 --> 00:10:10.240
+from each core drawing to the next.
+
+00:10:10.240 --> 00:10:14.880
+For example, is the transition from a to a extreme and ease in?
+
+00:10:14.880 --> 00:10:16.720
+Is it an ease out or is it both?
+
+00:10:16.720 --> 00:10:18.000
+Is it constant motion?
+
+00:10:18.000 --> 00:10:19.280
+Are there no in-betweens at all?
+
+00:10:19.840 --> 00:10:21.920
+Now is the time to decide all of that.
+
+00:10:21.920 --> 00:10:24.720
+It really should be called the timing and spacing chart
+
+00:10:24.720 --> 00:10:28.400
+since we're charting the spatial relationships between each point.
+
+00:10:28.400 --> 00:10:32.080
+From a to the a extreme.
+
+00:10:32.080 --> 00:10:36.000
+I think I'm going to do a simple ease out
+
+00:10:36.000 --> 00:10:37.600
+because we only have one frame to fill in.
+
+00:10:38.160 --> 00:10:39.680
+And that is frame number three.
+
+00:10:39.680 --> 00:10:41.120
+Since we're animating on twos.
+
+00:10:41.120 --> 00:10:46.000
+Now from the a extreme to b, the b extreme,
+
+00:10:48.040 --> 00:10:49.800
+we have two frames to fill.
+
+00:10:49.800 --> 00:10:52.520
+I want this hammer slam to be very impactful.
+
+00:10:52.520 --> 00:10:55.240
+So I'm going to put a couple of favors toward a,
+
+00:10:55.240 --> 00:10:57.800
+which is an ease in or an ease out depending how you look at it.
+
+00:10:58.680 --> 00:11:00.920
+Really, it's starting slow is what I'm saying.
+
+00:11:00.920 --> 00:11:05.240
+Okay, and then from the b extreme to b, I'm going to make...
+
+00:11:05.240 --> 00:11:06.520
+Let's see, let's draw this.
+
+00:11:06.520 --> 00:11:09.400
+I'll draw it this way since I want to interrupt that drawing.
+
+00:11:10.360 --> 00:11:13.320
+B extreme to b, our in between will favor b.
+
+00:11:14.200 --> 00:11:18.120
+So we can put all this motion to rest.
+
+00:11:18.120 --> 00:11:22.040
+One last thing before we get animating is we can name our in-betweens.
+
+00:11:22.040 --> 00:11:26.680
+And the way we name in-betweens is according to what frame number they land on.
+
+00:11:26.680 --> 00:11:28.440
+So this in-between lands on frame three.
+
+00:11:28.440 --> 00:11:29.560
+So we'll call it three.
+
+00:11:29.560 --> 00:11:31.240
+This in-between, which is a favor,
+
+00:11:31.960 --> 00:11:33.320
+it's going to be on frame seven.
+
+00:11:33.320 --> 00:11:35.880
+And then we have one on frame nine.
+
+00:11:35.880 --> 00:11:38.920
+Seven will come first before nine and then nine.
+
+00:11:39.400 --> 00:11:42.600
+And then lastly, we have an in-between on frame 13.
+
+00:11:42.600 --> 00:11:45.880
+All right, now that we have our chart written down, let's start animating.
+
+00:11:56.680 --> 00:12:00.440
+So guys, if you ever worked really hard on an animation,
+
+00:12:00.440 --> 00:12:02.280
+but it just didn't turn out right,
+
+00:12:02.280 --> 00:12:06.280
+I'll bet you that the issue has to do with timing and spacing,
+
+00:12:06.280 --> 00:12:08.920
+which really isn't that surprising when you think about it.
+
+00:12:08.920 --> 00:12:14.920
+After all, motion itself is just a change in location or orientation of a body with time.
+
+00:12:14.920 --> 00:12:17.240
+Without space and time, we can't move.
+
+00:12:17.240 --> 00:12:21.720
+So it makes sense that when you're trying to make characters come to life through motion pictures,
+
+00:12:21.720 --> 00:12:24.600
+that a hearty knowledge of timing and spacing is essential.
+
+00:12:24.600 --> 00:12:26.680
+Thank you all so much for watching, guys.
+
+00:12:26.680 --> 00:12:29.240
+This is a lot of information to digest,
+
+00:12:29.240 --> 00:12:31.880
+but that's why it's so important to know the fundamentals.
+
+00:12:31.880 --> 00:12:33.880
+Do not skip them like I did.
+
+00:12:33.880 --> 00:12:36.440
+With that said, I will see you all next time.
+
+00:12:36.440 --> 00:12:37.800
+Thanks for watching, guys.
+
+00:12:37.800 --> 00:12:39.800
+Peace.
+

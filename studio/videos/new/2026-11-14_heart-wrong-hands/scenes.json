@@ -1,0 +1,353 @@
+{
+ "kit": 3,
+ "palette": "rose",
+ "warm_turn": {
+  "from_line": 11,
+  "to": "amber",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "break",
+     "do": "tear",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "heart",
+     "on": "quickest"
+    },
+    {
+     "show": "heart",
+     "on": "heart",
+     "to": 0
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "role": "feel",
+   "scene": "circle",
+   "cast": {
+    "me": "girl",
+    "f1": "woman",
+    "f3": "man"
+   },
+   "beats": [
+    {
+     "on": "everyone",
+     "do": "thread_draw",
+     "key": true
+    },
+    {
+     "on": "love",
+     "do": "look_up"
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "role": "feel",
+   "scene": "stage",
+   "chapter": "what you do",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "remember",
+     "do": "smile"
+    },
+    {
+     "on": "quiet",
+     "do": "lean_in",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "card",
+     "on": "remember",
+     "label": "remember"
+    },
+    {
+     "show": "card",
+     "on": "text",
+     "label": "text first"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "role": "cost",
+   "scene": "bench",
+   "chapter": "what it costs",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "leaves": 3
+   },
+   "beats": [
+    {
+     "on": "forget",
+     "do": "turn_away",
+     "who": "other",
+     "key": true
+    },
+    {
+     "on": "small",
+     "do": "sad"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "role": "cost",
+   "scene": "scales",
+   "chapter": "what it costs",
+   "cast": {
+    "me": "girl",
+    "other": "woman"
+   },
+   "options": {
+    "left": "heart",
+    "right": "stone"
+   },
+   "beats": [
+    {
+     "on": "more",
+     "do": "weigh_mine",
+     "key": true
+    },
+    {
+     "on": "again",
+     "do": "look_down"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "role": "fact",
+   "scene": "lens",
+   "chapter": "what's really happening",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "inside": "heart"
+   },
+   "beats": [
+    {
+     "on": "assume",
+     "do": "lens_in",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "role": "cost",
+   "scene": "room",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "lands",
+     "do": "slump"
+    },
+    {
+     "on": "betrayal",
+     "do": "cloud_in",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "role": "fact",
+   "scene": "lineup",
+   "chapter": "what's really happening",
+   "beats": [
+    {
+     "on": "volume",
+     "do": "glow",
+     "key": true
+    },
+    {
+     "on": "promise",
+     "do": "signals"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "at": "top",
+     "on": "cruel",
+     "label": "cruel"
+    },
+    {
+     "show": "tag",
+     "at": "top",
+     "on": "feel",
+     "cross": true
+    }
+   ],
+   "options": {
+    "set": "library"
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   }
+  },
+  {
+   "lines": [
+    11
+   ],
+   "role": "help",
+   "scene": "stage",
+   "chapter": "what helps",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "show",
+     "do": "straighten",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "ring",
+     "on": "let"
+    }
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "role": "help",
+   "scene": "circle",
+   "chapter": "what helps",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "f1": "woman",
+    "f3": "bob"
+   },
+   "beats": [
+    {
+     "on": "time",
+     "do": "pop_in",
+     "who": "f1"
+    },
+    {
+     "on": "meet",
+     "do": "thread_draw",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    13
+   ],
+   "role": "warm",
+   "scene": "bench",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "bob",
+     "mood": "happy"
+    }
+   },
+   "start": {
+    "thread": 1
+   },
+   "beats": [
+    {
+     "on": "deserves",
+     "do": "lean_in",
+     "who": "other"
+    },
+    {
+     "on": "answer",
+     "do": "ease_all",
+     "key": true
+    },
+    {
+     "on": "back",
+     "do": "smile"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "heart",
+     "on": "heart",
+     "to": 0
+    },
+    {
+     "show": "heart",
+     "on": "answer",
+     "mend": true
+    }
+   ]
+  }
+ ]
+}

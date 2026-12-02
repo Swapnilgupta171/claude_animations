@@ -1,0 +1,310 @@
+{
+ "kit": 3,
+ "look": "kinetic",
+ "palette": "plum",
+ "warm_turn": {
+  "from_line": 10,
+  "to": "red",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "man",
+     "mood": "calm",
+     "start": {
+      "light": 0.4
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "soft",
+     "do": "tear",
+     "key": true
+    },
+    {
+     "on": "soul",
+     "do": "light_on"
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "role": "feel",
+   "scene": "stage",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "fierce",
+     "do": "straighten",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "ring",
+     "on": "fierce"
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "role": "fact",
+   "scene": "split",
+   "chapter": "what Jung saw",
+   "cast": {
+    "me": {
+     "preset": "man",
+     "start": {
+      "light": 1
+     }
+    },
+    "other": {
+     "preset": "girl",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "hide",
+     "do": "cover",
+     "key": true
+    },
+    {
+     "on": "wrong",
+     "do": "cover",
+     "who": "other"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "role": "cost",
+   "scene": "room",
+   "chapter": "what we hide",
+   "cast": {
+    "me": {
+     "preset": "man",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "swallows",
+     "do": "look_down"
+    },
+    {
+     "on": "tears",
+     "do": "tear",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "swallows",
+     "label": "don't cry"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "role": "cost",
+   "scene": "cafe",
+   "chapter": "what we hide",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "difficult",
+     "do": "forced_smile",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "swallows",
+     "label": "no"
+    },
+    {
+     "show": "bubble",
+     "on": "nobody",
+     "cross": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "role": "fact",
+   "scene": "bench",
+   "chapter": "what's true",
+   "cast": {
+    "me": {
+     "preset": "man",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "need",
+     "do": "lean_in",
+     "key": true
+    },
+    {
+     "on": "whole",
+     "do": "smile",
+     "who": "other"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "say",
+     "label": "I need you"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "role": "fact",
+   "scene": "mirror",
+   "chapter": "what's true",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "speaks",
+     "do": "straighten"
+    },
+    {
+     "on": "whole",
+     "do": "reflect_glow",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "something",
+     "label": "this feels off"
+    }
+   ]
+  },
+  {
+   "lines": [
+    10,
+    11
+   ],
+   "role": "help",
+   "scene": "scales",
+   "chapter": "what love is",
+   "cast": {
+    "me": "girl",
+    "other": "man"
+   },
+   "options": {
+    "left": "heart",
+    "right": "stone"
+   },
+   "beats": [
+    {
+     "on": "strong",
+     "do": "weigh_theirs"
+    },
+    {
+     "on": "soft",
+     "do": "weigh_mine"
+    },
+    {
+     "on": "turns",
+     "do": "level",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "role": "warm",
+   "scene": "bench",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "happy"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "happy"
+    }
+   },
+   "start": {
+    "thread": 1
+   },
+   "beats": [
+    {
+     "on": "strong",
+     "do": "lean_in",
+     "who": "other"
+    },
+    {
+     "on": "complete",
+     "do": "ease_all",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "heart",
+     "on": "complete"
+    }
+   ]
+  }
+ ]
+}

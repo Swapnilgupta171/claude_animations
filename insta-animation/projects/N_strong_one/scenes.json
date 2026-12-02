@@ -1,0 +1,560 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "dusk",
+ "warm_turn": {
+  "from_line": 8,
+  "to": "amber",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "circle",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    },
+    "f1": {
+     "preset": "elder",
+     "mood": "happy"
+    },
+    "f2": {
+     "preset": "bob",
+     "mood": "calm"
+    },
+    "f3": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f4": {
+     "preset": "man",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "strong",
+     "do": "thread_draw"
+    },
+    {
+     "on": "nobody",
+     "do": "weary",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "strong",
+     "label": "THE STRONG ONE"
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "close"
+    },
+    {
+     "on": "nobody",
+     "at": "table",
+     "size": "wide",
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "role": "feel",
+   "scene": "cafe",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    },
+    "other": {
+     "preset": "elder",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "complains",
+     "do": "forced_smile",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "at": "other",
+     "on": "see",
+     "label": "see, she never complains"
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "mid"
+    },
+    {
+     "on": "complains",
+     "at": "me",
+     "size": "mid",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "role": "feel",
+   "scene": "cafe",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    },
+    "other": {
+     "preset": "elder",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "rule",
+     "do": "forced_smile"
+    },
+    {
+     "on": "smile",
+     "do": "smile",
+     "who": "other",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "card",
+     "at": "top",
+     "on": "early",
+     "label": "SERVE FIRST"
+    },
+    {
+     "show": "card",
+     "at": "top",
+     "on": "do",
+     "label": "NEVER SAY NO"
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    },
+    {
+     "on": "smile",
+     "at": "other",
+     "size": "mid",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "role": "cost",
+   "scene": "details",
+   "cast": {
+    "other": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "options": {
+    "items": [
+     "plate_cold",
+     "bandage"
+    ]
+   },
+   "beats": [
+    {
+     "on": "plate",
+     "do": "open"
+    },
+    {
+     "on": "cold",
+     "do": "cool",
+     "key": true
+    },
+    {
+     "on": "burn",
+     "do": "open2"
+    },
+    {
+     "on": "flinch",
+     "do": "tuck"
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "close"
+    },
+    {
+     "on": "plate",
+     "at": "clue",
+     "size": "detail",
+     "dur": 0.8
+    },
+    {
+     "on": "burn",
+     "at": "clue2",
+     "size": "detail",
+     "dur": 0.8
+    },
+    {
+     "on": "flinch",
+     "at": "other",
+     "size": "close",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "role": "cost",
+   "scene": "stage",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    },
+    "other": {
+     "preset": "elder",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "sit",
+     "do": "slump"
+    },
+    {
+     "on": "food",
+     "do": "straighten",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "at": "other",
+     "on": "handling",
+     "label": "who's handling the food?"
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "cost",
+   "scene": "stage",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "options": {
+    "crowd": 5,
+    "crowd_side": "left",
+    "me_x": 860
+   },
+   "beats": [
+    {
+     "on": "clap",
+     "do": "applause",
+     "key": true
+    },
+    {
+     "on": "room",
+     "do": "look_down"
+    }
+   ],
+   "path": [
+    {
+     "at": "crowd",
+     "size": "mid"
+    },
+    {
+     "on": "across",
+     "at": "top",
+     "size": "wide",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "fact",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "options": {
+    "night": true
+   },
+   "beats": [
+    {
+     "on": "loved",
+     "do": "sad",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "useful",
+     "label": "USEFUL"
+    },
+    {
+     "show": "tag",
+     "on": "loved",
+     "cross": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "role": "fact",
+   "scene": "shadow",
+   "cast": {
+    "other": {
+     "preset": "man",
+     "mood": "tired"
+    },
+    "me": {
+     "preset": "bearded"
+    }
+   },
+   "beats": [
+    {
+     "on": "tired",
+     "do": "slump",
+     "who": "other"
+    },
+    {
+     "on": "held",
+     "do": "shadow_hold",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "wall",
+     "size": "mid"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "role": "help",
+   "scene": "stage",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    },
+    "other": {
+     "preset": "bob",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "hug",
+     "do": "come_close",
+     "who": "other"
+    },
+    {
+     "on": "asks",
+     "do": "lean_in"
+    },
+    {
+     "on": "eat",
+     "do": "eyes_close",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "at": "top",
+     "on": "eat",
+     "label": "did you eat?"
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "role": "help",
+   "scene": "details",
+   "cast": {
+    "other": {
+     "preset": "bob",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "items": [
+     "plate_cold",
+     "heart"
+    ]
+   },
+   "start": {
+    "cool": 1
+   },
+   "beats": [
+    {
+     "on": "plate",
+     "do": "open",
+     "key": true
+    },
+    {
+     "on": "kitchen",
+     "do": "open2"
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "close"
+    },
+    {
+     "on": "plate",
+     "at": "clue",
+     "size": "detail",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "role": "warm",
+   "scene": "unfold",
+   "cast": {
+    "other": {
+     "preset": "girl"
+    },
+    "me": {
+     "preset": "bob",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "loved",
+     "do": "unfold",
+     "key": true
+    },
+    {
+     "on": "anything",
+     "do": "child_smile"
+    }
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "role": "warm",
+   "scene": "home",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "options": {
+    "blanket": true
+   },
+   "beats": [
+    {
+     "on": "perform",
+     "do": "lamp_on"
+    },
+    {
+     "on": "belong",
+     "do": "eyes_close"
+    },
+    {
+     "on": "down",
+     "do": "smile",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "don't",
+     "label": "THE STRONG ONE"
+    },
+    {
+     "show": "tag",
+     "on": "down",
+     "gone": true
+    }
+   ],
+   "path": [
+    {
+     "at": "sofa",
+     "size": "mid"
+    },
+    {
+     "on": "down",
+     "at": "room",
+     "size": "wide",
+     "dur": 1.8,
+     "ease": "soft"
+    }
+   ]
+  }
+ ]
+}

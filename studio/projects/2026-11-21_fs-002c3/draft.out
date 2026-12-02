@@ -1,0 +1,103 @@
+﻿
+▶ lint: C:\Users\Lenovo\AppData\Local\Python\pythoncore-3.14-64\python.exe D:\cluade-animations\studio\skills\soft-papercut-engine\tools\lint.py D:\cluade-animations\studio\projects\2026-11-21_fs-002c3 --script
+warning: script has 88 words; 95-125 fits a 38-48 s short best
+LINT OK
+✔ lint (0 s)
+
+▶ voice: C:\Users\Lenovo\.faceless-shorts\venv\Scripts\python.exe D:\cluade-animations\studio\skills\faceless-shorts\scripts\voice.py D:\cluade-animations\studio\projects\2026-11-21_fs-002c3
+0   0.15-  3.06  After so many years, the problem was never your words.
+ 1   3.41-  6.87  You planned every birthday. You remembered every doctor visit.
+ 2   7.17-  9.76  You said, it's fine, I'll do it. So many times.
+ 3  10.21- 13.15  And you explained your feelings calmly, again and again.
+ 4  13.75- 15.50  Here's why he never had to learn you.
+ 5  15.85- 17.69  You understood enough for both of you.
+ 6  18.19- 20.77  Researchers call it the demand-withdraw pattern.
+ 7  21.02- 23.53  The more one asks, the more the other pulls back.
+ 8  24.23- 27.83  So stop explaining. Say one sentence, and let it stand.
+ 9  28.43- 31.87  It's not too late. Choosing yourself isn't leaving anyone.
+data/narration.wav (34.37 s, af_heart x0.95) + data/lines.json. Next: words.py
+✔ voice (30 s)
+
+▶ words: C:\Users\Lenovo\.faceless-shorts\venv\Scripts\python.exe D:\cluade-animations\studio\skills\faceless-shorts\scripts\words.py D:\cluade-animations\studio\projects\2026-11-21_fs-002c3
+data/words.json: 88 words (Whisper heard 89)
+✔ words (24 s)
+
+▶ lint2: C:\Users\Lenovo\AppData\Local\Python\pythoncore-3.14-64\python.exe D:\cluade-animations\studio\skills\soft-papercut-engine\tools\lint.py D:\cluade-animations\studio\projects\2026-11-21_fs-002c3
+warning: script has 88 words; 95-125 fits a 38-48 s short best
+  warning: scene recipe is close to "2026-11-21_fs-002c1": 9 of 10 scenes repeat in the same order. For a fresh look, change at least 3 shots to scenes this video does not use yet (details, split, wide, lineup, memory)
+  warning: scene recipe is close to "2026-11-21_fs-002c2": 9 of 10 scenes repeat in the same order. For a fresh look, change at least 3 shots to scenes this video does not use yet (details, split, wide, lineup, memory)
+LINT OK
+✔ lint2 (0 s)
+
+▶ check: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c3 check
+    8.79–10.17  SO MANY TIMES.
+   10.17–10.83  AND YOU EXPLAINED
+   10.83–12.17  YOUR FEELINGS CALMLY,
+   12.17–13.75  *AGAIN AND AGAIN.
+   13.75–14.41  HERE'S WHY HE
+   14.41–15.01  NEVER HAD TO
+   15.01–15.85  *LEARN YOU.
+   15.85–16.69  YOU UNDERSTOOD ENOUGH
+   16.69–17.37  FOR *BOTH OF
+   17.37–18.29  YOU.
+   18.29–19.31  RESEARCHERS CALL IT
+   19.31–21.01  THE *DEMAND-WITHDRAW PATTERN.
+   21.01–21.41  THE MORE ONE
+   21.41–22.07  ASKS,
+   22.07–22.53  THE MORE THE
+   22.53–24.23  OTHER PULLS *BACK.
+   24.23–25.79  SO STOP EXPLAINING.
+   25.79–26.69  SAY ONE SENTENCE,
+   26.69–27.27  AND LET IT
+   27.27–28.38  *STAND.
+   28.38–29.15  IT'S NOT TOO
+   29.15–30.01  *LATE.
+   30.01–30.97  CHOOSING YOURSELF ISN'T
+   30.97–34.37  LEAVING ANYONE.
+CHECK OK
+✔ check (18 s)
+
+▶ cues: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c3 cues
+data/cues.json: 35 cues, 34.37 s
+✔ cues (6 s)
+
+▶ mix: C:\Users\Lenovo\.faceless-shorts\venv\Scripts\python.exe D:\cluade-animations\studio\skills\soft-papercut-engine\tools\mix.py D:\cluade-animations\studio\projects\2026-11-21_fs-002c3
+cues: 35 -> 19 after thinning · samples: Wyzowl SFX Kit (CC0)
+data/mix.wav: 34.37 s · voice: yes · music: felt · 19 cues
+✔ mix (7 s)
+
+▶ qa: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c3 qa
+motion (mean change, shots of 3 s+): S1 24.8% · S2 10.8% · S3 16.5% · S4 45.6% · S8 33.3% · S9 26.4% · S10 12.1%
+face cover (worst per shot): S1 0% · S2 0% · S3 0% · S4 0% · S5 0% · S6 0% · S7 0% · S8 0% · S9 0% · S10 0%
+QA OK
+✔ qa (111 s)
+
+▶ sheet: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c3 sheet review/all.jpg 1 10
+Capturing sheet frames: 12
+Capturing sheet frames: 13
+Capturing sheet frames: 14
+Capturing sheet frames: 15
+Capturing sheet frames: 16
+Capturing sheet frames: 17
+Capturing sheet frames: 18
+Capturing sheet frames: 19
+Capturing sheet frames: 20
+Capturing sheet frames: 21
+Capturing sheet frames: 22
+Capturing sheet frames: 23
+Capturing sheet frames: 24
+Capturing sheet frames: 25
+Capturing sheet frames: 26
+Capturing sheet frames: 27
+Capturing sheet frames: 28
+Capturing sheet frames: 29
+Capturing sheet frames: 30
+Capturing sheet frames: 31
+Capturing sheet frames: 32
+Capturing sheet frames: 33
+Capturing sheet frames: 34
+Tiling 34 frames into D:\cluade-animations\studio\projects\2026-11-21_fs-002c3\review\all.jpg...
+D:\cluade-animations\studio\projects\2026-11-21_fs-002c3\review\all.jpg (34 frames, every 1 s)
+✔ sheet (16 s)
+
+DONE (draft: look at review/all.jpg and review/qa.json, then run --from render)

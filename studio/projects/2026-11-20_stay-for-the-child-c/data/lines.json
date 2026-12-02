@@ -1,0 +1,85 @@
+{
+ "duration": 34.12,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You don't see a monster.",
+   "start": 0.15,
+   "end": 1.283
+  },
+  {
+   "i": 1,
+   "text": "You see a little boy who was never held.",
+   "start": 1.733,
+   "end": 3.917
+  },
+  {
+   "i": 2,
+   "text": "And that's why you can't leave.",
+   "start": 4.417,
+   "end": 5.868
+  },
+  {
+   "i": 3,
+   "text": "The anger that's really fear.",
+   "start": 6.368,
+   "end": 7.822
+  },
+  {
+   "i": 4,
+   "text": "The silence that's really shame.",
+   "start": 8.042,
+   "end": 9.582
+  },
+  {
+   "i": 5,
+   "text": "The joke that hides a kid nobody listened to.",
+   "start": 9.802,
+   "end": 12.388
+  },
+  {
+   "i": 6,
+   "text": "So leaving feels like abandoning that child all over again.",
+   "start": 12.988,
+   "end": 16.768
+  },
+  {
+   "i": 7,
+   "text": "Most of us were taught that love means fixing people.",
+   "start": 17.268,
+   "end": 19.896
+  },
+  {
+   "i": 8,
+   "text": "But here's what nobody tells you.",
+   "start": 20.646,
+   "end": 22.343
+  },
+  {
+   "i": 9,
+   "text": "You can love the child, and still leave the adult.",
+   "start": 23.093,
+   "end": 25.799
+  },
+  {
+   "i": 10,
+   "text": "He was never yours to raise.",
+   "start": 26.599,
+   "end": 28.256
+  },
+  {
+   "i": 11,
+   "text": "Stop going back to them.",
+   "start": 28.956,
+   "end": 30.346
+  },
+  {
+   "i": 12,
+   "text": "Go back to you.",
+   "start": 30.796,
+   "end": 31.82
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "duration": 36.109,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "An intuitive person knows long before there's any proof.",
+   "start": 0.15,
+   "end": 3.249
+  },
+  {
+   "i": 1,
+   "text": "Everyone at work loved the new guy.",
+   "start": 3.649,
+   "end": 5.58
+  },
+  {
+   "i": 2,
+   "text": "Charming. Helpful. Always first to offer a hand.",
+   "start": 5.98,
+   "end": 8.761
+  },
+  {
+   "i": 3,
+   "text": "But something in you went quiet when he smiled.",
+   "start": 9.21,
+   "end": 11.509
+  },
+  {
+   "i": 4,
+   "text": "You couldn't explain it, so you stayed polite and kept your distance.",
+   "start": 12.009,
+   "end": 15.383
+  },
+  {
+   "i": 5,
+   "text": "Weeks later, it came out. He'd been taking credit for everyone's work.",
+   "start": 15.883,
+   "end": 19.877
+  },
+  {
+   "i": 6,
+   "text": "And everyone asked you, how did you know?",
+   "start": 20.377,
+   "end": 22.481
+  },
+  {
+   "i": 7,
+   "text": "You didn't know. You felt it.",
+   "start": 22.931,
+   "end": 24.527
+  },
+  {
+   "i": 8,
+   "text": "The hard part is feeling it alone, long before anyone believes you.",
+   "start": 25.127,
+   "end": 28.976
+  },
+  {
+   "i": 9,
+   "text": "So trust that quiet feeling. It has never lied to you.",
+   "start": 29.526,
+   "end": 33.009
+  }
+ ]
+}

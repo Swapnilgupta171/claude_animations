@@ -1,0 +1,399 @@
+<title>Alo 2-Minute Preview</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Caveat:wght@600&family=DM+Mono:wght@400;500&family=Inter:wght@400;600;700&display=swap">
+<style>
+/* Layout: a screening room. The 16:9 stage on top, transport controls under it, then "what you're seeing" and the chapter list. */
+:root{
+  --bg:#E4E7EA; --panel:#F7F8F9; --ink:#0F1F38; --ink2:#4A5567; --line:#C9CED4; --orange:#FF5A1F; --orangeInk:#C2410C;
+  --display:"Barlow Condensed","Arial Narrow",sans-serif; --body:Inter,system-ui,sans-serif; --mono:"DM Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0B1628;--panel:#13223A;--ink:#E7ECF2;--ink2:#A3AFBF;--line:#2A3B57;--orange:#FF6A33;--orangeInk:#FF8A5C;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B1628;--panel:#13223A;--ink:#E7ECF2;--ink2:#A3AFBF;--line:#2A3B57;--orange:#FF6A33;--orangeInk:#FF8A5C;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 56px;display:grid;gap:18px}
+h1,h2{font-family:var(--display);margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.05}
+h2{font-size:22px;font-weight:600}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.stage{position:relative;border-radius:8px;overflow:hidden;background:#D7DBDF;box-shadow:0 1px 0 var(--line),0 8px 30px rgba(15,31,56,.18)}
+canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;max-width:100%}
+.cap{position:absolute;left:50%;bottom:5%;transform:translateX(-50%);max-width:86%;text-align:center;font-family:var(--body);font-weight:600;font-size:clamp(12px,2vw,20px);color:#fff;background:rgba(15,31,56,.82);padding:.3em .7em;border-radius:6px;pointer-events:none}
+.cap:empty{display:none}
+.big{position:absolute;inset:0;display:grid;place-items:center;background:rgba(15,31,56,.25);border:0;cursor:pointer;color:#fff;font-family:var(--display);font-size:clamp(22px,4vw,40px);font-weight:700;letter-spacing:.04em}
+.big span{background:#FF5A1F;padding:.35em .9em;border-radius:6px}
+.transport{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+button.ctl{font:600 14px var(--body);background:var(--ink);color:var(--panel);border:0;border-radius:6px;padding:8px 16px;cursor:pointer;min-width:84px}
+button.ctl:focus-visible,.chap:focus-visible,input:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+input[type=range]{flex:1 1 220px;accent-color:var(--orange);min-width:0}
+.time{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums;color:var(--ink2)}
+label.vc{display:inline-flex;gap:6px;align-items:center;font-size:14px;color:var(--ink2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:760px){.grid{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px;display:grid;gap:10px;min-width:0;align-content:start}
+.now{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px}
+.now dt{font-family:var(--mono);font-size:12px;color:var(--ink2);padding-top:2px}
+.now dd{margin:0}
+.chaps{display:grid;gap:6px}
+.chap{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:baseline;text-align:left;background:transparent;border:1px solid var(--line);border-radius:5px;padding:8px 10px;color:var(--ink);font:14px var(--body);cursor:pointer}
+.chap.on{border-color:var(--orange);background:color-mix(in srgb,var(--orange) 9%,transparent)}
+.chap .t{font-family:var(--mono);font-size:12px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.chap .m{font-family:var(--mono);font-size:11px;color:var(--ink2)}
+ul{margin:0;padding-left:1.1em;display:grid;gap:6px;max-width:70ch}
+p{margin:0;max-width:70ch}
+.muted{color:var(--ink2)}
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:6px">
+    <div class="eyebrow">Video 01 · rough preview · 2:06 of the full 11:42</div>
+    <h1>Alo, Lululemon, Gymshark: Only One Became a Status Symbol</h1>
+  </header>
+
+  <div class="stage">
+    <canvas id="cv" width="1920" height="1080" aria-label="Animated preview of the video"></canvas>
+    <div class="cap" id="cap"></div>
+    <button class="big" id="big" aria-label="Play preview"><span>▶ PLAY PREVIEW</span></button>
+  </div>
+
+  <div class="transport">
+    <button class="ctl" id="play">Play</button>
+    <input type="range" id="seek" min="0" max="126" step="0.1" value="0" aria-label="Seek">
+    <span class="time" id="time">0:00 / 2:06</span>
+    <label class="vc"><input type="checkbox" id="voice" checked> Stand-in voice</label>
+  </div>
+
+  <div class="grid">
+    <section class="panel" aria-labelledby="now-h">
+      <h2 id="now-h">What you're seeing</h2>
+      <dl class="now" id="now"></dl>
+    </section>
+    <section class="panel" aria-labelledby="ch-h">
+      <h2 id="ch-h">Chapters</h2>
+      <div class="chaps" id="chaps"></div>
+    </section>
+  </div>
+
+  <section class="panel" aria-labelledby="how-h">
+    <h2 id="how-h">How to read this preview</h2>
+    <ul>
+      <li><b>It's a sample, not the edit.</b> One piece of each part of the video, about 2 minutes. The full video has the same parts, longer, with a picture change every 3–5 seconds.</li>
+      <li><b>Everything is drawn by code.</b> The shelf, the leggings, the tags, the receipts, the cards, the moodboard and the phone are reusable pieces. The real video gets built the same way, just with more pieces, then recorded to MP4.</li>
+      <li><b>The voice is your browser's robot voice.</b> It only stands in for your cloned voice. Leave it off if it sounds bad. The captions show the lines either way.</li>
+      <li><b>The drawings are placeholders.</b> The figures, photos and phone screens are simple shapes. How they should finally look is one of the things you get to decide.</li>
+    </ul>
+    <p class="muted">After watching, tell me what to change: the grey shelf idea, colours, how the moodboard feels, the drawing style, speed, or anything else.</p>
+  </section>
+</div>
+
+<script>
+(() => {
+const W = 1920, H = 1080, END = 126;
+const cv = document.getElementById("cv"), x = cv.getContext("2d");
+const C = { wall:"#D7DBDF", ink:"#0F1F38", orange:"#FF5A1F", paper:"#F7F8F9", grey:"#9AA3AD", lilac:"#E6E2EE",
+  lulu:"#2B2F36", gym:"#3D4A5C", alo:"#0F1F38", set:"#B9A48C", warm:"#F3E6D6" };
+const CH = [{"name":"Hook","s":0,"e":20,"mode":"A · Shelf","shots":"001–006","full":20,"at":0.0},{"name":"The turn + Concept Card 001","s":20,"e":41,"mode":"A · Shelf","shots":"007–019","full":52,"at":19.8},{"name":"What each brand sells","s":41,"e":79,"mode":"B · Moodboard","shots":"020–055","full":144,"at":72.3},{"name":"The paparazzi photo","s":79,"e":100,"mode":"C · Feed","shots":"082–090","full":35,"at":327.2},{"name":"Concept Card 002","s":100,"e":106,"mode":"A · Shelf","shots":"091–093","full":12,"at":362.9},{"name":"The Moat Test","s":106,"e":118,"mode":"A · Shelf","shots":"124–135","full":51,"at":494.9},{"name":"Close","s":118,"e":126,"mode":"A · Shelf","shots":"170–171","full":5,"at":684.6}];
+const BUILT = ["Motion graphics: shelf, tags, receipt", "Motion graphics: ruler, tags, concept card", "Illustrated stand-ins pinned to the board + stamps", "Phone on the shelf wall, illustrated photo, news card", "Motion graphics: concept card", "Motion graphics: test strip, ticks, moat", "Motion graphics: tags flip"];
+const NOTE = ["", "", "Vuori and Skims are cut from this preview to keep it short.", "No real photo and no face: the person is a silhouette.", "", "Includes the small moat idea from the review notes.", ""];
+const CUES = [
+ [0.2,"Before you spend $128 on Alo leggings, know this."],
+ [5,"By one estimate, Lululemon sells about sixteen times more."],
+ [10,"Gymshark costs half the price, or less."],
+ [14.5,"So why is Alo the one you want to be seen in?"],
+ [20.5,"Put them side by side, and they're almost the same. The feeling isn't."],
+ [27,"Every brand sells you a feeling. Alo picked the one the others didn't."],
+ [31.4,"Status."],
+ [33.5,"There's a name for this. Positioning. Owning one idea in people's heads, so nobody else can."],
+ [41.5,"Look at what each brand puts around its clothes."],
+ [44.5,"Lululemon started with a better yoga pant. Fabrics, runners, your local yoga teacher."],
+ [51.5,"It works."],
+ [54.5,"Gymshark grew with lifting stars and gym-floor videos."],
+ [60.5,"I train."],
+ [63.5,"Alo: matching sets, sunlight, celebrities leaving coffee shops."],
+ [70.5,"I've made it."],
+ [73.5,"Two of these are about you. Only Alo's is about other people looking at you."],
+ [82.5,"February 2025. Hailey Bieber is photographed walking into an Alo store."],
+ [92.5,"Three days later, a celebrity site runs the photos, with a link to buy that exact pair."],
+ [99.2,"It doesn't look like an ad. That's the point."],
+ [101.6,"That's called earned media. Attention you don't pay for directly."],
+ [106.5,"So could a rival copy this? The product? Yes."],
+ [110.5,"The price? Of course."],
+ [113,"The feeling? Not easily."],
+ [118.5,"The leggings were never the product."],
+ [123.4,"The feeling was."]
+];
+
+/* ---------- helpers ---------- */
+const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const pr = (t, a, b) => cl((t - a) / (b - a));
+const eo = p => 1 - Math.pow(1 - cl(p), 3);
+const eio = p => { p = cl(p); return p < .5 ? 4*p*p*p : 1 - Math.pow(-2*p + 2, 3) / 2; };
+const back = p => { p = cl(p); const c = 1.7; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
+const lerp = (a, b, p) => a + (b - a) * p;
+function rr(x0, y0, w, h, r){ x.beginPath(); x.moveTo(x0 + r, y0); x.arcTo(x0 + w, y0, x0 + w, y0 + h, r); x.arcTo(x0 + w, y0 + h, x0, y0 + h, r); x.arcTo(x0, y0 + h, x0, y0, r); x.arcTo(x0, y0, x0 + w, y0, r); x.closePath(); }
+function font(w, s, f){ x.font = `${w} ${s}px ${f}`; }
+const BAR = '"Barlow Condensed", "Arial Narrow", sans-serif', MONO = '"DM Mono", Consolas, monospace', INT = 'Inter, system-ui, sans-serif', CAV = 'Caveat, cursive';
+function txt(t, x0, y0, { w = 700, s = 60, f = BAR, c = C.ink, a = "center", b = "middle", ls = 0 } = {}){
+  font(w, s, f); x.fillStyle = c; x.textAlign = a; x.textBaseline = b;
+  if ("letterSpacing" in x) x.letterSpacing = ls + "px";
+  x.fillText(t, x0, y0);
+  if ("letterSpacing" in x) x.letterSpacing = "0px";
+}
+function wrapT(t, x0, y0, maxW, lh){ const ws = t.split(" "); let line = "", y = y0;
+  for (const w of ws){ const test = line ? line + " " + w : w; if (x.measureText(test).width > maxW && line){ x.fillText(line, x0, y); line = w; y += lh; } else line = test; }
+  x.fillText(line, x0, y); }
+const swing = lt => lt < 0 ? 0 : 0.32 * Math.exp(-2.6 * lt) * Math.sin(8 * lt);
+
+/* ---------- shelf pieces ---------- */
+const SHELF = 860;
+function wall(){ x.fillStyle = C.wall; x.fillRect(0, 0, W, H);
+  const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "rgba(255,255,255,.28)"); g.addColorStop(1, "rgba(15,31,56,.07)"); x.fillStyle = g; x.fillRect(0, 0, W, H); }
+function shelf(){ x.fillStyle = "rgba(15,31,56,.13)"; x.fillRect(0, SHELF + 28, W, 26); x.fillStyle = C.ink; x.fillRect(0, SHELF, W, 28); }
+function leggings(cx, by, col, a = 1, s = 1){
+  if (a <= 0) return; x.save(); x.globalAlpha *= a; x.translate(cx, by); x.scale(s, s);
+  x.fillStyle = "rgba(15,31,56,.12)"; x.beginPath(); x.ellipse(0, 4, 130, 12, 0, 0, 7); x.fill();
+  x.fillStyle = col; x.beginPath(); x.moveTo(-115, -470); x.lineTo(115, -470); x.lineTo(119, -420); x.lineTo(104, 0); x.lineTo(24, 0); x.lineTo(0, -300); x.lineTo(-24, 0); x.lineTo(-104, 0); x.lineTo(-119, -420); x.closePath(); x.fill();
+  x.fillStyle = "rgba(255,255,255,.13)"; x.fillRect(-117, -470, 234, 44);
+  x.strokeStyle = "rgba(255,255,255,.10)"; x.lineWidth = 3; x.beginPath(); x.moveTo(0, -426); x.lineTo(0, -300); x.stroke();
+  x.restore(); }
+function label(cx, t, a = 1, hl = false){ if (a <= 0) return; x.save(); x.globalAlpha *= a; font(600, 30, BAR); const w = Math.max(190, x.measureText(t).width + 60);
+  x.fillStyle = hl ? C.orange : C.paper; x.fillRect(cx - w/2, SHELF - 4, w, 40); txt(t, cx, SHELF + 17, { w: 600, s: 30, c: hl ? C.paper : C.ink, ls: 3 }); x.restore(); }
+function tag(ax, ay, t, ang, { fill = C.orange, fg = C.paper, w = 230, h = 100, s = 58, fx = 1, str = 60, a = 1 } = {}){
+  if (a <= 0) return; x.save(); x.globalAlpha *= a; x.translate(ax, ay); x.rotate(ang);
+  x.strokeStyle = C.ink; x.lineWidth = 3; x.beginPath(); x.moveTo(0, 0); x.lineTo(0, str); x.stroke();
+  x.translate(0, str); x.scale(Math.max(0.02, Math.abs(fx)), 1);
+  x.fillStyle = fill; rr(-w/2, 0, w, h, 10); x.fill();
+  x.fillStyle = C.wall; x.beginPath(); x.arc(0, 16, 7, 0, 7); x.fill();
+  if (t) txt(t, 0, h/2 + 10, { s, c: fg });
+  x.restore(); }
+function receipt(cx, top, lines, p){ if (p <= 0) return; const w = 470, full = 34 + lines.length * 36, h = full * cl(p);
+  x.save(); x.shadowColor = "rgba(15,31,56,.18)"; x.shadowBlur = 14; x.fillStyle = C.paper; x.fillRect(cx - w/2, top, w, h); x.shadowBlur = 0;
+  x.beginPath(); x.rect(cx - w/2, top, w, h); x.clip();
+  lines.forEach((l, i) => txt(l.t, cx - w/2 + 22, top + 18 + i * 36, { w: l.b ? 500 : 400, s: 23, f: MONO, c: l.c || C.ink, a: "left", b: "top" }));
+  x.restore(); }
+function card(p, num, title, def){ if (p <= 0) return;
+  x.save(); x.fillStyle = `rgba(15,31,56,${0.35 * eo(p)})`; x.fillRect(0, 0, W, H);
+  const w = 1160, h = 450, cx = W/2, y = lerp(H + 20, H/2 - h/2, back(p));
+  x.shadowColor = "rgba(0,0,0,.3)"; x.shadowBlur = 40; x.fillStyle = C.ink; rr(cx - w/2, y, w, h, 18); x.fill(); x.shadowBlur = 0;
+  txt("CONCEPT CARD " + num, cx - w/2 + 56, y + 50, { w: 500, s: 28, f: MONO, c: C.orange, a: "left", b: "top", ls: 2 });
+  txt(title, cx - w/2 + 50, y + 92, { s: 130, c: C.paper, a: "left", b: "top" });
+  font(400, 36, INT); x.fillStyle = C.paper; x.textAlign = "left"; x.textBaseline = "top"; wrapT(def, cx - w/2 + 56, y + 250, w - 110, 48);
+  txt("SEEN IN: ALO YOGA", cx - w/2 + 56, y + h - 62, { w: 400, s: 24, f: MONO, c: "rgba(247,248,249,.6)", a: "left", b: "top", ls: 2 });
+  x.restore(); }
+function cam(s, fx, fy, fn){ x.save(); x.translate(W/2, H/2); x.scale(s, s); x.translate(-fx, -fy); fn(); x.restore(); }
+
+/* ---------- ACT 1: hook + turn (0–41) ---------- */
+function act1(t){
+  wall();
+  const push = eio(pr(t, 14.5, 18.5)) * (1 - eio(pr(t, 20, 21.5)));
+  cam(1 + 0.32 * push, lerp(960, 960, push), lerp(540, 600, push), () => {
+    shelf();
+    const dim = 1 - 0.65 * push;
+    const luluX = lerp(-300, 470, eo(pr(t, 5, 6.1))), gymX = lerp(2220, 1450, eo(pr(t, 5.4, 6.5)));
+    const aloY = lerp(-120, SHELF, back(pr(t, 0.3, 1.2)));
+    leggings(luluX, SHELF, C.lulu, dim); leggings(gymX, SHELF, C.gym, dim); leggings(960, aloY, C.alo, 1);
+    label(luluX, "LULULEMON", dim * pr(t, 6, 6.6)); label(gymX, "GYMSHARK", dim * pr(t, 6.4, 7)); label(960, "ALO", pr(t, 1, 1.6), t > 14.5 && t < 21);
+    // price tags (fade when the turn starts)
+    const priceA = 1 - pr(t, 20, 21);
+    if (t > 1.5) tag(1075, aloY - 440, "$128", swing(t - 1.5), { a: priceA });
+    if (t > 10.3){ const f = Math.cos(Math.PI * pr(t, 10.3, 10.8)); tag(gymX + 115, SHELF - 440, f > 0 ? "" : "{$38–65}", swing(t - 10.8) * .6, { fill: f > 0 ? C.grey : C.paper, fg: C.ink, s: 44, w: 250, fx: f, a: priceA * dim }); }
+    else if (t > 6.5) tag(gymX + 115, SHELF - 440, "", 0, { fill: C.grey, a: dim });
+    receipt(luluX, SHELF + 40, [{ t: "US ATHLEISURE SPEND", b: 1 }, { t: "Lululemon ......... ~21%" }, { t: "Alo ............... ~1%", c: C.orange }, { t: "Earnest Analytics (est.)", c: "#6B7480" }], pr(t, 6.6, 8.6) * (1 - pr(t, 19.5, 20.3)));
+    // ruler + words
+    if (t > 21 && t < 27.5){ const rx = lerp(-1800, 0, eio(pr(t, 21, 22.3))) + lerp(0, 2400, eio(pr(t, 26.2, 27.4)));
+      x.save(); x.translate(rx + 160, SHELF - 448); x.fillStyle = "#F1E3B0"; x.fillRect(0, 0, 1600, 46); x.strokeStyle = C.ink; x.lineWidth = 2;
+      for (let i = 0; i <= 160; i++){ const L = i % 10 === 0 ? 24 : i % 5 === 0 ? 16 : 9; x.beginPath(); x.moveTo(i * 10, 0); x.lineTo(i * 10, L); x.stroke(); } x.restore();
+      ["STRETCHY", "HIGH-WAISTED", "BLACK"].forEach((w, i) => { const p = pr(t, 22.6 + i * 0.9, 23 + i * 0.9) * (1 - pr(t, 26.2, 26.8)); if (p > 0){ x.save(); x.globalAlpha = p; txt(w, 430 + i * 530, 230, { s: 74 * (0.8 + 0.2 * back(p)) }); x.restore(); } });
+      if (t > 25.3) { x.save(); x.globalAlpha = pr(t, 25.3, 25.8) * (1 - pr(t, 26.4, 26.9)); txt("SAME LEGGINGS. DIFFERENT FEELING.", 960, 130, { s: 70, c: C.orange }); x.restore(); }
+    }
+    // feeling tags drop and flip
+    if (t > 27){ [[470, 0], [960, 1], [1450, 2]].forEach(([cx, i]) => {
+        const drop = back(pr(t, 27 + i * .15, 27.8 + i * .15)); const ay = lerp(-200, 120, drop);
+        let txtT = "", fill = C.paper, fg = C.ink, fx = 1;
+        const fl = pr(t, 28.6 + i * .2, 29.1 + i * .2); fx = Math.cos(Math.PI * fl); if (fl > .5) { txtT = "?"; }
+        if (i === 1 && t > 31.2){ const f2 = pr(t, 31.2, 31.6); fx = Math.cos(Math.PI * f2); txtT = f2 > .5 ? "STATUS" : "?"; if (f2 > .5){ fill = C.orange; fg = C.paper; } }
+        tag(cx, ay, txtT, swing(t - 27.8 - i * .15) * .5, { fill, fg, fx, w: 300, h: 120, s: 74, str: 110, a: 1 - pr(t, 40.6, 41) });
+      }); }
+  });
+  card(pr(t, 33.4, 34.4) * (1 - pr(t, 40.3, 41)), "001", "POSITIONING", "Choosing the one idea you want to own in people's heads, and making it different from your rivals'.");
+}
+
+/* ---------- ACT 2: moodboard (41–79) ---------- */
+function fig(cx, cy, s, pose, col){ x.save(); x.translate(cx, cy); x.scale(s, s); x.strokeStyle = col; x.fillStyle = col; x.lineWidth = 7; x.lineCap = "round";
+  x.beginPath(); x.arc(0, -92, 16, 0, 7); x.fill(); const L = (a, b, c, d) => { x.beginPath(); x.moveTo(a, b); x.lineTo(c, d); x.stroke(); };
+  L(0, -74, 0, -22);
+  if (pose === "run"){ L(0, -62, -26, -40); L(-26, -40, -10, -22); L(0, -62, 24, -46); L(24, -46, 40, -60); L(0, -22, -28, 8); L(-28, 8, -46, -2); L(0, -22, 22, 6); L(22, 6, 30, 34); }
+  else if (pose === "lift"){ L(0, -62, -30, -104); L(0, -62, 30, -104); x.lineWidth = 6; L(-78, -104, 78, -104); x.fillRect(-92, -124, 14, 40); x.fillRect(78, -124, 14, 40); x.lineWidth = 7; L(0, -22, -22, 32); L(0, -22, 22, 32); }
+  else if (pose === "yoga"){ L(0, -62, -44, -74); L(0, -62, 44, -74); L(0, -22, -38, 22); L(0, -22, 38, 22); }
+  else if (pose === "selfie"){ L(0, -62, -16, -26); L(0, -62, 24, -88); x.fillRect(18, -112, 16, 26); L(0, -22, -12, 32); L(0, -22, 12, 32); }
+  else { L(0, -62, -18, -26); L(0, -62, 18, -26); L(0, -22, -12, 32); L(0, -22, 12, 32); }
+  x.restore(); }
+function celeb(cx, cy, s, col){ x.save(); x.translate(cx, cy); x.scale(s, s); x.fillStyle = col;
+  x.beginPath(); x.arc(0, -150, 26, 0, 7); x.fill();                      // head, no face
+  x.fillStyle = "rgba(255,255,255,.75)"; rr(-22, -158, 44, 10, 4); x.fill(); // sunglasses band
+  x.fillStyle = col; x.beginPath(); x.moveTo(-36, -118); x.lineTo(36, -118); x.lineTo(54, 10); x.lineTo(-54, 10); x.closePath(); x.fill(); // coat
+  x.fillRect(-26, 10, 18, 70); x.fillRect(8, 10, 18, 70);                  // legs
+  x.fillStyle = "#FFFFFF"; x.fillRect(48, -60, 18, 26); x.fillStyle = col; x.fillRect(46, -64, 22, 6); // coffee
+  x.restore(); }
+function photoFns(){ return {
+  luluFabric: (w, h) => { x.fillStyle = "#4F5E73"; x.fillRect(0, 0, w, h); x.strokeStyle = "rgba(255,255,255,.18)"; x.lineWidth = 4; for (let i = -h; i < w; i += 18){ x.beginPath(); x.moveTo(i, h); x.lineTo(i + h, 0); x.stroke(); } txt("TECH FABRIC", w/2, h/2, { s: 48, c: "#fff", ls: 4 }); },
+  luluRun: (w, h) => { x.fillStyle = "#C9D3DD"; x.fillRect(0, 0, w, h); x.fillStyle = "#AEB9C5"; x.fillRect(0, h * .78, w, h * .22); fig(w/2, h * .78, 1.4, "run", C.ink); },
+  luluClass: (w, h) => { x.fillStyle = "#E9E4DA"; x.fillRect(0, 0, w, h); for (let i = 0; i < 3; i++){ x.fillStyle = "#7FA39B"; x.fillRect(40 + i * 120, h * .8, 100, 10); fig(90 + i * 120, h * .8, .9, "yoga", "#34404F"); } },
+  gymLift: (w, h) => { x.fillStyle = "#2E3A4E"; x.fillRect(0, 0, w, h); fig(w/2, h * .86, 1.5, "lift", "#E6EBF1"); },
+  gymExpo: (w, h) => { x.fillStyle = "#3B4C66"; x.fillRect(0, 0, w, h); x.fillStyle = "#FF5A1F"; x.fillRect(w * .2, h * .12, w * .6, 40); txt("EXPO", w/2, h * .12 + 21, { s: 32, c: "#fff" }); x.fillStyle = "rgba(255,255,255,.55)"; for (let i = 0; i < 70; i++){ const px = (i * 53) % w, py = h * .45 + ((i * 37) % (h * .5)); x.beginPath(); x.arc(px, py, 8, 0, 7); x.fill(); } },
+  gymMirror: (w, h) => { x.fillStyle = "#BFC7D1"; x.fillRect(0, 0, w, h); x.strokeStyle = "#fff"; x.lineWidth = 10; x.strokeRect(w * .25, 20, w * .5, h - 40); fig(w/2, h * .82, 1.2, "selfie", C.ink); },
+  aloSun: (w, h) => { x.fillStyle = "#F3E6D6"; x.fillRect(0, 0, w, h); x.fillStyle = "#FFD9A8"; x.beginPath(); x.arc(w * .7, h * .35, 70, 0, 7); x.fill(); x.strokeStyle = "#E8D3B9"; x.lineWidth = 12; x.strokeRect(30, 30, w * .4, h * .55); x.beginPath(); x.moveTo(30 + w * .2, 30); x.lineTo(30 + w * .2, 30 + h * .55); x.stroke(); fig(w * .32, h * .92, 1, "yoga", "#8C7A66"); },
+  aloSet: (w, h) => { x.fillStyle = "#EDE3D6"; x.fillRect(0, 0, w, h); x.fillStyle = "#D2BFA6"; rr(w/2 - 60, 30, 120, 70, 14); x.fill(); x.save(); x.translate(w/2, h - 18); x.scale(.42, .42); leggings(0, 0, "#D2BFA6"); x.restore(); },
+  aloCeleb: (w, h, t) => { x.fillStyle = "#E8DCCB"; x.fillRect(0, 0, w, h); x.fillStyle = "#CDBCA6"; x.fillRect(0, h * .8, w, h * .2); celeb(w * .45, h * .78, 1, "#2A2F38"); const f = (Math.sin(t * 7) > .93) ? .7 : 0; if (f){ x.fillStyle = `rgba(255,255,255,${f})`; x.fillRect(0, 0, w, h); } }
+}; }
+const PF = photoFns();
+function polaroid(cx, cy, rot, p, fn, t){ if (p <= 0) return; x.save(); x.translate(cx, cy); x.rotate(rot); const s = 1 + .18 * (1 - eo(p)); x.scale(s, s); x.globalAlpha = cl(p * 2.5);
+  x.shadowColor = "rgba(15,31,56,.25)"; x.shadowBlur = 18; x.shadowOffsetY = 6; x.fillStyle = "#FFFFFF"; x.fillRect(-230, -210, 460, 420); x.shadowBlur = 0; x.shadowOffsetY = 0;
+  x.save(); x.beginPath(); x.rect(-210, -190, 420, 320); x.clip(); x.translate(-210, -190); fn(420, 320, t); x.restore();
+  x.fillStyle = C.orange; x.beginPath(); x.arc(0, -196, 13, 0, 7); x.fill(); x.restore(); }
+function stamp(cx, cy, t, col, p){ if (p <= 0) return; const s = 1.7 - .7 * eo(p); x.save(); x.globalAlpha = cl(p * 3); x.translate(cx, cy); x.rotate(-.1); x.scale(s, s);
+  font(700, 170, BAR); const w = x.measureText(t).width + 90; x.strokeStyle = col; x.lineWidth = 12; rr(-w/2, -110, w, 210, 16); x.stroke(); txt(t, 0, 4, { s: 170, c: col }); x.restore(); }
+const COLS = [
+  { name: "LULULEMON", base: 44, note: "1998 · a better yoga pant", st: 51.5, word: "IT WORKS.", col: C.ink, ph: ["luluFabric", "luluRun", "luluClass"], icon: "mirror" },
+  { name: "GYMSHARK", base: 54.5, note: "2012 · lifters as heroes", st: 60.5, word: "I TRAIN.", col: C.ink, ph: ["gymLift", "gymExpo", "gymMirror"], icon: "mirror" },
+  { name: "ALO", base: 63.5, note: "studio to street", st: 70.5, word: "I'VE MADE IT.", col: C.orange, ph: ["aloSun", "aloSet", "aloCeleb"], icon: "eyes" }];
+function boardWorld(t){
+  x.fillStyle = C.lilac; x.fillRect(-4000, -3000, 14000, 9000);
+  COLS.forEach((c, i) => { x.save(); x.translate(i * 1920, 0);
+    if (i === 2){ const g = x.createRadialGradient(1500, 200, 50, 1500, 200, 1300); g.addColorStop(0, `rgba(255,217,168,${.55 * pr(t, c.base, c.base + 1.2)})`); g.addColorStop(1, "rgba(255,217,168,0)"); x.fillStyle = g; x.fillRect(0, 0, 1920, 1080); }
+    x.save(); x.translate(250, 120); x.rotate(-.04); x.fillStyle = "rgba(255,255,255,.85)"; font(700, 84, BAR); const tw = x.measureText(c.name).width + 70; x.fillRect(-35, -56, tw, 112); txt(c.name, -35 + tw/2, 4, { s: 84 }); x.restore();
+    [[420, 560, -.06], [980, 470, .05], [1540, 590, -.03]].forEach(([px, py, r], k) => polaroid(px, py, r, pr(t, c.base + .6 + k * 1.6, c.base + 1.1 + k * 1.6), PF[c.ph[k]], t));
+    if (t > c.base + 4.5){ x.save(); x.globalAlpha = pr(t, c.base + 4.5, c.base + 5.2); txt(c.note, 1450, 960, { w: 600, s: 64, f: CAV, c: C.ink }); x.restore(); }
+    stamp(960, 560, c.word, c.col, pr(t, c.st, c.st + .45));
+    // icons for the zoom-out payoff
+    const ip = pr(t, i < 2 ? 75 + i * .5 : 76.8, (i < 2 ? 75 + i * .5 : 76.8) + .4);
+    if (ip > 0){ x.save(); x.globalAlpha = ip; x.translate(960, -380); x.scale(.6 + .4 * back(ip), .6 + .4 * back(ip));
+      if (c.icon === "mirror"){ x.strokeStyle = C.ink; x.lineWidth = 22; x.beginPath(); x.ellipse(0, 0, 110, 150, 0, 0, 7); x.stroke(); x.fillStyle = "rgba(15,31,56,.12)"; x.fill(); txt("ABOUT YOU", 0, 250, { s: 120 }); }
+      else { x.fillStyle = C.orange; [-140, 140].forEach(ex => { x.beginPath(); x.ellipse(ex, 0, 120, 70, 0, 0, 7); x.fill(); x.fillStyle = C.paper; x.beginPath(); x.arc(ex, 0, 40, 0, 7); x.fill(); x.fillStyle = C.orange; }); txt("ABOUT BEING SEEN", 0, 250, { s: 120, c: C.orange }); }
+      x.restore(); }
+    x.restore(); });
+}
+function act2(t){
+  const pos = eio(pr(t, 54, 55)) + eio(pr(t, 63, 64));
+  const z = eio(pr(t, 73, 74.6)); const s = lerp(1, 1/3.15, z); const fx = lerp(960 + pos * 1920, 960 + 1920, z); const fy = lerp(540, 470, z);
+  cam(s, fx, fy, () => boardWorld(t));
+  // barcode wipe in (41–42.2)
+  const wp = pr(t, 41, 42.2);
+  if (wp < 1){ const sx = wp * (W + 200) - 100; x.save(); x.beginPath(); x.rect(sx, 0, W - sx + 10, H); x.clip(); act1(40.99); x.restore();
+    x.fillStyle = C.ink; for (let i = 0; i < 16; i++){ const bw = [6, 12, 4, 18, 8][i % 5]; x.fillRect(sx - 140 + i * 13, 0, bw * .6, H); } x.fillStyle = C.orange; x.fillRect(sx, 0, 8, H); }
+}
+
+/* ---------- ACT 3: feed (79–106) ---------- */
+function phone(cy, screen){ const w = 540, h = 980, cx = W/2;
+  x.save(); x.shadowColor = "rgba(15,31,56,.35)"; x.shadowBlur = 50; x.shadowOffsetY = 20; x.fillStyle = "#0B1424"; rr(cx - w/2, cy - h/2, w, h, 70); x.fill(); x.shadowBlur = 0; x.shadowOffsetY = 0;
+  const sx = cx - w/2 + 22, sy = cy - h/2 + 22, sw = w - 44, sh = h - 44; x.save(); rr(sx, sy, sw, sh, 50); x.clip(); x.fillStyle = "#FFFFFF"; x.fillRect(sx, sy, sw, sh); x.translate(sx, sy); screen(sw, sh); x.restore();
+  x.fillStyle = "#0B1424"; rr(cx - 70, sy + 10, 140, 34, 17); x.fill(); x.restore(); }
+function street(w, h, t){ x.fillStyle = "#CBBBA8"; x.fillRect(0, 0, w, h); x.fillStyle = "#B7A792"; x.fillRect(0, h * .82, w, h * .18);
+  x.fillStyle = C.ink; x.fillRect(w * .12, h * .12, w * .76, 56); txt("ALO", w/2, h * .12 + 30, { s: 44, c: C.paper, ls: 6 });
+  x.fillStyle = "#3A3328"; x.fillRect(w * .52, h * .3, w * .3, h * .52); x.fillStyle = "#E9DFD0"; x.fillRect(w * .16, h * .3, w * .3, h * .3);
+  const wx = lerp(w * .18, w * .6, pr(t, 82, 91)); celeb(wx, h * .82, .9, "#1E232B");
+  [83.2, 84.1, 85.6, 87, 88.4, 90].forEach(ft => { const f = 1 - pr(t, ft, ft + .18); if (t > ft && f > 0){ x.fillStyle = `rgba(255,255,255,${.85 * f})`; x.fillRect(0, 0, w, h); } }); }
+function act3(t){
+  wall(); shelf();
+  if (t < 80.5){ const p = eio(pr(t, 79, 80.4)); x.save(); x.translate(0, H/2); x.scale(1, 1 - p); x.translate(0, -H/2); x.globalAlpha = 1 - p * .6; act2(78.99); x.restore(); }
+  const inP = eo(pr(t, 80.4, 81.6)), outP = eio(pr(t, 100, 100.8));
+  if (t > 80.4 && outP < 1){ const cy = lerp(H + 600, H/2, inP) + outP * 1200;
+    phone(cy, (w, h) => {
+      txt("9:41", 40, 34, { w: 600, s: 24, f: INT, a: "left" });
+      x.fillStyle = C.orange; rr(30, 80, 210, 50, 25); x.fill(); txt("2 FEB 2025", 135, 106, { w: 500, s: 24, f: MONO, c: C.paper });
+      x.save(); x.translate(0, 150); street(w, 460, t); x.restore();
+      txt("photo agency · Manhattan", 30, 640, { w: 400, s: 22, f: MONO, c: "#6B7480", a: "left" });
+      txt("Spotted: brand-new leggings", 30, 690, { w: 700, s: 30, f: INT, a: "left" });
+      x.fillStyle = "#E3E6EA"; rr(30, 730, w - 60, 16, 8); x.fill(); rr(30, 760, w * .55, 16, 8); x.fill();
+      // days counter
+      if (t > 92.3){ const d = t < 93.1 ? 1 : t < 93.9 ? 2 : 3; x.fillStyle = C.ink; rr(w - 250, 80, 220, 50, 25); x.fill(); txt(`+${d} DAY${d > 1 ? "S" : ""}`, w - 140, 106, { w: 500, s: 24, f: MONO, c: C.paper }); }
+      // news card
+      const np = back(pr(t, 94.4, 95.3)); if (np > 0){ const y = lerp(h + 20, h - 470, np);
+        x.save(); x.shadowColor = "rgba(15,31,56,.3)"; x.shadowBlur = 30; x.fillStyle = "#FFFFFF"; rr(18, y, w - 36, 450, 22); x.fill(); x.shadowBlur = 0;
+        txt("CELEBRITY NEWS · 5 FEB", 46, y + 44, { w: 500, s: 20, f: MONO, c: "#6B7480", a: "left" });
+        txt("SPOTTED IN THE", 46, y + 98, { s: 58, a: "left" }); txt("NEW LEGGINGS", 46, y + 152, { s: 58, a: "left" });
+        x.save(); x.beginPath(); rr(46, y + 190, 150, 120, 10); x.clip(); x.translate(46, y + 190); x.scale(150 / w, 120 / 460); street(w, 460, 84); x.restore();
+        const pulse = 1 + .05 * Math.sin(t * 6), tap = t > 97 && t < 97.35;
+        x.save(); x.translate(w/2 + 60, y + 375); x.scale(pulse, pulse); x.fillStyle = tap ? "#C2410C" : C.orange; rr(-170, -38, 340, 76, 38); x.fill(); txt("SHOP THE LOOK", 0, 2, { s: 40, c: C.paper, ls: 2 }); x.restore();
+        const cp = eio(pr(t, 95.6, 96.9)); if (t > 95.6){ const cxr = lerp(w - 60, w/2 + 90, cp), cyr = lerp(y + 470, y + 385, cp); x.fillStyle = C.ink; x.beginPath(); x.moveTo(cxr, cyr); x.lineTo(cxr + 30, cyr + 30); x.lineTo(cxr + 12, cyr + 32); x.lineTo(cxr + 4, cyr + 48); x.closePath(); x.fill();
+          if (t > 97 && t < 97.6){ x.strokeStyle = C.ink; x.lineWidth = 4; x.globalAlpha = 1 - pr(t, 97, 97.6); x.beginPath(); x.arc(cxr, cyr, 20 + 60 * pr(t, 97, 97.6), 0, 7); x.stroke(); } }
+        x.restore(); }
+    }); }
+  card(pr(t, 100.8, 101.7) * (1 - pr(t, 105.4, 106)), "002", "EARNED MEDIA", "Attention you don't buy directly: photos, press, word of mouth.");
+}
+
+/* ---------- ACT 4: Moat Test (106–118) ---------- */
+function act4(t){
+  wall(); shelf();
+  const setX = lerp(-300, 640, eo(pr(t, 106.8, 107.8)));
+  // moat ring around Alo's base
+  const mp = eo(pr(t, 116.3, 117.4));
+  if (mp > 0){ x.save(); x.strokeStyle = "#6E8FB8"; x.lineWidth = 30; x.globalAlpha = .85; x.beginPath(); x.ellipse(1280, SHELF - 6, 220, 34, 0, Math.PI, Math.PI + Math.PI * 2 * mp, false); x.stroke(); x.restore(); }
+  // what's behind Alo
+  [["FAMOUS FRIENDS", 1000, 300], ["VELVET ROPE", 1280, 220], ["STORES", 1560, 300], ["YEARS", 1660, 520]].forEach(([n, cx, cy], i) => { const p = pr(t, 114.1 + i * .35, 114.5 + i * .35); if (p > 0){ x.save(); x.globalAlpha = p * .9; x.translate(cx, cy); x.scale(back(p), back(p)); x.fillStyle = C.paper; x.beginPath(); x.arc(0, 0, 70, 0, 7); x.fill(); x.strokeStyle = C.orange; x.lineWidth = 5; x.stroke(); txt(n, 0, 110, { w: 600, s: 34, c: C.ink }); txt(["★", "⎯", "▢", "∞"][i], 0, 4, { s: 64, c: C.orange }); x.restore(); } });
+  leggings(setX, SHELF, C.set); leggings(1280, SHELF, C.alo);
+  label(setX, "SET ACTIVE", pr(t, 107.5, 108)); label(1280, "ALO", 1, mp > 0);
+  if (t > 110.6) tag(setX + 115, SHELF - 440, "$$$", swing(t - 110.6), { fill: C.paper, fg: C.ink, w: 200 });
+  // test strip
+  const Q = ["COPY THE PRODUCT?", "COPY THE PRICE?", "COPY THE FEELING?"], HL = [[106.5, 110.2], [110.4, 112.9], [113, 118]], MK = [108.8, 111.8, 116];
+  Q.forEach((q, i) => { const p = pr(t, 106.1 + i * .2, 106.5 + i * .2); if (p <= 0) return; const cx = 400 + i * 560, y = 70;
+    x.save(); x.globalAlpha = p; const on = t > HL[i][0] && t < HL[i][1]; x.fillStyle = C.paper; rr(cx - 250, y, 500, 140, 10); x.fill(); x.lineWidth = on ? 8 : 3; x.strokeStyle = on ? C.orange : C.ink; x.stroke();
+    txt(q, cx - 225, y + 72, { w: 600, s: 40, a: "left" }); x.strokeStyle = C.ink; x.lineWidth = 4; x.strokeRect(cx + 170, y + 42, 56, 56);
+    const m = pr(t, MK[i], MK[i] + .3); if (m > 0){ x.save(); x.translate(cx + 198, y + 70); x.scale(back(m), back(m)); txt(i < 2 ? "✔" : "✖", 0, 2, { s: 74, c: i < 2 ? C.ink : C.orange, f: INT }); x.restore(); }
+    x.restore(); });
+  if (t > 117) { x.save(); x.globalAlpha = pr(t, 117, 117.5); txt("A LOOK IS NOT A MOAT.", 640, 330, { s: 64, c: C.ink }); x.restore(); }
+}
+
+/* ---------- ACT 5: close (118–126) ---------- */
+function act5(t){
+  wall(); shelf(); const a = pr(t, 118, 118.6);
+  [[470, C.lulu, "LULULEMON", "IT WORKS"], [960, C.alo, "ALO", "I'VE MADE IT"], [1450, C.gym, "GYMSHARK", "I TRAIN"]].forEach(([cx, col, n, w], i) => {
+    leggings(cx, SHELF, col, a); label(cx, n, a, i === 1);
+    const ft = [118.9, 120.3, 119.6][i], f = pr(t, ft, ft + .4), fx = Math.cos(Math.PI * f);
+    tag(cx, 300, f > .5 ? w : "", swing(t - ft) * .4, { fill: f > .5 ? (i === 1 ? C.orange : C.ink) : C.paper, fg: C.paper, fx, w: 330, h: 110, s: 60, str: 0, a }); });
+  if (t > 122.4){ x.save(); x.globalAlpha = pr(t, 122.4, 122.9); txt("The leggings were never the product.", 960, 140, { w: 600, s: 80 }); x.restore(); }
+  if (t > 123.4){ x.save(); x.globalAlpha = pr(t, 123.4, 123.9); txt("The feeling was.", 960, 240, { s: 110, c: C.orange }); x.restore(); }
+  const f = pr(t, 125, 125.8); if (f > 0){ x.fillStyle = `rgba(15,31,56,${f})`; x.fillRect(0, 0, W, H); x.globalAlpha = f; txt("PREVIEW ENDS", 960, 500, { s: 100, c: C.paper, ls: 6 }); txt("full video ≈ 11:42 · 175 shots", 960, 590, { w: 400, s: 34, f: MONO, c: "rgba(247,248,249,.75)" }); x.globalAlpha = 1; }
+}
+
+function frame(t){ x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1;
+  if (t < 41) act1(t); else if (t < 79) act2(t); else if (t < 106) act3(t); else if (t < 118) act4(t); else act5(t); }
+
+/* ---------- player ---------- */
+let t = 0, playing = false, lastTs = null, lastCue = -1, started = false;
+const seek = document.getElementById("seek"), timeEl = document.getElementById("time"), cap = document.getElementById("cap"), big = document.getElementById("big"), playBtn = document.getElementById("play"), voiceEl = document.getElementById("voice");
+const fmt = s => Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
+const cueAt = tt => { let i = -1; CUES.forEach((c, k) => { if (c[0] <= tt) i = k; }); return i; };
+let voices = []; try { const lv = () => voices = speechSynthesis.getVoices(); lv(); speechSynthesis.onvoiceschanged = lv; } catch (e) {}
+function say(text){ if (!voiceEl.checked) return; try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text.replace("$128", "a hundred and twenty-eight dollars")); u.rate = 1.03; u.lang = "en-US";
+  const v = voices.find(v => /en[-_]US/i.test(v.lang) && /natural|aria|jenny|samantha|google us/i.test(v.name)) || voices.find(v => /^en/i.test(v.lang)); if (v) u.voice = v; speechSynthesis.speak(u); } catch (e) {} }
+function hush(){ try { speechSynthesis.cancel(); } catch (e) {} }
+
+const chapsEl = document.getElementById("chaps");
+CH.forEach((c, i) => { const b = document.createElement("button"); b.className = "chap"; b.innerHTML = `<span class="t">${fmt(c.s)}</span><span>${c.name}<br><span class="m">${c.mode} · shots ${c.shots}</span></span><span class="t">${fmt(c.e - c.s)}</span>`;
+  b.addEventListener("click", () => { setT(c.s + .01); if (!playing) toggle(); }); chapsEl.appendChild(b); });
+const nowEl = document.getElementById("now");
+let lastCh = -1;
+function ui(){ seek.value = t; timeEl.textContent = `${fmt(t)} / ${fmt(END)}`;
+  const ci = cueAt(t); const nxt = CUES[ci + 1] ? CUES[ci + 1][0] : END;
+  cap.textContent = (started && ci >= 0 && t < nxt && t - CUES[ci][0] < 7) ? CUES[ci][1] : "";
+  const k = CH.findIndex(c => t >= c.s && t < c.e); const kk = k < 0 ? CH.length - 1 : k;
+  if (kk !== lastCh){ lastCh = kk; const c = CH[kk];
+    [...chapsEl.children].forEach((el, j) => el.classList.toggle("on", j === kk));
+    nowEl.innerHTML = `<dt>Part</dt><dd>${c.name}</dd><dt>Mode</dt><dd>${c.mode}</dd><dt>Built as</dt><dd>${BUILT[kk]}</dd><dt>Storyboard</dt><dd>shots ${c.shots}</dd><dt>In full video</dt><dd>starts at ${fmt(c.at)}, runs ${fmt(c.full)} (here ${fmt(c.e - c.s)})</dd>${NOTE[kk] ? `<dt>Note</dt><dd>${NOTE[kk]}</dd>` : ""}`; } }
+function setT(v){ t = cl(v, 0, END); hush(); lastCue = cueAt(t); if (CUES[lastCue] && t - CUES[lastCue][0] > .4) {} else lastCue = lastCue - 1; started = true; big.hidden = true; frame(t); ui(); }
+function toggle(){ started = true; big.hidden = true; if (t >= END) setT(0); playing = !playing; playBtn.textContent = playing ? "Pause" : "Play"; lastTs = null; if (!playing) hush(); }
+function loop(ts){ if (playing){ if (lastTs != null) t += Math.min(.1, (ts - lastTs) / 1000); lastTs = ts;
+    const ci = cueAt(t); if (ci !== lastCue){ lastCue = ci; if (ci >= 0 && t - CUES[ci][0] < .6) say(CUES[ci][1]); }
+    if (t >= END){ t = END; playing = false; playBtn.textContent = "Play again"; }
+    frame(t); ui(); }
+  requestAnimationFrame(loop); }
+playBtn.addEventListener("click", toggle); big.addEventListener("click", toggle);
+seek.addEventListener("input", () => setT(+seek.value));
+voiceEl.addEventListener("change", () => { if (!voiceEl.checked) hush(); });
+document.addEventListener("keydown", e => { if (e.code === "Space" && e.target.tagName !== "INPUT" && e.target.tagName !== "BUTTON"){ e.preventDefault(); toggle(); } });
+const poster = () => { frame(9.2); ui(); };
+Promise.all([`700 80px "Barlow Condensed"`, `600 30px "Barlow Condensed"`, `400 24px "DM Mono"`, `600 60px Caveat`, `400 30px Inter`, `700 30px Inter`].map(f => document.fonts.load(f).catch(() => {}))).then(poster);
+poster(); requestAnimationFrame(loop);
+})();
+</script>

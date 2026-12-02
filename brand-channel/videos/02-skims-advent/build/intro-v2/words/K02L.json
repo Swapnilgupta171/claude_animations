@@ -1,0 +1,135 @@
+{
+ "text": "Holiday essentials, no wait, these are essential for the holidays. Limited edition holiday essentials, they think we're fucking stupid. Can't even possibly imagine what kind of...",
+ "words": [
+  {
+   "w": "Holiday",
+   "s": 0.031,
+   "e": 0.391
+  },
+  {
+   "w": "essentials,",
+   "s": 0.451,
+   "e": 1.072
+  },
+  {
+   "w": "no",
+   "s": 1.112,
+   "e": 1.232
+  },
+  {
+   "w": "wait,",
+   "s": 1.252,
+   "e": 1.412
+  },
+  {
+   "w": "these",
+   "s": 1.432,
+   "e": 1.712
+  },
+  {
+   "w": "are",
+   "s": 1.752,
+   "e": 1.832
+  },
+  {
+   "w": "essential",
+   "s": 1.872,
+   "e": 2.713
+  },
+  {
+   "w": "for",
+   "s": 3.173,
+   "e": 3.333
+  },
+  {
+   "w": "the",
+   "s": 3.353,
+   "e": 3.473
+  },
+  {
+   "w": "holidays.",
+   "s": 3.513,
+   "e": 4.133
+  },
+  {
+   "w": "Limited",
+   "s": 4.394,
+   "e": 4.914
+  },
+  {
+   "w": "edition",
+   "s": 4.974,
+   "e": 5.614
+  },
+  {
+   "w": "holiday",
+   "s": 5.734,
+   "e": 6.555
+  },
+  {
+   "w": "essentials,",
+   "s": 6.615,
+   "e": 7.335
+  },
+  {
+   "w": "they",
+   "s": 7.375,
+   "e": 7.555
+  },
+  {
+   "w": "think",
+   "s": 7.655,
+   "e": 7.916
+  },
+  {
+   "w": "we're",
+   "s": 7.936,
+   "e": 8.116
+  },
+  {
+   "w": "fucking",
+   "s": 8.136,
+   "e": 8.696
+  },
+  {
+   "w": "stupid.",
+   "s": 8.736,
+   "e": 9.376
+  },
+  {
+   "w": "Can't",
+   "s": 9.557,
+   "e": 9.757
+  },
+  {
+   "w": "even",
+   "s": 9.797,
+   "e": 9.957
+  },
+  {
+   "w": "possibly",
+   "s": 10.057,
+   "e": 10.557
+  },
+  {
+   "w": "imagine",
+   "s": 10.637,
+   "e": 11.318
+  },
+  {
+   "w": "what",
+   "s": 11.438,
+   "e": 11.578
+  },
+  {
+   "w": "kind",
+   "s": 11.618,
+   "e": 11.798
+  },
+  {
+   "w": "of...",
+   "s": 11.838,
+   "e": 11.938
+  }
+ ]
+}

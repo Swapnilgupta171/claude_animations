@@ -1,0 +1,284 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "teal",
+ "warm_turn": {
+  "from_line": 7,
+  "to": "amber",
+  "over_lines": 3
+ },
+ "shots": [
+  {
+   "lines": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "role": "hook",
+   "scene": "office",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "tired"
+    }
+   },
+   "options": {
+    "cards": [
+     "light",
+     "house",
+     "heart"
+    ]
+   },
+   "beats": [
+    {
+     "on": "rewrote",
+     "do": "rewrite"
+    },
+    {
+     "on": "sorry",
+     "do": "add_sorry",
+     "key": true
+    },
+    {
+     "on": "sorry",
+     "do": "look_down"
+    },
+    {
+     "on": "stressed",
+     "do": "cloud_in",
+     "who": "other"
+    },
+    {
+     "on": "ask",
+     "do": "lean_away"
+    },
+    {
+     "on": "raise",
+     "do": "pin"
+    },
+    {
+     "on": "project",
+     "do": "pin2"
+    },
+    {
+     "on": "help",
+     "do": "pin3"
+    },
+    {
+     "on": "softer",
+     "do": "soften"
+    },
+    {
+     "on": "sorry",
+     "nth": 2,
+     "do": "type_sorry"
+    },
+    {
+     "on": "checking",
+     "do": "type_check"
+    },
+    {
+     "on": "room",
+     "do": "cloud_heavy",
+     "who": "other"
+    },
+    {
+     "on": "room",
+     "do": "look_up"
+    },
+    {
+     "on": "them",
+     "do": "sad"
+    }
+   ],
+   "path": [
+    {
+     "at": "screen",
+     "size": "detail"
+    },
+    {
+     "on": "times",
+     "at": "me",
+     "size": "close"
+    },
+    {
+     "on": "manager",
+     "at": "room",
+     "size": "wide",
+     "after": 0.35
+    },
+    {
+     "on": "ask",
+     "at": "me",
+     "size": "close"
+    },
+    {
+     "on": "raise",
+     "at": "board",
+     "size": "mid",
+     "after": 0.25,
+     "dur": 1.3
+    },
+    {
+     "on": "help",
+     "at": "card3",
+     "size": "close"
+    },
+    {
+     "on": "softer",
+     "at": "screen",
+     "size": "detail",
+     "dur": 1.6
+    },
+    {
+     "on": "checking",
+     "at": "me",
+     "size": "close"
+    },
+    {
+     "on": "room",
+     "at": "room",
+     "size": "wide"
+    },
+    {
+     "on": "them",
+     "at": "me",
+     "size": "mid",
+     "after": 0.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "fact",
+   "scene": "memory",
+   "cast": {
+    "me": "child",
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "calm",
+     "do": "thread_draw"
+    },
+    {
+     "on": "safe",
+     "do": "light_on",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "response",
+     "label": "fawn response",
+     "at": "top"
+    }
+   ],
+   "chapter": "where it comes from",
+   "capY": 1560,
+   "move": "lean"
+  },
+  {
+   "lines": [
+    7,
+    8,
+    9
+   ],
+   "role": "help",
+   "scene": "office",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "email": "clear",
+    "morning": true,
+    "cards": [
+     "light",
+     "house",
+     "heart"
+    ]
+   },
+   "start": {
+    "pin": 1,
+    "pin2": 1,
+    "pin3": 1
+   },
+   "chapter": "what helps",
+   "beats": [
+    {
+     "on": "send",
+     "do": "type_clear"
+    },
+    {
+     "on": "just",
+     "do": "sent",
+     "key": true
+    },
+    {
+     "on": "sorry",
+     "do": "look_up"
+    },
+    {
+     "on": "ask",
+     "do": "walk_door"
+    },
+    {
+     "on": "themselves",
+     "do": "smile",
+     "who": "other"
+    },
+    {
+     "on": "gift",
+     "do": "light_on"
+    },
+    {
+     "on": "gift",
+     "do": "halo"
+    },
+    {
+     "on": "small",
+     "do": "smile"
+    }
+   ],
+   "path": [
+    {
+     "at": "screen",
+     "size": "detail"
+    },
+    {
+     "on": "sorry",
+     "at": "me",
+     "size": "close"
+    },
+    {
+     "on": "ask",
+     "at": "door",
+     "size": "mid",
+     "after": 2.0,
+     "dur": 2.0
+    },
+    {
+     "on": "gift",
+     "at": "room",
+     "size": "wide",
+     "dur": 2.6,
+     "after": 0.6
+    }
+   ]
+  }
+ ]
+}

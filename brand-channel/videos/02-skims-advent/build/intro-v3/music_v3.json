@@ -1,0 +1,27 @@
+{
+ "duration": 131.025,
+ "bpm": 96,
+ "sections": [
+  {
+   "style": "tense",
+   "start": 6.02,
+   "end": 66.487,
+   "fade_in": 0.02
+  },
+  {
+   "style": "pluck",
+   "start": 68.949,
+   "end": 93.866,
+   "fade_in": 0.3,
+   "gain": 0.5
+  },
+  {
+   "style": "soft",
+   "start": 94.586,
+   "end": 131.025,
+   "fade_in": 2.5,
+   "fade_out": 2.0,
+   "gain": 0.55
+  }
+ ]
+}

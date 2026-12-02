@@ -1,0 +1,301 @@
+{
+  "kit": 3,
+  "palette": "dusk",
+  "warm_turn": {
+    "from_line": 10,
+    "to": "red",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "overthinker",
+          "do": "light_on",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "fooled",
+          "label": "trust me"
+        },
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "overthinker",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "pinboard",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "cards": [
+          "face",
+          "clock",
+          "crack"
+        ]
+      },
+      "beats": [
+        {
+          "on": "games",
+          "do": "pin"
+        },
+        {
+          "on": "ahead",
+          "do": "pin2"
+        },
+        {
+          "on": "ending",
+          "do": "pin3"
+        },
+        {
+          "on": "happened",
+          "do": "connect",
+          "key": true
+        }
+      ],
+      "chapter": "ten steps ahead"
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "options": {
+        "items": [
+          "clock",
+          "grip_cup"
+        ]
+      },
+      "beats": [
+        {
+          "on": "smile",
+          "do": "open"
+        },
+        {
+          "on": "story",
+          "do": "open2",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "words",
+          "label": "i'm fine"
+        },
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "changed",
+          "cross": true
+        }
+      ],
+      "chapter": "what you catch"
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "awareness",
+          "do": "light_bright",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "paranoia",
+          "label": "paranoid"
+        },
+        {
+          "show": "tag",
+          "on": "awareness",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "role": "cost",
+      "scene": "inner_window",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "price",
+          "do": "open",
+          "key": true
+        },
+        {
+          "on": "fights",
+          "do": "thread_tangle"
+        }
+      ],
+      "chapter": "what it costs you",
+      "symbols": [
+        {
+          "show": "heart",
+          "on": "hurt",
+          "to": 0
+        }
+      ]
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "role": "cost",
+      "scene": "split",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "argue",
+          "do": "look_down"
+        },
+        {
+          "on": "quiet",
+          "do": "divider",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "jar",
+          "on": "quiet"
+        }
+      ],
+      "chapter": "what it costs you"
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "help",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "happy"
+        }
+      },
+      "start": {
+        "thread": 1
+      },
+      "beats": [
+        {
+          "on": "people",
+          "do": "thread_calm"
+        },
+        {
+          "on": "lines",
+          "do": "smile",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "read",
+          "label": "i'll tell you"
+        }
+      ],
+      "chapter": "what you deserve"
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "notice",
+          "do": "smile"
+        },
+        {
+          "on": "hide",
+          "do": "light_bright",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "dots",
+          "on": "notice",
+          "at": "left"
+        }
+      ]
+    }
+  ]
+}

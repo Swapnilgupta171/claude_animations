@@ -1,0 +1,67 @@
+{
+ "duration": 38.41,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "An empath's strongest weapon is the one that hurts them most.",
+   "start": 0.15,
+   "end": 3.491
+  },
+  {
+   "i": 1,
+   "text": "You feel everything. That's how you see through people.",
+   "start": 3.891,
+   "end": 6.581
+  },
+  {
+   "i": 2,
+   "text": "But after the fight, he falls asleep in minutes.",
+   "start": 7.031,
+   "end": 9.616
+  },
+  {
+   "i": 3,
+   "text": "And you're awake at 2 AM, replaying every word.",
+   "start": 10.016,
+   "end": 12.94
+  },
+  {
+   "i": 4,
+   "text": "You feel his side so well, you start arguing against yourself.",
+   "start": 13.44,
+   "end": 17.004
+  },
+  {
+   "i": 5,
+   "text": "You rewrite one message five times, so it won't hurt him.",
+   "start": 17.504,
+   "end": 20.787
+  },
+  {
+   "i": 6,
+   "text": "He never once wondered if he hurt you.",
+   "start": 21.287,
+   "end": 23.154
+  },
+  {
+   "i": 7,
+   "text": "The same feeling that protects everyone else never protects you.",
+   "start": 23.754,
+   "end": 27.411
+  },
+  {
+   "i": 8,
+   "text": "Tonight, put the phone down. Feel your own side for once.",
+   "start": 27.961,
+   "end": 31.315
+  },
+  {
+   "i": 9,
+   "text": "You've understood everyone. It's your turn to be understood.",
+   "start": 31.915,
+   "end": 35.31
+  }
+ ]
+}

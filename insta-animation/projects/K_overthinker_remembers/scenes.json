@@ -1,0 +1,420 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "dusk",
+ "warm_turn": {
+  "from_line": 9,
+  "to": "red",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "role": "hook",
+   "scene": "home",
+   "options": {
+    "mode": "call",
+    "dark": true,
+    "chat": {
+     "time": "11:52",
+     "from": "PM · Dev",
+     "in": [
+      "i was home all night",
+      "why?"
+     ],
+     "out": [
+      "",
+      ""
+     ],
+     "typed": "",
+     "old": {
+      "when": "3 weeks ago",
+      "text": "sam's party sat. you coming?"
+     }
+    }
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "lost",
+     "do": "weary"
+    },
+    {
+     "on": "texts",
+     "do": "notify"
+    },
+    {
+     "on": "home",
+     "do": "msgs"
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "close"
+    },
+    {
+     "on": "texts",
+     "at": "phone",
+     "size": "detail",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "role": "feel",
+   "scene": "home",
+   "options": {
+    "mode": "call",
+    "dark": true,
+    "chat": {
+     "time": "11:52",
+     "from": "PM · Dev",
+     "in": [
+      "i was home all night",
+      "why?"
+     ],
+     "out": [
+      "",
+      ""
+     ],
+     "typed": "",
+     "old": {
+      "when": "3 weeks ago",
+      "text": "sam's party sat. you coming?"
+     }
+    }
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "mentioned",
+     "do": "scroll_back",
+     "key": true
+    },
+    {
+     "on": "remembered",
+     "do": "light_on"
+    }
+   ],
+   "path": [
+    {
+     "at": "phone",
+     "size": "detail"
+    },
+    {
+     "on": "remembered",
+     "at": "me",
+     "size": "close",
+     "dur": 0.9
+    }
+   ],
+   "start": {
+    "msg": 2
+   }
+  },
+  {
+   "lines": [
+    3
+   ],
+   "role": "feel",
+   "scene": "details",
+   "cast": {
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "items": [
+     "clock",
+     "heart"
+    ]
+   },
+   "beats": [
+    {
+     "on": "time",
+     "do": "open",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "close"
+    },
+    {
+     "on": "time",
+     "at": "clue",
+     "size": "detail",
+     "dur": 0.7
+    },
+    {
+     "on": "pause",
+     "at": "other",
+     "size": "close",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "role": "feel",
+   "scene": "split",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "does",
+     "do": "light_on",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "at": "top",
+     "on": "story",
+     "label": "home all night"
+    },
+    {
+     "show": "bubble",
+     "at": "top",
+     "on": "little",
+     "label": "out for an hour"
+    },
+    {
+     "show": "bubble",
+     "at": "top",
+     "on": "time",
+     "label": "just at sam's"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "role": "cost",
+   "scene": "room",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "options": {
+    "table": true
+   },
+   "beats": [
+    {
+     "on": "conversation",
+     "do": "weary"
+    },
+    {
+     "on": "hundred",
+     "do": "clouds_stack",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "role": "cost",
+   "scene": "home",
+   "options": {
+    "mode": "call",
+    "dark": true,
+    "chat": {
+     "time": "12:40",
+     "from": "AM · Dev",
+     "in": [
+      "ok fine",
+      "i stopped by sam's"
+     ],
+     "out": [
+      "",
+      ""
+     ],
+     "typed": ""
+    }
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "slips",
+     "do": "notify"
+    },
+    {
+     "on": "slips",
+     "do": "msgs"
+    },
+    {
+     "on": "surprised",
+     "do": "weary"
+    },
+    {
+     "on": "tired",
+     "do": "slump",
+     "key": true
+    },
+    {
+     "on": "tired",
+     "do": "phone_flip"
+    }
+   ],
+   "path": [
+    {
+     "at": "phone",
+     "size": "detail"
+    },
+    {
+     "on": "surprised",
+     "at": "me",
+     "size": "close",
+     "dur": 0.9
+    },
+    {
+     "on": "tired",
+     "at": "room",
+     "size": "mid",
+     "dur": 1.2,
+     "ease": "soft"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "role": "fact",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "options": {
+    "night": true
+   },
+   "beats": [
+    {
+     "on": "forget",
+     "do": "look_down",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "dots",
+     "at": "top",
+     "on": "everything"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "role": "help",
+   "scene": "cafe",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "bearded",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "person",
+     "do": "smile",
+     "who": "other"
+    },
+    {
+     "on": "check",
+     "do": "phone_down",
+     "key": true
+    },
+    {
+     "on": "check",
+     "do": "calm"
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "mid"
+    },
+    {
+     "on": "check",
+     "at": "me",
+     "size": "mid",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "role": "warm",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "care",
+     "do": "smile"
+    },
+    {
+     "on": "much",
+     "do": "light_bright",
+     "key": true
+    },
+    {
+     "on": "much",
+     "do": "halo"
+    }
+   ]
+  }
+ ]
+}

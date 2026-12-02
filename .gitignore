@@ -1,0 +1,50 @@
+# --- secrets / tokens (never upload) ---
+.env
+.env.*
+**/client_secret*.json
+content-os/data/youtube/next-word.json
+content-os/data/telegram/bot.json
+content-os/data/instagram/felt-sense.json
+*.pem
+*.key
+
+# --- link to the separate ytvideos project ---
+/ytvideos
+
+# --- caches, installed libraries, tool state ---
+/.cache/
+/.claude/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+content-os/data/cache/
+content-os/data/backups/
+*.log
+
+# --- downloaded AI model weights ---
+/models/
+
+# --- third-party repos cloned from GitHub ---
+animation_skills/gbro-collage-broll/
+animation_skills/lemo-opuscar/
+animation_skills/onetake/
+research/Agent-Reach/
+research/Scrapling/
+
+# --- video / audio (too big for GitHub: 18+ GB) ---
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.flac
+
+# --- rendered frame sequences ---
+**/render/frames/
+studio/research-skills/scrapling-agent-reach/Agent-Reach/
+studio/research-skills/scrapling-agent-reach/Scrapling/
+studio/skills/lemo-opuscar/

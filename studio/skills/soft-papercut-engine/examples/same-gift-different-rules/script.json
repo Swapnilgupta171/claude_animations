@@ -1,0 +1,100 @@
+{
+  "title": "Male vs Female Empaths: Same Gift, Different Rules",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.45,
+  "outro": 1.8,
+  "gap": 0.35,
+  "music": "felt",
+  "series": "two_hearts",
+  "palette": "dusk",
+  "lines": [
+    {
+      "text": "Two empaths walk into the same sad room.",
+      "caps": "TWO *EMPATHS | WALK INTO | THE SAME SAD ROOM.",
+      "gap": 0.45
+    },
+    {
+      "text": "She feels everything, and starts taking care of everyone.",
+      "caps": "SHE FEELS | EVERYTHING, | AND STARTS | TAKING *CARE | OF EVERYONE.",
+      "gap": 0.4
+    },
+    {
+      "text": "He feels everything too, and goes completely quiet.",
+      "caps": "HE FEELS | EVERYTHING TOO, | AND GOES | COMPLETELY *QUIET.",
+      "gap": 0.55
+    },
+    {
+      "text": "Same gift. Different rules.",
+      "caps": "SAME GIFT. | DIFFERENT *RULES.",
+      "gap": 0.55
+    },
+    {
+      "text": "Psychologists think sensitivity shows up just as often in men as in women,",
+      "caps": "PSYCHOLOGISTS THINK | SENSITIVITY | SHOWS UP | JUST AS *OFTEN | IN MEN | AS IN WOMEN,"
+    },
+    {
+      "text": "but little boys hear: don't cry,",
+      "caps": "BUT LITTLE BOYS | HEAR: | \"DON'T *CRY,\""
+    },
+    {
+      "text": "and little girls hear: be nice.",
+      "caps": "AND LITTLE GIRLS | HEAR: | \"BE *NICE.\"",
+      "gap": 0.5
+    },
+    {
+      "text": "So he learns to hide it,",
+      "caps": "SO HE LEARNS | TO *HIDE IT,"
+    },
+    {
+      "text": "and she learns to hold it for everyone.",
+      "caps": "AND SHE LEARNS | TO *HOLD IT | FOR EVERYONE.",
+      "gap": 0.55
+    },
+    {
+      "text": "In studies, women report more empathy than men,",
+      "caps": "IN STUDIES, | WOMEN *REPORT | MORE EMPATHY | THAN MEN,"
+    },
+    {
+      "text": "but when researchers measure the body's reactions, the gap mostly disappears.",
+      "caps": "BUT WHEN RESEARCHERS | MEASURE | THE BODY'S *REACTIONS, | THE GAP | MOSTLY DISAPPEARS.",
+      "gap": 0.5
+    },
+    {
+      "text": "He doesn't feel less. He learned not to show it.",
+      "caps": "HE DOESN'T | FEEL *LESS. | HE LEARNED | NOT TO SHOW IT.",
+      "gap": 0.6
+    },
+    {
+      "text": "So if you're the quiet one, your feelings are allowed.",
+      "caps": "SO IF YOU'RE | THE QUIET ONE, | YOUR FEELINGS | ARE *ALLOWED.",
+      "gap": 0.45
+    },
+    {
+      "text": "And if you're the one holding everyone, you can put it down.",
+      "caps": "AND IF YOU'RE | THE ONE | HOLDING EVERYONE, | YOU CAN | PUT IT *DOWN.",
+      "gap": 0.55
+    },
+    {
+      "text": "Different rules. Same heart.",
+      "caps": "DIFFERENT RULES. | SAME *HEART."
+    }
+  ],
+  "sources": [
+    "Aron EN — high sensitivity in ~15-20% of people, in equal numbers in men and women; harder for men because women are assumed to be the sensitive ones. https://www.psychologytoday.com/ca/articles/201107/sense-and-sensitivity ; https://www.resources.soundstrue.com/?p=7903",
+    "Eisenberg N, Lennon R (1983) Sex differences in empathy and related capacities, Psychological Bulletin — large female advantage on self-report, no difference on physiological/unobtrusive measures. https://asu.elsevierpure.com/en/publications/sex-differences-in-empathy-and-related-capacities/ ; replicated split: https://link.springer.com/article/10.1007/s12144-020-01260-8",
+    "APA Guidelines for Psychological Practice with Boys and Men (2018) — restrictive emotionality as a traditional masculine norm. https://undark.org/2019/02/13/apa-guidelines-masculinity-psychology/",
+    "Girls socialized as emotional caretakers (commentary): https://www.stkate.edu/academics/women-in-leadership-degrees/empowering-women/emotional-labor-in-the-workplace"
+  ],
+  "post": {
+    "caption": "Same gift, different rules. If you're the quiet one or the one holding everyone, this is for you.",
+    "hashtags": [
+      "empath",
+      "maleempath",
+      "highlysensitiveperson",
+      "emotionalintelligence",
+      "mentalhealth",
+      "boundaries"
+    ]
+  }
+}

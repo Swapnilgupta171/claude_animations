@@ -1,0 +1,485 @@
+{
+ "format": "9:16",
+ "headline": "IF YOUR *DASH CAM RECORDS SOMEONE RUNNING BESIDE THE TRUCK… *DON'T SLOW DOWN",
+ "threat_max": 6,
+ "threat": [
+  {
+   "line": 0,
+   "on": "running",
+   "level": 1
+  },
+  {
+   "line": 1,
+   "on": "keeping",
+   "level": 2
+  },
+  {
+   "line": 5,
+   "on": "doors",
+   "level": 3
+  },
+  {
+   "line": 7,
+   "on": "closer",
+   "level": 4
+  },
+  {
+   "line": 11,
+   "on": "beeps",
+   "level": 5
+  },
+  {
+   "line": 12,
+   "on": "gas",
+   "level": 6
+  }
+ ],
+ "beds": [
+  {
+   "name": "music2",
+   "from": {
+    "t": 0
+   },
+   "gain": 0.45
+  }
+ ],
+ "shots": [
+  {
+   "note": "hook: night road, 52 MPH; faint handprint (plant)",
+   "lines": [
+    0
+   ],
+   "scene": "device",
+   "p": {
+    "preset": "dashcam",
+    "speed": 52,
+    "ts": "02:47:13",
+    "handprint": {
+     "alpha": 0.08
+    },
+    "text": {
+     "s": "LOGGING ROAD · OREGON · 2:47 AM",
+     "y": 700,
+     "size": 34
+    }
+   },
+   "camera": "still",
+   "sfx": [
+    {
+     "type": "cab_hum",
+     "at": 0,
+     "dur": 9,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "note": "a pale running figure at the edge",
+   "lines": [
+    0
+   ],
+   "start": {
+    "on": "running"
+   },
+   "scene": "device",
+   "p": {
+    "preset": "dashcam",
+    "speed": 52,
+    "ts": "02:47:15",
+    "handprint": {
+     "alpha": 0.08
+    },
+    "figure": {
+     "x": "edge",
+     "appear": {
+      "on": "running"
+     }
+    }
+   },
+   "camera": "still",
+   "sfx": [
+    {
+     "type": "steps_run",
+     "on": "running",
+     "dur": 3,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "note": "52 -> 55, it stays level",
+   "lines": [
+    1
+   ],
+   "scene": "device",
+   "p": {
+    "preset": "dashcam",
+    "speed": [
+     {
+      "v": 52
+     },
+     {
+      "on": "Fifty-five",
+      "v": 55
+     }
+    ],
+    "ts": "02:47:21",
+    "handprint": {
+     "alpha": 0.08
+    },
+    "figure": {
+     "x": "edge"
+    }
+   },
+   "camera": "still"
+  },
+  {
+   "note": "cab: brother asleep, you driving",
+   "lines": [
+    2
+   ],
+   "scene": "outdoor",
+   "p": {
+    "set": "cab",
+    "brother": {
+     "label": {
+      "s": "BROTHER",
+      "on": "brother"
+     }
+    },
+    "you": {
+     "mood": "worry"
+    }
+   },
+   "camera": "still"
+  },
+  {
+   "note": "the fact: menu, LOCKED CLIPS 0",
+   "lines": [
+    3
+   ],
+   "scene": "device",
+   "p": {
+    "preset": "dashcam",
+    "page": "menu",
+    "locked": 0,
+    "thumbs": 0
+   },
+   "camera": "still",
+   "sfx": [
+    {
+     "type": "kit:digital-blip-subtle",
+     "on": "saves"
+    },
+    {
+     "type": "kit:digital-blip-subtle",
+     "on": "clip"
+    },
+    {
+     "type": "kit:digital-blip-subtle",
+     "on": "hits"
+    }
+   ]
+  },
+  {
+   "note": "RULE 1",
+   "lines": [
+    4
+   ],
+   "scene": "device",
+   "p": {
+    "preset": "dashcam",
+    "speed": 55,
+    "ts": "02:48:02",
+    "figure": {
+     "x": "edge"
+    }
+   },
+   "camera": "still",
+   "tag": {
+    "s": "RULE 1",
+    "sub": "DON'T SLOW DOWN",
+    "on": "Rule"
+   }
+  },
+  {
+   "note": "top view: the line at 50",
+   "lines": [
+    5
+   ],
+   "scene": "outdoor",
+   "p": {
+    "set": "cab",
+    "view": "top",
+    "figure": {
+     "x": "edge"
+    },
+    "line": {
+     "on": "fifty",
+     "s": "UNDER 50"
+    }
+   },
+   "camera": "still"
+  },
+  {
+   "note": "RULE 2: eyes forward",
+   "lines": [
+    6
+   ],
+   "scene": "outdoor",
+   "p": {
+    "set": "cab",
+    "you": {
+     "mood": "fear"
+    },
+    "brother": {
+     "label": false
+    }
+   },
+   "camera": "still",
+   "tag": {
+    "s": "RULE 2",
+    "sub": "DON'T LOOK RIGHT",
+    "on": "Rule"
+   }
+  },
+  {
+   "note": "mirror: level with the rear wheel",
+   "lines": [
+    7
+   ],
+   "scene": "outdoor",
+   "p": {
+    "set": "cab",
+    "view": "mirror",
+    "figure": {
+     "x": "wheel"
+    }
+   },
+   "camera": "still",
+   "sfx": [
+    {
+     "type": "heart",
+     "on": "closer",
+     "dur": 3,
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "note": "RULE 3: the brother stirs",
+   "lines": [
+    8
+   ],
+   "scene": "outdoor",
+   "p": {
+    "set": "cab",
+    "you": {
+     "mood": "fear"
+    },
+    "brother": {
+     "stir": {
+      "on": "wake"
+     },
+     "label": false
+    }
+   },
+   "camera": "still",
+   "tag": {
+    "s": "RULE 3",
+    "sub": "DON'T WAKE HIM",
+    "on": "Rule"
+   }
+  },
+  {
+   "note": "the passenger door, red",
+   "lines": [
+    9
+   ],
+   "scene": "outdoor",
+   "p": {
+    "set": "cab",
+    "view": "door",
+    "red": {
+     "on": "door"
+    }
+   },
+   "camera": "still",
+   "look": {
+    "preset": "threat_red",
+    "amount": "threat"
+   }
+  },
+  {
+   "note": "false relief: mirror empty",
+   "lines": [
+    10
+   ],
+   "scene": "outdoor",
+   "p": {
+    "set": "cab",
+    "view": "mirror",
+    "figure": false
+   },
+   "camera": "still",
+   "hush": true
+  },
+  {
+   "note": "false relief: road empty, 55",
+   "lines": [
+    10
+   ],
+   "start": {
+    "on": "road"
+   },
+   "scene": "device",
+   "p": {
+    "preset": "dashcam",
+    "speed": 55,
+    "ts": "02:50:40"
+   },
+   "camera": "still",
+   "hush": true
+  },
+  {
+   "note": "the beep: REC -> LOCK",
+   "lines": [
+    11
+   ],
+   "scene": "device",
+   "p": {
+    "preset": "dashcam",
+    "speed": 55,
+    "ts": "02:50:52",
+    "lock": {
+     "on": "beeps"
+    }
+   },
+   "camera": "still",
+   "sfx": [
+    {
+     "type": "kit:notification-alert-soft",
+     "on": "beeps"
+    }
+   ]
+  },
+  {
+   "note": "foot off the gas; hand on the glass; SCARE on gas",
+   "lines": [
+    12
+   ],
+   "scene": "device",
+   "p": {
+    "preset": "dashcam",
+    "speed": [
+     {
+      "v": 55
+     },
+     {
+      "on": "gas",
+      "v": 40,
+      "red": true
+     }
+    ],
+    "ts": "02:51:02",
+    "lock": true,
+    "hand": {
+     "on": "head"
+    }
+   },
+   "camera": "still",
+   "sfx": [
+    {
+     "type": "kit:impact-heavy-soft",
+     "on": "head"
+    }
+   ],
+   "scare": {
+    "on": "gas",
+    "who": "it",
+    "mood": "grin",
+    "light": "red"
+   }
+  },
+  {
+   "note": "twist: LOCKED CLIPS 11",
+   "lines": [
+    13
+   ],
+   "scene": "device",
+   "p": {
+    "preset": "dashcam",
+    "page": "menu",
+    "locked": {
+     "on": "Locked",
+     "from": 0,
+     "to": 11,
+     "step": 0.08,
+     "red": true
+    },
+    "thumbs": 11
+   },
+   "camera": "still"
+  },
+  {
+   "note": "callback: shot 1 again (same frame), the print lit red",
+   "lines": [
+    14
+   ],
+   "scene": "device",
+   "p": {
+    "preset": "dashcam",
+    "speed": 52,
+    "ts": "02:47:13",
+    "handprint": {
+     "alpha": 0.55,
+     "red": true
+    },
+    "labels": [
+     {
+      "s": "02:47",
+      "x": 870,
+      "y": 1010,
+      "red": true,
+      "on": "one"
+     }
+    ]
+   },
+   "camera": "still",
+   "look": "memory",
+   "sfx": [
+    {
+     "type": "heart",
+     "on": "only",
+     "dur": 4,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "note": "end question over the empty road",
+   "lines": [
+    15
+   ],
+   "scene": "device",
+   "p": {
+    "preset": "dashcam",
+    "speed": 40,
+    "ts": "02:51:30",
+    "text": {
+     "s": "WOULD YOU HAVE SLOWED DOWN?",
+     "on": "Would",
+     "y": 980,
+     "size": 46
+    }
+   },
+   "camera": "still",
+   "look": "memory",
+   "hush": true
+  }
+ ],
+ "sound_map": {
+  "boom": "thud",
+  "sting": "hit"
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "S28",
+  "duration_s": 42.6,
+  "takes": 8,
+  "hard_cuts": 3,
+  "hard_cuts_per_min": 4.23,
+  "dissolves": 4,
+  "avg_take_s": 5.33,
+  "moving_pct": 41.3,
+  "drifting_pct": 80.9,
+  "frozen_pct": 17.2,
+  "longest_freeze_s": 3.7,
+  "reference": {
+    "hard_cuts_per_min": 0.9,
+    "avg_take_s": 4.2,
+    "moving_pct": 77,
+    "drifting_pct": 97
+  }
+}

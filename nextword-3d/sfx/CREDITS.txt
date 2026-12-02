@@ -1,0 +1,60 @@
+# One line per file: folder | file name | download page link
+# Free, commercial OK, safe / no copyright strikes.
+
+# Music
+music/01-main-crime-beat | studiokolomna-west-coast-632665.mp3 | https://pixabay.com/music/beats-west-coast-632665/
+music/02-tension-beat | alex-morgan-trap-591318.mp3 | https://pixabay.com/music/trap-trap-591318/
+music/03-eerie-ending | atlasaudio-horror-ambience-512255.mp3 | https://pixabay.com/music/dark-ambient-horror-ambience-512255/
+music/05-the-song | mixkit-sleepy-cat-135.mp3 | https://mixkit.co/free-stock-music/tag/lo-fi/
+music/05-the-song | mixkit-sweet-september-282.mp3 | https://mixkit.co/free-stock-music/tag/lo-fi/
+
+# Sound Effects
+sfx/01-city-ambience-day | 01-city-ambience-day.mp3 | https://pixabay.com/sound-effects/search/city%20street%20ambience/
+sfx/02-city-ambience-night | 02-city-ambience-night.mp3 | https://pixabay.com/sound-effects/search/night%20city%20ambience/
+sfx/03-sports-car-rev-accelerate | 03-sports-car-rev-accelerate.mp3 | https://pixabay.com/sound-effects/search/sports%20car%20acceleration/
+sfx/04-tire-screech | 04-tire-screech.mp3 | https://pixabay.com/sound-effects/search/tire%20screech/
+sfx/05-car-crash-metal | 05-car-crash-metal.mp3 | https://pixabay.com/sound-effects/search/car%20crash/
+sfx/06-glass-shatter | 06-glass-shatter.mp3 | https://pixabay.com/sound-effects/search/glass%20shatter/
+sfx/07-car-drive-by | 07-car-drive-by.mp3 | https://pixabay.com/sound-effects/search/car%20pass%20by/
+sfx/08-car-brake-stop | 08-car-brake-stop.mp3 | https://pixabay.com/sound-effects/search/car%20brake%20stop/
+sfx/09-car-door | 09-car-door.mp3 | https://pixabay.com/sound-effects/search/car%20door%20slam/
+sfx/10-punch | 10-punch.mp3 | https://pixabay.com/sound-effects/search/punch/
+sfx/11-body-fall | 11-body-fall.mp3 | https://pixabay.com/sound-effects/search/body%20fall/
+sfx/12-crowd-panic-scream | 12-crowd-panic-scream.mp3 | https://pixabay.com/sound-effects/search/crowd%20panic/
+sfx/13-running-footsteps | 13-running-footsteps.mp3 | https://pixabay.com/sound-effects/search/running%20footsteps/
+sfx/14-police-siren | 14-police-siren.mp3 | https://pixabay.com/sound-effects/search/police%20siren/
+sfx/15-gunshots-pistol | 15-gunshots-pistol.mp3 | https://pixabay.com/sound-effects/search/pistol%20shots/
+sfx/16-bullet-hits-glass | 16-bullet-hits-glass.mp3 | https://pixabay.com/sound-effects/search/bullet%20glass/
+sfx/17-evil-laugh-male | 17-evil-laugh-male.mp3 | https://pixabay.com/sound-effects/search/evil%20laugh%20male/
+sfx/18-door-knock | 18-door-knock.mp3 | https://pixabay.com/sound-effects/search/door%20knock/
+sfx/19-heartbeat | 19-heartbeat.mp3 | https://pixabay.com/sound-effects/search/heartbeat/
+sfx/20-cinematic-boom-hit | 20-cinematic-boom-hit.mp3 | https://pixabay.com/sound-effects/search/cinematic%20boom/
+sfx/21-digital-glitch | 21-digital-glitch.mp3 | https://pixabay.com/sound-effects/search/digital%20glitch/
+sfx/22-whoosh | 22-whoosh.mp3 | https://pixabay.com/sound-effects/search/whoosh/
+sfx/25-house-night-ambience | 25-house-night-ambience.mp3 | https://pixabay.com/sound-effects/search/night%20room%20tone/
+sfx/31-breathing-close | mixkit-strong-breathing-2232.mp3 | https://mixkit.co/free-sound-effects/breathing/
+sfx/31-breathing-close | mixkit-sleep-breathing-1914.mp3 | https://mixkit.co/free-sound-effects/breathing/
+sfx/32-door-handle-rattle | freesound-door-handle-rattle-406229.mp3 | https://freesound.org/people/klankbeeld/sounds/406229/
+sfx/32-door-handle-rattle | freesound-door-wood-handle-turn-407306.mp3 | https://freesound.org/people/klankbeeld/sounds/407306/
+sfx/33-girls-laugh | mixkit-females-laugh-425.mp3 | https://mixkit.co/free-sound-effects/laugh/
+sfx/33-girls-laugh | mixkit-female-cheerful-laughter-416.mp3 | https://mixkit.co/free-sound-effects/laugh/
+sfx/34-humming-female | freesound-woman-humming-712112.mp3 | https://freesound.org/people/the_very_Real_Horst/sounds/712112/
+sfx/34-humming-female | freesound-woman-humming-softly-646179.mp3 | https://freesound.org/people/qubodup/sounds/646179/
+
+# Night Atlas downloads used by Next Word (mix.py cue / bed names, files stay in night-atlas/sounds; wired 2026-11-22, outdoor batch 1)
+na/creek | night-atlas/sounds/dragon-studio-creek-trickling-over-stones-472382.mp3 | https://pixabay.com/sound-effects/creek-trickling-over-stones-472382/ (Pixabay, by dragon-studio; link derived from the file name 2026-11-22: open it to confirm)
+na/drone_deep | night-atlas/sounds/dragon-studio-deep-haunting-drone-482880.mp3 | https://pixabay.com/sound-effects/deep-haunting-drone-482880/ (Pixabay, by dragon-studio; link derived from the file name 2026-11-22: open it to confirm)
+na/wings | night-atlas/sounds/dragon-studio-dragon-wings-flapping-478385.mp3 | https://pixabay.com/sound-effects/dragon-wings-flapping-478385/ (Pixabay, by dragon-studio; link derived from the file name 2026-11-22: open it to confirm)
+na/boulder | night-atlas/sounds/dragon-studio-heavy-boulder-thud-515257.mp3 | https://pixabay.com/sound-effects/heavy-boulder-thud-515257/ (Pixabay, by dragon-studio; link derived from the file name 2026-11-22: open it to confirm)
+na/knock_door2 | night-atlas/sounds/dragon-studio-knocking-door-1-397992.mp3 | https://pixabay.com/sound-effects/knocking-door-1-397992/ (Pixabay, by dragon-studio; link derived from the file name 2026-11-22: open it to confirm)
+na/radio_static | night-atlas/sounds/dragon-studio-radio-static-323621.mp3 | https://pixabay.com/sound-effects/radio-static-323621/ (Pixabay, by dragon-studio; link derived from the file name 2026-11-22: open it to confirm)
+na/bird_wings | night-atlas/sounds/freesound_community-bird-flapping-wings-6046.mp3 | https://pixabay.com/sound-effects/bird-flapping-wings-6046/ (Pixabay, by freesound_community; link derived from the file name 2026-11-22: open it to confirm)
+na/steps_sand | night-atlas/sounds/freesound_community-footsteps-in-wet-coarse-sand-63970.mp3 | https://pixabay.com/sound-effects/footsteps-in-wet-coarse-sand-63970/ (Pixabay, by freesound_community; link derived from the file name 2026-11-22: open it to confirm)
+na/fox_scream | night-atlas/sounds/freesound_community-fox-scream-in-the-forest-26634.mp3 | https://pixabay.com/sound-effects/fox-scream-in-the-forest-26634/ (Pixabay, by freesound_community; link derived from the file name 2026-11-22: open it to confirm)
+na/metal_knock | night-atlas/sounds/freesound_community-metal-knock-2-103060.mp3 | https://pixabay.com/sound-effects/metal-knock-2-103060/ (Pixabay, by freesound_community; link derived from the file name 2026-11-22: open it to confirm)
+na/crickets | night-atlas/sounds/freesound_community-night-cricket-ambience-22484.mp3 | https://pixabay.com/sound-effects/night-cricket-ambience-22484/ (Pixabay, by freesound_community; link derived from the file name 2026-11-22: open it to confirm)
+na/radio_static | night-atlas/sounds/freesound_community-radio-static-6382.mp3 | https://pixabay.com/sound-effects/radio-static-6382/ (Pixabay, by freesound_community; link derived from the file name 2026-11-22: open it to confirm)
+na/owl | night-atlas/sounds/lazychillzone-owl-hooting-223549.mp3 | https://pixabay.com/sound-effects/owl-hooting-223549/ (Pixabay, by lazychillzone; link derived from the file name 2026-11-22: open it to confirm)
+na/creak2 | night-atlas/sounds/soundsforyou-door-creaking-121673.mp3 | https://pixabay.com/sound-effects/door-creaking-121673/ (Pixabay, by soundsforyou; link derived from the file name 2026-11-22: open it to confirm)
+na/musicbox_dark | night-atlas/sounds/universfield-dark-music-box-tension-30s-476685.mp3 | https://pixabay.com/sound-effects/dark-music-box-tension-30s-476685/ (Pixabay, by universfield; link derived from the file name 2026-11-22: open it to confirm)
+na/musicbox | night-atlas/sounds/universfield-music-box-for-suspenseful-stories-15s-158419.mp3 | https://pixabay.com/sound-effects/music-box-for-suspenseful-stories-15s-158419/ (Pixabay, by universfield; link derived from the file name 2026-11-22: open it to confirm)

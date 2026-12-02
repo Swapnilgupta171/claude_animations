@@ -1,0 +1,151 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Skims intro v3 · live preview</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/studio/editkit/preview/review-panel.css">
+<style>
+  html, body { margin: 0; height: 100%; background: #0E0F11; color: #E8E6E3; font: 13px "Segoe UI", -apple-system, sans-serif; overflow: hidden; }
+  #app { display: flex; height: 100%; }
+  #left { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  #viewport { flex: 1; position: relative; overflow: hidden; background: #000; }
+  #stage { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; overflow: hidden; background: #111; }
+  #cam { position: absolute; inset: 0; transform-origin: 0 0; will-change: transform, filter; }
+  #anim { position: absolute; inset: 0; width: 1920px; height: 1080px; border: 0; pointer-events: none; }
+  .clip { position: absolute; object-fit: cover; display: none; background: #000; }
+  #flash { position: absolute; inset: 0; background: #FFFAF0; opacity: 0; pointer-events: none; }
+  #grain { position: absolute; inset: 0; pointer-events: none; opacity: 0; }
+  #bar { display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: #16181B; border-top: 1px solid #26292E; }
+  #bar button { background: #26292E; color: #E8E6E3; border: 0; border-radius: 6px; padding: 6px 10px; cursor: pointer; font: inherit; }
+  #bar button:hover { background: #33373D; }
+  #scrub { flex: 1; accent-color: #FF5A1F; }
+  #tc { font-variant-numeric: tabular-nums; min-width: 120px; text-align: right; }
+  #status { color: #8C857C; font-size: 12px; }
+  select { background: #26292E; color: #E8E6E3; border: 0; border-radius: 6px; padding: 5px; font: inherit; }
+  #panel { width: 420px; flex: none; height: 100%; }
+  #nopanel { padding: 16px; color: #8C857C; }
+</style></head>
+<body><div id="app">
+  <div id="left">
+    <div id="viewport"><div id="stage"><div id="cam">
+      <iframe id="anim" scrolling="no"></iframe>
+      <div id="clips"></div>
+      <canvas id="grain" width="480" height="270"></canvas>
+    </div><div id="flash"></div></div></div>
+    <div id="bar">
+      <button id="play" title="Space">▶ Play</button>
+      <button id="back" title="J">−2 s</button><button id="fwd" title="L">+2 s</button>
+      <input id="scrub" type="range" min="0" max="100" step="0.01" value="0">
+      <span id="tc">0:00.0 / 0:00.0</span>
+      <select id="speed" title="Playback speed"><option value="1">1×</option><option value="0.5">0.5×</option><option value="0.25">0.25×</option></select>
+      <select id="font" title="Typography"></select>
+      <span id="status">loading…</span>
+    </div>
+  </div>
+  <div id="panel"><div id="nopanel">Review panel not loaded yet.</div></div>
+</div>
+<script src="/studio/editkit/preview/review-panel.js"></script>
+<script>
+// Live preview: the animation draws itself in the iframe (intro.html, same code as the render), the creator clips play as
+// <video> in their frames, the audio is the preview mix (stems/mix.wav) and is the clock. Picture moves come from cues_v3.json.
+// Nothing here is rendered; the final file still comes from capture + compose + motion.py.
+(async () => {
+const BASE = location.pathname.replace(/[^/]*$/, ''); const CUT = BASE + '../../clips/cut/';
+const q = new URLSearchParams(location.search);
+const [TL, CUES, ELS] = await Promise.all(['timeline_v3.json', 'cues_v3.json', 'elements_v3.json'].map(f => fetch(BASE + f, { cache: 'no-store' }).then(r => r.json())));
+const DUR = TL.duration, W = 1920, H = 1080;
+const HF = { x: 240, y: 70, w: 1440, h: 810, r: 18 }, FF = { x: 120, y: 40, w: 1680, h: 945, r: 14 }, PS = { x: 439, y: 84, w: 442, h: 912, r: 52 };
+const $ = id => document.getElementById(id);
+const status = s => $('status').textContent = s;
+
+// ---------- fonts (passed to the animation as ?font=) ----------
+const FONTS = (await fetch(BASE + 'fonts.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null)) || { current: { label: 'Current' } };
+for (const [k, f] of Object.entries(FONTS)) { const o = document.createElement('option'); o.value = k; o.textContent = 'Type: ' + f.label; $('font').appendChild(o); }
+$('font').value = q.get('font') || Object.keys(FONTS)[0];
+$('font').onchange = () => { const u = new URL(location.href); u.searchParams.set('font', $('font').value); u.searchParams.set('t', clock().toFixed(2)); location.href = u; };
+
+// ---------- the animation ----------
+const frame = $('anim'); frame.src = BASE + 'intro.html?preview&font=' + encodeURIComponent($('font').value);
+await new Promise(r => { const chk = () => { try { if (frame.contentWindow.READY) return r(); } catch (e) {} setTimeout(chk, 50); }; chk(); });
+const render = t => frame.contentWindow.render(t);
+
+// ---------- clips ----------
+const GRADE = { base: 'contrast(1.08) saturate(1.0) sepia(0.08) brightness(0.99)', cool: 'contrast(1.1) saturate(0.8) hue-rotate(-6deg) brightness(0.985)' };
+const parts = [];
+for (const g of TL.segs) if (g.kind === 'clip') for (const p of g.parts) {
+  const R = { h: HF, f: FF, v: PS }[g.shape], v = document.createElement('video');
+  v.className = 'clip'; v.src = CUT + p.file; v.preload = 'auto'; v.muted = true; v.playsInline = true;
+  Object.assign(v.style, { left: R.x + 'px', top: R.y + 'px', width: R.w + 'px', height: R.h + 'px', borderRadius: R.r + 'px', filter: GRADE[g.grade || 'base'] });
+  $('clips').appendChild(v); parts.push({ v, at: p.at, d: p.out - p.in, in: p.in });
+}
+
+// ---------- audio = clock ----------
+const audio = new Audio(BASE + 'stems/mix.wav'); audio.preload = 'auto';
+let playing = false, tFallback = 0, tStart = 0;
+const clock = () => audio.readyState >= 1 ? audio.currentTime : tFallback;
+function seek(t){ t = Math.max(0, Math.min(DUR - .001, t)); audio.currentTime = t; tFallback = t; tick(true); }
+function play(){ audio.playbackRate = +$('speed').value; audio.play().catch(() => {}); playing = true; $('play').textContent = '❚❚ Pause'; }
+function pause(){ audio.pause(); playing = false; $('play').textContent = '▶ Play'; }
+$('play').onclick = () => playing ? pause() : play();
+$('back').onclick = () => seek(clock() - 2); $('fwd').onclick = () => seek(clock() + 2);
+$('speed').onchange = () => audio.playbackRate = +$('speed').value;
+$('scrub').max = DUR; $('scrub').oninput = () => seek(+$('scrub').value);
+audio.onended = pause;
+document.addEventListener('keydown', e => { if (/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && document.activeElement.type !== 'range') return;
+  if (e.code === 'Space'){ e.preventDefault(); playing ? pause() : play(); }
+  if (!window.ReviewPanel && e.key === 'j') seek(clock() - 2); if (!window.ReviewPanel && e.key === 'l') seek(clock() + 2);
+  if (e.key === ',') seek(clock() - 1 / 30); if (e.key === '.') seek(clock() + 1 / 30); });
+
+// ---------- picture moves: same maths as editkit/motion.py ----------
+const eOut = p => 1 - Math.pow(1 - Math.min(Math.max(p, 0), 1), 3), eIn = p => Math.pow(Math.min(Math.max(p, 0), 1), 3);
+const eIO = p => { p = Math.min(Math.max(p, 0), 1); return p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; };
+function moves(t){ let z = 1, cx = W / 2, cy = H / 2, dx = 0, dy = 0, rot = 0, blur = 0, flash = 0, glitch = 0;
+  for (const c of CUES.cues){ const t0 = c.t;
+    if (c.type === 'punch'){ const a = c.amt ?? .12, ti = c.in ?? .08, to = c.out ?? .25, until = c.until ?? t0 + 1;
+      if (t >= t0 && t < until + to){ const p = eOut((t - t0) / ti) * (t > until ? 1 - eIO((t - until) / to) : 1); z *= 1 + a * p; cx = c.cx ?? cx; cy = c.cy ?? cy; } }
+    else if (c.type === 'shake'){ const d = c.dur ?? .35, amp = c.amp ?? 14; if (t >= t0 && t < t0 + d){ const u = (t - t0) / d, e = (1 - u) ** 2, f = 2 * Math.PI * 11 * (t - t0);
+      dx += amp * e * Math.sin(f); dy += amp * .7 * e * Math.sin(f * 1.3 + 1.1); rot += (c.rot ?? .4) * e * Math.sin(f * .8 + .5); } }
+    else if (c.type === 'whip'){ const d = c.dur ?? .12, dist = (c.dist ?? .45) * W, s = c.dir === 'right' ? 1 : -1;
+      if (t >= t0 - d && t < t0){ const p = eIn((t - (t0 - d)) / d); dx += s * dist * p; blur = Math.max(blur, 14 * p); }
+      else if (t >= t0 && t < t0 + d){ const p = 1 - eOut((t - t0) / d); dx += -s * dist * p; blur = Math.max(blur, 14 * p); } }
+    else if (c.type === 'zoomblur'){ const d = c.dur ?? .12, a = c.amt ?? .18; if (t >= t0 - d && t < t0 + d){ let p = 1 - Math.abs(t - t0) / d; p *= p; z *= 1 + a * p * (t < t0 ? 1 : .6); blur = Math.max(blur, 10 * p); } }
+    else if (c.type === 'flash'){ const d = c.dur ?? .12; if (t >= t0 && t < t0 + d) flash = Math.max(flash, (c.a ?? .8) * (1 - (t - t0) / d) ** 2); }
+    else if (c.type === 'glitch'){ const d = c.dur ?? .35; if (t >= t0 && t < t0 + d) glitch = Math.max(glitch, (c.amp ?? 18) * (1 - .6 * (t - t0) / d)); } }
+  return { z, cx, cy, dx, dy, rot, blur, flash, glitch }; }
+
+// ---------- grain over the clips (the animation has its own) ----------
+const gc = $('grain').getContext('2d'), gimg = gc.createImageData(480, 270);
+function grain(on){ $('grain').style.opacity = on ? .05 : 0; if (!on) return; for (let i = 0; i < gimg.data.length; i += 4){ const v = Math.random() * 255; gimg.data[i] = gimg.data[i + 1] = gimg.data[i + 2] = v; gimg.data[i + 3] = 255; } gc.putImageData(gimg, 0, 0); }
+$('grain').style.width = '1920px'; $('grain').style.height = '1080px'; $('grain').style.mixBlendMode = 'overlay';
+
+// ---------- fit the stage ----------
+function fit(){ const vp = $('viewport').getBoundingClientRect(), s = Math.min(vp.width / W, vp.height / H);
+  Object.assign($('stage').style, { transform: `translate(${(vp.width - W * s) / 2}px, ${(vp.height - H * s) / 2}px) scale(${s})` }); }
+addEventListener('resize', fit); fit();
+
+// ---------- main loop ----------
+const fmt = t => `${Math.floor(t / 60)}:${(t % 60).toFixed(1).padStart(4, '0')}`;
+let last = -1;
+function tick(force){ const t = clock();
+  if (force || t !== last){ last = t; render(t); let anyClip = false;
+    for (const p of parts){ const on = t >= p.at && t < p.at + p.d; p.v.style.display = on ? 'block' : 'none';
+      if (on){ anyClip = true; const want = p.in + (t - p.at); if (Math.abs(p.v.currentTime - want) > (playing ? .15 : .02)) p.v.currentTime = want;
+        if (playing && p.v.paused) p.v.play().catch(() => {}); if (!playing && !p.v.paused) p.v.pause(); p.v.playbackRate = audio.playbackRate; }
+      else if (!p.v.paused) p.v.pause(); }
+    grain(anyClip);
+    const m = moves(t), cam = $('cam');
+    cam.style.transform = `translate(${m.dx}px, ${m.dy}px) translate(${m.cx}px, ${m.cy}px) rotate(${m.rot}deg) scale(${m.z}) translate(${-m.cx}px, ${-m.cy}px)`;
+    const f = []; if (m.blur > .3) f.push(`blur(${m.blur.toFixed(1)}px)`); if (m.glitch > 1) f.push(`drop-shadow(${-m.glitch}px 0 rgba(255,0,60,.55)) drop-shadow(${m.glitch}px 0 rgba(0,220,255,.55))`);
+    cam.style.filter = f.join(' '); $('flash').style.opacity = m.flash;
+    $('scrub').value = t; $('tc').textContent = `${fmt(t)} / ${fmt(DUR)}`;
+    if (window.PANEL) window.PANEL.update(t); }
+  requestAnimationFrame(() => tick()); }
+
+// ---------- review panel (built in parallel; mounts when the script is there) ----------
+if (window.ReviewPanel){ $('panel').innerHTML = '';
+  window.PANEL = ReviewPanel.mount($('panel'), { version: 'v3', storageKey: 'skims-02-intro-v3', elements: ELS.elements,
+    saveUrl: '/save-notes?file=' + encodeURIComponent(BASE.replace(/^\//, '') + 'notes/notes_v3.json'), loadUrl: BASE + 'notes/notes_v3.json',
+    getTime: clock, seek, pause }); }
+audio.addEventListener('loadedmetadata', () => { status(`${TL.segs.length} segments · ${CUES.cues.length} moves · ${ELS.elements.length} elements`); if (q.get('t')) seek(+q.get('t')); });
+audio.onerror = () => status('no preview audio yet (stems/mix.wav)');
+tick(true);
+})();
+</script></body></html>

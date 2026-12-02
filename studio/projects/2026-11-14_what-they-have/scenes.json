@@ -1,0 +1,33 @@
+{
+ "kit": 3,
+ "look": "kinetic",
+ "palette": "ink",
+ "warm_turn": { "from_line": 6, "to": "amber", "over_lines": 2 },
+ "shots": [
+  { "lines": [0, 1], "role": "hook", "scene": "stage",
+    "cast": { "me": { "preset": "girl", "mood": "sad" }, "other": { "preset": "man", "mood": "calm" } },
+    "beats": [ { "on": "give", "do": "lean_in", "key": true }, { "on": "deserve", "do": "look_down" } ],
+    "symbols": [ { "show": "battery", "at": "other", "on": "have", "to": 0.05 } ] },
+
+  { "lines": [2, 3], "role": "cost", "scene": "bench",
+    "cast": { "me": { "preset": "girl", "mood": "sad" }, "other": { "preset": "man", "mood": "calm" } },
+    "beats": [ { "on": "holding", "do": "lean_in" }, { "on": "empty", "do": "turn_away", "who": "other", "key": true }, { "on": "blaming", "do": "slump" } ],
+    "symbols": [ { "show": "heart", "on": "heart" }, { "show": "heart", "on": "nothing", "to": 0 } ] },
+
+  { "lines": [4, 5], "role": "fact", "scene": "scales", "chapter": "the truth",
+    "cast": { "me": "girl", "other": "man" },
+    "options": { "left": "heart", "right": "stone" },
+    "beats": [ { "on": "worth", "do": "level", "key": true } ],
+    "symbols": [ { "show": "tag", "at": "top", "on": "didn't", "label": "empty cup" } ] },
+
+  { "lines": [6], "role": "help", "scene": "mirror", "chapter": "what helps",
+    "cast": { "me": { "preset": "girl", "mood": "calm" } },
+    "start": { "fog": 1 },
+    "beats": [ { "on": "yourself", "do": "unfog", "key": true }, { "on": "first", "do": "reflect_glow" } ],
+    "symbols": [ { "show": "battery", "on": "give", "to": 0.2 }, { "show": "battery", "on": "deserve", "to": 1 } ] },
+
+  { "lines": [7], "role": "warm", "scene": "circle",
+    "cast": { "me": { "preset": "girl", "mood": "happy" }, "f1": "woman", "f3": "bob" },
+    "beats": [ { "on": "right", "do": "pop_in", "who": "f1" }, { "on": "add", "do": "ease_all", "key": true } ] }
+ ]
+}

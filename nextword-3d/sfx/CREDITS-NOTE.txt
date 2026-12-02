@@ -1,0 +1,3 @@
+Files in sfx/L come from D:/ytvideos/assets/sound-library (see CREDITS.txt, copied from there).
+Files in sfx/W come from D:/cluade-animations/studio/sfx/wyzowl (CC0, see WYZOWL-LICENSE.txt).
+SOURCES.txt lists every copied file and its original path.

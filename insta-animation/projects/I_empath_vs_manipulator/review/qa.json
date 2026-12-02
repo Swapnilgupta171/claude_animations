@@ -1,0 +1,10 @@
+{
+ "duration": 45.561,
+ "problems": [
+  {
+   "shot": "S4",
+   "issue": "bubble covers a face for 1.0 s around 15.8-16.3 s",
+   "fix": "give the symbol another \"at\" (an area like \"top\", \"left\", \"right\") or \"place\", or use another scene with more empty wall (stage)"
+  }
+ ]
+}

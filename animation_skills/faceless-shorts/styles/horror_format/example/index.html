@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Horror Format - Subject 7</title>
+  <style>
+    @font-face { font-family: 'Inter'; font-weight: 900; src: url('fonts/Inter-Black.otf'); }
+    @font-face { font-family: 'Inter'; font-weight: 800; src: url('fonts/Inter-ExtraBold.otf'); }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #070405;
+      overflow: hidden;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #cv {
+      width: auto;
+      height: 100vh;
+      aspect-ratio: 9/16;
+      display: block;
+      background: #070405;
+    }
+    #play {
+      position: absolute;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 14px 28px;
+      font: 800 20px monospace;
+      color: #F23B3B;
+      background: #070405;
+      border: 2px solid #F23B3B;
+      border-radius: 6px;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="cv" width="1080" height="1920"></canvas>
+  <button id="play" hidden>Initialize Security Feed</button>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
+

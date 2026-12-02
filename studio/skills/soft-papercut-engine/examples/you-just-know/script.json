@@ -1,0 +1,106 @@
+{
+  "title": "You Just Know Why She's Crying",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.45,
+  "outro": 1.8,
+  "gap": 0.35,
+  "music": "felt",
+  "series": "intuition",
+  "palette": "dusk",
+  "lines": [
+    {
+      "text": "Ever seen a stranger crying in a café",
+      "caps": "EVER SEEN | A STRANGER | *CRYING | IN A CAFÉ"
+    },
+    {
+      "text": "and somehow known exactly why?",
+      "caps": "AND SOMEHOW | KNOWN | EXACTLY *WHY?",
+      "gap": 0.5
+    },
+    {
+      "text": "You've never met her. Nobody told you.",
+      "caps": "YOU'VE NEVER | MET HER. | *NOBODY | TOLD YOU.",
+      "gap": 0.4
+    },
+    {
+      "text": "But you caught it in the way she grips her cup,",
+      "caps": "BUT YOU CAUGHT IT | IN THE WAY | SHE *GRIPS | HER CUP,"
+    },
+    {
+      "text": "the phone turned face down,",
+      "caps": "THE PHONE | TURNED *FACE DOWN,"
+    },
+    {
+      "text": "the smile she forces when someone walks by.",
+      "caps": "THE SMILE | SHE *FORCES | WHEN SOMEONE | WALKS BY.",
+      "gap": 0.5
+    },
+    {
+      "text": "Psychologists think about one in five people are wired like this,",
+      "caps": "PSYCHOLOGISTS THINK | ABOUT *ONE IN FIVE | PEOPLE | ARE WIRED | LIKE THIS,"
+    },
+    {
+      "text": "noticing the tiny signals everyone else walks past.",
+      "caps": "NOTICING | THE TINY *SIGNALS | EVERYONE ELSE | WALKS PAST.",
+      "gap": 0.5
+    },
+    {
+      "text": "It's a gift, but it gets heavy.",
+      "caps": "IT'S A GIFT, | BUT IT GETS | *HEAVY."
+    },
+    {
+      "text": "You carry a stranger's sadness all the way home.",
+      "caps": "YOU CARRY | A STRANGER'S *SADNESS | ALL THE WAY | HOME.",
+      "gap": 0.55
+    },
+    {
+      "text": "Here's what research on empathy found.",
+      "caps": "HERE'S WHAT | RESEARCH ON *EMPATHY | FOUND.",
+      "gap": 0.3
+    },
+    {
+      "text": "Feeling with someone drains you,",
+      "caps": "FEELING *WITH | SOMEONE | DRAINS YOU,"
+    },
+    {
+      "text": "but feeling for them lets you stay.",
+      "caps": "BUT FEELING *FOR THEM | LETS YOU STAY.",
+      "gap": 0.55
+    },
+    {
+      "text": "So you learn a gentle boundary.",
+      "caps": "SO YOU LEARN | A GENTLE *BOUNDARY.",
+      "gap": 0.45
+    },
+    {
+      "text": "I see you. I care. And I'm still me.",
+      "caps": "I SEE YOU. | I CARE. | AND I'M STILL *ME.",
+      "gap": 0.55
+    },
+    {
+      "text": "Because when you protect your own heart,",
+      "caps": "BECAUSE WHEN YOU | *PROTECT | YOUR OWN HEART,"
+    },
+    {
+      "text": "you can keep it open for everyone else.",
+      "caps": "YOU CAN KEEP IT | *OPEN | FOR EVERYONE ELSE."
+    }
+  ],
+  "sources": [
+    "Aron EN, Aron A. Sensory-processing sensitivity and its relation to introversion and emotionality. J Pers Soc Psychol 1997;73(2):345-368 — highly sensitive people, estimated ~15-20% of the population, notice subtle cues more (summary: https://www.psychologytoday.com/us/basics/highly-sensitive-person)",
+    "Hatfield E, Cacioppo JT, Rapson RL. Emotional Contagion (1994); review: https://interpersona.psychopen.eu/article/view/162/pdf — people automatically mimic and 'catch' others' emotions from small facial and bodily cues",
+    "Klimecki O, Singer T. Empathic distress fatigue rather than compassion fatigue? In: Pathological Altruism (OUP 2012); Klimecki et al. 2014, Soc Cogn Affect Neurosci — empathic distress (feeling with) is self-focused and leads to withdrawal; compassion (feeling for) is other-focused and supports helping (https://www.unige.ch/fapse/e3lab/files/6415/4072/9805/Klimecki_2015_BC.pdf)"
+  ],
+  "post": {
+    "caption": "Not everyone notices the quiet things. If you do, you're not too much, you're tuned in.",
+    "hashtags": [
+      "empath",
+      "highlysensitiveperson",
+      "intuition",
+      "emotionalintelligence",
+      "boundaries",
+      "selfcare"
+    ]
+  }
+}

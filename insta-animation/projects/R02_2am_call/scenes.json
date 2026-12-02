@@ -1,0 +1,411 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "olive",
+ "warm_turn": {
+  "from_line": 10,
+  "to": "red",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "home",
+   "options": {
+    "dark": true,
+    "mode": "call",
+    "jar": true,
+    "chat": {
+     "time": "2:14",
+     "from": "AM · Ria",
+     "in": [
+      "",
+      ""
+     ],
+     "out": [
+      "",
+      ""
+     ],
+     "typed": ""
+    }
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "2",
+     "do": "notify"
+    },
+    {
+     "on": "tight",
+     "do": "weary",
+     "key": true
+    },
+    {
+     "on": "chest",
+     "do": "slump"
+    },
+    {
+     "on": "thumb",
+     "do": "look_down"
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "close"
+    },
+    {
+     "on": "name",
+     "at": "phone",
+     "size": "detail",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "role": "feel",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "options": {
+    "night": true
+   },
+   "beats": [
+    {
+     "on": "call",
+     "do": "look_down"
+    },
+    {
+     "on": "asleep",
+     "do": "eyes_close",
+     "key": true
+    },
+    {
+     "on": "tomorrow",
+     "do": "weary"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "role": "feel",
+   "scene": "home",
+   "options": {
+    "dark": true,
+    "mode": "call",
+    "jar": true,
+    "chat": {
+     "time": "2:14",
+     "from": "AM · Ria",
+     "in": [
+      "",
+      ""
+     ],
+     "out": [
+      "",
+      ""
+     ],
+     "typed": "hey, are you up?"
+    }
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "delete",
+     "do": "type_delete",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "phone",
+     "size": "detail"
+    },
+    {
+     "on": "delete",
+     "at": "me",
+     "size": "close",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "role": "cost",
+   "scene": "mirror",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "dramatic",
+     "do": "forced_smile"
+    },
+    {
+     "on": "pass",
+     "do": "fog",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "role": "cost",
+   "scene": "bench",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "sad",
+     "start": {
+      "cloud": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "picked",
+     "do": "lean_in"
+    },
+    {
+     "on": "stayed",
+     "do": "thread_draw"
+    },
+    {
+     "on": "laughed",
+     "do": "cloud_ease",
+     "key": true,
+     "who": "other"
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    },
+    {
+     "on": "laughed",
+     "at": "gap",
+     "size": "mid",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "fact",
+   "scene": "circle",
+   "options": {
+    "alone": true
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "f1": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f2": {
+     "preset": "bob",
+     "mood": "happy"
+    },
+    "f3": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f4": {
+     "preset": "man",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "your",
+     "do": "look_down"
+    },
+    {
+     "on": "much",
+     "do": "sad",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "much",
+     "label": "TOO MUCH"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "role": "fact",
+   "scene": "kidhome",
+   "cast": {
+    "me": {
+     "preset": "child",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "tears",
+     "do": "tear",
+     "key": true
+    },
+    {
+     "on": "heavier",
+     "do": "door_shut"
+    },
+    {
+     "on": "quietly",
+     "do": "stone_add"
+    }
+   ],
+   "path": [
+    {
+     "at": "kitchen",
+     "size": "wide"
+    }
+   ],
+   "capY": 1560
+  },
+  {
+   "lines": [
+    10
+   ],
+   "role": "help",
+   "scene": "home",
+   "options": {
+    "morning": true,
+    "mode": "ask",
+    "jar": true,
+    "blanket": true
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "start": {
+    "stones": 1,
+    "dishes": 0
+   },
+   "beats": [
+    {
+     "on": "breathe",
+     "do": "lamp_on"
+    },
+    {
+     "on": "send",
+     "do": "type_clear"
+    },
+    {
+     "on": "too",
+     "do": "sent",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    },
+    {
+     "on": "send",
+     "at": "phone",
+     "size": "detail",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "role": "warm",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "burden",
+     "do": "smile"
+    },
+    {
+     "on": "asked",
+     "do": "light_bright",
+     "key": true
+    },
+    {
+     "on": "asked",
+     "do": "halo"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "burden",
+     "label": "BURDEN"
+    },
+    {
+     "show": "tag",
+     "on": "asked",
+     "cross": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "_doc": "docs/pipeline.md#statusjson",
+ "id": "S06-six",
+ "kind": "short",
+ "stage": "packaged",
+ "batch": "fixture",
+ "gates": {
+  "batch": {
+   "date": null,
+   "evidence": "fixture"
+  }
+ },
+ "upload": {
+  "date": "2026-11-22",
+  "time_et": "17:00",
+  "slot": "B",
+  "by": "user"
+ },
+ "points_to": null,
+ "blocked_by": null,
+ "next": "the user checks",
+ "updated": "2026-11-14"
+}

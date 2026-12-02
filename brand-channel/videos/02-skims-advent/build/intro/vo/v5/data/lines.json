@@ -1,0 +1,79 @@
+{
+ "duration": 32.163,
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Except...",
+   "start": 0.1,
+   "end": 0.984
+  },
+  {
+   "i": 1,
+   "text": "be so for real.",
+   "start": 1.334,
+   "end": 2.422
+  },
+  {
+   "i": 2,
+   "text": "In twenty sixteen, Supreme sold a literal brick.",
+   "start": 2.822,
+   "end": 6.005
+  },
+  {
+   "i": 3,
+   "text": "A red clay brick, with their logo on it.",
+   "start": 6.255,
+   "end": 8.647
+  },
+  {
+   "i": 4,
+   "text": "Thirty dollars.",
+   "start": 8.897,
+   "end": 10.021
+  },
+  {
+   "i": 5,
+   "text": "And it sold out.",
+   "start": 10.321,
+   "end": 11.334
+  },
+  {
+   "i": 6,
+   "text": "In twenty twenty-one, Apple sold a nineteen-dollar cloth.",
+   "start": 11.784,
+   "end": 15.405
+  },
+  {
+   "i": 7,
+   "text": "For wiping your screen.",
+   "start": 15.605,
+   "end": 16.934
+  },
+  {
+   "i": 8,
+   "text": "Sold out.",
+   "start": 17.184,
+   "end": 17.985
+  },
+  {
+   "i": 9,
+   "text": "In twenty twenty-two, Balenciaga put a seventeen-hundred-and-ninety-dollar price on a bag that looks exactly like a trash bag.",
+   "start": 18.435,
+   "end": 26.959
+  },
+  {
+   "i": 10,
+   "text": "And nobody got a refund for any of those.",
+   "start": 27.459,
+   "end": 30.213
+  },
+  {
+   "i": 11,
+   "text": "Nobody.",
+   "start": 30.513,
+   "end": 31.364
+  }
+ ]
+}

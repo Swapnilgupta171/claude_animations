@@ -1,0 +1,13 @@
+
+▶ lint2: C:\Users\Lenovo\AppData\Local\Python\pythoncore-3.14-64\python.exe D:\cluade-animations\studio\skills\soft-papercut-engine\tools\lint.py D:\cluade-animations\studio\projects\2026-11-21_fs-002c2
+warning: script has 88 words; 95-125 fits a 38-48 s short best
+  warning: scene recipe is close to "2026-11-14_soft-and-strong": 5 of 10 scenes repeat in the same order. For a fresh look, change at least 3 shots to scenes this video does not use yet (details, split, wide, lineup, memory)
+  warning: scene recipe is close to "2026-11-15_cold-empath": 5 of 10 scenes repeat in the same order. For a fresh look, change at least 3 shots to scenes this video does not use yet (details, split, wide, lineup, memory)
+  warning: scene recipe is close to "2026-11-21_fs-002c1": 9 of 10 scenes repeat in the same order. For a fresh look, change at least 3 shots to scenes this video does not use yet (details, split, wide, lineup, memory)
+LINT OK
+✔ lint2 (0 s)
+
+▶ check: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c2 check
+
+
+✖ check FAILED. Fix what the message says, then: python tools/make.py <project> --from check

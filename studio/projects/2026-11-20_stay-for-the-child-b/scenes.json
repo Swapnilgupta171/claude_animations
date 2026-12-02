@@ -1,0 +1,267 @@
+{
+ "kit": 3,
+ "palette": "rose",
+ "warm_turn": {
+  "from_line": 9,
+  "to": "amber",
+  "over_lines": 3
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "circle",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "f1": "woman",
+    "f2": "man",
+    "f3": "bob"
+   },
+   "beats": [
+    {
+     "on": "everyone",
+     "do": "pop_in",
+     "who": "f1"
+    },
+    {
+     "on": "asks",
+     "do": "pop_in",
+     "who": "f2"
+    },
+    {
+     "on": "leave",
+     "do": "pop_in",
+     "who": "f3",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "role": "feel",
+   "scene": "unfold",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "adult",
+     "do": "look_up",
+     "who": "me"
+    },
+    {
+     "on": "child",
+     "do": "unfold",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "role": "feel",
+   "scene": "peel",
+   "cast": {
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    },
+    "other2": {
+     "preset": "woman",
+     "mood": "calm"
+    },
+    "other3": {
+     "preset": "bearded",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "inside": [
+     "crack",
+     "alone",
+     "child"
+    ]
+   },
+   "beats": [
+    {
+     "on": "anger",
+     "do": "peel"
+    },
+    {
+     "on": "silence",
+     "do": "peel2"
+    },
+    {
+     "on": "joke",
+     "do": "peel3",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "cost",
+   "scene": "umbrella",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "child",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "abandoning",
+     "do": "sad",
+     "who": "me"
+    },
+    {
+     "on": "child",
+     "do": "shelter_other",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "fact",
+   "scene": "stage",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "fixing",
+     "do": "slump",
+     "who": "me",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "fixing",
+     "label": "FIX THEM",
+     "at": "top"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "role": "help",
+   "scene": "split",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "love",
+     "do": "light_on",
+     "who": "me",
+     "sound": false
+    },
+    {
+     "on": "leave",
+     "do": "divider",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "role": "help",
+   "scene": "unfold",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "start": {
+    "unfold": 1
+   },
+   "beats": [
+    {
+     "on": "never",
+     "do": "child_smile"
+    },
+    {
+     "on": "raise",
+     "do": "fold",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "role": "warm",
+   "scene": "road",
+   "cast": {
+    "me": "girl"
+   },
+   "options": {
+    "mist": 0.5
+   },
+   "beats": [
+    {
+     "on": "going",
+     "do": "walk",
+     "key": true
+    },
+    {
+     "on": "you",
+     "do": "sunrise"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "heart",
+     "on": "stop",
+     "to": 0,
+     "at": "me"
+    },
+    {
+     "show": "heart",
+     "on": "you",
+     "mend": true,
+     "at": "me"
+    }
+   ]
+  }
+ ]
+}

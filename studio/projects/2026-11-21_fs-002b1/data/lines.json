@@ -1,0 +1,67 @@
+{
+ "duration": 34.849,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Every friend group has one listener. Nobody checks on her.",
+   "start": 0.15,
+   "end": 3.392
+  },
+  {
+   "i": 1,
+   "text": "Her breakup. You stayed on the phone for two hours.",
+   "start": 3.742,
+   "end": 6.532
+  },
+  {
+   "i": 2,
+   "text": "Your bad day? One sad emoji. Then back to her story.",
+   "start": 6.882,
+   "end": 10.297
+  },
+  {
+   "i": 3,
+   "text": "People who only take don't find you by chance.",
+   "start": 10.797,
+   "end": 13.508
+  },
+  {
+   "i": 4,
+   "text": "You listen well, and you never ask for anything back.",
+   "start": 13.808,
+   "end": 16.644
+  },
+  {
+   "i": 5,
+   "text": "Studies show that giving more than you get slowly hurts.",
+   "start": 17.044,
+   "end": 19.831
+  },
+  {
+   "i": 6,
+   "text": "So I'm fine becomes your answer to everything.",
+   "start": 20.281,
+   "end": 22.732
+  },
+  {
+   "i": 7,
+   "text": "Tonight, when someone asks how you are, tell the truth.",
+   "start": 23.482,
+   "end": 26.433
+  },
+  {
+   "i": 8,
+   "text": "The ones who stay for your truth are your people.",
+   "start": 27.133,
+   "end": 29.656
+  },
+  {
+   "i": 9,
+   "text": "Send this to the friend who always listens.",
+   "start": 30.156,
+   "end": 32.549
+  }
+ ]
+}

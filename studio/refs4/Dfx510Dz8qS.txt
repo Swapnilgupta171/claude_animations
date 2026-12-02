@@ -1,0 +1,32 @@
+# lang=en duration=57.4s
+[   0.0-   4.2] Don't post another reel until you install these five free Claude skills.
+[   4.2-   4.7] Five?
+[   4.7-   7.4] And number five makes me sound like you.
+[   7.4-   9.5] One, the Instagram agent skill.
+[   9.5-  11.4] Over 6,000 stars.
+[  11.4-  13.4] It scores your hook before you post.
+[  13.4-  15.1] R scored 94.
+[  15.1-  16.5] And hey guys?
+[  16.5-  17.1] Under 10.
+[  17.8-  19.3] Two, marketing skills.
+[  19.3-  21.6] 60,000 stars, 53 skills.
+[  21.6-  23.0] It bans AI tells.
+[  23.0-  24.7] Like it's not X, it's Y.
+[  25.3-  26.6] I say that every day.
+[  26.6-  28.7] Three, Remotions official skills.
+[  28.7-  30.6] I write your video as react code.
+[  30.6-  31.2] Heads up.
+[  31.2-  34.2] Remotion is free for you or a team of up to three.
+[  34.2-  35.4] Four, Remoken.
+[  35.4-  38.2] 932 ready-made pieces for Remotion.
+[  38.2-  40.1] So this reel is made with them?
+[  40.1-  40.4] Nope.
+[  40.4-  42.0] This one's 3.js.
+[  42.0-  43.1] Also written by me.
+[  43.1-  45.4] Five, skill creator from Anthropic.
+[  45.4-  49.0] Give it your three best posts and ask for a skill in your voice.
+[  49.0-  50.9] Now every caption sounds like you.
+[  51.6-  52.5] Five out of five.
+[  52.5-  53.6] Now can I post?
+[  53.6-  54.6] Now you post.
+[  54.6-  56.8] Comment reel and I'll send you all five links.

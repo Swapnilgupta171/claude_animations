@@ -1,0 +1,53 @@
+loudness -15.4 LUFS, true peak -1.8 dBTP, limiter max reduction -3.8 dB
+
+   2.80  reverse-whoosh-short-strong       -4.0 dB  TODAY -> calendar: zoom-blur cut
+   7.00  impact-deep-hard                  -2.0 dB  "$148" hit
+   8.87  pop-medium-in                    -10.0 dB  "Twelve days of surprises" lands
+  11.19  props-box-open                    -8.0 dB  doors open
+  13.04  whoosh-fast-hard                  -3.0 dB  whip into Haylo Hayley
+  15.93  whoosh-fast-hard                  -3.0 dB  whip into the TikTok
+  16.00  notification-message-in-clear     -6.0 dB  TikTok notification pop
+  18.32  swish-hard                        -4.0 dB  flash into Kiki Chanel
+  18.32  impact-medium-hard                -8.0 dB  flash hit
+  20.50  impact-medium-hard                -6.0 dB  "stupid" punch-in
+  21.20  whoosh-medium-hard                -5.0 dB  into the headlines
+  23.15  foley-paper-touch                 -8.0 dB  paper
+  23.16  sting-bold-short                  -5.0 dB  headline 1 slams
+  23.81  foley-paper-touch                 -8.0 dB  paper
+  23.82  impact-heavy-hard                 -5.0 dB  headline 2 slams
+  24.11  foley-paper-touch                 -8.0 dB  paper
+  24.12  impact-heavy-hard                 -4.0 dB  headline 3 slams
+  25.66  whoosh-medium-soft               -10.0 dB  date line draws
+  26.66  data-number-land                  -6.0 dB  "8 November" lands
+  29.24  money-register                    -4.0 dB  cash register on the refund
+  30.01  whoosh-fast-hard                  -3.0 dB  whip into anna oop
+  32.11  impact-heavy-hard                 -4.0 dB  "caved" punch-in
+  32.85  digital-glitch-clear              -4.0 dB  TMZ card glitch-in
+  35.21  digital-glitch-subtle             -5.0 dB  glitch into the TMZ clip
+  36.19  impact-medium-hard                -6.0 dB  "haters" punch-in
+  36.65  digital-glitch-subtle             -9.0 dB  question -> answer
+  39.22  whoosh-medium-soft                -9.0 dB  into the calmer half: clean cut
+  42.05  pop-small-in                     -12.0 dB  easy-take row 1
+  43.52  pop-small-in                     -12.0 dB  easy-take row 2
+  45.31  pop-small-in                     -12.0 dB  easy-take row 3
+  47.31  pop-small-in                     -12.0 dB  easy-take row 4
+  49.53  impact-medium-soft                -8.0 dB  "Case closed."
+  51.24  riser-2s-strong                   -6.0 dB  riser into "Except…", cut dead to silence
+  51.46  writing-marker-draw              -14.0 dB  the easy take is crossed out
+  54.18  impact-medium-soft                -9.0 dB  brick on its plinth
+  60.20  data-number-land                  -9.0 dB  price lands
+  63.14  impact-medium-soft                -9.0 dB  cloth on its plinth
+  66.91  data-number-land                  -9.0 dB  price lands
+  69.79  impact-medium-soft                -9.0 dB  bag on its plinth
+  74.89  whoosh-medium-soft               -11.0 dB  the actual trash bag slides in
+  78.72  boom-hit-soft                     -6.0 dB  "Nobody got a refund."
+  81.77  impact-medium-firm                -8.0 dB  "Nobody."
+  88.34  impact-medium-soft                -8.0 dB  "≠ the problem"
+  90.49  writing-pen-tick                  -9.0 dB  winner ticked
+  90.79  writing-pen-tick                  -9.0 dB  winner ticked
+  91.09  writing-pen-tick                  -9.0 dB  winner ticked
+  92.31  boom-hit-soft                     -9.0 dB  Skims alone in the light
+  96.65  tone-step-1                      -12.0 dB  plan step 1
+ 100.69  tone-step-2                      -12.0 dB  plan step 2
+ 103.21  tone-step-3                      -12.0 dB  plan step 3
+ 108.22  tone-step-4                      -12.0 dB  plan step 4

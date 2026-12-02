@@ -1,0 +1,99 @@
+{
+  "title": "You Can't Fake It Around an Empath",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 2.8,
+  "gap": 0.35,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "hook_card_t": 1.25,
+  "cover_t": 2.0,
+  "series": "why_you",
+  "hook_card": "THEY KNOW WHO'S | *HURTING.",
+  "cover": "You Can't Fake It | Around an *Empath",
+  "lines": [
+    {
+      "text": "Walk into any room, and an empath already knows who's hurting.",
+      "caps": "WALK INTO ANY ROOM, | AND AN EMPATH | ALREADY KNOWS | WHO'S *HURTING.",
+      "speed": 1.0,
+      "gap": 0.4
+    },
+    {
+      "text": "Not from what anyone says. From how the room feels.",
+      "caps": "NOT FROM WHAT | ANYONE SAYS. | FROM HOW | THE ROOM *FEELS.",
+      "speed": 0.96,
+      "gap": 0.45
+    },
+    {
+      "text": "The loudest laugh at the table? That's the one falling apart.",
+      "caps": "THE LOUDEST LAUGH | AT THE TABLE? | THAT'S THE ONE | FALLING *APART.",
+      "speed": 0.95,
+      "gap": 0.4
+    },
+    {
+      "text": "She says she's fine, but she's holding that cup like it's holding her.",
+      "caps": "SHE SAYS SHE'S FINE, | BUT SHE'S HOLDING | THAT CUP LIKE | IT'S *HOLDING HER.",
+      "speed": 0.94,
+      "gap": 0.5
+    },
+    {
+      "text": "And the charming one everyone loves? You felt the cold the second he smiled.",
+      "caps": "AND THE CHARMING ONE | EVERYONE LOVES? | YOU FELT THE *COLD | THE SECOND HE SMILED.",
+      "speed": 0.95,
+      "gap": 0.5
+    },
+    {
+      "text": "Nobody else noticed. You couldn't stop noticing.",
+      "caps": "NOBODY ELSE NOTICED. | YOU COULDN'T STOP | *NOTICING.",
+      "speed": 0.92,
+      "gap": 0.55
+    },
+    {
+      "text": "That's why you can't be fooled by a performance.",
+      "caps": "THAT'S WHY | YOU CAN'T BE FOOLED | BY A *PERFORMANCE.",
+      "speed": 0.92,
+      "gap": 0.45
+    },
+    {
+      "text": "Liars feel uneasy around you. Hurting people feel safe.",
+      "caps": "LIARS FEEL UNEASY | AROUND YOU. | HURTING PEOPLE | FEEL *SAFE.",
+      "speed": 0.9,
+      "gap": 0.55
+    },
+    {
+      "text": "So you sit next to the quiet one, and simply ask, are you okay?",
+      "caps": "SO YOU SIT NEXT | TO THE QUIET ONE, | AND SIMPLY ASK, | ARE YOU *OKAY?",
+      "speed": 0.9,
+      "gap": 0.6
+    },
+    {
+      "text": "You were never too sensitive. You were just paying attention.",
+      "caps": "YOU WERE NEVER | TOO SENSITIVE. | YOU WERE JUST | PAYING *ATTENTION.",
+      "speed": 0.84,
+      "gap": 0.3,
+      "vol": 0.95
+    }
+  ],
+  "sources": [
+    "Felt Sense lived-experience framing; owner's brief 2026-11-28 (superiority of empaths, overthinkers, intuitive people; the weapon that hurts them most). No clinical claims."
+  ],
+  "post": {
+    "caption": "The loudest laugh at the table is sometimes the one falling apart. You always notice.\n\nSend this to the friend who always knows.",
+    "hashtags": [
+      "feltsense",
+      "empath",
+      "highlysensitive",
+      "intuition",
+      "readingpeople"
+    ]
+  },
+  "reel_lab": {
+    "variant": "concept-stage-batch",
+    "hook_type": "verdict",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "share"
+  }
+}

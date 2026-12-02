@@ -1,0 +1,1 @@
+{"fps":30,"cues":[{"type":"punch","t":9.3,"amt":0.12,"until":11.0,"cx":400,"cy":480},{"type":"shake","t":9.3,"amp":14},{"type":"whip","t":16.185,"dir":"left"},{"type":"glitch","t":40.53,"dur":0.35},{"type":"zoomblur","t":27.635},{"type":"flash","t":24.685}]}

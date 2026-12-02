@@ -1,0 +1,30 @@
+
+▶ render: C:\Users\Lenovo\AppData\Local\Python\pythoncore-3.14-64\python.exe D:\cluade-animations\studio\skills\soft-papercut-engine\tools\render_chunks.py D:\cluade-animations\studio\projects\2026-11-21_fs-002c2
+part 0: 0.00-6.00 s rendered in 42 s
+part 1: 6.00-12.00 s rendered in 47 s
+part 2: 12.00-18.00 s rendered in 46 s
+part 3: 18.00-24.00 s rendered in 49 s
+part 4: 24.00-30.00 s rendered in 51 s
+part 5: 30.00-34.20 s rendered in 35 s
+D:\cluade-animations\studio\projects\2026-11-21_fs-002c2\renders\2026-11-21_fs-002c2.mp4 (6 parts, 34.221354 s)
+✔ render (272 s)
+
+▶ publish: ffmpeg -v error -y -i D:\cluade-animations\studio\projects\2026-11-21_fs-002c2\renders\2026-11-21_fs-002c2.mp4 -c:v libx264 -crf 21 -preset slow -c:a aac -b:a 160k -movflags +faststart D:\cluade-animations\studio\videos\new\2026-11-21_fs-002c2\2026-11-21_fs-002c2.mp4
+
+✔ publish (43 s)
+
+▶ cover: C:\Users\Lenovo\AppData\Local\Python\pythoncore-3.14-64\python.exe D:\cluade-animations\studio\skills\soft-papercut-engine\tools\cover.py D:\cluade-animations\studio\projects\2026-11-21_fs-002c2\renders\2026-11-21_fs-002c2.mp4 D:\cluade-animations\studio\videos\new\2026-11-21_fs-002c2\cover.jpg 5 *Minutes in the Car --t 2.0
+D:\cluade-animations\studio\videos\new\2026-11-21_fs-002c2\cover.jpg
+✔ cover (1 s)
+
+▶ voice-only mix: C:\Users\Lenovo\.faceless-shorts\venv\Scripts\python.exe D:\cluade-animations\studio\skills\soft-papercut-engine\tools\mix.py D:\cluade-animations\studio\projects\2026-11-21_fs-002c2\renders\voice-only
+cues: 32 -> 18 after thinning � samples: Wyzowl SFX Kit (CC0)
+data/mix.wav: 34.20 s � voice: yes � music: none � 18 cues
+✔ voice-only mix (5 s)
+
+▶ voice-only: ffmpeg -v error -y -i D:\cluade-animations\studio\videos\new\2026-11-21_fs-002c2\2026-11-21_fs-002c2.mp4 -i D:\cluade-animations\studio\projects\2026-11-21_fs-002c2\renders\voice-only\data\mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -shortest -movflags +faststart D:\cluade-animations\studio\videos\new\2026-11-21_fs-002c2\fs-002c2_voice-only.mp4
+
+✔ voice-only (2 s)
+published → D:\cluade-animations\studio\videos\new\2026-11-21_fs-002c2
+
+DONE

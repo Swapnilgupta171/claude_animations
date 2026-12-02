@@ -1,0 +1,336 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "olive",
+ "warm_turn": {
+  "from_line": 8,
+  "to": "red",
+  "over_lines": 3
+ },
+ "shots": [
+  {
+   "lines": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "role": "hook",
+   "scene": "home",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "ever",
+     "do": "battery_drain",
+     "key": true,
+     "delay": 0.25
+    },
+    {
+     "on": "aches",
+     "do": "slump"
+    },
+    {
+     "on": "aches",
+     "do": "sad"
+    },
+    {
+     "on": "laughed",
+     "do": "show_photo"
+    },
+    {
+     "on": "came",
+     "do": "front_door"
+    },
+    {
+     "on": "days",
+     "do": "days_pass"
+    },
+    {
+     "on": "nobody",
+     "do": "sad"
+    },
+    {
+     "on": "all",
+     "do": "tear"
+    },
+    {
+     "on": "psychologists",
+     "do": "search"
+    },
+    {
+     "on": "came",
+     "do": "weary"
+    },
+    {
+     "on": "friends",
+     "do": "notify"
+    },
+    {
+     "on": "friends",
+     "do": "msgs",
+     "slow": 0.7
+    },
+    {
+     "on": "yourself",
+     "do": "dishes_pile"
+    },
+    {
+     "on": "sees",
+     "do": "weary"
+    }
+   ],
+   "path": [
+    {
+     "at": "hook",
+     "size": "mid",
+     "zoom": 1.16
+    },
+    {
+     "on": "aches",
+     "at": "me",
+     "size": "close",
+     "after": 0.9,
+     "dur": 0.9
+    },
+    {
+     "on": "enjoyed",
+     "at": "couch",
+     "size": "mid",
+     "after": 0.2
+    },
+    {
+     "on": "laughed",
+     "at": "phone",
+     "size": "detail"
+    },
+    {
+     "on": "came",
+     "at": "door",
+     "size": "mid",
+     "after": 0.3,
+     "dur": 1.7
+    },
+    {
+     "on": "days",
+     "at": "window",
+     "size": "mid",
+     "dur": 1.6
+    },
+    {
+     "on": "friends",
+     "at": "phone",
+     "size": "detail",
+     "dur": 1.3,
+     "after": 0.05
+    },
+    {
+     "on": "lazy",
+     "at": "sink",
+     "size": "mid",
+     "after": 0.15,
+     "dur": 1.1
+    },
+    {
+     "on": "sees",
+     "at": "me",
+     "size": "close",
+     "after": 0.1,
+     "dur": 1.3
+    },
+    {
+     "on": "psychologists",
+     "at": "phone",
+     "size": "detail"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "fact",
+   "scene": "circle",
+   "chapter": "what's really happening",
+   "move": "lean",
+   "cast": {
+    "me": "girl",
+    "f1": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f2": {
+     "preset": "man",
+     "mood": "happy"
+    },
+    "f3": {
+     "preset": "bob",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "face",
+     "do": "thread_draw",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "fact",
+   "scene": "circle",
+   "chapter": "what's really happening",
+   "move": "withdraw",
+   "cast": {
+    "me": "girl",
+    "f1": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f2": {
+     "preset": "man",
+     "mood": "happy"
+    },
+    "f3": {
+     "preset": "bob",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "lifts",
+     "do": "smile"
+    },
+    {
+     "on": "tires",
+     "do": "clouds_stack",
+     "key": true
+    }
+   ],
+   "start": {
+    "thread": 1
+   },
+   "transition": "cut"
+  },
+  {
+   "lines": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "role": "help",
+   "scene": "home",
+   "options": {
+    "morning": true,
+    "mode": "reply",
+    "blanket": true
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "start": {
+    "dishes": 0
+   },
+   "beats": [
+    {
+     "on": "quiet",
+     "do": "eyes_close"
+    },
+    {
+     "on": "finishing",
+     "do": "eyes_open"
+    },
+    {
+     "on": "warm",
+     "do": "lamp_on"
+    },
+    {
+     "on": "tea",
+     "do": "kettle_on"
+    },
+    {
+     "on": "read",
+     "do": "phone_flip"
+    },
+    {
+     "on": "tell",
+     "do": "phone_back"
+    },
+    {
+     "on": "fun",
+     "do": "type_clear"
+    },
+    {
+     "on": "day",
+     "do": "sent",
+     "key": true
+    },
+    {
+     "on": "whoever",
+     "do": "reply"
+    },
+    {
+     "on": "wait",
+     "do": "smile"
+    },
+    {
+     "on": "proof",
+     "do": "light_on"
+    },
+    {
+     "on": "proof",
+     "do": "charge_full"
+    }
+   ],
+   "path": [
+    {
+     "at": "window",
+     "size": "mid"
+    },
+    {
+     "on": "body",
+     "at": "me",
+     "size": "close"
+    },
+    {
+     "on": "warm",
+     "at": "couch",
+     "size": "mid",
+     "dur": 1.4
+    },
+    {
+     "on": "tell",
+     "at": "phone",
+     "size": "detail"
+    },
+    {
+     "on": "wait",
+     "at": "couch",
+     "size": "mid",
+     "after": 0.9,
+     "dur": 0.9
+    },
+    {
+     "on": "regret",
+     "at": "room",
+     "size": "wide",
+     "dur": 2.8
+    }
+   ]
+  }
+ ]
+}

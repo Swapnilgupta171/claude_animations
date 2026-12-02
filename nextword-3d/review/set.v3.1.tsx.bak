@@ -1,0 +1,106 @@
+// S28 SET + LOOK + OVERLAYS: the night road world, the truck, the dash-cam HUD, rule stamps and Next Word captions.
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {NightEnv, Road, Forest, Truck, dashScreen, type NightLight} from '../../engine/kits/nightroad/world';
+import {WORDS, CAPS} from './timeline';
+import {TT, SCARE, mph, distAt} from './stage';
+import {setupAt} from '../../engine/camera/camera';
+import {intensityAt, darknessAt} from './intensity';
+import * as THREE from 'three';
+
+export const AUDIO = {mix: 'S28/mix_v2.wav'};
+export const NO_CAPTIONS = true;
+export const useSetData = () => null;
+const DASH_TAKES = ['dash', 'dash2', 'road', 'callback'];
+const cl = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const sm = (t: number) => { t = cl(t); return t * t * (3 - 2 * t); };
+
+/** is this camera inside the cab? (interior keys get the dash glow and the warmer character tint) */
+const inside = (cc: any) => cc.p.z < 0.75 && cc.p.z > -0.65 && Math.abs(cc.p.x) < 0.95 && cc.p.y < 2.14 && cc.p.y > 0.7;
+
+function lightAt(rt: number, cc: any): NightLight {
+  const scare = rt >= SCARE[0] && rt < SCARE[1], handle = rt >= TT.door - 0.1 && rt < TT.mirror - 0.2;
+  const dk = darknessAt(rt), lift = cc.shot === 'relief' ? 1.9 : 1;   // the empty flank must still read
+  return {amb: (1 - 0.55 * dk) * lift, fogCol: '#' + new THREE.Color('#0a101b').lerp(new THREE.Color('#020306'), dk).getHexString(), moon: 3.4 * (1 - 0.6 * dk) * lift, head: 140 * (1 - 0.25 * dk), dash: inside(cc) || DASH_TAKES.includes(cc.shot) ? 1.4 : 0.5, red: scare ? 9 : handle ? 2.2 : 0,
+    redP: scare ? [-0.9, 1.5, 0.15] : [-1.3, 1.25, 0.6], fogNear: (DASH_TAKES.includes(cc.shot) ? 12 : 30) * (1 - 0.5 * dk), fogFar: (DASH_TAKES.includes(cc.shot) ? 95 : 170) * (1 - 0.5 * dk)};
+}
+export const Env: React.FC<{cc: any; rt: number}> = ({cc, rt}) => <NightEnv L={lightAt(rt, cc)} />;
+const tint0 = (rt: number, shot: string) => (rt >= SCARE[0] && rt < SCARE[1] ? '#ff8a8a' : DASH_TAKES.includes(shot) ? '#8794ad' : shot === 'turn' || shot === 'clips' ? '#a9b7c6' : '#9aa7bf');
+/** characters darken and cool with the story (the scare keeps its red) */
+export const charTint = (rt: number, shot: string) => rt >= SCARE[0] && rt < SCARE[1] ? tint0(rt, shot) : '#' + new THREE.Color(tint0(rt, shot)).lerp(new THREE.Color('#4a556c'), 0.6 * darknessAt(rt)).getHexString();
+
+function screenAt(rt: number) {
+  const menu = (rt >= TT.saves - 0.3 && rt < TT.rule1) || rt >= TT.gas + 0.4;
+  const thumbs = rt >= TT.eleven - 0.36 ? Math.min(11, Math.floor((rt - (TT.eleven - 0.36)) / 0.08) + 1) : 0;
+  return dashScreen({page: menu ? 'menu' : 'rec', locked: thumbs, thumbs, lock: rt >= TT.beeps && rt < TT.gas + 0.4, red: thumbs >= 11, blink: Math.floor(rt * 1.6) % 2 === 0});
+}
+export const SetBefore: React.FC<{f: number; rt: number; cc: any}> = ({rt}) => {
+  const d = distAt(rt), cb = rt >= TT.one - 0.2;
+  return (<>
+    <Road dist={d} /><Forest dist={d} />
+    <Truck p={{dist: d, t: rt, screen: screenAt(rt), hand: cb ? 0.95 : 0.28, handRed: cb ? sm((rt - TT.one + 0.2) / 0.5) : 0, handle: rt >= TT.door - 0.1 && rt < TT.mirror - 0.2 ? 1 : 0}} />
+  </>);
+};
+export const SetAfter: React.FC = () => null;
+
+// ---------------- 2D layers ----------------
+const MONO = '"Consolas", "Courier New", monospace', HEAVY = '"Arial Black", "Segoe UI Black", Impact, sans-serif';
+const pad2 = (n: number) => String(Math.floor(n)).padStart(2, '0');
+/** the dash cam HUD + footage grade (only on the dash-cam takes) */
+/** the story grade: darkness only grows; contrast + desaturation + vignette follow it; energy (intensity) adds a cold push */
+const Grade: React.FC<{rt: number}> = ({rt}) => {
+  const dk = darknessAt(rt), en = intensityAt(rt);
+  return (<>
+    <AbsoluteFill style={{backdropFilter: `brightness(${1 - 0.32 * dk}) contrast(${1 + 0.28 * dk}) saturate(${1 - 0.38 * dk})`}} />
+    <AbsoluteFill style={{background: '#5a7898', mixBlendMode: 'multiply', opacity: 0.12 + 0.3 * en}} />
+    <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) ${58 - 26 * dk}%, rgba(1,2,6,${0.45 + 0.45 * dk}) 100%)`}} />
+  </>);
+};
+export const Overlay: React.FC<{rt: number; f: number; cc: any; width: number; height: number; op: number}> = (props) => <><Grade rt={props.rt} /><Overlay0 {...props} /></>;
+const Overlay0: React.FC<{rt: number; f: number; cc: any; width: number; height: number; op: number}> = ({rt, f, cc, width, height}) => {
+  const k = width / 1080, dashT = DASH_TAKES.includes(cc.shot), cbk = cc.shot === 'callback';
+  const scare = rt >= SCARE[0] && rt < SCARE[1];
+  const grade = null;
+  if (scare) return <AbsoluteFill><AbsoluteFill style={{background: '#ff2238', mixBlendMode: 'multiply', opacity: 0.78}} /><AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 22%, rgba(12,0,2,.92) 88%)'}} /></AbsoluteFill>;
+  if (!dashT) return grade;
+  const clipT = cbk ? 13 + (rt - 37.59) : rt;                              // the callback replays the first clip's clock
+  const secs = 47 * 60 + 13 + clipT, sp = Math.round(mph(rt)), locked = rt >= TT.beeps && rt < TT.gas + 0.4;
+  const seed = f % 9, txt = (s: number) => ({fontFamily: MONO, fontSize: s * k, color: '#e9eef2', textShadow: `0 0 ${4 * k}px rgba(0,0,0,.9)`, letterSpacing: 1.5 * k});
+  return (<AbsoluteFill>
+    <AbsoluteFill style={{background: 'rgba(30,80,70,.10)', mixBlendMode: 'screen'}} />
+    {cbk && <AbsoluteFill style={{backdropFilter: 'saturate(0.35) contrast(1.08)', background: 'rgba(40,30,60,.12)'}} />}
+    <AbsoluteFill style={{backgroundImage: 'repeating-linear-gradient(0deg, rgba(0,0,0,.16) 0px, rgba(0,0,0,.16) 1px, rgba(0,0,0,0) 2px, rgba(0,0,0,0) 4px)', opacity: 0.6}} />
+    <svg width={width} height={height} style={{position: 'absolute', opacity: 0.13, mixBlendMode: 'screen'}}>
+      <filter id={'g' + seed}><feTurbulence type="fractalNoise" baseFrequency={0.9} numOctaves={2} seed={seed} /></filter><rect width="100%" height="100%" filter={`url(#g${seed})`} /></svg>
+    <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 45%, rgba(0,0,0,.78) 100%)'}} />
+    <div style={{position: 'absolute', left: 60 * k, top: 120 * k, display: 'flex', alignItems: 'center', gap: 14 * k, ...txt(40)}}>
+      {locked ? <span style={{color: '#ff3b4a'}}>&#128274; LOCKED</span> : <><span style={{display: 'inline-block', width: 26 * k, height: 26 * k, borderRadius: '50%', background: Math.floor(rt * 1.6) % 2 ? '#ff3b4a' : 'transparent'}} /> REC</>}
+    </div>
+    <div style={{position: 'absolute', right: 60 * k, top: 120 * k, textAlign: 'right', ...txt(34)}}>2026/11/22<br />{`02:${pad2(secs / 60 % 60)}:${pad2(secs % 60)}`}</div>
+    <div style={{position: 'absolute', left: 60 * k, bottom: 150 * k, ...txt(64), fontWeight: 700, color: sp < 50 ? '#ff3b4a' : '#e9eef2'}}>{sp} <span style={{fontSize: 30 * k}}>MPH</span></div>
+    <div style={{position: 'absolute', right: 60 * k, bottom: 160 * k, textAlign: 'right', ...txt(28)}}>G-SENSOR: HIGH<br />LOOP REC</div>
+    {cbk && <div style={{position: 'absolute', left: 0, right: 0, top: 220 * k, textAlign: 'center', ...txt(30), color: '#c9b6ff'}}>&#9664;&#9664; CLIP 01 / 11</div>}
+  </AbsoluteFill>);
+};
+
+/** rule stamps + Next Word karaoke captions (above everything, never dissolved) */
+const RULES: [number, string, string, number][] = [[TT.rule1, 'RULE 1', "DON'T SLOW DOWN", TT.under], [TT.rule2, 'RULE 2', "DON'T LOOK RIGHT", TT.every], [TT.rule3, 'RULE 3', "DON'T WAKE HIM", TT.which - 0.4]];
+export const Top: React.FC<{rt: number; width: number; height: number}> = ({rt, width, height}) => {
+  const k = width / 1080, rule = RULES.find(([a, , , b]) => rt >= a - 0.05 && rt < b);
+  let ci = -1; for (let i = 0; i < CAPS.length; i++) if (WORDS[CAPS[i][0]][1] <= rt + 0.02) ci = i;
+  let cap: React.ReactNode = null;
+  if (ci >= 0) { const [a, b] = CAPS[ci], end = WORDS[b][2] + 0.5, next = CAPS[ci + 1] ? WORDS[CAPS[ci + 1][0]][1] : 1e9;
+    if (rt <= Math.min(end, next)) cap = WORDS.slice(a, b + 1).map((w, i) => { const on = rt >= w[1] - 0.02;
+      return <React.Fragment key={i}>{i > 0 ? ' ' : ''}<span style={{color: on ? '#ffd23f' : '#ffffff', textDecoration: on && rt < w[2] + 0.05 ? `underline ${7 * k}px` : 'none', textUnderlineOffset: 14 * k}}>{w[0].replace(/[.,]$/, '').toUpperCase()}</span></React.Fragment>; }); }
+  const ru = rule ? sm((rt - rule[0] + 0.05) / 0.16) : 0;
+  return (<AbsoluteFill style={{pointerEvents: 'none'}}>
+    {rule && <div style={{position: 'absolute', left: 0, right: 0, top: height * 0.085, display: 'flex', flexDirection: 'column', alignItems: 'center',
+      transform: `scale(${1.6 - 0.6 * ru}) rotate(-3deg)`, opacity: ru}}>
+      <div style={{fontFamily: HEAVY, fontSize: 96 * k, color: '#fff', border: `${10 * k}px solid #ff2a3c`, padding: `${4 * k}px ${36 * k}px`, background: 'rgba(10,6,10,.55)', letterSpacing: 4 * k}}>{rule[1]}</div>
+      <div style={{fontFamily: HEAVY, fontSize: 46 * k, color: '#ff2a3c', marginTop: 12 * k, textShadow: `0 ${4 * k}px ${10 * k}px rgba(0,0,0,.9)`}}>{rule[2]}</div>
+    </div>}
+    {cap && <div style={{position: 'absolute', left: 40 * k, right: 40 * k, top: height * 0.7, transform: 'translateY(-50%)', textAlign: 'center', fontFamily: HEAVY, fontSize: 70 * k,
+      WebkitTextStroke: `${12 * k}px #000`, paintOrder: 'stroke fill', lineHeight: 1.15}}>{cap}</div>}
+  </AbsoluteFill>);
+};
+void setupAt;

@@ -1,0 +1,55 @@
+{
+ "duration": 19.157,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You keep going back to someone who hurts you.",
+   "start": 0.15,
+   "end": 2.163
+  },
+  {
+   "i": 1,
+   "text": "Not because you're weak.",
+   "start": 2.463,
+   "end": 3.712
+  },
+  {
+   "i": 2,
+   "text": "You see the child hiding inside them.",
+   "start": 4.012,
+   "end": 5.88
+  },
+  {
+   "i": 3,
+   "text": "The anger that's really fear.",
+   "start": 6.18,
+   "end": 7.567
+  },
+  {
+   "i": 4,
+   "text": "The silence that's really shame.",
+   "start": 7.867,
+   "end": 9.391
+  },
+  {
+   "i": 5,
+   "text": "The joke that hides a kid nobody listened to.",
+   "start": 9.691,
+   "end": 12.145
+  },
+  {
+   "i": 6,
+   "text": "You can love the child, and still leave the adult.",
+   "start": 12.445,
+   "end": 15.027
+  },
+  {
+   "i": 7,
+   "text": "He was never yours to raise.",
+   "start": 15.327,
+   "end": 16.857
+  }
+ ]
+}

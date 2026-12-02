@@ -1,0 +1,23 @@
+{
+  "title": "The Moon Illusion",
+  "voice": "bm_george",
+  "speed": 0.95,
+  "lead": 0.50,
+  "outro": 1.50,
+  "gap": 0.55,
+  "music": "ethereal",
+  "lines": [
+    { "text": "Tonight, the moon looks enormous.", "caps": "TONIGHT, THE *MOON | LOOKS *ENORMOUS." },
+    { "text": "But hold a coin at arm's length,", "caps": "BUT HOLD A *COIN | AT ARM'S *LENGTH," },
+    { "text": "and it covers it completely.", "caps": "AND IT *COVERS IT | COMPLETELY." },
+    { "text": "Hours later, it climbs high, and shrinks.", "caps": "HOURS LATER, | IT CLIMBS *HIGH, | AND *SHRINKS." },
+    { "text": "Same moon. Same size.", "caps": "SAME *MOON. | SAME *SIZE." },
+    { "text": "People blame the atmosphere, as if it were a lens.", "caps": "PEOPLE BLAME | THE *ATMOSPHERE, | AS IF IT WERE | A *LENS." },
+    { "text": "It isn't. Photograph both, and they match.", "caps": "IT *ISN'T. | PHOTOGRAPH BOTH, | AND THEY *MATCH." },
+    { "text": "The real trick happens in your head.", "caps": "THE REAL *TRICK | HAPPENS IN | YOUR *HEAD." },
+    { "text": "Near the horizon, you compare it to trees and rooftops.", "caps": "NEAR THE *HORIZON, | YOU *COMPARE IT | TO TREES | AND ROOFTOPS." },
+    { "text": "High in an empty sky, there's nothing to compare.", "caps": "HIGH IN AN *EMPTY SKY, | THERE'S *NOTHING | TO COMPARE." },
+    { "text": "Scientists still argue over the exact reason.", "caps": "SCIENTISTS | STILL *ARGUE | OVER THE | EXACT *REASON." },
+    { "text": "Next time it rises, hold up that coin, and look again.", "caps": "NEXT TIME IT *RISES, | HOLD UP | THAT *COIN, | AND LOOK *AGAIN." }
+  ]
+}

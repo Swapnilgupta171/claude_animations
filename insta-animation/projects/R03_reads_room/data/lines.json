@@ -1,0 +1,79 @@
+{
+ "duration": 46.322,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You walk into a room, and something feels off.",
+   "start": 0.15,
+   "end": 2.505
+  },
+  {
+   "i": 1,
+   "text": "Is it the lighting? The food? The people?",
+   "start": 3.005,
+   "end": 5.131
+  },
+  {
+   "i": 2,
+   "text": "Then you see him. Laughing the loudest. Making every joke.",
+   "start": 5.581,
+   "end": 8.955
+  },
+  {
+   "i": 3,
+   "text": "And you already know how tonight ends.",
+   "start": 9.405,
+   "end": 11.209
+  },
+  {
+   "i": 4,
+   "text": "Everyone thinks he's the life of the party. But his eyes don't laugh.",
+   "start": 11.909,
+   "end": 15.727
+  },
+  {
+   "i": 5,
+   "text": "Across the table, she says she's fine, holding her cup like it's holding her.",
+   "start": 16.177,
+   "end": 20.348
+  },
+  {
+   "i": 6,
+   "text": "Two drinks later, his joke turns sharp. Aimed at her.",
+   "start": 20.798,
+   "end": 23.87
+  },
+  {
+   "i": 7,
+   "text": "The whole room goes quiet. Except you. You saw it an hour ago.",
+   "start": 24.37,
+   "end": 28.234
+  },
+  {
+   "i": 8,
+   "text": "So how did you know, when nobody else did?",
+   "start": 29.034,
+   "end": 31.409
+  },
+  {
+   "i": 9,
+   "text": "Because you don't listen to what people say. You read what a room feels.",
+   "start": 32.209,
+   "end": 36.118
+  },
+  {
+   "i": 10,
+   "text": "That's why no performance ever works on you.",
+   "start": 36.668,
+   "end": 38.928
+  },
+  {
+   "i": 11,
+   "text": "You're not too sensitive. You're the only one paying attention.",
+   "start": 39.578,
+   "end": 43.222
+  }
+ ]
+}

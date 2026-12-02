@@ -1,0 +1,384 @@
+{
+ "duration": 125.565,
+ "segs": [
+  {
+   "kind": "clip",
+   "id": "K08a",
+   "start": 0.0,
+   "dur": 5.65,
+   "parts": [
+    {
+     "file": "K08a.mp4",
+     "in": 0.0,
+     "out": 5.65,
+     "at": 0.0
+    }
+   ],
+   "shape": "h",
+   "credit": "TODAY on YouTube, Nov 2026",
+   "quote": "Kim Kardashian\u2019s Skims\u2026 went viral for all the wrong reasons.",
+   "mute": []
+  },
+  {
+   "kind": "vo",
+   "id": "v1",
+   "start": 5.65,
+   "dur": 10.535
+  },
+  {
+   "kind": "clip",
+   "id": "K03",
+   "start": 16.185,
+   "dur": 4.25,
+   "parts": [
+    {
+     "file": "K03L.mp4",
+     "in": 12.2,
+     "out": 16.45,
+     "at": 16.185
+    }
+   ],
+   "shape": "h",
+   "credit": "Haylo Hayley on YouTube, Nov 2026",
+   "quote": "What is this? A bra strap made into a hair tie.",
+   "mute": []
+  },
+  {
+   "kind": "clip",
+   "id": "K13",
+   "start": 20.435,
+   "dur": 4.25,
+   "parts": [
+    {
+     "file": "K13.mp4",
+     "in": 1.9,
+     "out": 6.15,
+     "at": 20.435
+    }
+   ],
+   "shape": "v",
+   "credit": "@lodixonn on TikTok, Nov 2026",
+   "quote": "They spent all their money on packaging.",
+   "mute": []
+  },
+  {
+   "kind": "clip",
+   "id": "K02",
+   "start": 24.685,
+   "dur": 2.95,
+   "parts": [
+    {
+     "file": "K02L.mp4",
+     "in": 6.0,
+     "out": 8.95,
+     "at": 24.685
+    }
+   ],
+   "shape": "h",
+   "credit": "Kiki Chanel on YouTube, Nov 2026",
+   "quote": "Holiday essentials\u2026 they think we\u2019re stupid.",
+   "mute": [
+    [
+     8.22,
+     8.62
+    ]
+   ]
+  },
+  {
+   "kind": "vo",
+   "id": "v2",
+   "start": 27.635,
+   "dur": 9.095
+  },
+  {
+   "kind": "clip",
+   "id": "K16",
+   "start": 36.73,
+   "dur": 3.8,
+   "parts": [
+    {
+     "file": "K16L.mp4",
+     "in": 6.3,
+     "out": 10.1,
+     "at": 36.73
+    }
+   ],
+   "shape": "h",
+   "credit": "anna oop on YouTube, Nov 2026",
+   "quote": "There\u2019s a massive update. Skims actually caved!",
+   "mute": []
+  },
+  {
+   "kind": "vo",
+   "id": "v3",
+   "start": 40.53,
+   "dur": 2.603
+  },
+  {
+   "kind": "clip",
+   "id": "K06",
+   "start": 43.133,
+   "dur": 5.9,
+   "parts": [
+    {
+     "file": "K06q.mp4",
+     "in": 0.0,
+     "out": 1.45,
+     "at": 43.133
+    },
+    {
+     "file": "K06.mp4",
+     "in": 3.75,
+     "out": 8.2,
+     "at": 44.583
+    }
+   ],
+   "shape": "v",
+   "credit": "TMZ on Instagram, Nov 2026",
+   "quote": "TMZ reporter: What do you want to say to the haters?|Emma Grede: I don\u2019t worry about that. It\u2019s a new day.",
+   "mute": []
+  },
+  {
+   "kind": "vo",
+   "id": "v4",
+   "start": 49.033,
+   "dur": 12.034
+  },
+  {
+   "kind": "vo",
+   "id": "v5",
+   "start": 61.067,
+   "dur": 32.163
+  },
+  {
+   "kind": "vo",
+   "id": "v6",
+   "start": 93.23,
+   "dur": 11.676
+  },
+  {
+   "kind": "vo",
+   "id": "v7",
+   "start": 104.906,
+   "dur": 20.659
+  }
+ ],
+ "lines": [
+  {
+   "vo": "v1",
+   "text": "So in November, Skims drops an advent calendar.",
+   "start": 5.75,
+   "end": 8.906
+  },
+  {
+   "vo": "v1",
+   "text": "A hundred and forty-eight dollars.",
+   "start": 9.256,
+   "end": 11.32
+  },
+  {
+   "vo": "v1",
+   "text": "Twelve days of surprises.",
+   "start": 11.72,
+   "end": 13.44
+  },
+  {
+   "vo": "v1",
+   "text": "And then people actually opened it.",
+   "start": 13.89,
+   "end": 15.735
+  },
+  {
+   "vo": "v2",
+   "text": "Yeah.",
+   "start": 27.735,
+   "end": 28.285
+  },
+  {
+   "vo": "v2",
+   "text": "The internet said scam.",
+   "start": 28.585,
+   "end": 30.005
+  },
+  {
+   "vo": "v2",
+   "text": "Like, loudly.",
+   "start": 30.155,
+   "end": 31.09
+  },
+  {
+   "vo": "v2",
+   "text": "And in about ten days, Skims was offering every single buyer their money back.",
+   "start": 31.491,
+   "end": 36.28
+  },
+  {
+   "vo": "v3",
+   "text": "And then TMZ caught the co-founder.",
+   "start": 40.63,
+   "end": 42.733
+  },
+  {
+   "vo": "v4",
+   "text": "Okay so the easy take is right there.",
+   "start": 49.333,
+   "end": 51.507
+  },
+  {
+   "vo": "v4",
+   "text": "Skims got greedy.",
+   "start": 51.807,
+   "end": 53.025
+  },
+  {
+   "vo": "v4",
+   "text": "Slapped a logo on cheap stuff and charged way too much.",
+   "start": 53.275,
+   "end": 56.773
+  },
+  {
+   "vo": "v4",
+   "text": "Overpriced basics always flop.",
+   "start": 57.073,
+   "end": 59.087
+  },
+  {
+   "vo": "v4",
+   "text": "Case closed.",
+   "start": 59.337,
+   "end": 60.267
+  },
+  {
+   "vo": "v5",
+   "text": "Except...",
+   "start": 61.167,
+   "end": 62.051
+  },
+  {
+   "vo": "v5",
+   "text": "be so for real.",
+   "start": 62.401,
+   "end": 63.489
+  },
+  {
+   "vo": "v5",
+   "text": "In twenty sixteen, Supreme sold a literal brick.",
+   "start": 63.889,
+   "end": 67.072
+  },
+  {
+   "vo": "v5",
+   "text": "A red clay brick, with their logo on it.",
+   "start": 67.322,
+   "end": 69.714
+  },
+  {
+   "vo": "v5",
+   "text": "Thirty dollars.",
+   "start": 69.964,
+   "end": 71.088
+  },
+  {
+   "vo": "v5",
+   "text": "And it sold out.",
+   "start": 71.388,
+   "end": 72.401
+  },
+  {
+   "vo": "v5",
+   "text": "In twenty twenty-one, Apple sold a nineteen-dollar cloth.",
+   "start": 72.851,
+   "end": 76.472
+  },
+  {
+   "vo": "v5",
+   "text": "For wiping your screen.",
+   "start": 76.672,
+   "end": 78.001
+  },
+  {
+   "vo": "v5",
+   "text": "Sold out.",
+   "start": 78.251,
+   "end": 79.052
+  },
+  {
+   "vo": "v5",
+   "text": "In twenty twenty-two, Balenciaga put a seventeen-hundred-and-ninety-dollar price on a bag that looks exactly like a trash bag.",
+   "start": 79.502,
+   "end": 88.026
+  },
+  {
+   "vo": "v5",
+   "text": "And nobody got a refund for any of those.",
+   "start": 88.526,
+   "end": 91.28
+  },
+  {
+   "vo": "v5",
+   "text": "Nobody.",
+   "start": 91.58,
+   "end": 92.431
+  },
+  {
+   "vo": "v6",
+   "text": "So hear me out.",
+   "start": 93.33,
+   "end": 94.368
+  },
+  {
+   "vo": "v6",
+   "text": "A big brand charging way too much for something simple?",
+   "start": 94.668,
+   "end": 97.799
+  },
+  {
+   "vo": "v6",
+   "text": "That's not the problem.",
+   "start": 98.149,
+   "end": 99.348
+  },
+  {
+   "vo": "v6",
+   "text": "Brands do that all the time, and it eats.",
+   "start": 99.648,
+   "end": 101.719
+  },
+  {
+   "vo": "v6",
+   "text": "Something else went wrong for Skims.",
+   "start": 102.119,
+   "end": 104.106
+  },
+  {
+   "vo": "v7",
+   "text": "So here's the plan.",
+   "start": 105.006,
+   "end": 106.16
+  },
+  {
+   "vo": "v7",
+   "text": "First, how this whole thing fell apart, basically day by day.",
+   "start": 106.46,
+   "end": 110.203
+  },
+  {
+   "vo": "v7",
+   "text": "Then the one idea that explains all of it.",
+   "start": 110.503,
+   "end": 112.717
+  },
+  {
+   "vo": "v7",
+   "text": "Then eight brands that tried the same move: who got away with it, and who got cooked.",
+   "start": 113.017,
+   "end": 117.679
+  },
+  {
+   "vo": "v7",
+   "text": "And by the end, you'll have a four-question test you can use on literally anything that goes viral for its price.",
+   "start": 118.029,
+   "end": 124.665
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "duration": 46.416,
+ "problems": [
+  {
+   "shot": "S6",
+   "issue": "the picture barely moves for 6.3 s (2.5% of the picture changes per half-second, 80% of the half-seconds nearly still)",
+   "fix": "add a beat (pop_in, light_on, smile, look_up, wind) on a word in this shot, or switch to a scene with more movement, or use camera push_in"
+  }
+ ]
+}

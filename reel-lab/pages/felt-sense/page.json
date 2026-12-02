@@ -1,0 +1,27 @@
+{
+  "page": "felt-sense",
+  "code": "FS",
+  "handle": "@the_felt.sense_studio",
+  "tz": "+05:30",
+  "main_slot": "19:30",
+  "main_per_day": 1,
+  "trial_slots": ["08:00", "12:00", "15:00"],
+  "angles_per_idea": 3,
+  "hooks_per_angle": 3,
+  "target_length_s": [30, 35],
+  "judge_after_hours": 72,
+  "revival_days": [30, 60],
+  "buffer_target_days": 7,
+  "expected_win_rate": 0.8,
+  "capacity": {"renders_per_day": 6, "angle_builds_per_day": 1},
+  "baseline": {
+    "views": 2500, "skip": 38.9, "watch_pct": 29.0, "share": 0.93, "save": 1.7, "like": 2.9,
+    "note": "2026-11-20: median-ish of 3 typical reels (There's a… 2,402 / Empath Who Sees Through You 2,493 / Explaining How Badly 3,617), 44-48 s long"
+  },
+  "hit_benchmark": {
+    "title": "The Self-Sabotaging Empath", "views": 109599, "skip": 33.7, "watch_s": 17.9, "len_s": 47,
+    "watch_pct": 38.1, "share": 1.9, "save": 2.7, "like": 4.7, "repost": 0.3, "follows": 983
+  },
+  "thresholds": {"hit_views_x": 2.0, "hit_share_x": 1.6, "hit_watch_pts": 5.0, "min_score": 0.95},
+  "weights": {"share": 0.30, "watch": 0.25, "hold": 0.20, "save": 0.15, "views": 0.10}
+}

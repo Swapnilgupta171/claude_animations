@@ -1,0 +1,28 @@
+{
+  "title": "The Self-Sabotaging Empath",
+  "voice": "af_heart", "speed": 0.95, "lead": 0.45, "outro": 1.8, "gap": 0.35, "music": "felt",
+  "lines": [
+    { "text": "There's a rare kind of person: the self-sabotaging empath.", "caps": "THERE'S A | RARE KIND | OF PERSON: | THE SELF-SABOTAGING *EMPATH.", "gap": 0.5 },
+    { "text": "They defend someone else's bad behavior,", "caps": "THEY *DEFEND | SOMEONE ELSE'S | BAD BEHAVIOR," },
+    { "text": "faster than they defend their own feelings.", "caps": "FASTER THAN | THEY DEFEND | THEIR OWN *FEELINGS.", "gap": 0.5 },
+    { "text": "They read people so well they can explain away anything.", "caps": "THEY *READ PEOPLE | SO WELL | THEY CAN EXPLAIN | AWAY ANYTHING.", "gap": 0.4 },
+    { "text": "He's just avoidant. She's overwhelmed. They had a hard childhood.", "caps": "HE'S JUST | *AVOIDANT. | SHE'S OVERWHELMED. | THEY HAD A | HARD CHILDHOOD.", "gap": 0.45 },
+    { "text": "And they're usually right, which is what makes it dangerous.", "caps": "AND THEY'RE | USUALLY *RIGHT, | WHICH IS WHAT | MAKES IT DANGEROUS.", "gap": 0.5 },
+    { "text": "Because the understanding never becomes a boundary.", "caps": "BECAUSE THE | UNDERSTANDING | NEVER BECOMES | A *BOUNDARY." },
+    { "text": "It becomes a whole profile on why they get to hurt you.", "caps": "IT BECOMES | A WHOLE *PROFILE | ON WHY THEY | GET TO HURT YOU.", "gap": 0.5 },
+    { "text": "So you reason your way into staying,", "caps": "SO YOU | *REASON YOUR WAY | INTO STAYING," },
+    { "text": "and into forgiving what you haven't forgiven.", "caps": "AND INTO | *FORGIVING | WHAT YOU | HAVEN'T FORGIVEN.", "gap": 0.55 },
+    { "text": "Your empathy was never the problem.", "caps": "YOUR *EMPATHY | WAS NEVER | THE PROBLEM.", "gap": 0.4 },
+    { "text": "You just let their pain outrank your reality.", "caps": "YOU JUST LET | THEIR PAIN | *OUTRANK | YOUR REALITY.", "gap": 0.5 },
+    { "text": "You can understand someone completely,", "caps": "YOU CAN | *UNDERSTAND | SOMEONE COMPLETELY," },
+    { "text": "and still decide they don't get access to your life.", "caps": "AND STILL *DECIDE | THEY DON'T | GET ACCESS | TO YOUR LIFE.", "gap": 0.55 },
+    { "text": "If this is you, welcome. You just found your people.", "caps": "IF THIS | IS YOU, | *WELCOME. | YOU JUST FOUND | YOUR PEOPLE." }
+  ],
+  "cover": "The Self-Sabotaging *Empath", "cover_t": 1.6,
+  "sources": [
+    "Cognitive empathy (reading why people act as they do) is distinct from sharing or excusing it: https://psychologytoday.com/sg/blog/empathic-intervision/202209/the-big-idea-no-more-cognitive-and-affective-empathy",
+    "Klimecki O, Singer T. Empathic distress fatigue rather than compassion fatigue? https://www.unige.ch/fapse/e3lab/files/6415/4072/9805/Klimecki_2015_BC.pdf",
+    "Adapted from a creator's spoken reel on the self-sabotaging empath (user-supplied transcript, rewritten)"
+  ],
+  "post": { "caption": "Your empathy was never the problem. You can understand someone completely and still keep your door closed.", "hashtags": ["empath", "selfsabotage", "boundaries", "emotionalintelligence", "peoplepleaser", "highlysensitiveperson"] }
+}

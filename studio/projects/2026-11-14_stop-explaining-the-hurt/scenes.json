@@ -1,0 +1,361 @@
+{
+ "kit": 3,
+ "palette": "teal",
+ "warm_turn": {
+  "from_line": 9,
+  "to": "rose",
+  "over_lines": 3
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "doorway",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "explaining",
+     "do": "lean_in"
+    },
+    {
+     "on": "value",
+     "do": "turn_away",
+     "who": "other",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "badly",
+     "label": "please see it"
+    },
+    {
+     "show": "bubble",
+     "on": "never",
+     "cross": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "role": "feel",
+   "scene": "room",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "trying",
+     "do": "look_down",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "card",
+     "on": "message",
+     "label": "calm message"
+    },
+    {
+     "show": "card",
+     "on": "careful",
+     "label": "careful words"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "role": "feel",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 0.5
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "see",
+     "do": "look_up",
+     "key": true
+    },
+    {
+     "on": "sorry",
+     "do": "light_dim"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "hourglass",
+     "on": "finally"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "role": "cost",
+   "scene": "details",
+   "chapter": "what you do",
+   "cast": {
+    "other": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "options": {
+    "items": [
+     "phone_down",
+     "clock"
+    ]
+   },
+   "beats": [
+    {
+     "on": "paragraphs",
+     "do": "open",
+     "key": true
+    },
+    {
+     "on": "two",
+     "do": "open2"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "role": "cost",
+   "scene": "stage",
+   "chapter": "what you do",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "smaller",
+     "do": "slump",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "easier",
+     "label": "it's fine"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "fact",
+   "scene": "lens",
+   "chapter": "the hard part",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "inside": "heart"
+   },
+   "beats": [
+    {
+     "on": "understand",
+     "do": "lens_in",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "role": "fact",
+   "scene": "pinboard",
+   "chapter": "the hard part",
+   "cast": {
+    "me": "girl"
+   },
+   "options": {
+    "cards": [
+     "crack",
+     "cloud",
+     "clock",
+     "stone"
+    ]
+   },
+   "beats": [
+    {
+     "on": "care",
+     "do": "pin"
+    },
+    {
+     "on": "case",
+     "do": "pin2"
+    },
+    {
+     "on": "file",
+     "do": "pin3",
+     "key": true
+    },
+    {
+     "on": "teaches",
+     "do": "connect"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "role": "help",
+   "scene": "mirror",
+   "chapter": "what helps",
+   "cast": {
+    "me": "girl"
+   },
+   "start": {
+    "fog": 1
+   },
+   "beats": [
+    {
+     "on": "real",
+     "do": "unfog",
+     "key": true
+    },
+    {
+     "on": "sorry",
+     "do": "reflect_glow"
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "role": "help",
+   "scene": "doorway",
+   "chapter": "what helps",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "walk",
+     "do": "door_close",
+     "key": true
+    },
+    {
+     "on": "away",
+     "do": "halo"
+    }
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "role": "help",
+   "scene": "room",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "close",
+     "do": "phone_down",
+     "key": true
+    },
+    {
+     "on": "lesson",
+     "do": "eyes_close"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "ring",
+     "on": "keep"
+    }
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "role": "warm",
+   "scene": "doorway",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm",
+     "start": {
+      "halo": 1
+     }
+    }
+   },
+   "options": {
+    "open": 1
+   },
+   "beats": [
+    {
+     "on": "kindness",
+     "do": "smile",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "never",
+     "label": "done explaining"
+    },
+    {
+     "show": "flower",
+     "on": "kindness"
+    }
+   ]
+  }
+ ]
+}

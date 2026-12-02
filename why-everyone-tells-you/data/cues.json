@@ -1,0 +1,110 @@
+{
+ "duration": 42.57,
+ "cues": [
+  {
+   "t": 0.9,
+   "type": "swish",
+   "gain": 0.5
+  },
+  {
+   "t": 3.44,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 3.6,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 4.66,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 6.106,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 9.92,
+   "type": "tap",
+   "gain": 0.4
+  },
+  {
+   "t": 13.3,
+   "type": "heartbeat",
+   "gain": 0.45
+  },
+  {
+   "t": 13.928,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 16.16,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 19.34,
+   "type": "chime",
+   "gain": 0.35
+  },
+  {
+   "t": 20.036,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 21.66,
+   "type": "rustle",
+   "gain": 0.6
+  },
+  {
+   "t": 23.06,
+   "type": "heartbeat",
+   "gain": 0.5
+  },
+  {
+   "t": 27.06,
+   "type": "chime",
+   "gain": 0.5
+  },
+  {
+   "t": 27.986,
+   "type": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 28.5,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 31.44,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 33.25,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 35.1,
+   "type": "tap",
+   "gain": 0.5
+  },
+  {
+   "t": 36.403,
+   "type": "swish",
+   "gain": 0.5
+  },
+  {
+   "t": 39.92,
+   "type": "chime",
+   "gain": 0.6
+  }
+ ]
+}

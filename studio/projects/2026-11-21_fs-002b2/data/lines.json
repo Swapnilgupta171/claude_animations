@@ -1,0 +1,67 @@
+{
+ "duration": 34.353,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "She only calls you when she's sad. And you still pick up.",
+   "start": 0.15,
+   "end": 2.896
+  },
+  {
+   "i": 1,
+   "text": "Her breakup. You stayed on the phone for two hours.",
+   "start": 3.246,
+   "end": 6.036
+  },
+  {
+   "i": 2,
+   "text": "Your bad day? One sad emoji. Then back to her story.",
+   "start": 6.386,
+   "end": 9.801
+  },
+  {
+   "i": 3,
+   "text": "People who only take don't find you by chance.",
+   "start": 10.301,
+   "end": 13.012
+  },
+  {
+   "i": 4,
+   "text": "You listen well, and you never ask for anything back.",
+   "start": 13.312,
+   "end": 16.148
+  },
+  {
+   "i": 5,
+   "text": "Studies show that giving more than you get slowly hurts.",
+   "start": 16.548,
+   "end": 19.335
+  },
+  {
+   "i": 6,
+   "text": "So I'm fine becomes your answer to everything.",
+   "start": 19.785,
+   "end": 22.236
+  },
+  {
+   "i": 7,
+   "text": "Tonight, when someone asks how you are, tell the truth.",
+   "start": 22.986,
+   "end": 25.937
+  },
+  {
+   "i": 8,
+   "text": "The ones who stay for your truth are your people.",
+   "start": 26.637,
+   "end": 29.16
+  },
+  {
+   "i": 9,
+   "text": "Send this to the friend who always listens.",
+   "start": 29.66,
+   "end": 32.053
+  }
+ ]
+}

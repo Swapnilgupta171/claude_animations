@@ -1,0 +1,376 @@
+{
+ "kit": 3,
+ "palette": "dusk",
+ "warm_turn": {
+  "from_line": 11,
+  "to": "red",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "cafe",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "options": {
+    "leaves": 2
+   },
+   "beats": [
+    {
+     "on": "cry",
+     "do": "tear",
+     "who": "other",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "dots",
+     "on": "known"
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "role": "feel",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 0.5
+     }
+    }
+   },
+   "options": {
+    "night": false
+   },
+   "beats": [
+    {
+     "on": "felt",
+     "do": "thread_in",
+     "key": true
+    },
+    {
+     "on": "anyway",
+     "do": "light_on"
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "role": "feel",
+   "scene": "details",
+   "cast": {
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "options": {
+    "items": [
+     "grip_cup",
+     "phone_down"
+    ]
+   },
+   "beats": [
+    {
+     "on": "cup",
+     "do": "open"
+    },
+    {
+     "on": "phone",
+     "do": "open2"
+    },
+    {
+     "on": "smile",
+     "do": "forced_smile",
+     "who": "other",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "role": "cost",
+   "scene": "stage",
+   "chapter": "what everyone saw",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "crowd": 4,
+    "crowd_side": "around"
+   },
+   "beats": [
+    {
+     "on": "coffee",
+     "do": "forced_smile",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "saw",
+     "label": "fine"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "role": "cost",
+   "scene": "peel",
+   "chapter": "what you saw",
+   "cast": {
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "options": {
+    "inside": [
+     "crack"
+    ]
+   },
+   "beats": [
+    {
+     "on": "holding",
+     "do": "peel",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "thread",
+     "at": "other",
+     "on": "together"
+    },
+    {
+     "show": "thread",
+     "at": "other",
+     "on": "thread",
+     "cut": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "role": "fact",
+   "scene": "lineup",
+   "chapter": "why you notice",
+   "cast": {
+    "me": "girl"
+   },
+   "options": {
+    "set": "library"
+   },
+   "beats": [
+    {
+     "on": "one",
+     "do": "glow",
+     "key": true
+    },
+    {
+     "on": "cues",
+     "do": "signals"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "spotlight",
+     "on": "one"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "role": "cost",
+   "scene": "room",
+   "chapter": "what it costs",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "sadness",
+     "do": "cloud_in"
+    },
+    {
+     "on": "home",
+     "do": "slump",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "battery",
+     "on": "carry",
+     "to": 0.6
+    },
+    {
+     "show": "battery",
+     "on": "tired",
+     "to": 0.1
+    }
+   ]
+  },
+  {
+   "lines": [
+    10,
+    11
+   ],
+   "role": "fact",
+   "scene": "inner_window",
+   "chapter": "what research found",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "research",
+     "do": "open",
+     "sound": false
+    },
+    {
+     "on": "drains",
+     "do": "thread_tangle",
+     "key": true
+    },
+    {
+     "on": "warmth",
+     "do": "thread_calm"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "heart",
+     "at": "top",
+     "on": "feeling"
+    },
+    {
+     "show": "heart",
+     "at": "top",
+     "on": "drains",
+     "to": 0
+    },
+    {
+     "show": "heart",
+     "at": "top",
+     "on": "warmth",
+     "mend": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "role": "help",
+   "scene": "stage",
+   "chapter": "a gentle boundary",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "still",
+     "do": "smile",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "card",
+     "on": "see",
+     "label": "I see you"
+    },
+    {
+     "show": "card",
+     "on": "care",
+     "label": "I care"
+    },
+    {
+     "show": "card",
+     "on": "still",
+     "label": "I'm still me"
+    }
+   ]
+  },
+  {
+   "lines": [
+    13
+   ],
+   "role": "warm",
+   "scene": "cafe",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "start": {
+    "thread": 1
+   },
+   "beats": [
+    {
+     "on": "knowing",
+     "do": "light_bright"
+    },
+    {
+     "on": "kindness",
+     "do": "ease_all",
+     "key": true
+    },
+    {
+     "on": "finds",
+     "do": "smile",
+     "who": "other"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "dots",
+     "on": "quiet"
+    }
+   ]
+  }
+ ]
+}

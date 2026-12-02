@@ -1,0 +1,381 @@
+<title>Channel Style Directions</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Caveat:wght@600&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: a quiet review page. Each direction is one band: name + rationale, then three 16:9 frames
+   (hook, Concept Card, numbers) that scale with container units, then a spec strip. */
+:root{
+  --bg:#F4F5F7; --fg:#16181D; --muted:#5B606B; --line:#DADDE3; --panel:#FFFFFF; --accent:#3346D3;
+  --f-display:"Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --f-body:"Inter", "Segoe UI", system-ui, sans-serif;
+  --f-mono:"DM Mono", ui-monospace, Consolas, monospace;
+
+  /* Direction A, Shelf Talk (fixed: these are video frames, not page chrome) */
+  --a-wall:#D7DBDF; --a-ink:#0F1F38; --a-tag:#FF5A1F; --a-paper:#FFFFFF; --a-receipt:#FBFBF8; --a-shelf:#B9C0C7;
+  /* Direction B, Moodboard */
+  --b-board:#E6E2EE; --b-ink:#1A1622; --b-hi:#EEFF5C; --b-tape:#F2E6C4; --b-photo1:#B8A9C9; --b-photo2:#9DB4AE; --b-photo3:#D9B8A8; --b-note:#FFFFFF;
+  /* Direction C, Feed */
+  --c-bg:#2340F5; --c-card:#FFFFFF; --c-ink:#0B0D17; --c-pink:#FF3D8B; --c-soft:#EEF1FF; --c-grey:#7A8094;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#121419; --fg:#E9EBF0; --muted:#9AA0AC; --line:#2A2E37; --panel:#1A1D24; --accent:#8C9BFF; color-scheme:dark } }
+:root[data-theme="dark"]{ --bg:#121419; --fg:#E9EBF0; --muted:#9AA0AC; --line:#2A2E37; --panel:#1A1D24; --accent:#8C9BFF; color-scheme:dark }
+
+*{box-sizing:border-box}
+body{background:var(--bg); color:var(--fg); font:16px/1.6 var(--f-body);
+  padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); padding-block:40px 80px}
+.wrap{max-width:1180px; margin:0 auto; display:flex; flex-direction:column; gap:56px}
+h1,h2,h3{font-family:var(--f-display); text-wrap:balance; margin:0; line-height:1.15}
+h1{font-size:clamp(28px,4vw,40px)}
+h2{font-size:clamp(22px,3vw,28px)}
+h3{font-size:16px}
+p{margin:0; max-width:68ch}
+.eyebrow{font:500 12px/1 var(--f-mono); letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
+.intro{display:flex; flex-direction:column; gap:14px}
+.note{font-size:14px; color:var(--muted)}
+a{color:var(--accent)}
+.decision{display:flex; flex-direction:column; gap:8px; background:var(--panel); border:1px solid var(--line); border-left:4px solid var(--a-tag); border-radius:8px; padding:16px 18px}
+
+.dir{display:flex; flex-direction:column; gap:20px; border-top:1px solid var(--line); padding-top:32px}
+.dir-head{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:24px}
+.dir-head > div{min-width:0; display:flex; flex-direction:column; gap:10px}
+.pick{display:inline-block; font:500 12px/1 var(--f-mono); letter-spacing:.08em; text-transform:uppercase;
+  color:var(--accent); border:1px solid var(--accent); border-radius:999px; padding:6px 10px; width:max-content}
+.frames{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px}
+figure{margin:0; display:flex; flex-direction:column; gap:8px; min-width:0}
+figcaption{font:400 12px/1.4 var(--f-mono); color:var(--muted)}
+.frame{aspect-ratio:16/9; max-width:100%; width:100%; position:relative; overflow:hidden; border-radius:6px;
+  container-type:inline-size; box-shadow:0 1px 0 var(--line), 0 8px 24px -16px rgba(0,0,0,.35)}
+.spec{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; background:var(--panel);
+  border:1px solid var(--line); border-radius:8px; padding:18px}
+.spec > div{min-width:0; display:flex; flex-direction:column; gap:6px; font-size:14px}
+.spec b{font:500 11px/1 var(--f-mono); letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.sw{display:flex; gap:6px; flex-wrap:wrap}
+.sw i{width:26px; height:26px; border-radius:4px; border:1px solid var(--line)}
+
+table{border-collapse:collapse; width:100%; font-size:14px; min-width:640px}
+th,td{text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top}
+th{font:500 11px/1.2 var(--f-mono); letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.tbl{overflow-x:auto; background:var(--panel); border:1px solid var(--line); border-radius:8px}
+.dots{font-family:var(--f-mono); letter-spacing:.15em; color:var(--accent)}
+.fixed{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 32px; padding:0; margin:0; list-style:none}
+.fixed li{min-width:0; font-size:15px; padding-left:16px; position:relative}
+.fixed li::before{content:""; position:absolute; left:0; top:.7em; width:6px; height:6px; border-radius:50%; background:var(--accent)}
+
+@media (max-width:860px){
+  .frames{grid-template-columns:minmax(0,1fr)}
+  .dir-head,.fixed{grid-template-columns:minmax(0,1fr)}
+  .spec{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* ---------- A · Shelf Talk ---------- */
+.A{background:var(--a-wall); color:var(--a-ink); font-family:"Barlow Condensed", "Arial Narrow", sans-serif}
+.A .shelf{position:absolute; left:0; right:0; bottom:16cqw; height:2.2cqw; background:var(--a-shelf)}
+.A .legs{position:absolute; left:16cqw; bottom:18.2cqw; width:14cqw; height:24cqw; background:var(--a-ink); clip-path:polygon(8% 0,92% 0,100% 100%,62% 100%,50% 30%,38% 100%,0 100%)}
+.A .string{position:absolute; left:29cqw; top:14cqw; width:9cqw; height:12cqw; border-left:.3cqw solid var(--a-ink); transform:skewX(-28deg); transform-origin:bottom}
+.A .ptag{position:absolute; left:33cqw; top:9cqw; background:var(--a-tag); color:var(--a-paper); padding:2.2cqw 3.6cqw 2.2cqw 5cqw;
+  clip-path:polygon(14% 0,100% 0,100% 100%,14% 100%,0 50%); font-weight:800; font-size:8.5cqw; line-height:1; transform:rotate(-6deg)}
+.A .ptag::before{content:""; position:absolute; left:4cqw; top:50%; width:1.6cqw; height:1.6cqw; margin-top:-.8cqw; border-radius:50%; background:var(--a-wall)}
+.A .hl{position:absolute; right:5cqw; top:7cqw; width:42cqw; font-weight:800; font-size:7.4cqw; line-height:.92; text-transform:uppercase; text-align:right}
+.A .bar{position:absolute; right:5cqw; bottom:4.5cqw; display:flex; gap:.5cqw; align-items:flex-end; height:6cqw}
+.A .bar i{display:block; width:.6cqw; height:100%; background:var(--a-ink)}
+.A .bar i:nth-child(3n){width:1.2cqw} .A .bar i:nth-child(4n){width:.3cqw}
+.A .sku{position:absolute; left:5cqw; bottom:5cqw; font:500 2.2cqw/1 "DM Mono", monospace; letter-spacing:.1em}
+
+.A .label{position:absolute; left:8cqw; right:8cqw; top:16cqw; background:var(--a-paper); border-top:2.4cqw solid var(--a-tag);
+  padding:3cqw 4cqw; display:grid; grid-template-columns:1fr auto; gap:1cqw 3cqw; box-shadow:0 1.2cqw 0 var(--a-shelf)}
+.A .label .k{font:500 2cqw/1 "DM Mono", monospace; letter-spacing:.12em; text-transform:uppercase; grid-column:1/-1}
+.A .label .n{font-weight:800; font-size:8cqw; line-height:.9; text-transform:uppercase}
+.A .label .d{font:500 3cqw/1.25 "Barlow Condensed", sans-serif; grid-column:1; max-width:52cqw}
+.A .label .seen{grid-column:2; grid-row:2/4; align-self:end; text-align:right; font:500 2cqw/1.4 "DM Mono", monospace; text-transform:uppercase}
+.A .label .seen strong{display:block; font:800 4.4cqw/1 "Barlow Condensed", sans-serif; color:var(--a-tag)}
+
+.A .rcpt{position:absolute; left:30cqw; width:40cqw; top:4cqw; bottom:0; background:var(--a-receipt); padding:3.5cqw 3.5cqw;
+  font:400 2.3cqw/1.6 "DM Mono", monospace; display:flex; flex-direction:column; gap:.6cqw;
+  -webkit-mask:linear-gradient(#000 0 0); box-shadow:0 0 0 .2cqw var(--a-shelf)}
+.A .rcpt .t{font:800 4.4cqw/1 "Barlow Condensed", sans-serif; text-align:center; text-transform:uppercase; margin-bottom:1cqw}
+.A .rcpt .r{display:flex; justify-content:space-between; gap:1cqw; white-space:nowrap}
+.A .rcpt .r span:first-child{overflow:hidden; text-overflow:clip}
+.A .rcpt .r.big{border-top:.25cqw dashed var(--a-ink); padding-top:1cqw; font-weight:500}
+.A .rcpt .r.hot{color:var(--a-tag); font-weight:500}
+.A .rcpt .src{margin-top:auto; font-size:1.7cqw; opacity:.7; text-align:center}
+.A .side{position:absolute; left:4cqw; top:8cqw; width:22cqw; font-weight:800; font-size:5.2cqw; line-height:.95; text-transform:uppercase}
+.A .side em{font-style:normal; color:var(--a-tag)}
+
+/* ---------- B · Moodboard ---------- */
+.B{background:var(--b-board); color:var(--b-ink); font-family:"Inter", sans-serif}
+.B .ph{position:absolute; border:1.1cqw solid var(--b-note); box-shadow:0 .8cqw 1.6cqw -0.6cqw rgba(26,22,34,.35)}
+.B .tape{position:absolute; width:9cqw; height:2.6cqw; background:var(--b-tape); opacity:.9}
+.B .serif{font-family:"Instrument Serif", Georgia, serif; font-weight:400}
+.B .hand{font-family:"Caveat", "Segoe Print", cursive; font-weight:600}
+.B .hl1{position:absolute; left:6cqw; top:30cqw; width:52cqw; font-size:8.4cqw; line-height:.95; font-style:italic}
+.B .mark{background:linear-gradient(transparent 55%, var(--b-hi) 55% 92%, transparent 92%)}
+.B .ring{position:absolute; border:.45cqw solid var(--b-ink); border-radius:50%; transform:rotate(-8deg)}
+.B .scrawl{position:absolute; font-size:3.6cqw; line-height:1.1}
+
+.B .card{position:absolute; left:14cqw; right:14cqw; top:8cqw; bottom:8cqw; background:var(--b-note); transform:rotate(-1.5deg);
+  padding:4cqw 5cqw; display:flex; flex-direction:column; gap:1.4cqw; box-shadow:0 1cqw 2.4cqw -1cqw rgba(26,22,34,.4)}
+.B .card .k{font:500 1.9cqw/1 "DM Mono", monospace; letter-spacing:.14em; text-transform:uppercase; opacity:.65}
+.B .card .n{font-size:8.6cqw; line-height:.95}
+.B .card .d{font-size:2.8cqw; line-height:1.4; max-width:52cqw}
+.B .card .hand{font-size:4cqw; margin-top:auto; transform:rotate(-2deg)}
+
+.B .chart{position:absolute; left:8cqw; right:8cqw; bottom:9cqw; top:20cqw; display:flex; align-items:flex-end; gap:5cqw}
+.B .chart div{flex:1; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; gap:1cqw; height:100%}
+.B .chart i{display:block; width:100%; background:var(--b-hi); border-radius:1cqw 1.6cqw .6cqw 1cqw; border:.35cqw solid var(--b-ink)}
+.B .chart span{font-size:3cqw}
+.B .ch-t{position:absolute; left:8cqw; top:6cqw; font-size:6cqw; font-style:italic}
+
+/* ---------- C · Feed ---------- */
+.C{background:var(--c-bg); color:var(--c-card); font-family:"Inter", sans-serif}
+.C .disp{font-family:"Bricolage Grotesque", "Segoe UI", sans-serif; font-weight:800; letter-spacing:-.02em}
+.C .search{position:absolute; left:8cqw; right:8cqw; top:9cqw; height:9cqw; background:var(--c-card); color:var(--c-ink); border-radius:5cqw;
+  display:flex; align-items:center; gap:2cqw; padding:0 3.5cqw; font-size:3.6cqw}
+.C .search .ico{width:3cqw; height:3cqw; border:.5cqw solid var(--c-grey); border-radius:50%; flex:none}
+.C .caret{display:inline-block; width:.35cqw; height:4cqw; background:var(--c-pink); vertical-align:middle; margin-left:.4cqw}
+.C .sugg{position:absolute; left:11cqw; right:11cqw; top:20cqw; background:var(--c-card); color:var(--c-ink); border-radius:2cqw; padding:1.6cqw 3cqw;
+  font-size:2.7cqw; line-height:2; opacity:.96}
+.C .sugg b{font-weight:600}
+.C .notif{position:absolute; right:6cqw; bottom:6cqw; width:44cqw; background:var(--c-card); color:var(--c-ink); border-radius:2.4cqw; padding:2cqw 2.6cqw;
+  display:flex; gap:2cqw; align-items:center; font-size:2.4cqw; line-height:1.3; box-shadow:0 1.4cqw 3cqw -1cqw rgba(0,0,0,.4)}
+.C .av{width:6cqw; height:6cqw; border-radius:50%; background:var(--c-pink); flex:none}
+.C .hlC{position:absolute; left:6cqw; bottom:6cqw; width:40cqw; font-size:6.4cqw; line-height:.95}
+
+.C .post{position:absolute; left:20cqw; right:20cqw; top:6cqw; bottom:6cqw; background:var(--c-card); color:var(--c-ink); border-radius:2.6cqw;
+  padding:3cqw 3.6cqw; display:flex; flex-direction:column; gap:1.4cqw}
+.C .post .top{display:flex; align-items:center; gap:1.6cqw; font-size:2.2cqw; color:var(--c-grey)}
+.C .post .top .av{width:4cqw; height:4cqw}
+.C .post .n{font-size:6.6cqw; line-height:.95}
+.C .post .d{font-size:2.6cqw; line-height:1.4}
+.C .chips{display:flex; gap:1cqw; flex-wrap:wrap; margin-top:auto}
+.C .chips span{background:var(--c-soft); border-radius:3cqw; padding:.6cqw 1.8cqw; font-size:2cqw; font-weight:600}
+.C .chips span.on{background:var(--c-pink); color:var(--c-card)}
+.C .saved{position:absolute; right:3.6cqw; top:3cqw; width:3cqw; height:4cqw; background:var(--c-pink); clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%)}
+
+.C .dash{position:absolute; left:6cqw; right:6cqw; top:7cqw; bottom:7cqw; background:var(--c-card); color:var(--c-ink); border-radius:2.4cqw; padding:3cqw 3.6cqw;
+  display:grid; grid-template-columns:1fr 1fr; grid-template-rows:auto 1fr; gap:1cqw 3cqw}
+.C .dash .lbl{font-size:2cqw; color:var(--c-grey); text-transform:uppercase; letter-spacing:.08em; font-weight:600}
+.C .dash .big{font-size:7cqw; line-height:1}
+.C .dash svg{grid-column:1/-1; width:100%; height:100%}
+</style>
+
+<div class="wrap">
+
+<header class="intro">
+  <span class="eyebrow">Channel bible · section 11 · visual identity</span>
+  <h1>Three ways the channel could look</h1>
+  <p>Each direction below is shown as three frames from the Alo Yoga pilot: the opening hook, the Concept Card, and a frame that carries numbers. The look we pick becomes the fixed palette, fonts and motion rules for every video.</p>
+  <p class="note">The frames are sketches built in code, which is close to how the real videos will be made. Prices and numbers in them are placeholders, not researched facts.</p>
+  <div class="decision">
+    <span class="eyebrow">Decided 29 Nov 2026</span>
+    <p><strong>Shelf Talk is the base.</strong> Feed comes in for short bursts when something really happens online. Moodboard takes one section when we compare the "Alo girl" aesthetic with other brands' looks. All three keep the same navy ink, price-tag orange and condensed headline font, so they read as one channel.</p>
+  </div>
+</header>
+
+<!-- A -->
+<section class="dir" aria-labelledby="a-h">
+  <div class="dir-head">
+    <div>
+      <span class="eyebrow">Direction A</span>
+      <h2 id="a-h">Shelf Talk</h2>
+      <span class="pick">Base look</span>
+    </div>
+    <div>
+      <p>The language of a store: price tags, shelf labels, barcodes and receipts. Every brand is treated like a product on a shelf, and we read its label. Numbers always arrive as a receipt, so the "Receipts" device in the bible is built into the look itself.</p>
+      <p class="note">Why I'd pick it: I haven't seen it on the business channels we studied, it fits price, value and "what are you paying for" topics, and it's all flat shapes and type, which code renders reliably.</p>
+    </div>
+  </div>
+  <div class="frames">
+    <figure>
+      <div class="frame A" role="img" aria-label="Hook frame: leggings on a shelf with a bright orange price tag and the headline What are you paying for">
+        <div class="shelf"></div><div class="legs"></div><div class="string"></div>
+        <div class="ptag">$128</div>
+        <div class="hl">What are you actually paying for?</div>
+        <div class="sku">ALO-001 · IDENTITY</div>
+        <div class="bar"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <figcaption>Hook · the price tag swings in on the first word</figcaption>
+    </figure>
+    <figure>
+      <div class="frame A" role="img" aria-label="Concept Card as a shelf-edge label reading Identity marketing">
+        <div class="label">
+          <span class="k">Concept 001</span>
+          <span class="n">Identity marketing</span>
+          <span class="d">Selling who the customer wants to become, not what the product does.</span>
+          <span class="seen">Seen in<strong>Alo Yoga</strong></span>
+        </div>
+        <div class="shelf"></div>
+      </div>
+      <figcaption>Concept Card · a shelf label, numbered across the channel</figcaption>
+    </figure>
+    <figure>
+      <div class="frame A" role="img" aria-label="Numbers frame: a receipt that splits a legging price into fabric, making and the feeling">
+        <div class="side">Where the <em>money</em> goes</div>
+        <div class="rcpt">
+          <div class="t">Receipt</div>
+          <div class="r"><span>FABRIC</span><span>$ ??</span></div>
+          <div class="r"><span>MAKING + SHIPPING</span><span>$ ??</span></div>
+          <div class="r"><span>STORE + ADS</span><span>$ ??</span></div>
+          <div class="r hot"><span>THE FEELING</span><span>$ ??</span></div>
+          <div class="r big"><span>TOTAL</span><span>$128</span></div>
+          <div class="src">SOURCE TAG GOES HERE · 2026</div>
+        </div>
+      </div>
+      <figcaption>Numbers · each line prints in with a till sound</figcaption>
+    </figure>
+  </div>
+  <div class="spec">
+    <div><b>Palette</b><div class="sw"><i style="background:var(--a-wall)"></i><i style="background:var(--a-ink)"></i><i style="background:var(--a-tag)"></i><i style="background:var(--a-paper)"></i></div><span>Concrete grey, navy ink, price-tag orange</span></div>
+    <div><b>Type</b><span>Barlow Condensed for labels and headlines, DM Mono for receipts and sources</span></div>
+    <div><b>Motion</b><span>Tags swing, labels slide along the shelf, receipts print line by line, barcode-scan wipes between sections</span></div>
+    <div><b>Story scenes</b><span>Flat cut-shape people and places in the same three colours</span></div>
+  </div>
+</section>
+
+<!-- B -->
+<section class="dir" aria-labelledby="b-h">
+  <div class="dir-head">
+    <div>
+      <span class="eyebrow">Direction B</span>
+      <h2 id="b-h">Moodboard</h2>
+    </div>
+    <div>
+      <p>The look of Pinterest and "that girl" culture: photos taped to a soft board, handwritten marker notes, highlighter swipes and circles. It feels like someone pulling apart an aesthetic in their own notebook.</p>
+      <p class="note">The catch: it depends on photos. Brand and influencer photos raise rights questions, and AI photos of real people are off-limits under the bible, so we'd need illustrated stand-ins most of the time.</p>
+    </div>
+  </div>
+  <div class="frames">
+    <figure>
+      <div class="frame B" role="img" aria-label="Hook frame: taped photo placeholders on a lilac board with the italic headline the Alo girl isn't real">
+        <div class="ph" style="left:52cqw; top:6cqw; width:22cqw; height:28cqw; background:var(--b-photo1); transform:rotate(4deg)"></div>
+        <div class="ph" style="left:72cqw; top:20cqw; width:20cqw; height:24cqw; background:var(--b-photo2); transform:rotate(-5deg)"></div>
+        <div class="ph" style="left:6cqw; top:5cqw; width:30cqw; height:20cqw; background:var(--b-photo3); transform:rotate(-3deg)"></div>
+        <div class="tape" style="left:58cqw; top:4.5cqw; transform:rotate(-8deg)"></div>
+        <div class="tape" style="left:16cqw; top:3.5cqw; transform:rotate(6deg)"></div>
+        <div class="hl1 serif">the <span class="mark">Alo girl</span> isn't real.</div>
+        <div class="scrawl hand" style="left:60cqw; top:46cqw">← but you still want to be her</div>
+      </div>
+      <figcaption>Hook · photos drop in with tape, the marker writes on</figcaption>
+    </figure>
+    <figure>
+      <div class="frame B" role="img" aria-label="Concept Card as a pinned note card reading identity marketing with a handwritten note">
+        <div class="tape" style="left:44cqw; top:5cqw; transform:rotate(-3deg)"></div>
+        <div class="card">
+          <span class="k">Concept no. 1</span>
+          <span class="n serif">identity marketing</span>
+          <span class="d">Selling who the customer wants to become, not what the product does.</span>
+          <span class="hand">you buy the life → the leggings come free</span>
+        </div>
+      </div>
+      <figcaption>Concept Card · a note card pinned to the board</figcaption>
+    </figure>
+    <figure>
+      <div class="frame B" role="img" aria-label="Numbers frame: hand-drawn highlighter bars comparing three placeholder values">
+        <div class="ch-t serif">who searches for what</div>
+        <div class="chart">
+          <div><i style="height:40%"></i><span class="hand">brand A</span></div>
+          <div><i style="height:88%"></i><span class="hand">alo</span></div>
+          <div><i style="height:62%"></i><span class="hand">brand C</span></div>
+        </div>
+        <div class="ring" style="left:38cqw; top:17cqw; width:24cqw; height:10cqw"></div>
+      </div>
+      <figcaption>Numbers · highlighter bars, marker circles the answer</figcaption>
+    </figure>
+  </div>
+  <div class="spec">
+    <div><b>Palette</b><div class="sw"><i style="background:var(--b-board)"></i><i style="background:var(--b-ink)"></i><i style="background:var(--b-hi)"></i><i style="background:var(--b-photo2)"></i></div><span>Lilac board, ink, highlighter yellow, muted photo tones</span></div>
+    <div><b>Type</b><span>Instrument Serif italic headlines, Caveat for handwriting, Inter for small text</span></div>
+    <div><b>Motion</b><span>Things are pinned, peeled and taped; marker strokes draw on; slow parallax across the board</span></div>
+    <div><b>Story scenes</b><span>Illustrated "photos" in a soft paper style, close to the Felt Sense look</span></div>
+  </div>
+</section>
+
+<!-- C -->
+<section class="dir" aria-labelledby="c-h">
+  <div class="dir-head">
+    <div>
+      <span class="eyebrow">Direction C</span>
+      <h2 id="c-h">Feed</h2>
+    </div>
+    <div>
+      <p>Everything happens inside the phone: search bars typing, notifications, saved posts, comment threads, analytics cards. It's the world Maya lives in, so it reads instantly.</p>
+      <p class="note">The catch: many commentary channels already use fake notifications and tweets, so it's the least ownable. It's also the easiest for code to build, since it's all interface.</p>
+    </div>
+  </div>
+  <div class="frames">
+    <figure>
+      <div class="frame C" role="img" aria-label="Hook frame: a search bar typing how to become an alo girl with suggestions and a notification">
+        <div class="search"><span class="ico"></span><span>how to become an alo girl<span class="caret"></span></span></div>
+        <div class="sugg"><b>how to become an alo girl</b> in 30 days<br>how to become an alo girl <b>on a budget</b><br>why is everyone an alo girl</div>
+        <div class="hlC disp">Nobody searches for leggings.</div>
+        <div class="notif"><span class="av"></span><span><b>alo</b> started following you<br><span style="color:var(--c-grey)">2m</span></span></div>
+      </div>
+      <figcaption>Hook · the search bar types itself, suggestions drop</figcaption>
+    </figure>
+    <figure>
+      <div class="frame C" role="img" aria-label="Concept Card as a saved post card reading Identity marketing with topic chips">
+        <div class="post">
+          <div class="top"><span class="av"></span><span>concept · saved</span></div>
+          <span class="saved"></span>
+          <span class="n disp">Identity marketing</span>
+          <span class="d">Selling who the customer wants to become, not what the product does.</span>
+          <div class="chips"><span class="on">Alo Yoga</span><span>branding</span><span>concept 01</span></div>
+        </div>
+      </div>
+      <figcaption>Concept Card · a post that gets saved to a "concepts" folder</figcaption>
+    </figure>
+    <figure>
+      <div class="frame C" role="img" aria-label="Numbers frame: an analytics card with two placeholder metrics and a rising line">
+        <div class="dash">
+          <div><div class="lbl">searches · placeholder</div><div class="big disp">000k</div></div>
+          <div><div class="lbl">price · placeholder</div><div class="big disp">$000</div></div>
+          <svg viewBox="0 0 300 80" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 70 L40 64 L80 66 L120 52 L160 48 L200 30 L240 26 L300 8 L300 80 L0 80 Z" fill="#FFE1EE"></path>
+            <path d="M0 70 L40 64 L80 66 L120 52 L160 48 L200 30 L240 26 L300 8" fill="none" stroke="#FF3D8B" stroke-width="3"></path>
+            <circle cx="300" cy="8" r="5" fill="#FF3D8B"></circle>
+          </svg>
+        </div>
+      </div>
+      <figcaption>Numbers · an analytics card that counts up</figcaption>
+    </figure>
+  </div>
+  <div class="spec">
+    <div><b>Palette</b><div class="sw"><i style="background:var(--c-bg)"></i><i style="background:var(--c-card)"></i><i style="background:var(--c-pink)"></i><i style="background:var(--c-ink)"></i></div><span>Cobalt, white cards, notification pink</span></div>
+    <div><b>Type</b><span>Bricolage Grotesque for headlines, Inter for interface text</span></div>
+    <div><b>Motion</b><span>Typing, scrolling, pop-in notifications, swipe transitions like changing apps</span></div>
+    <div><b>Story scenes</b><span>Flat vector people seen through a phone frame</span></div>
+  </div>
+</section>
+
+<section class="dir" aria-labelledby="cmp-h">
+  <h2 id="cmp-h">Side by side</h2>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Test</th><th>A · Shelf Talk</th><th>B · Moodboard</th><th>C · Feed</th></tr></thead>
+      <tbody>
+        <tr><td>Looks unlike other business channels</td><td><span class="dots">●●●</span> rare look</td><td><span class="dots">●●○</span> used in lifestyle content</td><td><span class="dots">●○○</span> common in commentary</td></tr>
+        <tr><td>Feels native to Maya</td><td><span class="dots">●●○</span></td><td><span class="dots">●●●</span></td><td><span class="dots">●●●</span></td></tr>
+        <tr><td>Easy for Claude and Antigravity to build</td><td><span class="dots">●●●</span> flat shapes and type</td><td><span class="dots">●○○</span> needs many illustrated photos</td><td><span class="dots">●●●</span> pure interface</td></tr>
+        <tr><td>Rights risk</td><td>Low</td><td>Higher (photos)</td><td>Low (no real accounts or handles shown)</td></tr>
+        <tr><td>Works for luxury (Hermès) and food (Erewhon) too</td><td>Yes, every brand has a price</td><td>Best for fashion and beauty</td><td>Yes, but repeats fast</td></tr>
+        <tr><td>Built-in recurring device</td><td>Receipt, shelf label</td><td>Note card</td><td>Saved post</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">The directions can also be mixed: for example, Shelf Talk as the base, with a Feed-style phone frame only for moments that really happen online.</p>
+</section>
+
+<section class="dir" aria-labelledby="fix-h">
+  <h2 id="fix-h">Fixed whichever we pick</h2>
+  <ul class="fixed">
+    <li>16:9 at 1920×1080, readable on a phone at feed size</li>
+    <li>Motion graphics carry numbers and concepts</li>
+    <li>Illustration carries the story: people, places, moments</li>
+    <li>Brand footage only as framed evidence, a few seconds at a time</li>
+    <li>Every number on screen carries a source tag</li>
+    <li>One palette, two fonts, one transition language, locked in the bible</li>
+  </ul>
+</section>
+
+</div>

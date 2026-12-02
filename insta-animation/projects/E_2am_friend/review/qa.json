@@ -1,0 +1,15 @@
+{
+ "duration": 44.029,
+ "problems": [
+  {
+   "shot": "S2",
+   "issue": "shot is 9.8 s long",
+   "fix": "split it into two shots"
+  },
+  {
+   "shot": "S5",
+   "issue": "shot is 15.4 s long",
+   "fix": "split it into two shots"
+  }
+ ]
+}

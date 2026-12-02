@@ -1,0 +1,320 @@
+{
+ "dialogue": "stems/dialogue.wav",
+ "music": "stems/music.wav",
+ "out": "stems/mix.wav",
+ "duration": 115.755,
+ "lufs": -15,
+ "tp": -1.5,
+ "music_db": -10,
+ "duck_db": 5,
+ "kit": "D:/cluade-animations/studio/sfx/wyzowl",
+ "sfx": [
+  {
+   "id": "reverse-whoosh-short-strong",
+   "t": 2.8,
+   "db": -4,
+   "why": "TODAY -> calendar: zoom-blur cut"
+  },
+  {
+   "id": "impact-deep-hard",
+   "t": 7.004,
+   "db": -2,
+   "why": "\"$148\" hit"
+  },
+  {
+   "id": "pop-medium-in",
+   "t": 8.87,
+   "db": -10,
+   "why": "\"Twelve days of surprises\" lands"
+  },
+  {
+   "id": "props-box-open",
+   "t": 11.19,
+   "db": -8,
+   "why": "doors open"
+  },
+  {
+   "id": "whoosh-fast-hard",
+   "t": 13.045,
+   "db": -3,
+   "why": "whip into Haylo Hayley"
+  },
+  {
+   "id": "whoosh-fast-hard",
+   "t": 15.925,
+   "db": -3,
+   "why": "whip into the TikTok"
+  },
+  {
+   "id": "notification-message-in-clear",
+   "t": 16.005,
+   "db": -6,
+   "why": "TikTok notification pop"
+  },
+  {
+   "id": "swish-hard",
+   "t": 18.325,
+   "db": -4,
+   "why": "flash into Kiki Chanel"
+  },
+  {
+   "id": "impact-medium-hard",
+   "t": 18.325,
+   "db": -8,
+   "why": "flash hit"
+  },
+  {
+   "id": "impact-medium-hard",
+   "t": 20.501,
+   "db": -6,
+   "why": "\"stupid\" punch-in"
+  },
+  {
+   "id": "whoosh-medium-hard",
+   "t": 21.205,
+   "db": -5,
+   "why": "into the headlines"
+  },
+  {
+   "id": "foley-paper-touch",
+   "t": 23.147,
+   "db": -8,
+   "why": "paper"
+  },
+  {
+   "id": "sting-bold-short",
+   "t": 23.157,
+   "db": -5,
+   "why": "headline 1 slams"
+  },
+  {
+   "id": "foley-paper-touch",
+   "t": 23.808,
+   "db": -8,
+   "why": "paper"
+  },
+  {
+   "id": "impact-heavy-hard",
+   "t": 23.818,
+   "db": -5,
+   "why": "headline 2 slams"
+  },
+  {
+   "id": "foley-paper-touch",
+   "t": 24.109,
+   "db": -8,
+   "why": "paper"
+  },
+  {
+   "id": "impact-heavy-hard",
+   "t": 24.119,
+   "db": -4,
+   "why": "headline 3 slams"
+  },
+  {
+   "id": "whoosh-medium-soft",
+   "t": 25.661,
+   "db": -10,
+   "why": "date line draws"
+  },
+  {
+   "id": "data-number-land",
+   "t": 26.661,
+   "db": -6,
+   "why": "\"8 November\" lands"
+  },
+  {
+   "id": "money-register",
+   "t": 29.241,
+   "db": -4,
+   "why": "cash register on the refund"
+  },
+  {
+   "id": "whoosh-fast-hard",
+   "t": 30.01,
+   "db": -3,
+   "why": "whip into anna oop"
+  },
+  {
+   "id": "impact-heavy-hard",
+   "t": 32.114,
+   "db": -4,
+   "why": "\"caved\" punch-in"
+  },
+  {
+   "id": "digital-glitch-clear",
+   "t": 32.85,
+   "db": -4,
+   "why": "TMZ card glitch-in"
+  },
+  {
+   "id": "digital-glitch-subtle",
+   "t": 35.213,
+   "db": -5,
+   "why": "glitch into the TMZ clip"
+  },
+  {
+   "id": "impact-medium-hard",
+   "t": 36.191,
+   "db": -6,
+   "why": "\"haters\" punch-in"
+  },
+  {
+   "id": "digital-glitch-subtle",
+   "t": 36.653,
+   "db": -9,
+   "why": "question -> answer"
+  },
+  {
+   "id": "whoosh-medium-soft",
+   "t": 39.223,
+   "db": -9,
+   "why": "into the calmer half: clean cut"
+  },
+  {
+   "id": "pop-small-in",
+   "t": 42.047,
+   "db": -12,
+   "why": "easy-take row 1"
+  },
+  {
+   "id": "pop-small-in",
+   "t": 43.515,
+   "db": -12,
+   "why": "easy-take row 2"
+  },
+  {
+   "id": "pop-small-in",
+   "t": 45.315,
+   "db": -12,
+   "why": "easy-take row 3"
+  },
+  {
+   "id": "pop-small-in",
+   "t": 47.313,
+   "db": -12,
+   "why": "easy-take row 4"
+  },
+  {
+   "id": "impact-medium-soft",
+   "t": 49.527,
+   "db": -8,
+   "why": "\"Case closed.\""
+  },
+  {
+   "id": "riser-2s-strong",
+   "t": 51.237,
+   "db": -6,
+   "until": 51.217,
+   "why": "riser into \"Except\u2026\", cut dead to silence"
+  },
+  {
+   "id": "writing-marker-draw",
+   "t": 51.457,
+   "db": -14,
+   "why": "the easy take is crossed out"
+  },
+  {
+   "id": "impact-medium-soft",
+   "t": 54.179,
+   "db": -9,
+   "why": "brick on its plinth"
+  },
+  {
+   "id": "data-number-land",
+   "t": 60.204,
+   "db": -9,
+   "why": "price lands"
+  },
+  {
+   "id": "impact-medium-soft",
+   "t": 63.141,
+   "db": -9,
+   "why": "cloth on its plinth"
+  },
+  {
+   "id": "data-number-land",
+   "t": 66.912,
+   "db": -9,
+   "why": "price lands"
+  },
+  {
+   "id": "impact-medium-soft",
+   "t": 69.792,
+   "db": -9,
+   "why": "bag on its plinth"
+  },
+  {
+   "id": "whoosh-medium-soft",
+   "t": 74.892,
+   "db": -11,
+   "why": "the actual trash bag slides in"
+  },
+  {
+   "id": "boom-hit-soft",
+   "t": 78.716,
+   "db": -6,
+   "why": "\"Nobody got a refund.\""
+  },
+  {
+   "id": "impact-medium-firm",
+   "t": 81.77,
+   "db": -8,
+   "why": "\"Nobody.\""
+  },
+  {
+   "id": "impact-medium-soft",
+   "t": 88.339,
+   "db": -8,
+   "why": "\"\u2260 the problem\""
+  },
+  {
+   "id": "writing-pen-tick",
+   "t": 90.488,
+   "db": -9,
+   "why": "winner ticked"
+  },
+  {
+   "id": "writing-pen-tick",
+   "t": 90.788,
+   "db": -9,
+   "why": "winner ticked"
+  },
+  {
+   "id": "writing-pen-tick",
+   "t": 91.088,
+   "db": -9,
+   "why": "winner ticked"
+  },
+  {
+   "id": "boom-hit-soft",
+   "t": 92.309,
+   "db": -9,
+   "why": "Skims alone in the light"
+  },
+  {
+   "id": "tone-step-1",
+   "t": 96.65,
+   "db": -12,
+   "why": "plan step 1"
+  },
+  {
+   "id": "tone-step-2",
+   "t": 100.693,
+   "db": -12,
+   "why": "plan step 2"
+  },
+  {
+   "id": "tone-step-3",
+   "t": 103.207,
+   "db": -12,
+   "why": "plan step 3"
+  },
+  {
+   "id": "tone-step-4",
+   "t": 108.219,
+   "db": -12,
+   "why": "plan step 4"
+  }
+ ]
+}

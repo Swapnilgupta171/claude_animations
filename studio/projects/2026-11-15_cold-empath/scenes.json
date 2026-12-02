@@ -1,0 +1,369 @@
+{
+ "kit": 3,
+ "palette": "ink",
+ "warm_turn": {
+  "from_line": 9,
+  "to": "rose",
+  "over_lines": 3
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm",
+     "start": {
+      "light": 0.8
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "heartless",
+     "do": "cover",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "heartless",
+     "label": "heartless"
+    },
+    {
+     "show": "jar",
+     "on": "cold"
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "role": "feel",
+   "scene": "details",
+   "chapter": "what people see",
+   "cast": {
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "everything",
+     "do": "open"
+    },
+    {
+     "on": "still",
+     "nth": 2,
+     "do": "open2",
+     "key": true
+    }
+   ],
+   "options": {
+    "items": [
+     "cloud",
+     "heart"
+    ]
+   }
+  },
+  {
+   "lines": [
+    3
+   ],
+   "role": "feel",
+   "scene": "stage",
+   "chapter": "what she tells herself",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "react",
+     "do": "step_back",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "card",
+     "on": "react",
+     "label": "don't react"
+    },
+    {
+     "show": "card",
+     "on": "explain",
+     "label": "don't explain"
+    },
+    {
+     "show": "card",
+     "on": "let",
+     "label": "don't let in"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "role": "cost",
+   "scene": "umbrella",
+   "chapter": "what's really happening",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "sad"
+    }
+   },
+   "start": {
+    "shelter": 0.5
+   },
+   "beats": [
+    {
+     "on": "caring",
+     "do": "shelter_other"
+    },
+    {
+     "on": "hurt",
+     "do": "sad",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "heart",
+     "on": "nothing"
+    },
+    {
+     "show": "heart",
+     "on": "hurt",
+     "to": 0
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "cost",
+   "scene": "doorway",
+   "chapter": "what's really happening",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "open": 1
+   },
+   "beats": [
+    {
+     "on": "works",
+     "do": "door_close",
+     "key": true
+    },
+    {
+     "on": "dangerous",
+     "do": "sad",
+     "who": "other"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "cost",
+   "scene": "split",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm",
+     "start": {
+      "cover": 1
+     }
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "wall",
+     "do": "divider",
+     "key": true
+    },
+    {
+     "on": "gentle",
+     "do": "sad",
+     "who": "other"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "role": "feel",
+   "scene": "wide",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "quiet",
+     "do": "look_down"
+    },
+    {
+     "on": "safe",
+     "do": "eyes_close",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "ring",
+     "on": "safe"
+    }
+   ],
+   "options": {
+    "frost": 1
+   }
+  },
+  {
+   "lines": [
+    9
+   ],
+   "role": "fact",
+   "scene": "memory",
+   "chapter": "the truth",
+   "cast": {
+    "me": {
+     "preset": "child"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "emptiness",
+     "do": "thread_draw"
+    },
+    {
+     "on": "armour",
+     "do": "cover",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    10,
+    11
+   ],
+   "role": "help",
+   "scene": "doorway",
+   "chapter": "the truth",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "armour",
+     "do": "halo"
+    },
+    {
+     "on": "safe",
+     "do": "door_open",
+     "key": true
+    },
+    {
+     "on": "feel",
+     "do": "smile"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "jar",
+     "on": "keep"
+    },
+    {
+     "show": "jar",
+     "on": "safe",
+     "gone": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "role": "warm",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm",
+     "start": {
+      "cover": 1,
+      "light": 0.8,
+      "halo": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "welcome",
+     "do": "uncover",
+     "key": true
+    },
+    {
+     "on": "people",
+     "do": "smile"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "this",
+     "label": "heartless"
+    },
+    {
+     "show": "tag",
+     "on": "welcome",
+     "cross": true
+    }
+   ]
+  }
+ ]
+}

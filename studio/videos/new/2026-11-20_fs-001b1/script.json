@@ -1,0 +1,118 @@
+{
+  "title": "You See It Coming, Then Doubt It",
+  "series": "boundaries",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 2.0,
+  "gap": 0.35,
+  "music": "felt",
+  "hook_card": "SEE IT COMING. | THEN *DOUBT IT",
+  "hook_card_t": 2.2,
+  "cover": "You See It Coming, Then *Doubt It",
+  "cover_t": 2.0,
+  "lines": [
+    {
+      "text": "Some empaths see it coming, then talk themselves out of it.",
+      "caps": "SOME EMPATHS SEE | IT COMING, | THEN *TALK THEMSELVES | OUT OF IT.",
+      "speed": 1.02,
+      "gap": 0.35,
+      "vol": 1.0
+    },
+    {
+      "text": "Their story changed by one small detail.",
+      "caps": "THEIR STORY CHANGED | BY ONE SMALL | *DETAIL.",
+      "speed": 0.95,
+      "gap": 0.3,
+      "vol": 1.0
+    },
+    {
+      "text": "Your stomach dropped before your mind could explain.",
+      "caps": "YOUR STOMACH *DROPPED | BEFORE YOUR MIND | COULD EXPLAIN.",
+      "speed": 0.93,
+      "gap": 0.35,
+      "vol": 1.0
+    },
+    {
+      "text": "But you had no proof, so you stayed quiet.",
+      "caps": "BUT YOU HAD | NO *PROOF, | SO YOU STAYED | QUIET.",
+      "speed": 0.93,
+      "gap": 0.35,
+      "vol": 1.0
+    },
+    {
+      "text": "They called it paranoia. You called yourself too much.",
+      "caps": "THEY CALLED IT | *PARANOIA. | YOU CALLED YOURSELF | TOO MUCH.",
+      "speed": 0.95,
+      "gap": 0.5,
+      "vol": 1.0
+    },
+    {
+      "text": "In one study, people's bodies flinched at a rigged deck of cards,",
+      "caps": "IN ONE STUDY, | PEOPLE'S BODIES *FLINCHED | AT A RIGGED | DECK OF CARDS,",
+      "speed": 0.95,
+      "gap": 0.2,
+      "vol": 1.0
+    },
+    {
+      "text": "long before they could say why.",
+      "caps": "LONG BEFORE THEY | COULD SAY *WHY.",
+      "speed": 0.92,
+      "gap": 0.45,
+      "vol": 1.0
+    },
+    {
+      "text": "Your body does the math first. Proof comes later.",
+      "caps": "YOUR BODY DOES | THE MATH *FIRST. | PROOF COMES LATER.",
+      "speed": 0.93,
+      "gap": 0.75,
+      "vol": 1.0
+    },
+    {
+      "text": "But here's what nobody tells you.",
+      "caps": "BUT HERE'S WHAT | *NOBODY TELLS YOU.",
+      "speed": 0.95,
+      "gap": 0.75,
+      "vol": 1.0
+    },
+    {
+      "text": "You don't need proof to protect yourself.",
+      "caps": "YOU DON'T NEED | PROOF TO *PROTECT | YOURSELF.",
+      "speed": 0.88,
+      "gap": 0.5,
+      "vol": 1.0
+    },
+    {
+      "text": "A feeling is enough reason to close the door.",
+      "caps": "A FEELING IS | *ENOUGH REASON TO | CLOSE THE DOOR.",
+      "speed": 0.86,
+      "gap": 0.5,
+      "vol": 1.0
+    },
+    {
+      "text": "Send this to the empath who keeps doubting herself.",
+      "caps": "SEND THIS TO | THE EMPATH WHO | KEEPS *DOUBTING HERSELF.",
+      "speed": 0.92,
+      "gap": 0.3,
+      "vol": 1.0
+    }
+  ],
+  "sources": [
+    "Bechara, A., Damasio, H., Tranel, D. & Damasio, A. R. (1997). Deciding advantageously before knowing the advantageous strategy. Science 275, 1293-1295 (Iowa Gambling Task: skin-conductance responses to the risky decks appeared before participants could explain them).",
+    "Lived experience: r/CPTSD 'My hyper-vigilance is always right' https://www.reddit.com/r/CPTSD/comments/18myw9f/",
+    "Intuition as pattern recognition: Kahneman & Klein (2009), Conditions for intuitive expertise: https://thereader.mitpress.mit.edu/?p=10956"
+  ],
+  "post": {
+    "caption": "Your body does the math before your mind can explain it. You don't need proof to protect yourself.\n\nWhat's the red flag you saw first and talked yourself out of?",
+    "hashtags": [
+      "empath",
+      "intuition",
+      "trustyourgut",
+      "boundaries"
+    ]
+  },
+  "reel_lab": {
+    "variant": "FS-001B1",
+    "hook_type": "label"
+  }
+}

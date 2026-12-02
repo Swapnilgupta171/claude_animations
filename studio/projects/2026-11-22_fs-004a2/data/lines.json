@@ -1,0 +1,67 @@
+{
+ "duration": 35.73,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "He replied in two minutes. And you lost interest.",
+   "start": 0.15,
+   "end": 2.902
+  },
+  {
+   "i": 1,
+   "text": "He texts back. He keeps his plans. He asks about your day.",
+   "start": 3.302,
+   "end": 6.782
+  },
+  {
+   "i": 2,
+   "text": "And somehow, you feel nothing.",
+   "start": 7.082,
+   "end": 8.766
+  },
+  {
+   "i": 3,
+   "text": "The one who made you wait? You felt everything.",
+   "start": 9.266,
+   "end": 11.617
+  },
+  {
+   "i": 4,
+   "text": "That wasn't love. That was your body on alert.",
+   "start": 11.967,
+   "end": 14.548
+  },
+  {
+   "i": 5,
+   "text": "Therapists say: when love was never steady, calm feels strange.",
+   "start": 15.048,
+   "end": 18.893
+  },
+  {
+   "i": 6,
+   "text": "So you pick a small fight, just to feel something.",
+   "start": 19.343,
+   "end": 21.972
+  },
+  {
+   "i": 7,
+   "text": "It's not cruel. It's old fear, looking for what it knows.",
+   "start": 22.372,
+   "end": 25.732
+  },
+  {
+   "i": 8,
+   "text": "Next time calm feels boring, don't leave. Stay one more week.",
+   "start": 26.532,
+   "end": 30.35
+  },
+  {
+   "i": 9,
+   "text": "You're not hard to love. You're just new to safe.",
+   "start": 30.85,
+   "end": 33.43
+  }
+ ]
+}

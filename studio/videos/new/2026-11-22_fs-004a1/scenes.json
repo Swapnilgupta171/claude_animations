@@ -1,0 +1,292 @@
+{
+  "kit": 3,
+  "palette": "plum",
+  "warm_turn": {
+    "from_line": 8,
+    "to": "red",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "bench",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "happy"
+        }
+      },
+      "beats": [
+        {
+          "on": "bored",
+          "do": "lean_away",
+          "key": true
+        },
+        {
+          "on": "kind",
+          "do": "smile",
+          "who": "other"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "bored",
+          "label": "no spark"
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "asks",
+          "do": "look_up",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "card",
+          "on": "texts",
+          "label": "texts back"
+        },
+        {
+          "show": "card",
+          "on": "plans",
+          "label": "keeps plans"
+        },
+        {
+          "show": "card",
+          "on": "day",
+          "label": "asks about you"
+        }
+      ],
+      "chapter": "the kind one"
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "cost",
+      "scene": "wide",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "frost": true
+      },
+      "beats": [
+        {
+          "on": "nothing",
+          "do": "slump",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "jar",
+          "on": "nothing"
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "everything",
+          "do": "light_bright",
+          "key": true
+        },
+        {
+          "on": "alert",
+          "do": "divider"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "alert",
+          "label": "alarm, not love"
+        }
+      ],
+      "chapter": "the one who made you wait"
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "inner_window",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "therapists",
+          "do": "open"
+        },
+        {
+          "on": "strange",
+          "do": "thread_tangle",
+          "key": true
+        }
+      ],
+      "move": "rest"
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "details",
+      "cast": {
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "options": {
+        "items": [
+          "cloud",
+          "heart"
+        ]
+      },
+      "beats": [
+        {
+          "on": "fight",
+          "do": "open",
+          "key": true
+        },
+        {
+          "on": "feel",
+          "do": "sad",
+          "who": "other"
+        },
+        {
+          "on": "something",
+          "do": "open2"
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "fact",
+      "scene": "memory",
+      "cast": {
+        "me": "child",
+        "other": {
+          "preset": "woman",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "fear",
+          "do": "look_down",
+          "key": true
+        },
+        {
+          "on": "knows",
+          "do": "thread_draw"
+        }
+      ],
+      "chapter": "where it comes from",
+      "at": "scene",
+      "move": "drift",
+      "capY": 1560
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "chapter": "what helps",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "stay",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "card",
+          "on": "week",
+          "label": "one more week"
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "warm",
+      "scene": "bench",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "happy"
+        }
+      },
+      "beats": [
+        {
+          "on": "love",
+          "do": "ease_all"
+        },
+        {
+          "on": "safe",
+          "do": "smile",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "love",
+          "label": "no spark"
+        },
+        {
+          "show": "tag",
+          "on": "safe",
+          "label": "no spark",
+          "cross": true
+        }
+      ]
+    }
+  ]
+}

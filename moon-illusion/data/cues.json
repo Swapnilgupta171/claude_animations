@@ -1,0 +1,135 @@
+{
+ "duration": 41.898,
+ "cues": [
+  {
+   "t": 3.68,
+   "type": "tap",
+   "gain": 0.5
+  },
+  {
+   "t": 6.65,
+   "type": "snap",
+   "gain": 0.7
+  },
+  {
+   "t": 7.828,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 11.04,
+   "type": "gong",
+   "gain": 0.8
+  },
+  {
+   "t": 12.37,
+   "type": "tap",
+   "gain": 0.6
+  },
+  {
+   "t": 13.658,
+   "type": "swish",
+   "gain": 0.5
+  },
+  {
+   "t": 17.515,
+   "type": "thud",
+   "gain": 0.7
+  },
+  {
+   "t": 17.715,
+   "type": "thud",
+   "gain": 0.6
+  },
+  {
+   "t": 17.92,
+   "type": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 18.32,
+   "type": "snap",
+   "gain": 0.8
+  },
+  {
+   "t": 18.42,
+   "type": "swish",
+   "gain": 0.5
+  },
+  {
+   "t": 19.74,
+   "type": "tap",
+   "gain": 0.55
+  },
+  {
+   "t": 22.71,
+   "type": "whoosh",
+   "gain": 0.5
+  },
+  {
+   "t": 23.11,
+   "type": "woodblock",
+   "gain": 0.5
+  },
+  {
+   "t": 25.48,
+   "type": "tap",
+   "gain": 0.5
+  },
+  {
+   "t": 26.18,
+   "type": "woodblock",
+   "gain": 0.55
+  },
+  {
+   "t": 26.92,
+   "type": "woodblock",
+   "gain": 0.55
+  },
+  {
+   "t": 28.403,
+   "type": "thud",
+   "gain": 0.35
+  },
+  {
+   "t": 28.703,
+   "type": "thud",
+   "gain": 0.35
+  },
+  {
+   "t": 29.003,
+   "type": "thud",
+   "gain": 0.35
+  },
+  {
+   "t": 29.303,
+   "type": "thud",
+   "gain": 0.35
+  },
+  {
+   "t": 32.725,
+   "type": "tap",
+   "gain": 0.5
+  },
+  {
+   "t": 33.225,
+   "type": "woodblock",
+   "gain": 0.45
+  },
+  {
+   "t": 33.825,
+   "type": "woodblock",
+   "gain": 0.45
+  },
+  {
+   "t": 36.438,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 39.3,
+   "type": "snap",
+   "gain": 0.7
+  }
+ ]
+}

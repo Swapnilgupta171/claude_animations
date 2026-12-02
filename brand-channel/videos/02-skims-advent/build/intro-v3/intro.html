@@ -1,0 +1,446 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Step 2 intro v3</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,28,400..900;1,28,400..900&family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,700;1,800&family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&family=DM+Mono:wght@400;500&family=Anton&family=Inter:wght@400;500;600;700&display=block">
+<style>html,body{margin:0;background:#111;overflow:hidden}canvas{display:block}</style>
+<script>window.STILLS = { brick: "stills/prod_01.png", cloth: "stills/prod_02.png", pouch: "stills/prod_03.png", trash: "stills/trash_01.png",
+  hl_today: "stills/hl_today.png", hl_pagesix: "stills/hl_pagesix.png", hl_nyt: "stills/hl_nyt.png", hl_bloomberg: "stills/hl_bloomberg.png" };</script></head>
+<body><canvas id="cv" width="1920" height="1080"></canvas>
+<script>
+(async () => {
+const W = 1920, H = 1080, FLOOR = 840, L = 160;
+const cv = document.getElementById("cv"), x = cv.getContext("2d");
+const P = { hi:"#ECE9E4", lo:"#B7B0A7", ink:"#1D1B19", ink2:"#5E5852", soft:"#8C857C", orange:"#FF5A1F", paper:"#F4F2EE",
+  dHi:"#3A3531", dLo:"#121110", box:"#D3BBA3", boxLo:"#B79D84", boxTop:"#E3D2C0", boxSide:"#9E8670", recess:"#4A392D", tie:"#3E2E24" };
+// Typography is chosen by ?font= (see fonts.json): head = big text and quotes, body = labels and sources.
+const FONTS = await (await fetch("fonts.json")).json(); const FQ = new URLSearchParams(location.search).get("font") || "bible"; const FS = FONTS[FQ] || FONTS.bible;
+const SERIF = FS.head, SANS = FS.body, HEADFAM = FS.head.split(",")[0];
+if (FS.hw){ const fd = Object.getOwnPropertyDescriptor(CanvasRenderingContext2D.prototype, "font");   // regular (400) head text becomes FS.hw; explicit 500/600/700 stay lighter, so a screen can have hierarchy
+  Object.defineProperty(x, "font", { set(v){ if (v.includes(HEADFAM)) v = v.replace(/(^|\s)400(?=\s)/, "$1" + FS.hw); fd.set.call(this, v); }, get(){ return fd.get.call(this); } }); }
+const TL = await (await fetch("timeline_v3.json")).json();
+await Promise.all([`${FS.hw || 400} 100px ${SERIF}`, `italic ${FS.hw || 400} 100px ${SERIF}`, `700 80px ${SERIF}`, `400 30px ${SANS}`, `500 30px ${SANS}`, `600 30px ${SANS}`, `italic 700 30px ${SANS}`].map(f => document.fonts.load(f).catch(() => {})));
+await document.fonts.ready;
+/* ---------- helpers ---------- */
+const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const pr = (t, a, b) => cl((t - a) / (b - a));
+const eo = p => 1 - Math.pow(1 - cl(p), 4);
+const eio = p => { p = cl(p); return p < .5 ? 4*p*p*p : 1 - Math.pow(-2*p + 2, 3) / 2; };
+const lerp = (a, b, p) => a + (b - a) * p;
+const fade = (t, a, b, c, d) => pr(t, a, b) * (1 - pr(t, c, d));
+function rr(x0, y0, w, h, r){ x.beginPath(); x.moveTo(x0 + r, y0); x.arcTo(x0 + w, y0, x0 + w, y0 + h, r); x.arcTo(x0 + w, y0 + h, x0, y0 + h, r); x.arcTo(x0, y0 + h, x0, y0, r); x.arcTo(x0, y0, x0 + w, y0, r); x.closePath(); }
+function txt(t, x0, y0, { w = 400, s = 60, f = SERIF, c = P.ink, a = "left", b = "alphabetic", ls = 0, it = false } = {}){
+  x.font = `${it ? "italic " : ""}${w} ${s}px ${f}`; x.fillStyle = c; x.textAlign = a; x.textBaseline = b;
+  if ("letterSpacing" in x) x.letterSpacing = ls + "px"; x.fillText(t, x0, y0); if ("letterSpacing" in x) x.letterSpacing = "0px"; }
+function alpha(a, fn){ if (a <= 0) return; x.save(); x.globalAlpha *= cl(a); fn(); x.restore(); }
+// text revealed from below through a mask (the "rise" reveal)
+function rise(p, x0, y0, h, fn){ if (p <= 0) return; const e = eo(p); x.save(); x.beginPath(); x.rect(-200, y0 - h, W + 400, h + h * .35); x.clip(); x.translate(0, (1 - e) * h * .9); x.globalAlpha *= cl(p * 1.5); fn(); x.restore(); }
+function cam(s, fx, fy, fn){ x.save(); x.translate(W/2, H/2); x.scale(s, s); x.translate(-fx, -fy); fn(); x.restore(); }
+function source(t, a, dark = false){ alpha(a, () => txt(t, L, H - 56, { w: 400, s: 20, f: SANS, c: dark ? "rgba(237,233,227,.55)" : P.soft })); }
+
+/* ---------- sets ---------- */
+function studio(cx = W * .58, cy = H * .4){ const g = x.createRadialGradient(cx, cy, 60, cx, cy, 1350); g.addColorStop(0, P.hi); g.addColorStop(1, P.lo); x.fillStyle = g; x.fillRect(0, 0, W, H);
+  const f = x.createLinearGradient(0, FLOOR - 160, 0, H); f.addColorStop(0, "rgba(70,58,46,0)"); f.addColorStop(.45, "rgba(70,58,46,.07)"); f.addColorStop(1, "rgba(70,58,46,.16)"); x.fillStyle = f; x.fillRect(0, FLOOR - 160, W, H); }
+function darkStudio(cx = W * .62, cy = H * .42){ const g = x.createRadialGradient(cx, cy, 40, cx, cy, 1250); g.addColorStop(0, P.dHi); g.addColorStop(1, P.dLo); x.fillStyle = g; x.fillRect(0, 0, W, H); }
+function shadow(cx, cy, rx, ry, a = .35){ x.save(); x.translate(cx, cy); x.scale(1, ry / rx); const g = x.createRadialGradient(0, 0, 0, 0, 0, rx); g.addColorStop(0, `rgba(35,25,16,${a})`); g.addColorStop(.6, `rgba(35,25,16,${a * .35})`); g.addColorStop(1, "rgba(35,25,16,0)"); x.fillStyle = g; x.fillRect(-rx, -rx, rx * 2, rx * 2); x.restore(); }
+function spotlight(cx, top, w, a){ alpha(a, () => { const g = x.createRadialGradient(cx, top + 180, 10, cx, top + 180, w); g.addColorStop(0, "rgba(255,250,242,.55)"); g.addColorStop(1, "rgba(255,250,242,0)"); x.fillStyle = g; x.fillRect(cx - w, top - w, w * 2, w * 2.4); }); }
+function sweep(x0, y0, w, h, p){ if (p <= 0 || p >= 1) return; x.save(); x.beginPath(); x.rect(x0, y0, w, h); x.clip(); const sx = lerp(x0 - w * .6, x0 + w * 1.2, p); const g = x.createLinearGradient(sx, y0, sx + w * .35, y0 + h); g.addColorStop(0, "rgba(255,255,255,0)"); g.addColorStop(.5, "rgba(255,255,255,.28)"); g.addColorStop(1, "rgba(255,255,255,0)"); x.fillStyle = g; x.fillRect(x0, y0, w, h); x.restore(); }
+function box3d(cx, by, w, h, d, front, top, side){
+  x.fillStyle = side; x.beginPath(); x.moveTo(cx + w/2, by - h); x.lineTo(cx + w/2 + d, by - h - d * .5); x.lineTo(cx + w/2 + d, by - d * .5); x.lineTo(cx + w/2, by); x.closePath(); x.fill();
+  x.fillStyle = top; x.beginPath(); x.moveTo(cx - w/2, by - h); x.lineTo(cx - w/2 + d, by - h - d * .5); x.lineTo(cx + w/2 + d, by - h - d * .5); x.lineTo(cx + w/2, by - h); x.closePath(); x.fill();
+  x.fillStyle = front; x.fillRect(cx - w/2, by - h, w, h); }
+function vgrad(y0, y1, a, b){ const g = x.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, a); g.addColorStop(1, b); return g; }
+
+/* ---------- objects ---------- */
+function hairTie(cx, cy, r = 24, rot = 0){ x.save(); x.translate(cx, cy); x.rotate(rot); x.scale(1, .55);
+  x.strokeStyle = P.tie; x.lineWidth = r * .42; x.beginPath(); x.arc(0, 0, r, 0, 7); x.stroke();
+  x.strokeStyle = "rgba(255,240,225,.22)"; x.lineWidth = r * .12; x.beginPath(); x.arc(0, -r * .08, r, Math.PI * 1.1, Math.PI * 1.75); x.stroke(); x.restore(); }
+function pin(cx, cy, rot = 0){ x.save(); x.translate(cx, cy); x.rotate(rot); x.strokeStyle = "#2E2C2A"; x.lineWidth = 5; x.lineCap = "round"; x.beginPath(); x.moveTo(-30, -3); x.lineTo(30, -3); x.quadraticCurveTo(36, 0, 30, 4); x.lineTo(-26, 5); x.stroke(); x.restore(); }
+function charm(cx, cy){ x.save(); x.translate(cx, cy); x.strokeStyle = "#9A948C"; x.lineWidth = 4; x.beginPath(); x.arc(0, -22, 13, 0, 7); x.stroke(); x.fillStyle = vgrad(cy - 10, cy + 40, "#E6D6C4", "#BFA68D"); rr(-19, -8, 38, 46, 9); x.fill(); x.restore(); }
+function calendar(cx, by, s, openP, sw = 0){ x.save(); x.translate(cx, by); x.scale(s, s);
+  const w = 600, h = 440, d = 64;
+  shadow(30, 4, 420, 40, .38);
+  box3d(0, 0, w, h, d, vgrad(-h, 0, P.box, P.boxLo), P.boxTop, P.boxSide);
+  txt("SKIMS", 0, -h + 54, { w: 600, s: 26, f: SANS, c: "rgba(29,27,25,.82)", a: "center", ls: 10 });
+  txt("Accessories advent calendar", 0, -h + 88, { w: 400, s: 22, c: "rgba(29,27,25,.6)", a: "center", it: true });
+  const dw = 118, dh = 92, gx = 14, gy = 14, ox = -(4 * dw + 3 * gx) / 2, oy = -h + 116;
+  for (let i = 0; i < 12; i++){ const c = i % 4, r = Math.floor(i / 4), dx = ox + c * (dw + gx), dy = oy + r * (dh + gy);
+    const p = eio(cl(openP * 13 - i * .85));
+    x.fillStyle = vgrad(dy, dy + dh, "#3B2D23", P.recess); x.fillRect(dx, dy, dw, dh);
+    if (p > 0){ const k = i % 3; if (k === 0) hairTie(dx + dw/2, dy + dh/2 + 6, 26, .3); else if (k === 1) pin(dx + dw/2, dy + dh/2 + 4, .15); else charm(dx + dw/2, dy + dh/2); }
+    const fw = dw * (1 - p);
+    if (fw > 1){ x.fillStyle = vgrad(dy, dy + dh, "#E1CDB8", "#CDB49A"); x.fillRect(dx, dy, fw, dh);
+      x.fillStyle = "rgba(255,255,255,.35)"; x.fillRect(dx, dy, fw, 2); x.fillStyle = "rgba(60,40,25,.18)"; x.fillRect(dx, dy + dh - 2, fw, 2);
+      if (p < .3) alpha(1 - p / .3, () => txt(String(i + 1), dx + dw/2, dy + dh/2 + 13, { w: 400, s: 34, f: SANS, c: "rgba(29,27,25,.5)", a: "center" })); }
+  }
+  sweep(-w/2, -h, w, h, sw);
+  x.restore(); }
+function plinth(cx, w = 300, h = 250){ shadow(cx + 16, FLOOR + 4, w * .75, 26, .3); box3d(cx, FLOOR, w, h, 34, vgrad(FLOOR - h, FLOOR, "#F2EFEA", "#DCD7D0"), "#FAF8F5", "#CEC8C0"); return FLOOR - h; }
+function brick(cx, by){ shadow(cx + 10, by + 2, 190, 16, .4); box3d(cx, by, 300, 120, 40, vgrad(by - 120, by, "#D2402F", "#A92C20"), "#E25846", "#8E2318");
+  x.fillStyle = "#FFFFFF"; x.fillRect(cx - 92, by - 86, 184, 50); txt("Supreme", cx, by - 48, { w: 700, s: 40, f: SANS, c: "#C4301F", a: "center", it: true }); }
+function cloth(cx, by){ shadow(cx + 8, by + 2, 170, 14, .3);
+  x.fillStyle = vgrad(by - 70, by, "#F1F2F3", "#D6D9DC"); x.beginPath(); x.moveTo(cx - 150, by); x.quadraticCurveTo(cx - 160, by - 40, cx - 136, by - 66); x.lineTo(cx + 140, by - 62); x.quadraticCurveTo(cx + 158, by - 36, cx + 150, by); x.closePath(); x.fill();
+  x.strokeStyle = "rgba(0,0,0,.06)"; x.lineWidth = 2; x.beginPath(); x.moveTo(cx - 136, by - 34); x.lineTo(cx + 146, by - 30); x.stroke(); }
+function pouch(cx, by){ shadow(cx + 10, by + 2, 170, 16, .45);
+  const g = x.createLinearGradient(cx - 160, 0, cx + 160, 0); g.addColorStop(0, "#0F1012"); g.addColorStop(.38, "#2D3036"); g.addColorStop(.5, "#15171A"); g.addColorStop(1, "#08090A"); x.fillStyle = g;
+  x.beginPath(); x.moveTo(cx - 150, by); x.bezierCurveTo(cx - 190, by - 150, cx - 120, by - 250, cx - 46, by - 286); x.lineTo(cx - 20, by - 322); x.lineTo(cx + 4, by - 292); x.lineTo(cx + 28, by - 324); x.lineTo(cx + 52, by - 284); x.bezierCurveTo(cx + 130, by - 250, cx + 190, by - 150, cx + 150, by); x.closePath(); x.fill();
+  x.strokeStyle = "rgba(255,255,255,.14)"; x.lineWidth = 3; [[-80, -30, -50, -230], [10, -12, 2, -260], [86, -36, 60, -220]].forEach(([a1, b1, a2, b2]) => { x.beginPath(); x.moveTo(cx + a1, by + b1); x.quadraticCurveTo(cx + a1 + 28, by + (b1 + b2) / 2, cx + a2, by + b2); x.stroke(); });
+  x.strokeStyle = "#0B0C0D"; x.lineWidth = 8; x.lineCap = "round"; x.beginPath(); x.moveTo(cx - 20, by - 322); x.quadraticCurveTo(cx - 80, by - 380, cx - 62, by - 306); x.moveTo(cx + 28, by - 324); x.quadraticCurveTo(cx + 92, by - 380, cx + 74, by - 308); x.stroke(); }
+function phone(cx, cy, screen){ const w = 470, h = 940;
+  x.save(); x.shadowColor = "rgba(20,14,8,.45)"; x.shadowBlur = 70; x.shadowOffsetY = 30; x.fillStyle = "#18191B"; rr(cx - w/2, cy - h/2, w, h, 64); x.fill(); x.restore();
+  x.strokeStyle = "rgba(255,255,255,.12)"; x.lineWidth = 2; rr(cx - w/2 + 1, cy - h/2 + 1, w - 2, h - 2, 63); x.stroke();
+  const sx = cx - w/2 + 14, sy = cy - h/2 + 14, sw = w - 28, sh = h - 28; x.save(); rr(sx, sy, sw, sh, 52); x.clip(); x.translate(sx, sy); screen(sw, sh); x.restore();
+  x.fillStyle = "#0A0A0B"; rr(cx - 58, sy + 14, 116, 32, 16); x.fill(); }
+function clipScreen(id, who, quote, t, t0){ return (w, h) => {
+  const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, "#3A3430"); g.addColorStop(1, "#141211"); x.fillStyle = g; x.fillRect(0, 0, w, h);
+  [[.2, .2, 90, .06], [.8, .3, 120, .05], [.6, .14, 60, .07]].forEach(([bx, by, r, a]) => { const bg = x.createRadialGradient(w * bx, h * by, 0, w * bx, h * by, r); bg.addColorStop(0, `rgba(255,220,190,${a})`); bg.addColorStop(1, "rgba(255,220,190,0)"); x.fillStyle = bg; x.fillRect(0, 0, w, h); });
+  x.fillStyle = "rgba(205,180,155,.22)"; x.beginPath(); x.arc(w/2, h * .34, 68, 0, 7); x.fill(); x.beginPath(); x.moveTo(w/2 - 140, h * .66); x.bezierCurveTo(w/2 - 120, h * .42, w/2 + 120, h * .42, w/2 + 140, h * .66); x.fill();
+  hairTie(w/2 + 96, h * .5 + 6 * Math.sin((t - t0) * 2.4), 30, .4);
+  const gg = x.createLinearGradient(0, h * .55, 0, h); gg.addColorStop(0, "rgba(0,0,0,0)"); gg.addColorStop(1, "rgba(0,0,0,.75)"); x.fillStyle = gg; x.fillRect(0, h * .55, w, h * .45);
+  x.fillStyle = P.orange; rr(26, 68, 118, 34, 17); x.fill(); txt("Clip " + id, 85, 92, { w: 600, s: 19, f: SANS, c: "#fff", a: "center" });
+  txt(who, 30, h - 196, { w: 500, s: 21, f: SANS, c: "rgba(255,255,255,.7)" });
+  x.font = `italic 400 34px ${SERIF}`; x.fillStyle = "#FFFFFF"; x.textAlign = "left"; x.textBaseline = "alphabetic";
+  const words = quote.split(" "); let line = "", y = h - 146; for (const wd of words){ const test = line ? line + " " + wd : wd; if (x.measureText(test).width > w - 60 && line){ x.fillText(line, 30, y); line = wd; y += 44; } else line = test; } x.fillText(line, 30, y);
+  x.fillStyle = "rgba(255,255,255,.22)"; x.fillRect(30, h - 40, w - 60, 3); x.fillStyle = "#fff"; x.fillRect(30, h - 40, (w - 60) * cl((t - t0) / 3.6), 3); }; }
+function clipping(cx, cy, rot, outlet, head, hl, p, drift){ if (p <= 0) return; const e = eo(pr(p, 0, .3)), k = 1 + .55 * (1 - e); x.save(); x.globalAlpha = cl(p * 6); x.translate(cx, cy - drift); x.rotate(rot * (1 + 2.5 * (1 - e))); x.scale(k, k);   // v2: slams in (was a soft rise)
+  x.font = `700 84px ${SERIF}`; const hw = Math.max(560, x.measureText(head).width + 110);
+  x.shadowColor = "rgba(0,0,0,.5)"; x.shadowBlur = 40; x.shadowOffsetY = 18; x.fillStyle = "#F3F1EC"; x.fillRect(-hw/2, -120, hw, 240); x.shadowColor = "transparent";
+  txt(outlet, -hw/2 + 50, -58, { w: 600, s: 22, f: SANS, c: P.ink2 });
+  txt(head, -hw/2 + 50, 40, { w: 700, s: 84, c: P.ink });
+  if (hl){ const u = eo(pr(p, .35, .9)); x.fillStyle = P.orange; x.fillRect(-hw/2 + 50, 64, (hw - 100) * u, 6); }
+  x.restore(); }
+function hangTag(cx, top, rot, txtTop, price, a = 1, fill = "#F4F2EE", ink = P.ink){ alpha(a, () => { x.save(); x.translate(cx, top); x.rotate(rot);
+  x.save(); x.shadowColor = "rgba(40,28,18,.32)"; x.shadowBlur = 50; x.shadowOffsetY = 24; x.fillStyle = fill;
+  x.beginPath(); x.moveTo(-150, 70); x.lineTo(-90, 0); x.lineTo(90, 0); x.lineTo(150, 70); x.lineTo(150, 520); x.lineTo(-150, 520); x.closePath(); x.fill(); x.restore();
+  x.fillStyle = "rgba(0,0,0,.05)"; x.fillRect(-150, 500, 300, 20);
+  x.fillStyle = "#C9C2B8"; x.beginPath(); x.arc(0, 54, 17, 0, 7); x.fill(); x.fillStyle = "#6E675F"; x.beginPath(); x.arc(0, 54, 9, 0, 7); x.fill();
+  txt(txtTop, 0, 170, { w: 600, s: 22, f: SANS, c: ink, a: "center", ls: 8 });
+  txt(price, 0, 340, { w: 500, s: 120, c: ink, a: "center" });
+  x.fillStyle = ink; x.globalAlpha *= .25; x.fillRect(-90, 400, 180, 1.5); x.restore(); }); }
+function stroke(points, p, col, lw){ if (p <= 0) return; let len = 0; const seg = []; for (let i = 1; i < points.length; i++){ const d = Math.hypot(points[i][0] - points[i-1][0], points[i][1] - points[i-1][1]); seg.push(d); len += d; }
+  let rem = len * eo(p); x.strokeStyle = col; x.lineWidth = lw; x.lineCap = "round"; x.lineJoin = "round"; x.beginPath(); x.moveTo(points[0][0], points[0][1]);
+  for (let i = 1; i < points.length && rem > 0; i++){ const f = Math.min(1, rem / seg[i-1]); x.lineTo(lerp(points[i-1][0], points[i][0], f), lerp(points[i-1][1], points[i][1], f)); rem -= seg[i-1]; } x.stroke(); }
+
+/* ---------- v2 additions: word times, word-by-word pop captions, slams ---------- */
+const norm = w => String(w).toLowerCase().replace(/[^a-z0-9$']/g, "");
+function WT(vo, word, nth = 0){ const ws = (TL.words || {})[vo] || []; let k = 0; for (const w of ws) if (norm(w.w) === norm(word)){ if (k++ === nth) return w.s; } return null; }
+// words: [{w, t, hi}] with t relative to u; pops each word in on its time, wrapping at maxW
+function popWords(words, x0, y0, maxW, lh, o, u){
+  x.font = `${o.it ? "italic " : ""}${o.w || 400} ${o.s}px ${o.f || SERIF}`; const sp = x.measureText(" ").width;
+  let cx = x0, cy = y0; const pos = words.map((wd, i) => { const s = (i === 0 ? "“" : "") + wd.w + (i === words.length - 1 ? "”" : ""), ww = x.measureText(s).width;
+    if (cx + ww > x0 + maxW && cx > x0){ cx = x0; cy += lh; } const r = { s, x: cx, y: cy, ww }; cx += ww + sp; return r; });
+  words.forEach((wd, i) => { const p = pr(u, wd.t - .02, wd.t + .12); if (p <= 0) return; const e = eo(p), k = 1 + .3 * (1 - e), P0 = pos[i];
+    x.save(); x.globalAlpha *= cl(p * 3); x.translate(P0.x + P0.ww / 2, P0.y - o.s * .35); x.scale(k, k); x.translate(-(P0.x + P0.ww / 2), -(P0.y - o.s * .35));
+    txt(P0.s, P0.x, P0.y, { ...o, c: wd.hi ? P.orange : o.c }); x.restore(); }); }
+/* ---------- finish: grain + vignette + crossfades ---------- */
+const grain = document.createElement("canvas"); grain.width = grain.height = 256; { const g = grain.getContext("2d"), d = g.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4){ const v = Math.random() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } g.putImageData(d, 0, 0); }
+let grainPat = null;
+function finish(t){ const v = x.createRadialGradient(W/2, H/2, H * .45, W/2, H/2, H * 1.05); v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(15,10,6,.32)"); x.fillStyle = v; x.fillRect(0, 0, W, H);
+  if (!grainPat) grainPat = x.createPattern(grain, "repeat"); const f = Math.floor(t * 24); x.save(); x.globalAlpha = .045; x.globalCompositeOperation = "overlay"; x.translate((f * 73) % 256, (f * 151) % 256); x.fillStyle = grainPat; x.fillRect(-256, -256, W + 512, H + 512); x.restore(); }
+/* ===== Step 2 intro scenes (studio look from round 2). Times come from timeline.json. ===== */
+const HF = { x: 240, y: 70, w: 1440, h: 810, r: 18 };                 // horizontal clip frame (ffmpeg overlays the clip here)
+const FF = { x: 120, y: 40, w: 1680, h: 945, r: 14 };                 // v3: near full-screen frame (the TODAY statement)
+const PH = { cx: 660, top: 70, w: 470, h: 940 };                       // phone for vertical clips
+const PS = { x: PH.cx - PH.w / 2 + 14, y: PH.top + 14, w: PH.w - 28, h: PH.h - 28, r: 52 };   // phone screen
+const IMG = {};   // optional product stills: IMG.brick / cloth / pouch / calendar
+function tick(cx, cy, p, col){ stroke([[cx - 26, cy], [cx - 8, cy + 20], [cx + 30, cy - 26]], p, col, 6); }
+function cross(cx, cy, p, col){ stroke([[cx - 22, cy - 22], [cx + 22, cy + 22]], pr(p, 0, .5), col, 6); stroke([[cx + 22, cy - 22], [cx - 22, cy + 22]], pr(p, .5, 1), col, 6); }
+const LN = (vo, i) => TL.lines.filter(l => l.vo === vo)[i];             // narration line i of block vo
+const at = (vo, i) => LN(vo, i).start;
+const end = (vo, i) => LN(vo, i).end;
+
+function wrapText(s, x0, y0, maxW, lh, opts){ const f = opts.f || SERIF; x.font = `${opts.it ? "italic " : ""}${opts.w || 400} ${opts.s}px ${f}`;
+  const words = s.split(" "); let line = "", y = y0, out = [];
+  for (const wd of words){ const test = line ? line + " " + wd : wd; if (x.measureText(test).width > maxW && line){ out.push(line); line = wd; } else line = test; }
+  out.push(line); out.forEach((l, i) => txt(l, x0, y0 + i * lh, opts)); return out.length; }
+
+/* ---------- product drawing: photo still if available, else the round 2 stand-in ---------- */
+function product(kind, cx, by, s = 1){
+  const im = IMG[kind];
+  if (im && im.complete && im.naturalWidth){
+    // visible object bounds measured from each still's alpha: [x0, x1, y0, y1], and the drawn width on screen
+    const B = { brick: [109, 1336, 207, 925, 310], cloth: [81, 1152, 220, 1044, 290], pouch: [107, 1149, 34, 1226, 300], calendar: [79, 1171, 131, 1145, 520], trash: [203, 1046, 59, 1204, 250] }[kind];
+    const sw = B[1] - B[0], sh = B[3] - B[2], dw = B[4] * s, dh = dw * sh / sw;
+    shadow(cx + 8, by + 2, dw * .55, 14 * s, .32);
+    x.drawImage(im, B[0], B[2], sw, sh, cx - dw / 2, by - dh + 4 * s, dw, dh);
+    if (kind === "brick"){ const k = dw / sw, lx = cx - dw / 2 + (340 + 965 - 2 * B[0]) / 2 * k, ly = by - dh + 4 * s + ((410 + 765) / 2 - B[2]) * k;
+      txt("Supreme", lx, ly + 18 * k * 4, { w: 700, s: 150 * k * 1.1, f: SANS, c: "#C4301F", a: "center", it: true }); }
+    return; }
+  x.save(); x.translate(cx, by); x.scale(s, s); x.translate(-cx, -by);
+  if (kind === "brick") brick(cx, by); else if (kind === "cloth") cloth(cx, by); else if (kind === "pouch") pouch(cx, by); else calendar(cx, by, .8, 0);
+  x.restore(); }
+function trashBag(cx, by){ shadow(cx + 10, by + 2, 160, 14, .3);
+  x.fillStyle = vgrad(by - 300, by, "#4A4D52", "#2B2D30"); x.beginPath(); x.moveTo(cx - 140, by); x.bezierCurveTo(cx - 180, by - 140, cx - 110, by - 240, cx - 40, by - 270);
+  x.lineTo(cx, by - 300); x.lineTo(cx + 40, by - 270); x.bezierCurveTo(cx + 110, by - 240, cx + 180, by - 140, cx + 140, by); x.closePath(); x.fill();
+  x.strokeStyle = "rgba(255,255,255,.1)"; x.lineWidth = 3; x.beginPath(); x.moveTo(cx - 60, by - 30); x.quadraticCurveTo(cx - 40, by - 150, cx - 20, by - 240); x.stroke(); }
+
+/* ---------- clip scenes: frame + credit + what is said; the video itself is added in the edit ---------- */
+// v3: a number that counts up on the word it is said (proof beats), shown beside the clip
+const STAT = { K16: { word: "60", to: 60000000, label: "views of pure roasting." } };   // owner's note 0:46.7: counter + label share the caption line (no stacking)
+function statBadge(seg, u){ const st = STAT[seg.id]; if (!st) return; const w = (seg.words || []).find(w => norm(w.w) === norm(st.word)); if (!w) return;
+  const t0 = w.s - seg.start, p = pr(u, t0 - .05, t0 + .9); if (p <= 0) return; const n = Math.round(st.to * eo(p)), k = 1 + .25 * (1 - eo(pr(u, t0 - .05, t0 + .25)));
+  const xr = HF.x + HF.w, y = 1004; x.font = `italic 400 44px ${SERIF}`; const lw = x.measureText(st.label).width;
+  alpha(pr(u, t0 + .15, t0 + .5), () => txt(st.label, xr, y, { w: 400, s: 44, c: P.ink, a: "right", it: true }));
+  x.save(); x.globalAlpha *= cl(p * 5); x.translate(xr - lw - 22, y); x.scale(k, k); txt(n.toLocaleString("en-US"), 0, 0, { w: 800, s: 60, c: P.orange, a: "right" }); x.restore(); }
+function clipScene(seg, u){
+  const qa = pr(u, .05, .35);
+  if (seg.shape === "f"){   // v3: the statement, almost full-screen on dark, credit underneath
+    darkStudio(W * .5, H * .45);
+    x.save(); x.shadowColor = "rgba(0,0,0,.6)"; x.shadowBlur = 80; x.shadowOffsetY = 20; x.fillStyle = "#0A0A0A"; rr(FF.x, FF.y, FF.w, FF.h, FF.r); x.fill(); x.restore();
+    alpha(qa, () => { x.fillStyle = P.orange; x.fillRect(FF.x, 1010, 5, 28); txt(seg.credit, FF.x + 20, 1034, { w: 500, s: 24, f: SANS, c: "rgba(237,233,227,.7)" }); });
+    return; }
+  studio(W * .5, H * .4);
+  if (seg.shape === "h"){ statBadge(seg, u);
+    x.save(); x.shadowColor = "rgba(30,20,12,.42)"; x.shadowBlur = 70; x.shadowOffsetY = 26; x.fillStyle = "#121110"; rr(HF.x, HF.y, HF.w, HF.h, HF.r); x.fill(); x.restore();
+    alpha(qa, () => { x.fillStyle = P.orange; x.fillRect(HF.x, 912, 5, 28); txt(seg.credit, HF.x + 20, 936, { w: 500, s: 24, f: SANS, c: P.ink2 }); });
+    if (seg.qwords) popWords(seg.qwords[0], HF.x, 1004, 1440, 56, { w: 400, s: 44, c: P.ink, it: true }, u);
+    else rise(pr(u, .4, 1.1), HF.x, 1010, 56, () => txt("“" + seg.quote + "”", HF.x, 1004, { w: 400, s: 44, c: P.ink, it: true }));
+  } else {
+    x.save(); x.shadowColor = "rgba(20,14,8,.45)"; x.shadowBlur = 70; x.shadowOffsetY = 30; x.fillStyle = "#18191B"; rr(PH.cx - PH.w / 2, PH.top, PH.w, PH.h, 64); x.fill(); x.restore();
+    x.strokeStyle = "rgba(255,255,255,.12)"; x.lineWidth = 2; rr(PH.cx - PH.w / 2 + 1, PH.top + 1, PH.w - 2, PH.h - 2, 63); x.stroke();
+    x.fillStyle = "#0B0B0C"; rr(PS.x, PS.y, PS.w, PS.h, PS.r); x.fill();
+    const parts = seg.quote.split("|"), split = seg.parts.length > 1 ? seg.parts[1].at - seg.start : 1e9;
+    const k = u < split ? 0 : 1, q = parts[Math.min(k, parts.length - 1)], ku = k ? u - split : u;
+    let who = seg.credit, line = q; const m = q.match(/^([^:]+): (.*)$/); if (m){ who = m[1]; line = m[2]; }
+    alpha(pr(ku, .02, .3), () => { x.fillStyle = P.orange; x.fillRect(1040, 404, 5, 28); txt(who, 1060, 428, { w: 500, s: 26, f: SANS, c: P.ink2 }); });
+    if (seg.qwords) popWords(seg.qwords[Math.min(k, seg.qwords.length - 1)], 1040, 520, 720, 76, { w: 400, s: 62, c: P.ink, it: true }, u);
+    else rise(pr(ku, .25, 1), 1040, 520, 300, () => wrapText("“" + line + "”", 1040, 520, 720, 76, { w: 400, s: 62, c: P.ink, it: true }));
+    if (m) alpha(qa, () => txt(seg.credit, 1040, 1010, { w: 400, s: 22, f: SANS, c: P.soft }));
+  }
+}
+
+/* ---------- v3 montage: the real headlines (cropped from the TODAY broadcast) slam in one by one, then line up ---------- */
+const HL = [
+  { k: "hl_today",     w: 985,  h: 248, mark: [105, 470, 170] },   // mark = [x0, x1, y] in the still: orange underline under the key words
+  { k: "hl_pagesix",   w: 1168, h: 245, mark: [190, 522, 170] },
+  { k: "hl_nyt",       w: 1162, h: 255, mark: [690, 880, 232] },
+  { k: "hl_bloomberg", w: 1080, h: 242, mark: [105, 405, 146] }];
+const HL_T = [0, 1.15, 2.3, 3.45], HL_WALL = 4.55;   // card hit times and the line-up, seconds into the montage
+function montage(seg, u){
+  darkStudio(W * .5, H * .5);
+  HL_T.forEach(t0 => { const p = pr(u, t0, t0 + .55); if (p > 0 && p < 1) alpha((1 - p) * .4, () => { const g = x.createRadialGradient(W / 2, H / 2, 60, W / 2, H / 2, 1150);
+    g.addColorStop(0, "rgba(255,90,31,.55)"); g.addColorStop(1, "rgba(255,90,31,0)"); x.fillStyle = g; x.fillRect(0, 0, W, H); }); });
+  const wall = eio(pr(u, HL_WALL, HL_WALL + .5));
+  HL.forEach((c, i) => { const t0 = HL_T[i]; if (u < t0) return; const age = u - t0, slam = eo(pr(age, 0, .18));
+    let lev = 0; for (let j = i + 1; j < HL.length; j++) lev += eio(pr(u, HL_T[j], HL_T[j] + .25));
+    const s0 = 1480 / c.w, R0 = [-.022, .016, -.012, .018][i];
+    let sc = s0 * (1 + .5 * (1 - slam)) * (1 + .03 * Math.min(age, 1.15)) * (1 - .1 * lev), cx = W / 2 + [-20, 30, -30, 20][i] * lev, cy = H / 2 + 10 - 150 * lev, rot = R0 * (1 + 3 * (1 - slam)), dim = Math.min(.62, .3 * lev);
+    const ty = 150 + i * 235, ts = 980 / c.w;   // line-up: one column, like the broadcast board
+    sc = lerp(sc, ts, wall); cx = lerp(cx, W / 2, wall); cy = lerp(cy, ty, wall); rot = lerp(rot, 0, wall); dim = lerp(dim, 0, wall);
+    x.save(); x.globalAlpha *= cl(age * 12); x.translate(cx, cy); x.rotate(rot); x.scale(sc, sc);
+    x.save(); x.shadowColor = "rgba(0,0,0,.65)"; x.shadowBlur = 60 / sc; x.shadowOffsetY = 24 / sc; x.fillStyle = "#fff"; x.fillRect(-c.w / 2, -c.h / 2, c.w, c.h); x.restore();
+    const im = IMG[c.k]; if (im && im.naturalWidth) x.drawImage(im, -c.w / 2, -c.h / 2, c.w, c.h);
+    const mp = Math.max(eo(pr(age, .3, .7)), wall); if (mp > 0){ x.fillStyle = P.orange; x.fillRect(-c.w / 2 + c.mark[0], -c.h / 2 + c.mark[2], (c.mark[1] - c.mark[0]) * mp, 9); }
+    if (dim > 0){ x.fillStyle = `rgba(10,9,8,${dim})`; x.fillRect(-c.w / 2, -c.h / 2, c.w, c.h); }
+    x.restore(); });
+  const n = HL_T.filter(t0 => u >= t0).length;
+  alpha(1 - wall, () => txt(`HEADLINE ${String(n).padStart(2, "0")} / 04`, L - 60, 96, { w: 600, s: 22, f: SANS, c: "rgba(237,233,227,.6)", ls: 4 }));
+  source("Headlines as shown on TODAY, November 2026", pr(u, .3, .8), true);
+}
+
+/* ---------- v1: the calendar, the price, the opening ---------- */
+function v1(t){
+  studio();
+  const t0 = at("v1", 0), tP = at("v1", 1), tS = at("v1", 2), tO = at("v1", 3), tE = end("v1", 3);
+  const push = eio(pr(t, t0, tE)), toPrice = eio(pr(t, tP - .4, tP + .6)), toOpen = eio(pr(t, tO - .3, tO + .9));
+  cam(1 + .06 * push + .22 * toOpen, 1060 - 260 * toPrice * (1 - toOpen) + 120 * toOpen, 560 - 80 * toOpen, () => {
+    const by = FLOOR + 10;
+    calendar(1180, by, 1, pr(t, tO + .1, tE + .2), pr(t, t0 + .4, t0 + 2.4));
+    for (let i = 0; i < 4; i++){ const p = eio(pr(t, tO + 1.2 + i * .2, tO + 2 + i * .2)); if (p <= 0) continue;
+      const ex = 1180 + [-420, -330, 420, 520][i], ey = by + 30 + i * 6; shadow(ex, ey + 6, 40 * p, 8, .3 * p); alpha(p, () => hairTie(ex, ey - (1 - p) * 60, 22, i)); }
+  });
+  const ta = 1 - pr(t, tO - .3, tO + .2);
+  alpha(ta, () => {
+    rise(pr(t, t0 + .3, t0 + 1.2), L, 300, 40, () => txt("Skims accessories advent calendar, 2026", L, 300, { w: 500, s: 30, f: SANS, c: P.ink2 }));
+    { const tH = WT("v1", "$148") ?? WT("v1", "hundred") ?? tP, sp = pr(t, tH - .02, tH + .16); if (sp > 0){ const e = eo(sp), k = 1 + .7 * (1 - e); x.save(); x.globalAlpha *= cl(sp * 4);
+      x.translate(L + 230, 470); x.scale(k, k); x.translate(-(L + 230), -470); txt("$", L, 470, { w: 400, s: 90, c: P.ink }); txt("148", L + 62, 560, { w: 400, s: 250, c: P.ink }); x.restore(); } }
+    rise(pr(t, tS, tS + .9), L, 660, 70, () => txt("Twelve days of “surprises.”", L, 660, { w: 400, s: 58, c: P.ink, it: true }));
+  });
+  rise(pr(t, tO, tO + .8), L, 230, 80, () => alpha(1 - pr(t, tE + .1, tE + .4), () => txt("Then people opened it.", L, 230, { w: 400, s: 70, c: P.ink, it: true })));
+  source("Price: The Daily Beast, 9 Nov 2026", fade(t, tP + .5, tP + 1, tO - .4, tO));
+}
+
+/* ---------- v2: the headlines, then ten days to a refund ---------- */
+function v2(t){
+  const tR = at("v2", 3), dk = 1 - eio(pr(t, tR - .3, tR + .4));
+  if (dk < 1){ studio(W * .5, H * .38);
+    const p0 = eio(pr(t, tR - .1, tR + .8));
+    alpha(p0, () => {
+      // date strip: 29 Oct -> 8 Nov
+      const x0 = 360, x1 = 1560, y = 560, lp = eio(pr(t, tR + .5, tR + 2));
+      x.fillStyle = "rgba(29,27,25,.25)"; x.fillRect(x0, y, (x1 - x0) * lp, 2);
+      x.fillStyle = P.ink; x.beginPath(); x.arc(x0, y + 1, 9, 0, 7); x.fill();
+      if (lp > .98){ x.fillStyle = P.orange; x.beginPath(); x.arc(x1, y + 1, 11, 0, 7); x.fill(); }
+      txt("29", x0, y - 60, { w: 400, s: 150, c: P.ink, a: "center" }); txt("October · on sale", x0, y + 70, { w: 500, s: 26, f: SANS, c: P.ink2, a: "center" });
+      rise(pr(t, tR + 1.6, tR + 2.4), x1, y - 60, 150, () => txt("8", x1, y - 60, { w: 400, s: 150, c: P.orange, a: "center" }));
+      rise(pr(t, tR + 1.8, tR + 2.6), x1, y + 70, 36, () => txt("November · refunds", x1, y + 70, { w: 500, s: 26, f: SANS, c: P.ink2, a: "center" }));
+      rise(pr(t, tR + 1, tR + 1.8), (x0 + x1) / 2, y - 24, 50, () => txt("about ten days", (x0 + x1) / 2, y - 24, { w: 400, s: 44, c: P.ink, a: "center", it: true }));
+      rise(pr(t, tR + 2.8, tR + 3.6), W / 2, 850, 70, () => txt("Full refund or store credit, offered to every buyer.", W / 2, 850, { w: 400, s: 50, c: P.ink, a: "center" }));
+      source("Refund: Skims statement to TODAY, 8 Nov 2026", pr(t, tR + 2.8, tR + 3.4));
+    }); }
+  if (dk > 0) alpha(dk, () => {
+    darkStudio(); const d = (t - at("v2", 0)) * 9;
+    clipping(720, 330, -.035, "Page Six, November 2026", "“Scam”", true, pr(t, (WT("v2", "scam") ?? at("v2", 1)) - .03, (WT("v2", "scam") ?? at("v2", 1)) + .57), d * .6);
+    clipping(1250, 560, .025, "The Daily Beast, November 2026", "Humiliating backlash", false, pr(t, (WT("v2", "like") ?? at("v2", 1) + .9) - .03, (WT("v2", "like") ?? at("v2", 1) + .9) + .57), d);
+    clipping(800, 800, -.02, "The Cheat Sheet, November 2026", "“Skams”", true, pr(t, (WT("v2", "loudly") ?? at("v2", 2)) - .03, (WT("v2", "loudly") ?? at("v2", 2)) + .57), d * 1.3);
+  });
+}
+
+/* ---------- v3: TMZ card ---------- */
+function v3(t){
+  darkStudio(W * .5, H * .45); const t0 = at("v3", 0);
+  rise(pr(t, t0, t0 + .7), W / 2, 430, 40, () => txt("TMZ, about 10 November 2026", W / 2, 430, { w: 500, s: 28, f: SANS, c: "rgba(237,233,227,.6)", a: "center" }));
+  rise(pr(t, t0 + .3, t0 + 1.1), W / 2, 590, 140, () => txt("Emma Grede", W / 2, 580, { w: 400, s: 130, c: P.paper, a: "center" }));
+  rise(pr(t, t0 + .7, t0 + 1.4), W / 2, 680, 50, () => txt("Skims co-founder", W / 2, 670, { w: 400, s: 44, c: P.orange, a: "center", it: true }));
+}
+
+/* ---------- v4: the easy take ---------- */
+function v4(t){
+  studio(W * .62, H * .38);
+  const T = i => at("v4", i), strike = eio(pr(t, at("v5", 0), at("v5", 0) + .7));
+  const rows = [["Skims got greedy.", 1], ["Logo on cheap stuff.", 2], ["Charged way too much.", 2.55], ["Overpriced basics always flop.", 3]];
+  // owner's note 1:00.8: "The easy take" bold and highlighted (orange marker sweeps behind heavy type)
+  { x.font = `400 72px ${SERIF}`; const lw = x.measureText("The easy take").width, hp = eio(pr(t, T(0) + .15, T(0) + .7));
+    if (hp > 0){ x.fillStyle = P.orange; x.fillRect(L - 16, 200 - 62, (lw + 32) * hp, 80); }
+    rise(pr(t, T(0), T(0) + .6), L, 200, 80, () => txt("The easy take", L, 200, { w: 400, s: 72, c: P.ink })); }
+  rows.forEach(([s, k], i) => { const t1 = k === 2.55 ? T(2) + 1.8 : T(Math.floor(k));
+    rise(pr(t, t1, t1 + .8), L, 330 + i * 110, 80, () => txt(s, L, 330 + i * 110, { w: 400, s: 66, c: P.ink })); });
+  rise(pr(t, T(4), T(4) + .6), L, 330 + 4 * 110 + 20, 90, () => txt("Case closed.", L, 330 + 4 * 110 + 20, { w: 400, s: 74, c: P.orange, it: true }));
+  // right side: one hair tie with a SKIMS tag, then the tag price; it steps aside for the chart on "Overpriced basics always flop"
+  const vp = eio(pr(t, T(2) - .2, T(2) + .8)), gp = eio(pr(t, T(3) - .25, T(3) + .35));
+  // owner's note 1:00.8 (cartoon bounce): the tie drops and squashes, the tag swings in on its string, the price is stamped on "charged"
+  alpha(cl(vp * 4) * (1 - gp), () => { const t0 = T(2) - .2, u = t - t0, rest = FLOOR - 120, tStamp = WT("v4", "charged") ?? T(2) + 1.8;
+    let ty = rest, sq = 1; if (u < .35){ ty = lerp(rest - 700, rest, (u / .35) ** 2); } else { const v = u - .35; ty = rest - 70 * Math.exp(-5 * v) * Math.abs(Math.sin(9 * v)); sq = 1 + .32 * Math.exp(-7 * v) * Math.cos(16 * v); }
+    shadow(1430, FLOOR - 40, 220 * (1.2 - .2 * cl((rest - ty) / 200)), 22, .35);
+    x.save(); x.translate(1430, ty); x.scale(sq, 1 / sq); hairTie(0, 0, 120, .2); x.restore();
+    const us = t - (t0 + .15), top = us < 0 ? -700 : lerp(-700, 160, 1 - Math.pow(1 - cl(us / .4), 3)) + (us > .4 ? 0 : 0);
+    const kick = t > tStamp ? .12 * Math.exp(-5 * (t - tStamp)) * Math.sin(20 * (t - tStamp)) : 0;
+    const rot = (us < 0 ? 0 : .5 * Math.exp(-2.4 * us) * Math.cos(7 * us)) + .03 * Math.sin(t * 1.3) + kick;
+    const hx = 1560 - 54 * Math.sin(rot), hy = top + 54 * Math.cos(rot);
+    x.strokeStyle = "rgba(29,27,25,.55)"; x.lineWidth = 2.5; x.beginPath(); x.moveTo(1480, ty - 40); x.quadraticCurveTo((1480 + hx) / 2 - 40, (ty + hy) / 2, hx, hy); x.stroke();
+    hangTag(1560, top, rot, "SKIMS", "", 1);
+    const sp = pr(t, tStamp - .02, tStamp + .12); if (sp > 0){ const k = 1 + 1.4 * (1 - eo(sp));
+      x.save(); x.translate(1560, top); x.rotate(rot); x.translate(0, 300); x.scale(k, k); x.globalAlpha *= cl(sp * 4); txt("$148", 0, 40, { w: 400, s: 120, c: P.ink, a: "center" }); x.restore();
+      const bp = pr(t, tStamp, tStamp + .35); if (bp > 0 && bp < 1){ x.save(); x.translate(1560, top + 300); x.strokeStyle = P.orange; x.lineWidth = 6; x.lineCap = "round";
+        for (let i = 0; i < 10; i++){ const ang = i / 10 * Math.PI * 2, r0 = 150 + 80 * eo(bp), r1 = r0 + 50 * (1 - bp); x.beginPath(); x.moveTo(Math.cos(ang) * r0, Math.sin(ang) * r0); x.lineTo(Math.cos(ang) * r1, Math.sin(ang) * r1); x.stroke(); } x.restore(); } } });
+  // owner's note 1:04.2: a proper chart for "Overpriced basics always flop" (an illustration of the theory, not real data)
+  if (gp > 0) alpha(gp, () => { const ox = 1080, oy = 860, xw = 700, yh = 560, ap = eio(pr(t, T(3) - .1, T(3) + .5));
+    x.strokeStyle = P.ink; x.lineWidth = 3; x.lineCap = "round"; x.beginPath(); x.moveTo(ox, oy - yh * ap); x.lineTo(ox, oy); x.lineTo(ox + xw * ap, oy); x.stroke();
+    if (ap > .95){ x.fillStyle = P.ink; x.beginPath(); x.moveTo(ox - 10, oy - yh + 14); x.lineTo(ox, oy - yh - 6); x.lineTo(ox + 10, oy - yh + 14); x.fill();
+      x.beginPath(); x.moveTo(ox + xw - 14, oy - 10); x.lineTo(ox + xw + 6, oy); x.lineTo(ox + xw - 14, oy + 10); x.fill(); }
+    alpha(ap, () => { txt("SALES", ox - 18, oy - yh + 8, { w: 500, s: 22, f: SANS, c: P.ink2, a: "right", ls: 3 }); txt("TIME", ox + xw, oy + 44, { w: 500, s: 22, f: SANS, c: P.ink2, a: "right", ls: 3 });
+      txt("The theory", ox, oy - yh - 40, { w: 600, s: 34, c: P.ink }); });
+    for (let i = 1; i <= 4; i++){ x.fillStyle = "rgba(29,27,25,.08)"; x.fillRect(ox + 2, oy - i * yh / 5, xw * ap, 1.5); }
+    const peak = [ox + 330, oy - 430], tF = WT("v4", "flop") ?? (T(3) + 1.2);
+    x.setLineDash([8, 10]); x.strokeStyle = "rgba(29,27,25,.35)"; x.lineWidth = 2; const dp = pr(t, T(3) + .5, T(3) + .9); x.beginPath(); x.moveTo(peak[0], oy); x.lineTo(peak[0], oy - (yh - 20) * dp); x.stroke(); x.setLineDash([]);
+    alpha(dp, () => txt("Price way too high", peak[0] + 14, oy - yh + 30, { w: 500, s: 22, f: SANS, c: P.ink2 }));
+    stroke([[ox + 10, oy - 120], [ox + 120, oy - 220], [ox + 230, oy - 350], peak], pr(t, T(3) + .1, T(3) + .7), P.ink, 6);
+    stroke([peak, [ox + 420, oy - 230], [ox + 520, oy - 70], [ox + 680, oy - 40]], pr(t, tF - .1, tF + .5), P.orange, 7);
+    rise(pr(t, tF + .2, tF + .7), ox + 560, oy - 110, 70, () => txt("Flop", ox + 560, oy - 110, { w: 400, s: 64, c: P.orange }));
+    alpha(ap, () => txt("Illustration, not sales data", ox + xw, oy + 84, { w: 400, s: 18, f: SANS, c: P.soft, a: "right" })); });
+  if (strike > 0){ x.fillStyle = "rgba(231,228,223,.55)"; x.globalAlpha = strike * .6; x.fillRect(0, 0, W, H); x.globalAlpha = 1;
+    // owner's note 1:07.2: each strike ends where its sentence ends
+    x.font = `400 66px ${SERIF}`; rows.forEach((r, i) => stroke([[L - 10, 310 + i * 110], [L + x.measureText(r[0]).width + 14, 310 + i * 110]], pr(t, at("v5", 0) + i * .1, at("v5", 0) + .5 + i * .1), P.orange, 5)); }
+}
+
+/* ---------- v5: the plinths ---------- */
+const PLN = [{ cx: 440, kind: "brick", name: "Supreme, 2016", price: "$30", verdict: "Sold out", src: "Brick: The Outline and Hypebeast, 2016" },
+             { cx: 960, kind: "cloth", name: "Apple, 2021", price: "$19", verdict: "Sold out", src: "Cloth: MacRumors, 19 Oct 2021" },
+             { cx: 1480, kind: "pouch", name: "Balenciaga, 2022", price: "$1,790", verdict: "Mocked, still sold", src: "Pouch: Hypebeast, August 2022" }];
+function v5(t){
+  const T = i => at("v5", i);
+  if (t < T(2) - .2){ studio(W / 2, H * .4);
+    v4(t); alpha(pr(t, T(0) + .4, T(0) + 1), () => { x.fillStyle = "rgba(231,228,223,.8)"; x.fillRect(0, 0, W, H); });
+    rise(pr(t, T(0) + .2, T(0) + 1), W / 2, 560, 150, () => txt("Except…", W / 2, 560, { w: 400, s: 150, c: P.ink, a: "center", it: true }));
+    rise(pr(t, T(1), T(1) + .7), W / 2, 680, 60, () => txt("be so for real.", W / 2, 680, { w: 400, s: 52, c: P.orange, a: "center", it: true }));
+    return; }
+  studio(W / 2, H * .35);
+  // camera: plinth 1 (brick) -> closer on the brick -> plinth 2 -> plinth 3 -> trash-bag comparison -> wide
+  const focus = [[T(2), 440, 1.55, 520], [T(3), 440, 1.85, 470], [T(4), 440, 1.5, 560], [T(6) - .1, 960, 1.55, 520], [T(7), 960, 1.85, 470], [T(8), 960, 1.5, 560],
+                 [T(9) - .1, 1480, 1.5, 480], [T(9) + 3, 1480, 1.35, 560], [T(9) + 5.2, 1640, 1.3, 560], [T(10) - .2, 960, 1, 560]];
+  let k = 0; while (k < focus.length - 1 && t >= focus[k + 1][0]) k++;
+  const a = focus[k], b = focus[Math.max(0, k - 1)], m = eio(pr(t, a[0], a[0] + 1));
+  const fx = lerp(b[1], a[1], m), s = lerp(b[2], a[2], m), fy = lerp(b[3], a[3], m);
+  const ON = [T(2), T(6), T(9)];
+  cam(s, fx, fy, () => {
+    PLN.forEach((p, i) => { const ap = eio(pr(t, ON[i] - .3, ON[i] + .6)); spotlight(p.cx, 120, 520, .35 + .65 * ap);
+      const top = plinth(p.cx, 300, 250);
+      alpha(ap, () => product(p.kind, p.cx, top - (1 - ap) * 30, 1));
+      const pt = [T(4), T(6) + 1.6, T(9) + 2.6][i], vt = [T(5), T(8), T(9) + 2.6 + 1.2][i];
+      rise(pr(t, ON[i] + .3, ON[i] + 1), p.cx - 120, top + 70, 40, () => txt(p.name, p.cx - 120, top + 70, { w: 500, s: 24, f: SANS, c: P.ink2 }));
+      rise(pr(t, pt, pt + .8), p.cx - 120, top + 150, 80, () => txt(p.price, p.cx - 120, top + 150, { w: 500, s: 72, c: P.ink }));
+      rise(pr(t, vt, vt + .8), p.cx - 120, top + 204, 44, () => txt(p.verdict, p.cx - 120, top + 204, { w: 400, s: 36, c: P.orange, it: true }));
+    });
+    // "a bag that looks exactly like a trash bag": an ordinary bag slides in beside it
+    const tb = eio(pr(t, T(9) + 5.2, T(9) + 6.2)) * (1 - eio(pr(t, T(10) - .4, T(10) + .3)));
+    if (tb > 0) alpha(tb, () => { if (IMG.trash) product("trash", 1900 + (1 - tb) * 60, FLOOR, 1); else trashBag(1900 + (1 - tb) * 60, FLOOR); rise(tb, 1900, FLOOR + 60, 40, () => txt("an actual trash bag", 1900, FLOOR + 60, { w: 500, s: 26, f: SANS, c: P.ink2, a: "center" })); });
+  });
+  rise(pr(t, T(10), T(10) + .8), W / 2, 210, 90, () => txt("Nobody got a refund.", W / 2, 210, { w: 500, s: 84, c: P.ink, a: "center" }));
+  rise(pr(t, T(11), T(11) + .5), W / 2, 300, 60, () => txt("Nobody.", W / 2, 300, { w: 400, s: 56, c: P.orange, a: "center", it: true }));
+  source(t < T(6) ? PLN[0].src : t < T(9) ? PLN[1].src : PLN[2].src, fade(t, T(2) + .6, T(2) + 1.2, T(10) - .4, T(10)));
+}
+
+/* ---------- v6: so the price isn't the problem ---------- */
+function v6(t){
+  // owner's note 1:46.6: give each line its weight. Lead-in small and light; the three ingredients equal, medium, in outline;
+  // the verdict "≠ the problem" is the biggest and heaviest thing on screen; the hook "Something else went wrong" second.
+  const T = i => at("v6", i); studio(W / 2, H * .35);
+  const row = eio(pr(t, T(3) - .2, T(3) + .6)), solo = eio(pr(t, T(4) - .2, T(4) + .6)), verdict = pr(t, T(2), T(2) + .5);
+  x.save(); const k = 1 - .3 * row; x.translate(W / 2, 120); x.scale(k, k); x.translate(-W / 2, -120 + -60 * row);
+  rise(pr(t, T(0), T(0) + .6), W / 2, 190, 50, () => txt("HEAR ME OUT", W / 2, 190, { w: 500, s: 30, f: SANS, c: P.ink2, a: "center", ls: 8 }));
+  const chips = ["Big name", "High price", "Simple product"]; x.font = `600 54px ${SERIF}`; const cw = chips.map(c => x.measureText(c).width + 70), gap = 90;
+  let cx0 = W / 2 - (cw.reduce((a, b) => a + b, 0) + gap * 2) / 2;
+  chips.forEach((c, i) => { const cx = cx0 + cw[i] / 2, p = pr(t, T(1) + i * .7, T(1) + .6 + i * .7), dim = 1 - .45 * verdict;
+    rise(p, cx, 420, 120, () => alpha(dim, () => { x.strokeStyle = "rgba(29,27,25,.35)"; x.lineWidth = 2.5; rr(cx - cw[i] / 2, 312, cw[i], 104, 52); x.stroke();
+      txt(c, cx, 384, { w: 600, s: 54, c: P.ink2, a: "center" }); }));
+    if (i < 2) alpha(p * dim, () => txt("+", cx + cw[i] / 2 + gap / 2, 382, { w: 500, s: 48, f: SANS, c: P.soft, a: "center" }));
+    cx0 += cw[i] + gap; });
+  { const vp = pr(t, T(2), T(2) + .35); if (vp > 0){ const e = eo(vp), s2 = 1 + .35 * (1 - e); x.font = `400 150px ${SERIF}`; const w1 = x.measureText("≠ ").width, w2 = x.measureText("the problem").width, x0 = W / 2 - (w1 + w2) / 2;
+    x.save(); x.globalAlpha *= cl(vp * 3); x.translate(W / 2, 600); x.scale(s2, s2); x.translate(-W / 2, -600);
+    txt("≠", x0, 640, { w: 400, s: 150, c: P.orange }); txt("the problem", x0 + w1, 640, { w: 400, s: 150, c: P.ink });
+    x.fillStyle = P.orange; x.fillRect(x0 + w1, 664, w2 * eio(pr(t, T(2) + .3, T(2) + .8)), 10); x.restore(); } }
+  x.restore();
+  // the three winners, small, each ticked; then Skims alone in the light
+  if (row > 0){ alpha(row * (1 - solo * .75), () => ["brick", "cloth", "pouch"].forEach((k, i) => { const cx = 480 + i * 330;
+      shadow(cx, FLOOR + 10, 120, 12, .25); product(k, cx, FLOOR + 6, .5); tick(cx + 90, FLOOR - 190, pr(t, T(3) + .4 + i * .3, T(3) + .9 + i * .3), P.ink); }));
+    alpha(row, () => { spotlight(1500, 150, 480 * (.5 + solo * .5), .3 + solo * .7); calendar(1500, FLOOR + 6, .55, 0, pr(t, T(4), T(4) + 1.6));
+      rise(pr(t, T(4) + .2, T(4) + 1), 1500, FLOOR + 80, 60, () => txt("Something else went wrong.", 1500, FLOOR + 90, { w: 400, s: 64, c: P.orange, a: "center" })); }); }
+}
+
+/* ---------- v7: the plan ---------- */
+const PLAN = ["How it fell apart, day by day", "The one idea that explains it", "Eight brands that tried the same move", "A four-question test for anything viral"];
+function v7(t){
+  const T = i => at("v7", i); studio(W * .7, H * .4);
+  rise(pr(t, T(0), T(0) + .8), L, 200, 80, () => txt("Here’s the plan.", L, 200, { w: 400, s: 76, c: P.ink, it: true }));
+  let cur = -1; for (let i = 0; i < 4; i++) if (t >= T(i + 1) - .1) cur = i;
+  PLAN.forEach((s, i) => { const y = 350 + i * 150, p = pr(t, T(i + 1) - .1, T(i + 1) + .7), on = i === cur;
+    x.fillStyle = "rgba(29,27,25,.18)"; x.fillRect(L, y - 70, 1120 * eio(p), 1.5);
+    rise(p, L, y + 10, 70, () => { txt(String(i + 1), L, y + 10, { w: 600, s: 56, c: on ? P.orange : P.soft });
+      wrapText(s, L + 80, y + 4, 1120, 52, { w: 400, s: 44, c: on ? P.ink : P.soft }); }); });
+  // a picture for the step being described
+  const vx = 1560, vy = 560, show = i => fade(t, T(i + 1) - .1, T(i + 1) + .6, i < 3 ? T(i + 2) - .2 : 1e9, i < 3 ? T(i + 2) + .2 : 1e9);
+  alpha(show(0), () => { ["29 Oct", "3 Nov", "8 Nov", "10 Nov"].forEach((d, j) => { const yy = vy - 210 + j * 140, pp = pr(t, T(1) + j * .5, T(1) + .5 + j * .5);
+      x.fillStyle = j === 2 ? P.orange : P.ink; alpha(pp, () => { x.beginPath(); x.arc(vx - 140, yy, 10, 0, 7); x.fill(); txt(d, vx - 100, yy + 16, { w: 400, s: 48, c: P.ink }); }); });
+    x.fillStyle = "rgba(29,27,25,.25)"; x.fillRect(vx - 141, vy - 210, 2, 420 * eio(pr(t, T(1), T(1) + 2))); });
+  alpha(show(1), () => { const sp = eio(pr(t, T(2) + .3, T(2) + 1.3));
+    hangTag(vx + 120 * sp, 220, .04 * sp, "THE NAME", "", sp, P.orange, "#FFFFFF"); hangTag(vx - 120 * sp, 250, -.04 * sp, "THE THING", "", 1); });
+  alpha(show(2), () => { for (let j = 0; j < 8; j++){ const cx = vx - 240 + (j % 4) * 160, by = vy - 40 + Math.floor(j / 4) * 300;
+      box3d(cx, by, 140, 110, 18, vgrad(by - 110, by, "#F2EFEA", "#DCD7D0"), "#FAF8F5", "#CEC8C0");
+      const pp = pr(t, T(3) + .5 + j * .35, T(3) + .9 + j * .35); if (j < 5) tick(cx, by - 150, pp, P.ink); else cross(cx, by - 150, pp, P.orange); } });
+  alpha(show(3), () => { for (let j = 0; j < 4; j++){ const yy = vy - 200 + j * 120; x.fillStyle = "rgba(29,27,25,.22)"; x.fillRect(vx - 220, yy, 520 * eio(pr(t, T(4) + j * .3, T(4) + .6 + j * .3)), 1.5);
+      txt(String(j + 1), vx - 210, yy + 78, { w: 600, s: 44, c: P.orange }); txt("?", vx + 240, yy + 78, { w: 400, s: 60, c: P.ink, a: "center", it: true }); } });
+}
+/* ===== frame(t): pick the segment, draw it, crossfade from the previous one, grain + vignette ===== */
+const FN = { v1, v2, v3, v4, v5, v6, v7 };
+function drawSeg(g, t){ if (g.kind === "clip") clipScene(g, t - g.start); else if (g.kind === "montage") montage(g, t - g.start); else FN[g.id](t); }
+function frame(t){ x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; x.globalCompositeOperation = "source-over";
+  const S = TL.segs; let i = S.findIndex(g => t >= g.start && t < g.start + g.dur); if (i < 0) i = S.length - 1;
+  drawSeg(S[i], t);
+  const XF = S[i].xf ?? .45; if (XF > 0 && i > 0 && t < S[i].start + XF && !(S[i].kind === "vo" && S[i - 1].kind === "vo" && FN[S[i].id] === v5)){
+    const a = 1 - eio((t - S[i].start) / XF); x.save(); x.globalAlpha = a; drawSeg(S[i - 1], S[i].start - .001); x.restore(); }
+  finish(t); }
+const STILLS = (window.STILLS || {}); await Promise.all(Object.entries(STILLS).map(([k, u]) => new Promise(r => { const im = new Image(); im.onload = () => { IMG[k] = im; r(); }; im.onerror = r; im.src = u; })));
+window.TL = TL; window.render = frame; window.DUR = TL.duration;
+const q = new URLSearchParams(location.search); frame(+(q.get("t") || 0)); window.READY = true; document.title = "READY";
+if (q.has("capture")){ const FPS = 30, N = Math.round(TL.duration * FPS), from = +(q.get("from") || 0);
+  for (let i = from; i < N; i++){ frame(i / FPS); const blob = await new Promise(r => cv.toBlob(r, "image/jpeg", .93));
+    await fetch("/frame?i=" + i + "&n=" + N, { method: "POST", body: blob }); } }
+})();
+</script></body></html>

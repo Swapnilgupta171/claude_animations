@@ -1,0 +1,6 @@
+[dash] If your dash cam records someone running beside the truck, don't slow down. Fifty-five miles an hour. It's still keeping up.
+[cab] Your brother is asleep in the passenger seat. A dash cam only saves a clip when something hits the truck. Rule one. Don't slow down. Under fifty, it reaches the doors. Rule two. Don't look at the passenger window. Every time you look, it gets closer. Rule three. Don't wake him. If he sees it, it knows which door to open.
+[relief] The mirror is empty. [road] The road is empty. Then the dash cam beeps.
+[turn] You turn your head. Your foot comes off the [scare] gas.
+[clips] Locked clips. Eleven.
+[callback] You only heard one beep. Would you have slowed down?

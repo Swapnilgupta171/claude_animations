@@ -1,0 +1,67 @@
+{
+ "duration": 34.574,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Being easy to talk to is why nobody asks about you.",
+   "start": 0.15,
+   "end": 3.116
+  },
+  {
+   "i": 1,
+   "text": "Her breakup. You stayed on the phone for two hours.",
+   "start": 3.466,
+   "end": 6.256
+  },
+  {
+   "i": 2,
+   "text": "Your bad day? One sad emoji. Then back to her story.",
+   "start": 6.606,
+   "end": 10.021
+  },
+  {
+   "i": 3,
+   "text": "People who only take don't find you by chance.",
+   "start": 10.521,
+   "end": 13.232
+  },
+  {
+   "i": 4,
+   "text": "You listen well, and you never ask for anything back.",
+   "start": 13.532,
+   "end": 16.369
+  },
+  {
+   "i": 5,
+   "text": "Studies show that giving more than you get slowly hurts.",
+   "start": 16.769,
+   "end": 19.556
+  },
+  {
+   "i": 6,
+   "text": "So I'm fine becomes your answer to everything.",
+   "start": 20.006,
+   "end": 22.456
+  },
+  {
+   "i": 7,
+   "text": "Tonight, when someone asks how you are, tell the truth.",
+   "start": 23.206,
+   "end": 26.158
+  },
+  {
+   "i": 8,
+   "text": "The ones who stay for your truth are your people.",
+   "start": 26.858,
+   "end": 29.381
+  },
+  {
+   "i": 9,
+   "text": "Send this to the friend who always listens.",
+   "start": 29.881,
+   "end": 32.274
+  }
+ ]
+}

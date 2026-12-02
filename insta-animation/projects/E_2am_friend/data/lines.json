@@ -1,0 +1,85 @@
+{
+ "duration": 44.029,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "It's 2 AM, and you're the one they call.",
+   "start": 0.3,
+   "end": 2.348
+  },
+  {
+   "i": 1,
+   "text": "You listen. You stay. You make it better.",
+   "start": 2.848,
+   "end": 4.969
+  },
+  {
+   "i": 2,
+   "text": "But when you're hurting, you say nothing.",
+   "start": 5.369,
+   "end": 7.179
+  },
+  {
+   "i": 3,
+   "text": "Because as a child, you learned your sadness was a burden.",
+   "start": 7.779,
+   "end": 10.97
+  },
+  {
+   "i": 4,
+   "text": "Every tear seemed to make things heavier at home.",
+   "start": 11.37,
+   "end": 13.834
+  },
+  {
+   "i": 5,
+   "text": "So you kept it in. Quietly. For years.",
+   "start": 14.334,
+   "end": 16.935
+  },
+  {
+   "i": 6,
+   "text": "And it builds, slowly, until it breaks you down.",
+   "start": 17.535,
+   "end": 20.168
+  },
+  {
+   "i": 7,
+   "text": "Now you're surrounded by friends, and you still feel alone.",
+   "start": 20.668,
+   "end": 23.752
+  },
+  {
+   "i": 8,
+   "text": "Some call it hyper-independence: holding everyone, needing no one.",
+   "start": 24.452,
+   "end": 28.407
+  },
+  {
+   "i": 9,
+   "text": "But your feelings were never too much.",
+   "start": 28.907,
+   "end": 31.085
+  },
+  {
+   "i": 10,
+   "text": "Tonight, be the one who texts: can I talk too?",
+   "start": 31.585,
+   "end": 34.274
+  },
+  {
+   "i": 11,
+   "text": "The people who love you want to hold it with you.",
+   "start": 34.874,
+   "end": 37.147
+  },
+  {
+   "i": 12,
+   "text": "You were never a burden. You were just never asked.",
+   "start": 37.846,
+   "end": 40.829
+  }
+ ]
+}

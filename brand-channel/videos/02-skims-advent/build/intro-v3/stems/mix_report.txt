@@ -1,0 +1,121 @@
+loudness -15.3 LUFS, true peak -1.8 dBTP, limiter max reduction -3.6 dB
+limiter over 2 dB at:
+    16-17   s   -2.3 dB
+    17-18   s   -2.2 dB
+    20-21   s   -2.6 dB
+    25-26   s   -2.5 dB
+    31-32   s   -2.3 dB
+    32-33   s   -2.3 dB
+    34-35   s   -3.6 dB
+    56-57   s   -2.5 dB
+    57-58   s   -2.5 dB
+    58-59   s   -2.5 dB
+    62-63   s   -2.6 dB
+    64-65   s   -2.3 dB
+    65-66   s   -2.3 dB
+    67-68   s   -2.1 dB
+    68-69   s   -2.1 dB
+    72-73   s   -2.1 dB
+    79-80   s   -2.2 dB
+    81-82   s   -2.2 dB
+    82-83   s   -2.2 dB
+    86-87   s   -2.0 dB
+    87-88   s   -2.1 dB
+    95-96   s   -2.1 dB
+    97-98   s   -2.2 dB
+    98-99   s   -2.0 dB
+    99-100  s   -2.1 dB
+   103-104  s   -2.1 dB
+   104-105  s   -2.1 dB
+   105-106  s   -2.2 dB
+   107-108  s   -2.3 dB
+   110-111  s   -2.1 dB
+   112-113  s   -2.0 dB
+   113-114  s   -2.1 dB
+   117-118  s   -2.0 dB
+   121-122  s   -2.2 dB
+   123-124  s   -2.1 dB
+   125-126  s   -2.1 dB
+
+   6.02  riser-2s-strong                  -11.0 dB  riser under "…wrong reasons" into the first headline
+   6.02  cinematic-drum-massive            -2.0 dB  score + first headline hit together
+   6.02  impact-heavy-hard                 -7.0 dB  headline 1 lands
+   6.05  foley-paper-touch                -10.0 dB  paper
+   6.32  writing-marker-draw              -16.0 dB  headline 1 key words underlined
+   7.15  whoosh-fast-hard                  -9.0 dB  headline 2 flies in
+   7.17  cinematic-drum-big                -5.0 dB  headline 2 drum
+   7.17  impact-heavy-hard                 -7.0 dB  headline 2 lands
+   7.20  foley-paper-touch                -10.0 dB  paper
+   7.47  writing-marker-draw              -16.0 dB  headline 2 key words underlined
+   8.30  whoosh-fast-hard                  -9.0 dB  headline 3 flies in
+   8.32  cinematic-drum-big                -5.0 dB  headline 3 drum
+   8.32  impact-heavy-hard                 -7.0 dB  headline 3 lands
+   8.35  foley-paper-touch                -10.0 dB  paper
+   8.62  writing-marker-draw              -16.0 dB  headline 3 key words underlined
+   9.45  whoosh-fast-hard                  -9.0 dB  headline 4 flies in
+   9.47  cinematic-drum-big                -5.0 dB  headline 4 drum
+   9.47  impact-heavy-hard                 -7.0 dB  headline 4 lands
+   9.50  foley-paper-touch                -10.0 dB  paper
+   9.77  writing-marker-draw              -16.0 dB  headline 4 key words underlined
+  10.52  whoosh-medium-hard                -8.0 dB  headlines line up
+  10.97  boom-drop-medium                  -5.0 dB  four outlets, one story
+  11.62  reverse-whoosh-short-strong       -4.0 dB  headlines -> calendar: zoom-blur cut
+  15.82  impact-deep-hard                  -2.0 dB  "$148" hit
+  17.69  pop-medium-in                    -10.0 dB  "Twelve days of surprises" lands
+  20.01  props-box-open                    -8.0 dB  doors open
+  21.86  whoosh-fast-hard                  -3.0 dB  whip into Haylo Hayley
+  25.25  whoosh-fast-hard                  -3.0 dB  whip into the TikTok
+  25.34  notification-message-in-clear     -6.0 dB  TikTok notification pop
+  28.41  swish-hard                        -4.0 dB  flash into Kiki Chanel
+  28.41  impact-medium-hard                -8.0 dB  flash hit
+  30.58  impact-medium-hard                -6.0 dB  "stupid" punch-in
+  32.15  whoosh-medium-hard                -5.0 dB  into the headlines
+  34.09  foley-paper-touch                 -8.0 dB  paper
+  34.10  sting-bold-short                  -8.0 dB  headline 1 slams
+  34.75  foley-paper-touch                 -8.0 dB  paper
+  34.76  impact-heavy-hard                 -8.0 dB  headline 2 slams
+  35.05  foley-paper-touch                 -8.0 dB  paper
+  35.06  impact-heavy-hard                 -7.0 dB  headline 3 slams
+  36.60  whoosh-medium-soft               -10.0 dB  date line draws
+  37.60  data-number-land                  -6.0 dB  "8 November" lands
+  40.18  money-register                    -4.0 dB  cash register on the refund
+  40.95  whoosh-fast-hard                  -3.0 dB  whip into anna oop
+  43.05  impact-heavy-hard                 -4.0 dB  "caved" punch-in
+  44.28  impact-deep-hard                  -5.0 dB  "60 million" lands
+  45.13  data-number-land                  -8.0 dB  counter stops at 60,000,000
+  47.34  digital-glitch-clear              -4.0 dB  TMZ card glitch-in
+  49.70  digital-glitch-subtle             -5.0 dB  glitch into the TMZ clip
+  50.68  impact-medium-hard                -6.0 dB  "haters" punch-in
+  51.14  digital-glitch-subtle             -9.0 dB  question -> answer
+  54.49  whoosh-medium-soft                -9.0 dB  into the calmer half: clean cut
+  57.32  pop-small-in                     -12.0 dB  easy-take row 1
+  58.63  whoosh-medium-soft               -13.0 dB  tag swings in
+  58.78  pop-small-in                     -12.0 dB  easy-take row 2
+  58.88  pop-large-bubble                  -9.0 dB  hair tie bounces
+  60.59  pop-small-in                     -12.0 dB  easy-take row 3
+  60.94  click-rocker-firm                 -6.0 dB  price gun stamps $148
+  60.94  impact-medium-hard               -11.0 dB  stamp weight
+  62.53  whoosh-medium-soft               -13.0 dB  chart draws
+  62.58  pop-small-in                     -12.0 dB  easy-take row 4
+  64.07  swish-hard                        -9.0 dB  line crashes
+  64.57  impact-medium-soft                -9.0 dB  "Flop" lands
+  64.80  impact-medium-soft                -8.0 dB  "Case closed."
+  66.51  riser-2s-strong                   -6.0 dB  riser into "Except…", cut dead to silence
+  66.73  writing-marker-draw              -14.0 dB  the easy take is crossed out
+  69.45  impact-medium-soft                -9.0 dB  brick on its plinth
+  75.47  data-number-land                  -9.0 dB  price lands
+  78.41  impact-medium-soft                -9.0 dB  cloth on its plinth
+  82.18  data-number-land                  -9.0 dB  price lands
+  85.06  impact-medium-soft                -9.0 dB  bag on its plinth
+  90.16  whoosh-medium-soft               -11.0 dB  the actual trash bag slides in
+  93.99  boom-hit-soft                     -6.0 dB  "Nobody got a refund."
+  97.04  impact-medium-firm                -8.0 dB  "Nobody."
+ 103.61  impact-medium-soft                -8.0 dB  "≠ the problem"
+ 105.76  writing-pen-tick                  -9.0 dB  winner ticked
+ 106.06  writing-pen-tick                  -9.0 dB  winner ticked
+ 106.36  writing-pen-tick                  -9.0 dB  winner ticked
+ 107.58  boom-hit-soft                     -9.0 dB  Skims alone in the light
+ 111.92  tone-step-1                      -12.0 dB  plan step 1
+ 115.96  tone-step-2                      -12.0 dB  plan step 2
+ 118.48  tone-step-3                      -12.0 dB  plan step 3
+ 123.49  tone-step-4                      -12.0 dB  plan step 4

@@ -1,0 +1,35 @@
+{
+  "title": "The Pattern-Recognizing Empath",
+  "series": "intuition",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 2.0,
+  "gap": 0.35,
+  "music": "felt",
+  "cover": "The *Pattern-Recognizing Empath",
+  "cover_t": 2.0,
+  "lines": [
+    { "text": "There's a rare kind of person: the pattern-recognizing empath.", "caps": "THERE'S A | RARE KIND | OF PERSON: | THE *PATTERN-RECOGNIZING | EMPATH.", "gap": 0.55 },
+    { "text": "They know someone is off months before anyone else catches on.", "caps": "THEY KNOW | SOMEONE IS *OFF | MONTHS BEFORE | ANYONE ELSE | CATCHES ON.", "gap": 0.5 },
+    { "text": "They catch the micro-shifts: a flat tone, a story that bends.", "caps": "THEY CATCH | THE *MICRO-SHIFTS: | A FLAT TONE, | A STORY THAT BENDS.", "gap": 0.5 },
+    { "text": "People call you paranoid, because you can't explain the math yet.", "caps": "PEOPLE CALL YOU | *PARANOID, | BECAUSE YOU CAN'T | EXPLAIN THE MATH YET.", "gap": 0.55 },
+    { "text": "So you second-guess your gut, and wait for the crash.", "caps": "SO YOU | SECOND-GUESS YOUR *GUT, | AND WAIT FOR | THE CRASH.", "gap": 0.55 },
+    { "text": "Psychologists call it cognitive empathy paired with rapid pattern recognition.", "caps": "PSYCHOLOGISTS CALL IT | *COGNITIVE EMPATHY | PAIRED WITH | RAPID PATTERN | RECOGNITION.", "gap": 0.5 },
+    { "text": "Your mind isn't guessing. It's connecting twenty micro-cues at once.", "caps": "YOUR MIND | ISN'T GUESSING. | IT'S CONNECTING | TWENTY *MICRO-CUES | AT ONCE.", "gap": 0.5 },
+    { "text": "You feel what they hide, and your logic maps where it leads.", "caps": "YOU FEEL | WHAT THEY HIDE, | AND YOUR LOGIC | *MAPS | WHERE IT LEADS.", "gap": 0.55 },
+    { "text": "You don't need their permission to trust your own detector.", "caps": "YOU DON'T NEED | THEIR PERMISSION | TO TRUST | YOUR OWN *DETECTOR.", "gap": 0.5 },
+    { "text": "You're allowed to step back before the storm proves you right.", "caps": "YOU'RE ALLOWED | TO STEP *BACK | BEFORE THE STORM | PROVES YOU RIGHT.", "gap": 0.55 },
+    { "text": "Your gift was never suspicion. It's quiet clarity.", "caps": "YOUR GIFT | WAS NEVER SUSPICION. | IT'S QUIET | *CLARITY.", "gap": 0.55 },
+    { "text": "If this is you, welcome. You just found your people.", "caps": "IF THIS | IS YOU, | *WELCOME. | YOU JUST FOUND | YOUR PEOPLE." }
+  ],
+  "sources": [
+    "Lived experience: adapted from creator Nate Gaffney's reel on empathy and pattern recognition (Instagram: https://www.instagram.com/reel/DccOgRZBmhB/), rewritten in channel voice",
+    "Cognitive empathy vs affective empathy: https://psychologytoday.com/sg/blog/empathic-intervision/202209/the-big-idea-no-more-cognitive-and-affective-empathy",
+    "Sensory processing sensitivity and sensing subtleties (Aron's DOES model): https://www.simplypsychology.org/highly-sensitive-persons-traits.html"
+  ],
+  "post": {
+    "caption": "You didn't imagine it. Your mind connects twenty micro-cues before anyone else catches on. Your gift was never paranoia. It's quiet clarity. 🤍\n\nHave you ever known someone was off months before they showed it?",
+    "hashtags": ["feltsense", "empath", "intuition", "patternrecognition", "highlysensitiveperson"]
+  }
+}

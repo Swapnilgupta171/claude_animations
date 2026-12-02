@@ -1,0 +1,53 @@
+{
+  "kit": 3,
+  "palette": "olive",
+  "warm_turn": { "from_line": 8, "to": "red", "over_lines": 3 },
+  "shots": [
+    { "lines": [0], "role": "hook", "scene": "mirror",
+      "cast": { "me": { "preset": "girl", "mood": "tired" } },
+      "beats": [ { "on": "aches", "do": "fog", "key": true }, { "on": "enjoyed", "do": "sad" } ] },
+
+    { "lines": [1], "role": "feel", "scene": "circle",
+      "cast": { "me": "girl", "f1": { "preset": "woman", "mood": "happy" }, "f2": { "preset": "man", "mood": "happy" }, "f3": { "preset": "bob", "mood": "happy" } },
+      "beats": [ { "on": "laughed", "do": "pop_in", "who": "f1" }, { "on": "listened", "do": "thread_draw" }, { "on": "loved", "do": "smile", "key": true } ] },
+
+    { "lines": [2], "role": "cost", "scene": "room",
+      "cast": { "me": { "preset": "girl", "mood": "tired" } },
+      "beats": [ { "on": "home", "do": "clouds_stack" }, { "on": "silent", "do": "phone_down", "key": true } ] },
+
+    { "lines": [3], "role": "cost", "scene": "split",
+      "cast": { "me": "girl", "other": { "preset": "woman", "mood": "sad" } },
+      "beats": [ { "on": "care", "do": "divider", "key": true }, { "on": "lazy", "do": "look_down" } ] },
+
+    { "lines": [4], "role": "cost", "scene": "portrait",
+      "cast": { "me": { "preset": "girl", "mood": "sad", "start": { "light": 1 } } },
+      "beats": [ { "on": "sees", "do": "cover" }, { "on": "all", "do": "tear", "key": true } ] },
+
+    { "lines": [5, 6], "role": "fact", "scene": "inner_window",
+      "cast": { "me": "girl", "other": "woman" },
+      "beats": [ { "on": "psychologists", "do": "open" }, { "on": "face", "do": "bubbles", "key": true }, { "on": "voice", "do": "transfer" } ] },
+
+    { "lines": [7], "role": "fact", "scene": "details",
+      "cast": { "other": { "preset": "girl", "mood": "tired" } },
+      "options": { "items": ["heart", "clock"] },
+      "beats": [ { "on": "mood", "do": "open" }, { "on": "later", "do": "open2", "key": true } ] },
+
+    { "lines": [8, 9], "role": "help", "scene": "room",
+      "cast": { "me": { "preset": "girl", "start": { "stack": 3 } } },
+      "beats": [ { "on": "quiet", "do": "eyes_close" }, { "on": "finishing", "do": "clouds_away", "key": true }, { "on": "tea", "do": "smile" } ] },
+
+    { "lines": [10], "role": "help", "scene": "bench",
+      "cast": { "me": "girl", "other": { "preset": "woman", "mood": "calm" } },
+      "start": { "thread": 1 },
+      "beats": [ { "on": "fun", "do": "thread_calm" }, { "on": "day", "do": "smile", "who": "other", "key": true } ] },
+
+    { "lines": [11], "role": "warm", "scene": "circle",
+      "cast": { "me": "girl", "f1": { "preset": "woman", "mood": "calm" }, "f2": { "preset": "man", "mood": "calm" }, "f3": { "preset": "bob", "mood": "calm" } },
+      "start": { "thread": 1 },
+      "beats": [ { "on": "sees", "do": "thread_calm" }, { "on": "wait", "do": "halo", "key": true } ] },
+
+    { "lines": [12], "role": "warm", "scene": "room",
+      "cast": { "me": "girl" },
+      "beats": [ { "on": "regret", "do": "light_on" }, { "on": "there", "do": "smile", "key": true } ] }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+ "title": "Called Crazy the One Time You React",
+ "series": "two_hearts",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lead": 0.15,
+ "outro": 2.0,
+ "gap": 0.35,
+ "music": "felt",
+ "cover": "The One Time You *Reacted",
+ "cover_t": 2.0,
+ "cover_soft": true,
+ "cover_sub": "for the ones who stayed calm too long",
+ "lines": [
+  { "text": "They push you for months, then call you crazy the one time you react.", "caps": "THEY PUSH YOU | FOR MONTHS, | THEN CALL YOU *CRAZY | THE ONE TIME | YOU REACT.", "gap": 0.55 },
+  { "text": "The little digs. The sighs. Calling you too sensitive.", "caps": "THE LITTLE DIGS. | THE SIGHS. | CALLING YOU | TOO *SENSITIVE.", "gap": 0.4 },
+  { "text": "And you stay calm, and calm, and calm.", "caps": "AND YOU STAY *CALM, | AND CALM, | AND CALM.", "gap": 0.3 },
+  { "text": "Until one day you finally snap.", "caps": "UNTIL ONE DAY | YOU FINALLY *SNAP.", "gap": 0.3 },
+  { "text": "And suddenly that one moment is the whole story.", "caps": "AND SUDDENLY | THAT ONE MOMENT | IS THE WHOLE *STORY.", "gap": 0.6 },
+  { "text": "Psychologists call it DARVO: deny, attack, and reverse victim and offender.", "caps": "PSYCHOLOGISTS | CALL IT *DARVO: | DENY, ATTACK, | AND REVERSE | VICTIM AND OFFENDER.", "gap": 0.4 },
+  { "text": "Research links it to the hurt person blaming themselves.", "caps": "RESEARCH LINKS IT | TO THE HURT PERSON | *BLAMING THEMSELVES.", "gap": 0.4 },
+  { "text": "So you apologise for the reaction, and the cause disappears.", "caps": "SO YOU *APOLOGISE | FOR THE REACTION, | AND THE CAUSE | DISAPPEARS.", "gap": 0.6 },
+  { "text": "But your reaction wasn't the problem.", "caps": "BUT YOUR REACTION | WASN'T THE *PROBLEM.", "gap": 0.3 },
+  { "text": "It was the proof of everything that came before it.", "caps": "IT WAS THE *PROOF | OF EVERYTHING | THAT CAME BEFORE IT.", "gap": 0.55 },
+  { "text": "Once you see the pattern, you don't have to keep playing.", "caps": "ONCE YOU SEE | THE *PATTERN, | YOU DON'T HAVE TO | KEEP PLAYING.", "gap": 0.4 },
+  { "text": "You can step back before you break.", "caps": "YOU CAN | *STEP BACK | BEFORE YOU BREAK.", "gap": 0.55 },
+  { "text": "You were never too much. You were just the only one telling the truth.", "caps": "YOU WERE NEVER | TOO MUCH. | YOU WERE JUST | THE ONLY ONE | TELLING THE *TRUTH." }
+ ],
+ "sources": [
+  "Harsey SJ, Zurbriggen EL, Freyd JJ (2017). Perpetrator responses to victim confrontation: DARVO and victim self-blame. Journal of Aggression, Maltreatment & Trauma 26(6):644-663 (overview: https://www.jjfreyd.com/darvo ; https://gender.stanford.edu/news/youve-been-darvoed-and-you-dont-even-know-it)",
+  "Lived experience: https://www.reddit.com/r/CPTSD/comments/w9l27r/what_is_it_called_when/",
+  "Lived experience: https://www.reddit.com/r/BPDlovedones/comments/80b1dc/they_provoke_you_and_then_tell_you_to_calm_down/",
+  "Idea adapted (rewritten, empath angle) from a creator's spoken reel on manipulation and reactions (owner-supplied link)"
+ ],
+ "post": {
+  "caption": "The little digs. The sighs. The 'you're too sensitive'. You stay calm for months, and the one time you react becomes the whole story. Your reaction wasn't the problem. It was the proof of everything before it. 🤍\n\nWhat finally helped you see the pattern?",
+  "hashtags": ["feltsense", "empath", "darvo", "emotionalabuse", "highlysensitiveperson"]
+ }
+}

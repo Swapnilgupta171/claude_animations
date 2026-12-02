@@ -1,0 +1,20 @@
+{
+ "duration": 47.608,
+ "problems": [
+  {
+   "shot": "S3",
+   "issue": "a face is covered by front leaves for 2.0 s (worst 23%) around 8.3-9.8 s",
+   "fix": "use another camera (hold / pull_out) or another scene for this shot"
+  },
+  {
+   "shot": "S10",
+   "issue": "a face is covered by front leaves for 2.5 s (worst 22%) around 34.8-36.8 s",
+   "fix": "use another camera (hold / pull_out) or another scene for this shot"
+  },
+  {
+   "shot": "S9",
+   "issue": "the picture barely moves for 8.5 s (2.3% of the picture changes per half-second, 100% of the half-seconds nearly still)",
+   "fix": "add a beat (pop_in, light_on, smile, look_up, wind) on a word in this shot, or switch to a scene with more movement, or set \"move\": \"lean\" or \"punch\" (old videos: camera push_in)"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "duration": 35.127,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The empath who knows his childhood better than he does.",
+   "start": 0.15,
+   "end": 2.692
+  },
+  {
+   "i": 1,
+   "text": "You know why he goes quiet.",
+   "start": 3.092,
+   "end": 4.486
+  },
+  {
+   "i": 2,
+   "text": "His childhood. His stress. His bad week.",
+   "start": 4.836,
+   "end": 7.414
+  },
+  {
+   "i": 3,
+   "text": "You explain him before he explains himself.",
+   "start": 7.864,
+   "end": 10.262
+  },
+  {
+   "i": 4,
+   "text": "Maybe as a child, reading moods kept you safe.",
+   "start": 10.762,
+   "end": 13.651
+  },
+  {
+   "i": 5,
+   "text": "Psychologists call this emotional parentification.",
+   "start": 14.001,
+   "end": 17.028
+  },
+  {
+   "i": 6,
+   "text": "So a cold person doesn't feel wrong. He feels like your job.",
+   "start": 17.528,
+   "end": 21.009
+  },
+  {
+   "i": 7,
+   "text": "Next time you explain him, ask one more thing.",
+   "start": 21.759,
+   "end": 24.447
+  },
+  {
+   "i": 8,
+   "text": "And how did it make me feel?",
+   "start": 24.847,
+   "end": 26.369
+  },
+  {
+   "i": 9,
+   "text": "Your understanding is not a promise to stay.",
+   "start": 27.069,
+   "end": 29.761
+  },
+  {
+   "i": 10,
+   "text": "Send this to someone who always explains him.",
+   "start": 30.261,
+   "end": 32.827
+  }
+ ]
+}

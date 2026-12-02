@@ -1,0 +1,335 @@
+{
+ "kit": 3,
+ "palette": "dusk",
+ "warm_turn": {
+  "from_line": 9,
+  "to": "red",
+  "over_lines": 3
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "lens",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "inside": "crack"
+   },
+   "beats": [
+    {
+     "on": "rare",
+     "do": "forced_smile",
+     "who": "other"
+    },
+    {
+     "on": "sees",
+     "do": "lens_in",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "person",
+     "at": "left",
+     "label": "trust me"
+    }
+   ]
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "role": "feel",
+   "scene": "details",
+   "chapter": "what she sees",
+   "cast": {
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "items": [
+     "phone_up",
+     "heart"
+    ]
+   },
+   "beats": [
+    {
+     "on": "changing",
+     "do": "open"
+    },
+    {
+     "on": "motive",
+     "do": "open2",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "role": "cost",
+   "scene": "portrait",
+   "chapter": "what she does",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 0.8
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "breaks",
+     "do": "scar",
+     "key": true
+    },
+    {
+     "on": "nothing",
+     "do": "cover"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "role": "feel",
+   "scene": "stage",
+   "chapter": "what she does",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "fooled",
+     "do": "light_on"
+    },
+    {
+     "on": "act",
+     "do": "lean_away",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "hourglass",
+     "on": "far"
+    },
+    {
+     "show": "tag",
+     "on": "act",
+     "at": "other",
+     "label": "the act"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "cost",
+   "scene": "bench",
+   "chapter": "why she stays quiet",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "person",
+     "do": "thread_draw"
+    },
+    {
+     "on": "lie",
+     "do": "thread_tangle",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "fact",
+   "scene": "wide",
+   "chapter": "why she stays quiet",
+   "cast": {
+    "me": "girl"
+   },
+   "beats": [
+    {
+     "on": "wrong",
+     "do": "wind"
+    },
+    {
+     "on": "lonely",
+     "do": "look_down",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "role": "cost",
+   "scene": "cafe",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "woman",
+     "mood": "happy"
+    }
+   },
+   "start": {
+    "thread": 1
+   },
+   "beats": [
+    {
+     "on": "play",
+     "do": "forced_smile",
+     "key": true
+    },
+    {
+     "on": "truth",
+     "do": "cloud_in"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "play",
+     "label": "haha, sure"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "role": "fact",
+   "scene": "mirror",
+   "chapter": "the truth",
+   "cast": {
+    "me": "girl"
+   },
+   "start": {
+    "fog": 0.8
+   },
+   "beats": [
+    {
+     "on": "blindness",
+     "do": "unfog",
+     "key": true
+    },
+    {
+     "on": "know",
+     "do": "reflect_glow"
+    }
+   ]
+  },
+  {
+   "lines": [
+    11,
+    12
+   ],
+   "role": "help",
+   "scene": "lens",
+   "chapter": "the truth",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 0.5
+     }
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "inside": "crack"
+   },
+   "beats": [
+    {
+     "on": "clearly",
+     "do": "light_on"
+    },
+    {
+     "on": "see",
+     "nth": 2,
+     "do": "lens_in",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "someone",
+     "at": "left",
+     "label": "trust me"
+    },
+    {
+     "show": "bubble",
+     "on": "pretending",
+     "at": "left",
+     "cross": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    13
+   ],
+   "role": "warm",
+   "scene": "lineup",
+   "cast": {
+    "me": "girl"
+   },
+   "options": {
+    "set": "library"
+   },
+   "beats": [
+    {
+     "on": "welcome",
+     "do": "glow",
+     "key": true
+    },
+    {
+     "on": "people",
+     "do": "signals"
+    }
+   ]
+  }
+ ]
+}

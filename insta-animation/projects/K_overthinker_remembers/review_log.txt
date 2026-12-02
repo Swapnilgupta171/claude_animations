@@ -1,0 +1,10 @@
+✔ check (17 s)
+✔ cues (4 s)
+✔ mix (8 s)
+QA: 3 problem(s)
+  - S2: a face is cut by the frame edge for 1.0 s around 10.8-12.3 s  → frame the person fully (size mid/close on them) or keep them fully out of frame
+  - S3: bubble covers a face for 6.0 s around 14.8-17.3 s  → give the symbol another "at" (an area like "top", "left", "right") or "place", or use another scene with more empty wall (stage)
+  - S1: shot is 9.2 s long  → split it into two shots
+✔ qa (505 s)
+⚠ QA found problems (above, and in review/qa.json). Fix scenes.json and run --from check. Continuing to the contact sheet.
+✔ sheet (36 s)

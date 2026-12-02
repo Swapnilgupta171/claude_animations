@@ -1,0 +1,20 @@
+{
+ "duration": 38.41,
+ "problems": [
+  {
+   "shot": "S1",
+   "issue": "heart covers a face for 2.5 s around 1.3-3.3 s",
+   "fix": "give the symbol another \"at\" (an area like \"top\", \"left\", \"right\") or \"place\", or use another scene with more empty wall (stage)"
+  },
+  {
+   "shot": "S7",
+   "issue": "a face is cut by the frame edge for 1.0 s around 22.8-23.3 s",
+   "fix": "frame the person fully (size mid/close on them) or keep them fully out of frame"
+  },
+  {
+   "shot": "S8",
+   "issue": "a face is cut by the frame edge for 1.0 s around 26.8-27.3 s",
+   "fix": "frame the person fully (size mid/close on them) or keep them fully out of frame"
+  }
+ ]
+}

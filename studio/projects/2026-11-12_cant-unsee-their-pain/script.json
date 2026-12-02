@@ -1,0 +1,28 @@
+{
+  "title": "Why You Can't Hate People Who Hurt You",
+  "voice": "af_heart", "speed": 0.95, "lead": 0.45, "outro": 1.8, "gap": 0.35, "music": "felt",
+  "lines": [
+    { "text": "Do you find it hard to hate anyone, because you understand why?", "caps": "DO YOU FIND | IT HARD | TO *HATE ANYONE, | BECAUSE YOU | UNDERSTAND WHY?", "gap": 0.5 },
+    { "text": "Psychologists call that cognitive empathy.", "caps": "PSYCHOLOGISTS | CALL THAT | *COGNITIVE EMPATHY.", "gap": 0.4 },
+    { "text": "You don't just see what they did, you see why.", "caps": "YOU DON'T | JUST SEE | WHAT THEY DID, | YOU SEE *WHY.", "gap": 0.5 },
+    { "text": "It's a gift that sometimes feels like a curse.", "caps": "IT'S A *GIFT | THAT SOMETIMES | FEELS LIKE | A CURSE.", "gap": 0.4 },
+    { "text": "So you can't unsee their pain, even when they hurt you.", "caps": "SO YOU | CAN'T *UNSEE | THEIR PAIN, | EVEN WHEN | THEY HURT YOU.", "gap": 0.5 },
+    { "text": "You know the childhood wound behind the sarcasm.", "caps": "YOU KNOW | THE CHILDHOOD *WOUND | BEHIND | THE SARCASM." },
+    { "text": "The fear behind the distance.", "caps": "THE *FEAR | BEHIND | THE DISTANCE." },
+    { "text": "The self-hate behind the betrayal.", "caps": "THE *SELF-HATE | BEHIND | THE BETRAYAL.", "gap": 0.5 },
+    { "text": "Too aware to stay angry, you carry the scar quietly.", "caps": "TOO AWARE | TO STAY ANGRY, | YOU CARRY | THE *SCAR QUIETLY.", "gap": 0.4 },
+    { "text": "Wishing someone saw you as deeply as you see them.", "caps": "WISHING SOMEONE | SAW YOU | AS *DEEPLY | AS YOU SEE THEM.", "gap": 0.55 },
+    { "text": "But just because something makes sense,", "caps": "BUT JUST | BECAUSE SOMETHING | MAKES *SENSE," },
+    { "text": "doesn't mean it gets to stay in your life.", "caps": "DOESN'T MEAN | IT GETS TO *STAY | IN YOUR LIFE.", "gap": 0.5 },
+    { "text": "You can forgive someone's humanity and still protect your peace.", "caps": "YOU CAN FORGIVE | SOMEONE'S HUMANITY | AND STILL PROTECT | YOUR *PEACE.", "gap": 0.5 },
+    { "text": "You're allowed to understand someone, and still walk away.", "caps": "YOU'RE ALLOWED | TO UNDERSTAND SOMEONE, | AND STILL | *WALK AWAY.", "gap": 0.45 },
+    { "text": "That's not cold. That's clarity.", "caps": "THAT'S NOT | COLD. | THAT'S *CLARITY." }
+  ],
+  "cover": "Understand Them. Still *Walk Away.", "cover_t": 1.6,
+  "sources": [
+    "Cognitive empathy = understanding what another person thinks or feels and why (perspective-taking), as distinct from affective empathy, sharing the feeling: https://psychologytoday.com/sg/blog/empathic-intervision/202209/the-big-idea-no-more-cognitive-and-affective-empathy",
+    "Empathy, cognitive and affective components (overview): https://www.jove.com/science-education/11074/empathy",
+    "Adapted from a creator's spoken reel on cognitive empathy (user-supplied transcript, rewritten)"
+  ],
+  "post": { "caption": "You can understand someone completely and still walk away. That's not cold. That's clarity.", "hashtags": ["empath", "cognitiveempathy", "emotionalintelligence", "boundaries", "healing", "highlysensitiveperson"] }
+}

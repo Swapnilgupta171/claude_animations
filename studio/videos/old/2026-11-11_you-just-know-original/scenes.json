@@ -1,0 +1,247 @@
+{
+ "palette": "dusk",
+ "warm_turn": {
+  "from_line": 13,
+  "to": "red",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "cafe",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "crying",
+     "do": "tear",
+     "who": "other"
+    },
+    {
+     "on": "why",
+     "do": "thread_draw"
+    },
+    {
+     "on": "why",
+     "do": "light_on"
+    }
+   ],
+   "camera": "push_in"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 0.6
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "nobody",
+     "do": "light_bright"
+    }
+   ],
+   "camera": "push_in"
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "scene": "details",
+   "cast": {
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "options": {
+    "items": [
+     "grip_cup",
+     "phone_down"
+    ]
+   },
+   "beats": [
+    {
+     "on": "grips",
+     "do": "open"
+    },
+    {
+     "on": "face",
+     "do": "open2"
+    },
+    {
+     "on": "forces",
+     "do": "forced_smile",
+     "who": "other"
+    }
+   ],
+   "transition": "iris",
+   "camera": "hold"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": "lineup",
+   "cast": {
+    "me": "girl"
+   },
+   "options": {
+    "set": "library"
+   },
+   "beats": [
+    {
+     "on": "one",
+     "do": "glow"
+    },
+    {
+     "on": "signals",
+     "do": "signals"
+    }
+   ],
+   "camera": "pull_out"
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "scene": "room",
+   "cast": {
+    "me": "girl"
+   },
+   "beats": [
+    {
+     "on": "gift",
+     "do": "cloud_in"
+    },
+    {
+     "on": "heavy",
+     "do": "cloud_heavy"
+    },
+    {
+     "on": "sadness",
+     "do": "sad"
+    }
+   ],
+   "camera": "push_in"
+  },
+  {
+   "lines": [
+    10,
+    11,
+    12
+   ],
+   "scene": "inner_window",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "with",
+     "do": "thread_tangle"
+    },
+    {
+     "on": "with",
+     "do": "sad",
+     "sound": false
+    },
+    {
+     "on": "for",
+     "do": "thread_calm"
+    },
+    {
+     "on": "stay",
+     "do": "calm",
+     "sound": false
+    },
+    {
+     "on": "stay",
+     "do": "cloud_ease",
+     "who": "other"
+    }
+   ],
+   "transition": "iris",
+   "camera": "hold"
+  },
+  {
+   "lines": [
+    13,
+    14
+   ],
+   "scene": "portrait",
+   "cast": {
+    "me": "girl"
+   },
+   "beats": [
+    {
+     "on": "boundary",
+     "do": "halo"
+    },
+    {
+     "on": "see",
+     "do": "thread_out"
+    },
+    {
+     "on": "care",
+     "do": "light_bright",
+     "sound": false
+    },
+    {
+     "on": "me",
+     "do": "smile"
+    }
+   ],
+   "camera": "pull_out"
+  },
+  {
+   "lines": [
+    15,
+    16
+   ],
+   "scene": "cafe",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "start": {
+    "thread": 1
+   },
+   "beats": [
+    {
+     "on": "protect",
+     "do": "ease_all"
+    },
+    {
+     "on": "open",
+     "do": "smile"
+    }
+   ],
+   "camera": "settle"
+  }
+ ]
+}

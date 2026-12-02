@@ -1,0 +1,255 @@
+{
+  "kit": 3,
+  "palette": "dusk",
+  "warm_turn": {
+    "from_line": 13,
+    "to": "red",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0,
+        1
+      ],
+      "role": "hook",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "crying",
+          "do": "tear",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "why",
+          "do": "thread_draw"
+        },
+        {
+          "on": "why",
+          "do": "light_on"
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 0.6
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "nobody",
+          "do": "light_bright",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4,
+        5
+      ],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": {
+          "preset": "woman",
+          "mood": "sad"
+        }
+      },
+      "options": {
+        "items": [
+          "grip_cup",
+          "phone_down"
+        ]
+      },
+      "beats": [
+        {
+          "on": "grips",
+          "do": "open"
+        },
+        {
+          "on": "face",
+          "do": "open2"
+        },
+        {
+          "on": "forces",
+          "do": "forced_smile",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "role": "fact",
+      "scene": "lineup",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "set": "library"
+      },
+      "beats": [
+        {
+          "on": "one",
+          "do": "glow",
+          "key": true
+        },
+        {
+          "on": "signals",
+          "do": "signals"
+        }
+      ]
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "role": "cost",
+      "scene": "room",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "gift",
+          "do": "cloud_in"
+        },
+        {
+          "on": "heavy",
+          "do": "slump",
+          "key": true
+        },
+        {
+          "on": "sadness",
+          "do": "sad"
+        }
+      ]
+    },
+    {
+      "lines": [
+        10,
+        11,
+        12
+      ],
+      "role": "fact",
+      "scene": "inner_window",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "with",
+          "do": "thread_tangle",
+          "sound": false
+        },
+        {
+          "on": "with",
+          "do": "sad",
+          "sound": false
+        },
+        {
+          "on": "for",
+          "do": "thread_calm",
+          "key": true
+        },
+        {
+          "on": "stay",
+          "do": "cloud_ease",
+          "who": "other"
+        }
+      ]
+    },
+    {
+      "lines": [
+        13,
+        14
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "boundary",
+          "do": "halo",
+          "sound": false
+        },
+        {
+          "on": "see",
+          "do": "thread_out"
+        },
+        {
+          "on": "care",
+          "do": "light_bright"
+        },
+        {
+          "on": "me",
+          "do": "smile",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        15,
+        16
+      ],
+      "role": "warm",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "sad"
+        }
+      },
+      "start": {
+        "thread": 1
+      },
+      "beats": [
+        {
+          "on": "protect",
+          "do": "ease_all"
+        },
+        {
+          "on": "open",
+          "do": "lean_in",
+          "who": "other"
+        },
+        {
+          "on": "open",
+          "do": "smile",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

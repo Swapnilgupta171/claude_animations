@@ -1,0 +1,36 @@
+
+▶ qa: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c2 qa
+motion (mean change, shots of 3 s+): S2 9.4% · S3 16% · S4 44.5% · S8 34.2% · S9 26.4% · S10 12%
+face cover (worst per shot): S1 0% · S2 0% · S3 0% · S4 0% · S5 0% · S6 0% · S7 0% · S8 0% · S9 0% · S10 0%
+QA OK
+✔ qa (102 s)
+
+▶ sheet: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c2 sheet review/all.jpg 1 10
+Capturing sheet frames: 12
+Capturing sheet frames: 13
+Capturing sheet frames: 14
+Capturing sheet frames: 15
+Capturing sheet frames: 16
+Capturing sheet frames: 17
+Capturing sheet frames: 18
+Capturing sheet frames: 19
+Capturing sheet frames: 20
+Capturing sheet frames: 21
+Capturing sheet frames: 22
+Capturing sheet frames: 23
+Capturing sheet frames: 24
+Capturing sheet frames: 25
+Capturing sheet frames: 26
+Capturing sheet frames: 27
+Capturing sheet frames: 28
+Capturing sheet frames: 29
+Capturing sheet frames: 30
+Capturing sheet frames: 31
+Capturing sheet frames: 32
+Capturing sheet frames: 33
+Capturing sheet frames: 34
+Tiling 34 frames into D:\cluade-animations\studio\projects\2026-11-21_fs-002c2\review\all.jpg...
+D:\cluade-animations\studio\projects\2026-11-21_fs-002c2\review\all.jpg (34 frames, every 1 s)
+✔ sheet (15 s)
+
+DONE (draft: look at review/all.jpg and review/qa.json, then run --from render)

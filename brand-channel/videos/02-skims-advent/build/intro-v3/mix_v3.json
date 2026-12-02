@@ -1,0 +1,513 @@
+{
+ "dialogue": "stems/dialogue.wav",
+ "music": "stems/music.wav",
+ "out": "stems/mix.wav",
+ "duration": 131.025,
+ "lufs": -15,
+ "tp": -1.5,
+ "music_db": -10,
+ "duck_db": 5,
+ "kit": "D:/cluade-animations/studio/sfx/wyzowl",
+ "music_gain": [
+  [
+   6.02,
+   11.92,
+   6
+  ]
+ ],
+ "sfx": [
+  {
+   "id": "riser-2s-strong",
+   "t": 6.02,
+   "db": -11,
+   "why": "riser under \"\u2026wrong reasons\" into the first headline"
+  },
+  {
+   "id": "cinematic-drum-massive",
+   "t": 6.02,
+   "db": -2,
+   "why": "score + first headline hit together"
+  },
+  {
+   "id": "impact-heavy-hard",
+   "t": 6.02,
+   "db": -7,
+   "why": "headline 1 lands"
+  },
+  {
+   "id": "foley-paper-touch",
+   "t": 6.05,
+   "db": -10,
+   "why": "paper"
+  },
+  {
+   "id": "writing-marker-draw",
+   "t": 6.32,
+   "db": -16,
+   "why": "headline 1 key words underlined"
+  },
+  {
+   "id": "whoosh-fast-hard",
+   "t": 7.15,
+   "db": -9,
+   "why": "headline 2 flies in"
+  },
+  {
+   "id": "cinematic-drum-big",
+   "t": 7.17,
+   "db": -5,
+   "why": "headline 2 drum"
+  },
+  {
+   "id": "impact-heavy-hard",
+   "t": 7.17,
+   "db": -7,
+   "why": "headline 2 lands"
+  },
+  {
+   "id": "foley-paper-touch",
+   "t": 7.2,
+   "db": -10,
+   "why": "paper"
+  },
+  {
+   "id": "writing-marker-draw",
+   "t": 7.47,
+   "db": -16,
+   "why": "headline 2 key words underlined"
+  },
+  {
+   "id": "whoosh-fast-hard",
+   "t": 8.3,
+   "db": -9,
+   "why": "headline 3 flies in"
+  },
+  {
+   "id": "cinematic-drum-big",
+   "t": 8.32,
+   "db": -5,
+   "why": "headline 3 drum"
+  },
+  {
+   "id": "impact-heavy-hard",
+   "t": 8.32,
+   "db": -7,
+   "why": "headline 3 lands"
+  },
+  {
+   "id": "foley-paper-touch",
+   "t": 8.35,
+   "db": -10,
+   "why": "paper"
+  },
+  {
+   "id": "writing-marker-draw",
+   "t": 8.62,
+   "db": -16,
+   "why": "headline 3 key words underlined"
+  },
+  {
+   "id": "whoosh-fast-hard",
+   "t": 9.45,
+   "db": -9,
+   "why": "headline 4 flies in"
+  },
+  {
+   "id": "cinematic-drum-big",
+   "t": 9.47,
+   "db": -5,
+   "why": "headline 4 drum"
+  },
+  {
+   "id": "impact-heavy-hard",
+   "t": 9.47,
+   "db": -7,
+   "why": "headline 4 lands"
+  },
+  {
+   "id": "foley-paper-touch",
+   "t": 9.5,
+   "db": -10,
+   "why": "paper"
+  },
+  {
+   "id": "writing-marker-draw",
+   "t": 9.77,
+   "db": -16,
+   "why": "headline 4 key words underlined"
+  },
+  {
+   "id": "whoosh-medium-hard",
+   "t": 10.52,
+   "db": -8,
+   "why": "headlines line up"
+  },
+  {
+   "id": "boom-drop-medium",
+   "t": 10.97,
+   "db": -5,
+   "why": "four outlets, one story"
+  },
+  {
+   "id": "reverse-whoosh-short-strong",
+   "t": 11.62,
+   "db": -4,
+   "why": "headlines -> calendar: zoom-blur cut"
+  },
+  {
+   "id": "impact-deep-hard",
+   "t": 15.824,
+   "db": -2,
+   "why": "\"$148\" hit"
+  },
+  {
+   "id": "pop-medium-in",
+   "t": 17.69,
+   "db": -10,
+   "why": "\"Twelve days of surprises\" lands"
+  },
+  {
+   "id": "props-box-open",
+   "t": 20.01,
+   "db": -8,
+   "why": "doors open"
+  },
+  {
+   "id": "whoosh-fast-hard",
+   "t": 21.865,
+   "db": -3,
+   "why": "whip into Haylo Hayley"
+  },
+  {
+   "id": "whoosh-fast-hard",
+   "t": 25.255,
+   "db": -3,
+   "why": "whip into the TikTok"
+  },
+  {
+   "id": "notification-message-in-clear",
+   "t": 25.335,
+   "db": -6,
+   "why": "TikTok notification pop"
+  },
+  {
+   "id": "swish-hard",
+   "t": 28.405,
+   "db": -4,
+   "why": "flash into Kiki Chanel"
+  },
+  {
+   "id": "impact-medium-hard",
+   "t": 28.405,
+   "db": -8,
+   "why": "flash hit"
+  },
+  {
+   "id": "impact-medium-hard",
+   "t": 30.581,
+   "db": -6,
+   "why": "\"stupid\" punch-in"
+  },
+  {
+   "id": "whoosh-medium-hard",
+   "t": 32.145,
+   "db": -5,
+   "why": "into the headlines"
+  },
+  {
+   "id": "foley-paper-touch",
+   "t": 34.087,
+   "db": -8,
+   "why": "paper"
+  },
+  {
+   "id": "sting-bold-short",
+   "t": 34.097,
+   "db": -8,
+   "why": "headline 1 slams"
+  },
+  {
+   "id": "foley-paper-touch",
+   "t": 34.748,
+   "db": -8,
+   "why": "paper"
+  },
+  {
+   "id": "impact-heavy-hard",
+   "t": 34.758,
+   "db": -8,
+   "why": "headline 2 slams"
+  },
+  {
+   "id": "foley-paper-touch",
+   "t": 35.049,
+   "db": -8,
+   "why": "paper"
+  },
+  {
+   "id": "impact-heavy-hard",
+   "t": 35.059,
+   "db": -7,
+   "why": "headline 3 slams"
+  },
+  {
+   "id": "whoosh-medium-soft",
+   "t": 36.601,
+   "db": -10,
+   "why": "date line draws"
+  },
+  {
+   "id": "data-number-land",
+   "t": 37.601,
+   "db": -6,
+   "why": "\"8 November\" lands"
+  },
+  {
+   "id": "money-register",
+   "t": 40.181,
+   "db": -4,
+   "why": "cash register on the refund"
+  },
+  {
+   "id": "whoosh-fast-hard",
+   "t": 40.95,
+   "db": -3,
+   "why": "whip into anna oop"
+  },
+  {
+   "id": "impact-heavy-hard",
+   "t": 43.054,
+   "db": -4,
+   "why": "\"caved\" punch-in"
+  },
+  {
+   "id": "impact-deep-hard",
+   "t": 44.276,
+   "db": -5,
+   "why": "\"60 million\" lands"
+  },
+  {
+   "id": "data-number-land",
+   "t": 45.126,
+   "db": -8,
+   "why": "counter stops at 60,000,000"
+  },
+  {
+   "id": "digital-glitch-clear",
+   "t": 47.34,
+   "db": -4,
+   "why": "TMZ card glitch-in"
+  },
+  {
+   "id": "digital-glitch-subtle",
+   "t": 49.703,
+   "db": -5,
+   "why": "glitch into the TMZ clip"
+  },
+  {
+   "id": "impact-medium-hard",
+   "t": 50.681,
+   "db": -6,
+   "why": "\"haters\" punch-in"
+  },
+  {
+   "id": "digital-glitch-subtle",
+   "t": 51.143,
+   "db": -9,
+   "why": "question -> answer"
+  },
+  {
+   "id": "whoosh-medium-soft",
+   "t": 54.493,
+   "db": -9,
+   "why": "into the calmer half: clean cut"
+  },
+  {
+   "id": "pop-small-in",
+   "t": 57.317,
+   "db": -12,
+   "why": "easy-take row 1"
+  },
+  {
+   "id": "whoosh-medium-soft",
+   "t": 58.635,
+   "db": -13,
+   "why": "tag swings in"
+  },
+  {
+   "id": "pop-small-in",
+   "t": 58.785,
+   "db": -12,
+   "why": "easy-take row 2"
+  },
+  {
+   "id": "pop-large-bubble",
+   "t": 58.885,
+   "db": -9,
+   "why": "hair tie bounces"
+  },
+  {
+   "id": "pop-small-in",
+   "t": 60.585,
+   "db": -12,
+   "why": "easy-take row 3"
+  },
+  {
+   "id": "click-rocker-firm",
+   "t": 60.937,
+   "db": -6,
+   "why": "price gun stamps $148"
+  },
+  {
+   "id": "impact-medium-hard",
+   "t": 60.937,
+   "db": -11,
+   "why": "stamp weight"
+  },
+  {
+   "id": "whoosh-medium-soft",
+   "t": 62.533,
+   "db": -13,
+   "why": "chart draws"
+  },
+  {
+   "id": "pop-small-in",
+   "t": 62.583,
+   "db": -12,
+   "why": "easy-take row 4"
+  },
+  {
+   "id": "swish-hard",
+   "t": 64.073,
+   "db": -9,
+   "why": "line crashes"
+  },
+  {
+   "id": "impact-medium-soft",
+   "t": 64.573,
+   "db": -9,
+   "why": "\"Flop\" lands"
+  },
+  {
+   "id": "impact-medium-soft",
+   "t": 64.797,
+   "db": -8,
+   "why": "\"Case closed.\""
+  },
+  {
+   "id": "riser-2s-strong",
+   "t": 66.507,
+   "db": -6,
+   "until": 66.487,
+   "why": "riser into \"Except\u2026\", cut dead to silence"
+  },
+  {
+   "id": "writing-marker-draw",
+   "t": 66.727,
+   "db": -14,
+   "why": "the easy take is crossed out"
+  },
+  {
+   "id": "impact-medium-soft",
+   "t": 69.449,
+   "db": -9,
+   "why": "brick on its plinth"
+  },
+  {
+   "id": "data-number-land",
+   "t": 75.474,
+   "db": -9,
+   "why": "price lands"
+  },
+  {
+   "id": "impact-medium-soft",
+   "t": 78.411,
+   "db": -9,
+   "why": "cloth on its plinth"
+  },
+  {
+   "id": "data-number-land",
+   "t": 82.182,
+   "db": -9,
+   "why": "price lands"
+  },
+  {
+   "id": "impact-medium-soft",
+   "t": 85.062,
+   "db": -9,
+   "why": "bag on its plinth"
+  },
+  {
+   "id": "whoosh-medium-soft",
+   "t": 90.162,
+   "db": -11,
+   "why": "the actual trash bag slides in"
+  },
+  {
+   "id": "boom-hit-soft",
+   "t": 93.986,
+   "db": -6,
+   "why": "\"Nobody got a refund.\""
+  },
+  {
+   "id": "impact-medium-firm",
+   "t": 97.04,
+   "db": -8,
+   "why": "\"Nobody.\""
+  },
+  {
+   "id": "impact-medium-soft",
+   "t": 103.609,
+   "db": -8,
+   "why": "\"\u2260 the problem\""
+  },
+  {
+   "id": "writing-pen-tick",
+   "t": 105.758,
+   "db": -9,
+   "why": "winner ticked"
+  },
+  {
+   "id": "writing-pen-tick",
+   "t": 106.058,
+   "db": -9,
+   "why": "winner ticked"
+  },
+  {
+   "id": "writing-pen-tick",
+   "t": 106.358,
+   "db": -9,
+   "why": "winner ticked"
+  },
+  {
+   "id": "boom-hit-soft",
+   "t": 107.579,
+   "db": -9,
+   "why": "Skims alone in the light"
+  },
+  {
+   "id": "tone-step-1",
+   "t": 111.92,
+   "db": -12,
+   "why": "plan step 1"
+  },
+  {
+   "id": "tone-step-2",
+   "t": 115.963,
+   "db": -12,
+   "why": "plan step 2"
+  },
+  {
+   "id": "tone-step-3",
+   "t": 118.477,
+   "db": -12,
+   "why": "plan step 3"
+  },
+  {
+   "id": "tone-step-4",
+   "t": 123.489,
+   "db": -12,
+   "why": "plan step 4"
+  }
+ ]
+}

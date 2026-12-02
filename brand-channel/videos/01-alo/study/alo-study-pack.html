@@ -1,0 +1,394 @@
+<title>Alo Study Pack</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: a study handout in the channel's Shelf Talk language. One reading column, shelf-label section
+   heads, receipt-style fact boxes, a reliability tag on every figure. */
+:root{
+  --bg:#EEF0F2; --paper:#FFFFFF; --fg:#0F1F38; --muted:#56637A; --line:#D3D8DF; --tag:#E5501A; --tag-soft:#FFE6DB; --ok:#1F7A4D; --warn:#A86A00;
+  --f-head:"Barlow Condensed","Arial Narrow",sans-serif;
+  --f-body:"Inter","Segoe UI",system-ui,sans-serif;
+  --f-mono:"DM Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E1420; --paper:#161E2D; --fg:#E6EBF3; --muted:#9AA6BA; --line:#2A3446; --tag:#FF7A45; --tag-soft:#3A2218; --ok:#5CC68E; --warn:#E5B04A; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E1420; --paper:#161E2D; --fg:#E6EBF3; --muted:#9AA6BA; --line:#2A3446; --tag:#FF7A45; --tag-soft:#3A2218; --ok:#5CC68E; --warn:#E5B04A; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg); color:var(--fg); font:16px/1.65 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); padding-block:36px 80px}
+.wrap{max-width:860px; margin:0 auto; display:flex; flex-direction:column; gap:44px}
+h1,h2,h3{font-family:var(--f-head); text-transform:uppercase; line-height:1; margin:0; text-wrap:balance}
+h1{font-size:clamp(40px,7vw,64px); font-weight:800}
+h2{font-size:clamp(28px,4.4vw,36px); font-weight:800}
+h3{font-size:20px; font-weight:800; letter-spacing:.01em}
+p,li{max-width:68ch}
+p{margin:0}
+ul,ol{margin:0; padding-left:20px; display:flex; flex-direction:column; gap:6px}
+a{color:var(--tag); text-underline-offset:2px}
+a:focus-visible{outline:2px solid var(--tag); outline-offset:2px}
+.mono{font-family:var(--f-mono)}
+.eyebrow{font:500 12px/1 var(--f-mono); letter-spacing:.14em; text-transform:uppercase; color:var(--muted)}
+.lede{font-size:18px}
+.muted{color:var(--muted)}
+
+header{display:flex; flex-direction:column; gap:14px}
+.sec{display:flex; flex-direction:column; gap:16px}
+.label{display:flex; align-items:baseline; gap:12px; border-top:6px solid var(--tag); padding-top:12px}
+.label .no{font:500 12px/1 var(--f-mono); letter-spacing:.12em; color:var(--tag)}
+
+.panel{background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:18px 20px; display:flex; flex-direction:column; gap:12px}
+.alert{border-left:6px solid var(--tag); background:var(--tag-soft); border-radius:6px; padding:16px 18px; display:flex; flex-direction:column; gap:8px}
+
+.plan{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px}
+.plan div{background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:14px; display:flex; flex-direction:column; gap:4px; min-width:0}
+.plan b{font:800 28px/1 var(--f-head)}
+.plan span{font-size:14px}
+
+.rcpt{background:var(--paper); border:1px solid var(--line); border-radius:4px; padding:18px 20px; font:400 14px/1.7 var(--f-mono); display:flex; flex-direction:column; gap:2px}
+.rcpt .r{display:flex; justify-content:space-between; gap:16px; border-bottom:1px dashed var(--line); padding-block:5px}
+.rcpt .r span:first-child{min-width:0}
+.rcpt .r span:last-child{text-align:right; white-space:nowrap}
+
+.tl{list-style:none; padding:0; gap:0}
+.tl li{display:grid; grid-template-columns:96px minmax(0,1fr); gap:14px; padding-block:10px; border-bottom:1px solid var(--line); max-width:none}
+.tl time{font:500 14px/1.5 var(--f-mono); color:var(--tag)}
+
+.moves{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
+.move{background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:16px 18px; display:flex; flex-direction:column; gap:8px; min-width:0}
+.move .k{font:500 11px/1 var(--f-mono); letter-spacing:.12em; text-transform:uppercase; color:var(--tag)}
+.move p{font-size:15px}
+.move .c{font-size:13px; color:var(--muted)}
+
+.tbl{overflow-x:auto; background:var(--paper); border:1px solid var(--line); border-radius:6px}
+table{border-collapse:collapse; width:100%; min-width:620px; font-size:14px}
+th,td{text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line)}
+th{font:500 11px/1.2 var(--f-mono); letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+td.n{font-family:var(--f-mono); font-variant-numeric:tabular-nums; white-space:nowrap}
+
+.rel{display:inline-block; font:500 10px/1 var(--f-mono); letter-spacing:.08em; text-transform:uppercase; padding:4px 6px; border-radius:3px; border:1px solid currentColor; vertical-align:2px; white-space:nowrap}
+.rel.s{color:var(--ok)} .rel.r{color:var(--warn)} .rel.e{color:var(--tag)}
+
+.quiz{counter-reset:q; list-style:none; padding:0}
+.quiz li{counter-increment:q; position:relative; padding-left:40px}
+.quiz li::before{content:counter(q,decimal-leading-zero); position:absolute; left:0; top:1px; font:500 13px/1.6 var(--f-mono); color:var(--tag)}
+details{background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:12px 16px}
+summary{cursor:pointer; font-weight:600}
+summary:focus-visible{outline:2px solid var(--tag); outline-offset:2px}
+.src{font-size:14px; gap:4px}
+.map{overflow-x:auto; background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:10px}
+.map svg{display:block; width:100%; min-width:560px; height:auto}
+.map .ax{font:500 11px var(--f-mono); letter-spacing:.08em; fill:var(--muted)}
+.map .lb{font:600 14px var(--f-body); fill:var(--fg)}
+.map .lb.hot{font:800 20px var(--f-head); fill:var(--tag); text-transform:uppercase}
+table.comp{min-width:900px}
+tr.me td{background:var(--tag-soft)}
+tr.dead td{color:var(--muted)}
+.tribes{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px}
+.tribe{background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:14px 16px; display:flex; flex-direction:column; gap:6px; min-width:0}
+.tribe .k{font:500 11px/1.2 var(--f-mono); letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+.tribe p{font-size:14px}
+.tribe.me{border-color:var(--tag); border-width:2px}
+.tribe.me .k{color:var(--tag)}
+.tribe.dead{opacity:.7}
+@media (max-width:720px){ .tribes{grid-template-columns:minmax(0,1fr)} }
+
+@media (max-width:720px){
+  .plan{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .moves{grid-template-columns:minmax(0,1fr)}
+  .tl li{grid-template-columns:minmax(0,1fr); gap:2px}
+}
+</style>
+
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">Video 01 · study before scripting · compiled 29 Nov 2026</span>
+  <h1>Alo Study Pack</h1>
+  <p class="lede">Everything you need to understand Alo before we write a word: the company, the products, the money, the marketing, the aesthetic, the criticism and what's already on YouTube. Fits in about two hours.</p>
+  <p class="muted">Every figure has a tag. <span class="rel s">Solid</span> means company, Wikipedia-cited press or major outlets. <span class="rel r">Reported</span> means a named outlet citing unnamed sources. <span class="rel e">Estimate</span> means blogs or analytics firms, and the numbers often disagree.</p>
+</header>
+
+<section class="sec" aria-labelledby="plan-h">
+  <div class="label"><span class="no">00</span><h2 id="plan-h">Your two hours</h2></div>
+  <div class="plan">
+    <div><b>40 min</b><span>Read this page, sections 01–08</span></div>
+    <div><b>45 min</b><span>Watch the list in section 09, in order</span></div>
+    <div><b>25 min</b><span>Fieldwork: the checklists in sections 06 and 07</span></div>
+    <div><b>10 min</b><span>Answer the questions in section 11 without looking</span></div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="s1-h">
+  <div class="label"><span class="no">01</span><h2 id="s1-h">Alo in 60 seconds</h2></div>
+  <p>Alo (stylised lowercase, short for "air, land, ocean") is a premium activewear brand from Los Angeles, founded in 2007 by childhood friends <strong>Danny Harris</strong> and <strong>Marco DeGeorge</strong>. It began inside their T-shirt printing business. They still own all of it, with no outside investors. <span class="rel s">Solid</span></p>
+  <p>Lululemon sells <em>performance</em> ("the best pant for your workout"). Alo sells <em>a lifestyle</em>: wellness, calm, LA sunshine and being seen with the right people. It's tiny by sales share but huge in culture. That gap between buzz and share is the most interesting thing about it.</p>
+  <div class="alert">
+    <span class="eyebrow">The one sentence to remember</span>
+    <p><strong>Alo has a small slice of US athleisure spending, yet it's the brand everyone talks about, because it sells who you become, not what the leggings do.</strong></p>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="s2-h">
+  <div class="label"><span class="no">02</span><h2 id="s2-h">Timeline</h2></div>
+  <ol class="tl">
+    <li><time>2007</time><span>Founded in LA by Harris (yoga for anxiety) and DeGeorge (yoga for a back injury). The parent company is Color Image Apparel, which also owned the blank-T-shirt brand Bella+Canvas. <span class="rel s">Solid</span></span></li>
+    <li><time>2016</time><span>First store opens in Beverly Hills, 20 April. <span class="rel s">Solid</span></span></li>
+    <li><time>2017</time><span>Fashionista calls it an "Instagirl favorite". Models wear it off-duty and get photographed in it. <span class="rel s">Solid</span></span></li>
+    <li><time>2020</time><span>Beauty and wellness line (Alo Wellness System) launches in December. <span class="rel s">Solid</span></span></li>
+    <li><time>2021</time><span>Becomes the "official wellness partner" of New York Fashion Week. <span class="rel s">Solid</span></span></li>
+    <li><time>2023</time><span>First shoe. Alo Atelier (premium travel line). First London store (King's Road). 50+ stores. Reuters reports the owners sought investment at a <strong>$10B valuation</strong>; no deal closed. <span class="rel r">Reported</span></span></li>
+    <li><time>2024</time><span>The <strong>Alo Gym</strong>: an invite-only club inside the Beverly Hills HQ, where celebrities and creators train and post. <span class="rel s">Solid</span></span></li>
+    <li><time>2025</time><span>Seoul, Beirut, Manila, Bodrum beach club. The Alo Moves app becomes <strong>Alo Wellness Club</strong>, free for loyalty members. <strong>Luxury handbags</strong> shot by Steven Meisel. Class action over undisclosed influencer ads (filed April). Forbes names both founders billionaires. <span class="rel s">Solid</span></span></li>
+    <li><time>Jan 2026</time><span>Hires Benedetta Petruzzo (ex-Dior managing director, ex-Miu Miu CEO) as international CEO. A luxury signal. <span class="rel s">Solid</span></span></li>
+    <li><time>May 2026</time><span>The parent sells Bella+Canvas to SanMar. Analysts read it as tidying up before an <strong>IPO or sale of Alo</strong>. Saint-Tropez and Cannes stores open; an Alo superyacht docks at the Cannes Film Festival. <span class="rel r">Reported</span></span></li>
+    <li><time>Oct 2026</time><span>The influencer class action is settled and dismissed (terms not public). <span class="rel r">Reported</span></span></li>
+    <li><time>Nov 2026</time><span>About 170 stores ("sanctuaries"), around 100 in the US. Pushing into the UK, Germany, Paris and China. <span class="rel r">Reported</span></span></li>
+  </ol>
+</section>
+
+<section class="sec" aria-labelledby="s3-h">
+  <div class="label"><span class="no">03</span><h2 id="s3-h">The money</h2></div>
+  <div class="rcpt" role="table" aria-label="Alo money figures">
+    <div class="r" role="row"><span role="cell">OWNERSHIP · Harris 50% / DeGeorge 50%</span><span role="cell"><span class="rel s">Solid</span></span></div>
+    <div class="r" role="row"><span role="cell">OUTSIDE INVESTORS · none</span><span role="cell"><span class="rel s">Solid</span></span></div>
+    <div class="r" role="row"><span role="cell">VALUATION SOUGHT (2023) · ~$10B, deal never closed</span><span role="cell"><span class="rel r">Reported</span></span></div>
+    <div class="r" role="row"><span role="cell">FOUNDERS' WORTH (2025) · ~$4.7B each</span><span role="cell"><span class="rel r">Forbes est.</span></span></div>
+    <div class="r" role="row"><span role="cell">REVENUE · "~$2B" (Forbes) to "$3B" (blogs), for 2025</span><span role="cell"><span class="rel e">Estimate</span></span></div>
+    <div class="r" role="row"><span role="cell">US ATHLEISURE SPEND SHARE · Alo ~1.3% vs Lululemon ~21%</span><span role="cell"><span class="rel e">Earnest est.</span></span></div>
+    <div class="r" role="row"><span role="cell">NEXT · IPO or sale, no date</span><span role="cell"><span class="rel r">Reported</span></span></div>
+  </div>
+  <p><strong>Read it like this:</strong> the revenue numbers conflict because Alo is private and publishes nothing. In the video we never state a revenue figure as fact; we say "estimates range from…" and show the source. The safest big numbers are the 2023 Reuters valuation report and the Forbes billionaire estimate.</p>
+</section>
+
+<section class="sec" aria-labelledby="s4-h">
+  <div class="label"><span class="no">04</span><h2 id="s4-h">The product</h2></div>
+  <ul>
+    <li><strong>Core:</strong> leggings, matching sets, bras and sweats. Bestsellers are the <strong>Airlift</strong> (smooth, shiny, sculpting) and <strong>Airbrush</strong> (soft, matte) leggings. <span class="rel e">Estimate</span></li>
+    <li><strong>Price position:</strong> Airlift at about $128 vs Lululemon Align at about $98. Alo deliberately prices above the market leader. <span class="rel e">Check on site</span></li>
+    <li><strong>The set is the product.</strong> Alo sells matching tops and bottoms in neutral or seasonal colours. A set is an outfit, and an outfit is an identity. That's why they photograph so well.</li>
+    <li><strong>Brand extensions:</strong> skincare and wellness (2020), shoes (2023), Atelier travel line (2023), handbags (2025), the Wellness Club app, gyms, beach clubs, a yacht. Each step moves away from "gym clothes" toward "luxury wellness house". <span class="rel s">Solid</span></li>
+  </ul>
+  <p class="muted">Fieldwork: open aloyoga.com and write down the real current price of the Airlift legging and one matching set. We need those numbers on screen.</p>
+</section>
+
+<section class="sec" aria-labelledby="s5-h">
+  <div class="label"><span class="no">05</span><h2 id="s5-h">The marketing playbook</h2></div>
+  <p>Seven moves. Each is a business concept you'll explain later.</p>
+  <div class="moves">
+    <div class="move"><span class="k">Move 1 · Earned media</span><h3>Get caught wearing it</h3><p>Celebrities and models are photographed in Alo on coffee runs and gym trips. Paparazzi photos feel real, not like ads. A spokesperson told Forbes in April 2025 that only a few, like Kendall and Kylie Jenner and Jisoo, are paid, and most wear it unpaid. <span class="rel r">Reported</span></p><p class="c">Concept: earned media, celebrity seeding</p></div>
+    <div class="move"><span class="k">Move 2 · Exclusivity</span><h3>The invite-only gym</h3><p>A members-by-invitation gym inside HQ. Celebrities and creators work out there and post videos with the logo behind them, so the brand gets free content and an air of "you can't get in". <span class="rel s">Solid</span></p><p class="c">Concept: scarcity, social proof, the velvet rope</p></div>
+    <div class="move"><span class="k">Move 3 · Volume</span><h3>Thousands of creators</h3><p>Big seeding programmes, with micro-creators as well as stars. One analytics firm counted ~32.7k sponsored posts in 12 months. Creator posts are reused in Alo's own ads, emails and app. <span class="rel e">Estimate</span></p><p class="c">Concept: influencer seeding, user-generated content</p></div>
+    <div class="move"><span class="k">Move 4 · Experience</span><h3>Stores are "sanctuaries"</h3><p>Stores that host classes and events and, in France, offer psychic readings and sound baths. A store is a place to be, not only to buy. <span class="rel s">Solid</span></p><p class="c">Concept: experiential retail, the "third place"</p></div>
+    <div class="move"><span class="k">Move 5 · Owned media</span><h3>The free app</h3><p>Alo Moves (classes) became Alo Wellness Club, free with the loyalty programme. Alo owns the audience instead of renting it from Instagram. <span class="rel s">Solid</span></p><p class="c">Concept: owned media, loyalty loops</p></div>
+    <div class="move"><span class="k">Move 6 · Positioning</span><h3>Wellness, not performance</h3><p>Lululemon competes on fabric and fit. Alo competes on feeling: calm, glow, LA. It went around the leader instead of fighting it head-on. <span class="rel s">WSJ, 2023</span></p><p class="c">Concept: positioning, choosing a different battlefield</p></div>
+    <div class="move"><span class="k">Move 7 · Luxury drift</span><h3>Trading up</h3><p>Handbags by a Vogue photographer, a Dior-trained CEO, a Cannes yacht and Riviera stores. Alo is trying to become a luxury house, with prices to match. <span class="rel s">Solid</span></p><p class="c">Concept: brand stretch, premiumisation</p></div>
+    <div class="move"><span class="k">The engine</span><h3>All seven feed one loop</h3><p>Famous people wear it → photos and posts spread → Maya wants that life → she buys the set → she posts it → Alo reuses her post. The product is the costume for an identity.</p><p class="c">Concept: identity marketing (our video's core idea)</p></div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="s6-h">
+  <div class="label"><span class="no">06</span><h2 id="s6-h">The aesthetic</h2></div>
+  <p>"Alo girl" is internet slang, not an official term. It overlaps with the <strong>clean girl</strong> look that took off on TikTok around 2021–22: polished without looking like you tried, monochrome activewear sets, slicked-back hair, iced matcha, Pilates. Fashion writing names Alo, Lululemon, Skims and Set Active as the brands that shaped how it looks. <span class="rel r">Reported</span></p>
+  <div class="panel">
+    <h3>Fieldwork checklist (25 min)</h3>
+    <ul>
+      <li><strong>aloyoga.com:</strong> what colours dominate? How big is the logo? What's on the home page: products, or people living a life?</li>
+      <li><strong>Alo's Instagram:</strong> scroll 30 posts. Count how many show a product clearly vs a mood, a place or a celebrity.</li>
+      <li><strong>TikTok, search "alo girl":</strong> what do people film? Hauls, gym visits, "day in my life", or jokes about it?</li>
+      <li><strong>TikTok, search "alo gym":</strong> who posts, and what's in the background of every shot?</li>
+      <li><strong>Compare:</strong> open lululemon.com for 2 minutes. Write three differences in light, colour and models.</li>
+      <li>Write one sentence: "The Alo girl is someone who…"</li>
+    </ul>
+  </div>
+  <p><strong>The criticism, which we should include for fairness:</strong> writers argue the clean girl ideal centres thin, wealthy, mostly white women and depends on expensive brands to look "effortless". That tension (effortless, but you have to buy it) is useful to us.</p>
+</section>
+
+<section class="sec" aria-labelledby="sc-h">
+  <div class="label"><span class="no">07</span><h2 id="sc-h">The competition and their aesthetics</h2></div>
+  <p>Every activewear brand sells leggings. What each one really sells is a <strong>feeling and a tribe</strong>. Knowing the others is how you see what makes Alo Alo, and it's the raw material for the Moodboard section of our video.</p>
+
+  <h3>The map</h3>
+  <div class="map" role="img" aria-label="Positioning map. Horizontal axis from performance to lifestyle and identity; vertical axis from accessible to premium price. Alo sits furthest toward premium lifestyle. Lululemon is premium and leans performance. Gymshark is accessible performance.">
+    <svg viewBox="0 0 640 400" aria-hidden="true">
+      <rect x="60" y="20" width="560" height="330" fill="var(--paper)" stroke="var(--line)"></rect>
+      <line x1="340" y1="20" x2="340" y2="350" stroke="var(--line)" stroke-dasharray="4 4"></line>
+      <line x1="60" y1="185" x2="620" y2="185" stroke="var(--line)" stroke-dasharray="4 4"></line>
+      <text x="60" y="372" class="ax">← PERFORMANCE (what it does)</text>
+      <text x="620" y="372" class="ax" text-anchor="end">LIFESTYLE / IDENTITY (who you are) →</text>
+      <text x="22" y="30" class="ax" transform="rotate(-90 22 30)" text-anchor="end">PREMIUM →</text>
+      <text x="22" y="350" class="ax" transform="rotate(-90 22 350)">← ACCESSIBLE</text>
+
+      <g class="dot"><circle cx="560" cy="48" r="9" fill="var(--tag)"></circle><text x="546" y="53" text-anchor="end" class="lb hot">Alo</text></g>
+      <g class="dot"><circle cx="230" cy="78" r="7" fill="var(--fg)"></circle><text x="244" y="83" class="lb">Lululemon</text></g>
+      <g class="dot"><circle cx="330" cy="104" r="7" fill="var(--fg)"></circle><text x="344" y="109" class="lb">Vuori</text></g>
+      <g class="dot"><circle cx="500" cy="122" r="7" fill="var(--fg)"></circle><text x="486" y="127" text-anchor="end" class="lb">Set Active</text></g>
+      <g class="dot"><circle cx="452" cy="168" r="7" fill="var(--fg)"></circle><text x="466" y="173" class="lb">Skims / NikeSKIMS</text></g>
+      <g class="dot"><circle cx="412" cy="222" r="7" fill="var(--fg)"></circle><text x="426" y="227" class="lb">Beyond Yoga</text></g>
+      <g class="dot"><circle cx="190" cy="236" r="7" fill="var(--fg)"></circle><text x="204" y="241" class="lb">Athleta</text></g>
+      <g class="dot"><circle cx="350" cy="276" r="7" fill="none" stroke="var(--fg)" stroke-width="2"></circle><text x="364" y="281" class="lb">Outdoor Voices</text></g>
+      <g class="dot"><circle cx="128" cy="300" r="7" fill="var(--fg)"></circle><text x="142" y="305" class="lb">Gymshark</text></g>
+    </svg>
+  </div>
+  <p class="muted">Positions are our judgement from each brand's own site, pricing and marketing, not measured data. The hollow dot is a brand that fell apart (see the table).</p>
+
+  <h3>Side by side</h3>
+  <div class="tbl">
+    <table class="comp">
+      <thead><tr><th>Brand</th><th>Who it's for (niche)</th><th>The look</th><th>The feeling it sells</th><th>Price</th><th>Facts</th></tr></thead>
+      <tbody>
+        <tr class="me"><td><strong>Alo</strong><br><span class="muted">LA, 2007, private</span></td><td>Gen Z and young women who want the LA wellness life</td><td>Sun-washed neutrals, matching sets, celebrities, studios, Beverly Hills</td><td>"I'm calm, glowing and seen with the right people"</td><td class="n">$$$$</td><td>Founder-owned; ~170 stores; IPO or sale reportedly being prepared <span class="rel r">Reported</span></td></tr>
+        <tr><td><strong>Lululemon</strong><br><span class="muted">Vancouver, 1998, public</span></td><td>Millennial women who work out seriously; growing in men's</td><td>Clean and athletic; people mid-run or mid-class; small logo</td><td>"The best gear for my practice"</td><td class="n">$$$</td><td>The market leader (~21% of US athleisure spend, Earnest est.); stock down ~50% in H1 2026 <span class="rel r">Reported</span></td></tr>
+        <tr><td><strong>Vuori</strong><br><span class="muted">Encinitas, CA, 2015</span></td><td>Relaxed, outdoorsy men and women; strong in men's</td><td>Coastal California, soft muted earth tones, surf-meets-yoga</td><td>"Easy, comfortable, a good-life weekend"</td><td class="n">$$$</td><td>Valued at $5.5B in Nov 2024 ($825M round led by General Atlantic) <span class="rel s">Solid</span></td></tr>
+        <tr><td><strong>Set Active</strong><br><span class="muted">LA, 2018, founder-led</span></td><td>Online-native women who like minimal sets and a small-brand feel</td><td>Monochrome matching sets, minimal, creator-driven</td><td>"I'm in the know before everyone else"</td><td class="n">$$$</td><td>Founded by Lindsey Carter, reportedly on $20k of credit card debt; community-first, very little wholesale <span class="rel r">Reported</span></td></tr>
+        <tr><td><strong>Skims / NikeSKIMS</strong><br><span class="muted">LA, Kim Kardashian</span></td><td>Women who care about shape and sculpt</td><td>Skin tones, body-focused, studio-lit, celebrity campaigns</td><td>"My body looks its best"</td><td class="n">$$–$$$</td><td>Skims last valued at $4B; NikeSKIMS activewear launched 26 Sep 2025 <span class="rel s">Solid</span></td></tr>
+        <tr><td><strong>Beyond Yoga</strong><br><span class="muted">LA, owned by Levi's</span></td><td>Women who want soft, size-inclusive comfort</td><td>Soft space-dye fabrics, relaxed, everyday</td><td>"Comfortable in my own skin"</td><td class="n">$$–$$$</td><td>Bought by Levi Strauss for $403M in Sep 2021 <span class="rel s">Solid</span></td></tr>
+        <tr><td><strong>Athleta</strong><br><span class="muted">Owned by Gap Inc.</span></td><td>Active women and mums who want practical, inclusive gear</td><td>Bright, practical, real-life activity, mall stores</td><td>"Strong and capable at every age"</td><td class="n">$$</td><td>Part of Gap Inc.; less buzz among Gen Z</td></tr>
+        <tr><td><strong>Gymshark</strong><br><span class="muted">UK, 2012</span></td><td>Gym-goers and lifters, teens to 20s, men and women</td><td>Bold colours, seamless sculpting fits, fitness-influencer athletes, lifting content</td><td>"I train hard and it shows"</td><td class="n">$–$$</td><td>Founded by Ben Francis and Lewis Morgan; £607m sales in FY24 <span class="rel s">Solid</span></td></tr>
+        <tr class="dead"><td><strong>Outdoor Voices</strong><br><span class="muted">Austin, cautionary tale</span></td><td>Millennials who exercise for fun, not competition ("doing things")</td><td>Playful colour-blocking, pastel, friendly</td><td>"Exercise is fun, no pressure"</td><td class="n">$$</td><td>A beloved brand that closed all 16 stores in March 2024 and was sold to Consortium Brand Partners <span class="rel s">Solid</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">Price tiers compare a typical legging within this group: $ is cheapest, $$$$ most expensive. Check exact prices on each site before we use them on screen.</p>
+
+  <h3>Aesthetic tribes</h3>
+  <p>Grouped by the look, not the product. Each group becomes one board in the video's Moodboard section.</p>
+  <div class="tribes">
+    <div class="tribe me"><span class="k">LA wellness / "clean girl"</span><strong>Alo, Set Active</strong><p>Neutral sets, iced matcha, Pilates, slicked hair, sunlight. Looks effortless and costs a lot.</p></div>
+    <div class="tribe"><span class="k">Sculpt</span><strong>Skims, Gymshark seamless</strong><p>The body is the hero. Skin tones or bold colour, tight fits, mirror selfies.</p></div>
+    <div class="tribe"><span class="k">Performance tech</span><strong>Lululemon, Nike</strong><p>Movement, sweat, fabric names, people mid-activity. The product does something.</p></div>
+    <div class="tribe"><span class="k">Coastal calm</span><strong>Vuori</strong><p>Beach, trail, soft earth tones, relaxed guys and girls. Comfort as a lifestyle.</p></div>
+    <div class="tribe"><span class="k">Comfort and inclusive</span><strong>Beyond Yoga, Athleta</strong><p>Soft fabrics, real bodies, everyday life. Comfort over status.</p></div>
+    <div class="tribe dead"><span class="k">Playful recreation (faded)</span><strong>Outdoor Voices</strong><p>Colour-blocks and "doing things". Proof that a loved look isn't the same as a working business.</p></div>
+  </div>
+
+  <div class="alert">
+    <span class="eyebrow">What the comparison tells us</span>
+    <ul>
+      <li><strong>Alo is the only one going all the way to luxury.</strong> The others sell comfort, performance or shape; Alo sells status.</li>
+      <li><strong>Set Active is the closest look-alike,</strong> yet it's far smaller. Same aesthetic, different reach. That's a good test of the question "why can't others copy Alo?": the look can be copied, the celebrity world and the gym can't.</li>
+      <li><strong>Outdoor Voices is the warning.</strong> A strong aesthetic and a cult following still collapsed. Alo's risk is the same: trends fade.</li>
+      <li><strong>Lululemon owns performance, Alo owns identity.</strong> Two different battlefields, which is why Alo didn't need to beat Lululemon's fabric.</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <h3>Fieldwork add-on (10 min)</h3>
+    <ul>
+      <li>Open the home pages of Lululemon, Vuori, Set Active, Skims and Gymshark, one minute each.</li>
+      <li>For each, write: the main colour, what the models are doing, and one word for the feeling.</li>
+      <li>Then answer: which one looks most like Alo, and what's still different?</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="s7-h">
+  <div class="label"><span class="no">08</span><h2 id="s7-h">The counter-story</h2></div>
+  <ul>
+    <li><strong>The influencer lawsuit:</strong> <em>Sulici v. Color Image Apparel</em> (N.D. Ill., filed 11 April 2025) said Alo and 14 influencers didn't disclose paid posts. It was reported at $150M and settled in October 2026, with terms not public. <span class="rel s">Court filing</span></li>
+    <li><strong>Athleisure is cooling:</strong> Lululemon's stock was down about 50% for the year by June 2026, and analysts say that pressure hits Alo too. <span class="rel r">Reuters</span></li>
+    <li><strong>Buzz vs sales:</strong> spend-share estimates put Alo far behind Lululemon and Nike. The brand is bigger online than in the till. <span class="rel e">Estimate</span></li>
+    <li><strong>Over-exposure risk:</strong> trend brands can turn "basic". A Feb 2026 video titled <em>The Inevitable Fall of Alo</em> argues this.</li>
+  </ul>
+</section>
+
+<section class="sec" aria-labelledby="s8-h">
+  <div class="label"><span class="no">09</span><h2 id="s8-h">Watch list (about 45 min)</h2></div>
+  <p>Ranked by US views from the YouTube API, today. Watch in this order. While you watch, note what each one <em>didn't</em> explain.</p>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>#</th><th>Video</th><th>Views</th><th>Length</th><th>What to notice</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><a href="https://www.youtube.com/watch?v=8B2uJsFBMpI">The Rise of the Alo Girl</a> · Martiboard · 16 Nov 2026</td><td class="n">249k</td><td class="n">16:35</td><td><strong>Our closest competitor, posted 13 days ago.</strong> Write down every point it makes so we don't repeat it.</td></tr>
+        <tr><td>2</td><td><a href="https://www.youtube.com/watch?v=2HtQIZW-a48">Inside Alo Yoga: The Brand Celebrities Love</a> · Forbes · Apr 2025</td><td class="n">28k</td><td class="n">4:55</td><td>The founders' story and the money, from the most reliable source.</td></tr>
+        <tr><td>3</td><td><a href="https://www.youtube.com/watch?v=Y97-OQjhhU4">How Vuori Is Taking On Lululemon And Alo Yoga</a> · CNBC · Jan 2025</td><td class="n">869k</td><td class="n">9:38</td><td>The athleisure market map: who sells what to whom.</td></tr>
+        <tr><td>4</td><td><a href="https://www.youtube.com/watch?v=O4GXgkmKiz4">The Inevitable Fall of Alo</a> · understitch · Feb 2026</td><td class="n">78k</td><td class="n">26:14</td><td>The critical view. Watch the first 10 minutes.</td></tr>
+        <tr><td>5</td><td><a href="https://www.youtube.com/watch?v=CpOLy7CDTsg">What Alo Yoga's Gym is REALLY like</a> · Adelaines Camera Roll · Short</td><td class="n">800k</td><td class="n">1:01</td><td>The gym as content: this Short has more views than most long videos about Alo.</td></tr>
+        <tr><td>6</td><td><a href="https://www.youtube.com/watch?v=VyNuIBquFrA">Why doesn't my mom get it?</a> · Amyinnewport · Short</td><td class="n">400k</td><td class="n">0:44</td><td>How Maya herself talks about Alo vs Lululemon.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="muted">Optional: <a href="https://www.youtube.com/watch?v=9AVmH2Xpyqk">Why Alo Yoga is Beating Lululemon</a> (Probably Something, 31k) and <a href="https://www.youtube.com/watch?v=2-CW3pjHapo">How Alo Became a Billion-Dollar Brand Without Traditional Advertising</a> (BORN TO BRAND, 17k).</p>
+  <div class="alert">
+    <span class="eyebrow">This changes our plan</span>
+    <p>When we picked Alo, Martiboard's video was the proof of demand. It's also 13 days old and covers "the Alo girl" directly. We can still do Alo, but not as another "rise of the Alo girl". After watching it, we choose a sharper angle. Candidates: <strong>the invite-only gym as a marketing machine</strong>, <strong>why a brand with ~1% of sales owns the conversation</strong>, or <strong>Alo's jump from leggings to luxury house</strong>.</p>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="s9-h">
+  <div class="label"><span class="no">10</span><h2 id="s9-h">Concepts to learn</h2></div>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>Concept</th><th>Plain meaning</th><th>Where Alo shows it</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Identity marketing</strong></td><td>Selling who the customer wants to become, not what the product does.</td><td>The "Alo girl" life; sets as a uniform</td></tr>
+        <tr><td><strong>Positioning</strong></td><td>Choosing the one idea you want to own in people's heads, different from rivals.</td><td>Wellness and lifestyle vs Lululemon's performance</td></tr>
+        <tr><td><strong>Earned media</strong></td><td>Attention you don't pay for directly: press, paparazzi photos, word of mouth.</td><td>Celebrities "caught" in Alo</td></tr>
+        <tr><td><strong>Influencer seeding</strong></td><td>Sending free product to many creators, hoping they post.</td><td>Thousands of sponsored and gifted posts</td></tr>
+        <tr><td><strong>Social proof</strong></td><td>We copy what people we admire do.</td><td>Celebrities at the gym; friends in sets</td></tr>
+        <tr><td><strong>Scarcity / exclusivity</strong></td><td>Making access limited makes it more desirable.</td><td>Invite-only Alo Gym</td></tr>
+        <tr><td><strong>Experiential retail</strong></td><td>Stores you visit for an experience, not just to buy.</td><td>"Sanctuaries", in-store classes, sound baths</td></tr>
+        <tr><td><strong>Owned media</strong></td><td>Channels the brand controls (app, email, site) instead of renting social platforms.</td><td>Alo Wellness Club app</td></tr>
+        <tr><td><strong>Premium pricing as a signal</strong></td><td>A higher price tells people "this is better / higher status".</td><td>Pricing above Lululemon</td></tr>
+        <tr><td><strong>Brand extension</strong></td><td>Using a brand's name to sell new categories.</td><td>Skincare, shoes, handbags, gyms, yacht</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="s10-h">
+  <div class="label"><span class="no">11</span><h2 id="s10-h">Check yourself</h2></div>
+  <p>Answer out loud, in your own words, without looking. If you can explain them all, you're ready to script.</p>
+  <ol class="quiz">
+    <li>Who founded Alo, when, and what business did it grow out of?</li>
+    <li>Why is Alo's revenue unclear, and how will we talk about it in the video?</li>
+    <li>In one sentence: how is Alo positioned differently from Lululemon?</li>
+    <li>What is identity marketing? Give an Alo example and a non-Alo example.</li>
+    <li>Why does an invite-only gym make business sense for a clothing brand?</li>
+    <li>What's the difference between earned, owned and paid media? One Alo example of each.</li>
+    <li>What was the 2025 lawsuit about, and what does it say about influencer marketing?</li>
+    <li>Why might selling handbags and opening on the Riviera help, or hurt, Alo?</li>
+    <li>Which of the seven moves could a small brand copy on a tiny budget?</li>
+    <li>Set Active looks a lot like Alo. Why isn't it as big? And what does Outdoor Voices warn us about?</li>
+    <li>What did Martiboard's video miss that we could explain better?</li>
+  </ol>
+  <details>
+    <summary>Hints for 4, 5 and 9</summary>
+    <ul>
+      <li><strong>4:</strong> Harley-Davidson sells "rebel", Patagonia sells "I care about the planet".</li>
+      <li><strong>5:</strong> free content filmed in front of the logo, celebrity association, and the desire created by being shut out.</li>
+      <li><strong>9:</strong> seeding micro-creators, a community class or event, a "uniform" product that photographs well.</li>
+    </ul>
+  </details>
+</section>
+
+<section class="sec" aria-labelledby="src-h">
+  <div class="label"><span class="no">12</span><h2 id="src-h">Sources</h2></div>
+  <ul class="src">
+    <li><a href="https://en.wikipedia.org/wiki/Alo_Yoga">Wikipedia: Alo Yoga</a> (cites BoF, WSJ, Reuters, WWD, Vogue, Glossy)</li>
+    <li><a href="https://kfgo.com/2026/06/23/analysis-alo-yoga-primed-for-public-offering-or-sale-after-owners-sale-of-wholesale-t-shirt-business/">Reuters analysis via KFGO: Alo primed for IPO or sale (June 2026)</a></li>
+    <li><a href="https://www.theindustry.fashion/alo-yoga-owners-eye-ipo-or-sale-after-offloading-wholesale-t-shirt-business/">TheIndustry.fashion: owners eye IPO after selling Bella+Canvas</a></li>
+    <li><a href="https://pitchbook.com/profiles/company/179432-11">PitchBook: Alo profile (2023 deal listed as cancelled)</a></li>
+    <li><a href="https://www.scmp.com/magazines/style/beauty/wellness/article/3337597/inside-alo-secret-gym-frequented-justin-bieber-and-rosie-huntington-whiteley">SCMP: inside Alo's secret gym</a></li>
+    <li><a href="https://thebrandedmoment.beehiiv.com/p/an-alo-gym-deep-dive">The Branded Moment: an Alo Gym deep-dive</a></li>
+    <li><a href="https://archive.com/blog/alo-yoga-influencer-marketing-strategy">Archive: Alo influencer strategy (Modash count, Forbes spokesperson quote)</a></li>
+    <li><a href="https://bloom10x.com/breakdowns/alo-yoga">Bloom10x: Alo breakdown (revenue claim, unconfirmed)</a></li>
+    <li><a href="https://retailboss.co/alo-yoga-emerges-as-lululemons-strongest-challenger-in-legging-sales/">RetailBoss: Alo vs Lululemon legging sales (Earnest, Particl data)</a></li>
+    <li><a href="https://morningconsult.com/articles/athletic-apparel-category-brands-research">Morning Consult: athletic apparel brands research</a></li>
+    <li><a href="https://truthinadvertising.org/wp-content/uploads/2025/07/Sulici-v-ALO-Yoga-complaint.pdf">Sulici v. ALO Yoga complaint (PDF)</a></li>
+    <li><a href="https://www.morganlewis.com/pubs/2026/10/scrutiny-over-influencer-marketing-and-endorsements-continues-to-heat-up-in-2026">Morgan Lewis: influencer scrutiny 2026 (settlement)</a></li>
+    <li><a href="https://fashionunited.com/news/retail/alo-yoga-is-deepening-its-presence-in-the-uk-with-four-new-stores/2025100968629">FashionUnited: UK stores, 169 sanctuaries</a></li>
+    <li><a href="https://www.modaes.com/global/companies/alo-yoga-makes-a-strong-entry-into-china-with-nine-new-locations-in-six-months">Modaes: China push</a></li>
+    <li><a href="https://www.aol.com/why-problem-tiktok-aesthetics-clean-190512920.html">AOL / In The Know: the clean girl aesthetic and its criticism</a></li>
+    <li><a href="https://www.retaildive.com/news/vuori-825-million-investment-valuation-five-billion/732505/">Retail Dive: Vuori valued at $5.5B (Nov 2024)</a></li>
+    <li><a href="https://www.cnbc.com/2025/09/22/nikeskims-activewear-line-to-launch-this-week.html">CNBC: NikeSKIMS launch; Skims valued at $4B</a></li>
+    <li><a href="https://levistrauss.com/2021/08/05/levi-strauss-co-acquiring-beyond-yoga/">Levi Strauss &amp; Co.: Beyond Yoga acquisition</a> ($403M per 10-Q)</li>
+    <li><a href="https://www.theindustry.fashion/gymshark-achieves-record-revenue-surpassing-600m-for-first-time/">TheIndustry.fashion: Gymshark passes £600m (FY24)</a></li>
+    <li><a href="https://www.entrepreneur.com/article/381301">Entrepreneur: Set Active founder Lindsey Carter</a></li>
+    <li><a href="https://www.axios.com/local/austin/2024/03/14/outdoor-voices-to-close-all-retail-stores">Axios: Outdoor Voices closes all stores (Mar 2024)</a> · <a href="https://fortune.com/2024/06/03/outdoor-voices-acquired-consortium-brand-partners/">Fortune: sold to Consortium</a></li>
+    <li>YouTube Data API v3, US region, queried 29 Nov 2026 (view counts in section 09)</li>
+  </ul>
+</section>
+
+</div>

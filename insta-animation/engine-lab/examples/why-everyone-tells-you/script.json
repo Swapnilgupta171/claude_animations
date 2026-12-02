@@ -1,0 +1,99 @@
+{
+  "title": "Why Does Everyone Tell YOU Their Problems?",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.45,
+  "outro": 1.8,
+  "gap": 0.35,
+  "music": "felt",
+  "series": "why_you",
+  "palette": "dusk",
+  "lines": [
+    {
+      "text": "Why does everyone tell you their problems?",
+      "caps": "WHY DOES | *EVERYONE | TELL YOU | THEIR PROBLEMS?",
+      "gap": 0.4
+    },
+    {
+      "text": "Friends, coworkers, even strangers on the bus.",
+      "caps": "*FRIENDS, | COWORKERS, | EVEN STRANGERS | ON THE BUS.",
+      "gap": 0.45
+    },
+    {
+      "text": "Because people can feel it. You actually listen.",
+      "caps": "BECAUSE PEOPLE | CAN FEEL IT. | YOU ACTUALLY | *LISTEN.",
+      "gap": 0.4
+    },
+    {
+      "text": "You hear the pause before I'm fine,",
+      "caps": "YOU HEAR | THE *PAUSE | BEFORE \"I'M FINE,\""
+    },
+    {
+      "text": "and you feel their sadness like it's your own.",
+      "caps": "AND YOU FEEL | THEIR SADNESS | LIKE IT'S | YOUR *OWN.",
+      "gap": 0.5
+    },
+    {
+      "text": "Psychologists call it emotional contagion,",
+      "caps": "PSYCHOLOGISTS | CALL IT | EMOTIONAL *CONTAGION,"
+    },
+    {
+      "text": "and sensitive people tend to feel it more deeply.",
+      "caps": "AND SENSITIVE PEOPLE | TEND TO FEEL IT | MORE *DEEPLY.",
+      "gap": 0.5
+    },
+    {
+      "text": "But if you soak up everyone's storms,",
+      "caps": "BUT IF YOU | SOAK UP | EVERYONE'S *STORMS,"
+    },
+    {
+      "text": "you end up heavy and empty at the same time.",
+      "caps": "YOU END UP | *HEAVY | AND EMPTY | AT THE SAME TIME.",
+      "gap": 0.55
+    },
+    {
+      "text": "That's why empaths need strong boundaries.",
+      "caps": "THAT'S WHY | EMPATHS NEED | STRONG *BOUNDARIES.",
+      "gap": 0.45
+    },
+    {
+      "text": "Not walls. Just one quiet question.",
+      "caps": "NOT *WALLS. | JUST ONE | QUIET QUESTION.",
+      "gap": 0.3
+    },
+    {
+      "text": "Is this feeling mine, or did I pick it up?",
+      "caps": "IS THIS FEELING | *MINE, | OR DID I | PICK IT UP?",
+      "gap": 0.5
+    },
+    {
+      "text": "Rest after people. Say no without a speech.",
+      "caps": "*REST | AFTER PEOPLE. | SAY NO | WITHOUT A SPEECH.",
+      "gap": 0.5
+    },
+    {
+      "text": "Because the kindest hearts",
+      "caps": "BECAUSE | THE *KINDEST HEARTS"
+    },
+    {
+      "text": "need the strongest boundaries to stay kind.",
+      "caps": "NEED THE STRONGEST | BOUNDARIES | TO STAY *KIND."
+    }
+  ],
+  "sources": [
+    "Hatfield E, Cacioppo JT, Rapson RL. Emotional Contagion (1994); review https://interpersona.psychopen.eu/article/view/162/pdf — people automatically catch others' emotions from small cues",
+    "Aron EN, Aron A (1997), sensory processing sensitivity; DOES model (emotional responsiveness/empathy, overstimulation) https://www.simplypsychology.org/highly-sensitive-persons-traits.html — sensitive people respond more strongly and need recovery time",
+    "Klimecki O, Singer T, Empathic distress fatigue rather than compassion fatigue? (OUP 2012) https://www.unige.ch/fapse/e3lab/files/6415/4072/9805/Klimecki_2015_BC.pdf — taking on others' distress drains and leads to withdrawal"
+  ],
+  "post": {
+    "caption": "Being the safe person is a gift. Boundaries are how you keep it.",
+    "hashtags": [
+      "empath",
+      "boundaries",
+      "highlysensitiveperson",
+      "emotionalcontagion",
+      "selfcare",
+      "peoplepleaser"
+    ]
+  }
+}

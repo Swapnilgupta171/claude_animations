@@ -1,0 +1,477 @@
+{
+  "next_idea": 5,
+  "ideas": {
+    "FS-001": {
+      "title": "The Pattern-Recognizing Empath",
+      "created": "2026-11-20T22:07+05:30",
+      "runner_up": null,
+      "angles": {
+        "A": {
+          "lens": "pattern",
+          "title": "Learned in the house that scared you",
+          "tag": "why_you",
+          "status": "open",
+          "winner": null,
+          "variants": {
+            "1": {
+              "status": "scheduled",
+              "trial_at": "2026-11-24T08:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "2": {
+              "status": "scheduled",
+              "trial_at": "2026-11-25T12:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "3": {
+              "status": "scheduled",
+              "trial_at": "2026-11-26T15:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            }
+          },
+          "folder": "A_pattern_where-it-comes-from"
+        },
+        "B": {
+          "lens": "cost",
+          "title": "You see it first, then talk yourself out of it",
+          "tag": "boundaries",
+          "status": "open",
+          "winner": null,
+          "variants": {
+            "1": {
+              "status": "scheduled",
+              "trial_at": "2026-11-25T08:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "2": {
+              "status": "scheduled",
+              "trial_at": "2026-11-26T12:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "3": {
+              "status": "scheduled",
+              "trial_at": "2026-11-27T15:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            }
+          },
+          "folder": "B_cost_she-doubts-herself"
+        },
+        "C": {
+          "lens": "other_side",
+          "title": "Reads everyone, nobody reads her back",
+          "tag": "two_hearts",
+          "status": "open",
+          "winner": null,
+          "variants": {
+            "1": {
+              "status": "scheduled",
+              "trial_at": "2026-11-25T15:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "2": {
+              "status": "scheduled",
+              "trial_at": "2026-11-26T08:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "3": {
+              "status": "scheduled",
+              "trial_at": "2026-11-27T12:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            }
+          },
+          "folder": "C_other-side_nobody-reads-her"
+        }
+      }
+    },
+    "FS-002": {
+      "title": "Why Warm People Attract Cold People",
+      "created": "2026-11-21T13:54+05:30",
+      "runner_up": null,
+      "angles": {
+        "A": {
+          "lens": "pattern",
+          "title": "He just had it hard",
+          "tag": "why_you",
+          "status": "open",
+          "winner": null,
+          "variants": {
+            "1": {
+              "status": "ready",
+              "trial_at": null,
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null,
+              "note": "Posted directly as main 2026-11-21 19:30 (no trial). Run: lab.py main felt-sense FS-002A1 after it goes out."
+            },
+            "2": {
+              "status": "scheduled",
+              "trial_at": "2026-11-22T15:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "3": {
+              "status": "scheduled",
+              "trial_at": "2026-11-23T12:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            }
+          },
+          "folder": "A_pattern_he-just-had-it-hard"
+        },
+        "B": {
+          "lens": "cost",
+          "title": "Nobody checks on the listener",
+          "tag": "two_hearts",
+          "status": "open",
+          "winner": null,
+          "variants": {
+            "1": {
+              "status": "scheduled",
+              "trial_at": "2026-11-22T08:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "2": {
+              "status": "scheduled",
+              "trial_at": "2026-11-23T15:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "3": {
+              "status": "scheduled",
+              "trial_at": "2026-11-24T12:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            }
+          },
+          "folder": "B_cost_nobody-checks-on-the-listener"
+        },
+        "C": {
+          "lens": "turn",
+          "title": "Even after so many years",
+          "tag": "boundaries",
+          "status": "open",
+          "winner": null,
+          "variants": {
+            "1": {
+              "status": "scheduled",
+              "trial_at": "2026-11-22T12:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "2": {
+              "status": "scheduled",
+              "trial_at": "2026-11-23T08:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "3": {
+              "status": "scheduled",
+              "trial_at": "2026-11-24T15:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            }
+          },
+          "folder": "C_turn_even-after-so-many-years"
+        }
+      }
+    },
+    "FS-003": {
+      "title": "The therapist friend nobody checks on",
+      "created": "2026-11-21T14:56+05:30",
+      "runner_up": null,
+      "angles": {
+        "A": {
+          "lens": null,
+          "title": null,
+          "tag": null,
+          "status": "open",
+          "winner": null,
+          "variants": {
+            "1": {
+              "status": "draft",
+              "trial_at": null,
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "2": {
+              "status": "draft",
+              "trial_at": null,
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "3": {
+              "status": "draft",
+              "trial_at": null,
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            }
+          }
+        },
+        "B": {
+          "lens": null,
+          "title": null,
+          "tag": null,
+          "status": "open",
+          "winner": null,
+          "variants": {
+            "1": {
+              "status": "draft",
+              "trial_at": null,
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "2": {
+              "status": "draft",
+              "trial_at": null,
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "3": {
+              "status": "draft",
+              "trial_at": null,
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            }
+          }
+        },
+        "C": {
+          "lens": null,
+          "title": null,
+          "tag": null,
+          "status": "open",
+          "winner": null,
+          "variants": {
+            "1": {
+              "status": "draft",
+              "trial_at": null,
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "2": {
+              "status": "draft",
+              "trial_at": null,
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "3": {
+              "status": "draft",
+              "trial_at": null,
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            }
+          }
+        }
+      }
+    },
+    "FS-004": {
+      "title": "Self-Sabotage: The New Ways",
+      "created": "2026-11-22T15:53+05:30",
+      "runner_up": null,
+      "angles": {
+        "A": {
+          "lens": "shadow",
+          "title": "Bored of the kind ones",
+          "tag": "two_hearts",
+          "status": "open",
+          "winner": null,
+          "variants": {
+            "1": {
+              "status": "scheduled",
+              "trial_at": "2026-11-27T08:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "2": {
+              "status": "scheduled",
+              "trial_at": "2026-11-29T12:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "3": {
+              "status": "scheduled",
+              "trial_at": "2026-11-30T08:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            }
+          },
+          "folder": "A_shadow_bored-of-the-kind-ones"
+        },
+        "B": {
+          "lens": "tell",
+          "title": "Intuition or fear",
+          "tag": "intuition",
+          "status": "open",
+          "winner": null,
+          "variants": {
+            "1": {
+              "status": "scheduled",
+              "trial_at": "2026-11-28T08:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "2": {
+              "status": "scheduled",
+              "trial_at": "2026-11-28T15:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "3": {
+              "status": "scheduled",
+              "trial_at": "2026-11-30T12:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            }
+          },
+          "folder": "B_tell_intuition-or-fear"
+        },
+        "C": {
+          "lens": "label",
+          "title": "The empath who shrinks at work",
+          "tag": "boundaries",
+          "status": "open",
+          "winner": null,
+          "variants": {
+            "1": {
+              "status": "scheduled",
+              "trial_at": "2026-11-28T12:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "2": {
+              "status": "scheduled",
+              "trial_at": "2026-11-29T08:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            },
+            "3": {
+              "status": "scheduled",
+              "trial_at": "2026-11-29T15:00+05:30",
+              "posted_at": null,
+              "metrics": {},
+              "score": null,
+              "hit": false,
+              "main_posted_at": null
+            }
+          },
+          "folder": "C_label_the-empath-who-shrinks-at-work"
+        }
+      }
+    }
+  },
+  "queue": [],
+  "revivals": []
+}

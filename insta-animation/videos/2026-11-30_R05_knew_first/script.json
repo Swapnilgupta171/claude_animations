@@ -1,0 +1,113 @@
+{
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 2.8,
+  "gap": 0.35,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "hook_card_t": 1.25,
+  "cover_t": 2.0,
+  "title": "The Intuitive Empath Knew First",
+  "series": "intuition",
+  "script_method": "classic",
+  "hook_card": "SHE KNEW BEFORE | THE *PROOF",
+  "cover": "She Knew | *First",
+  "lines": [
+    {
+      "text": "A charmer can win over a whole office. But not an intuitive empath.",
+      "caps": "A CHARMER CAN | WIN OVER | A WHOLE OFFICE. | BUT NOT AN | INTUITIVE *EMPATH.",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "Everyone laughed at his jokes. He remembered every name.",
+      "caps": "EVERYONE *LAUGHED | AT HIS JOKES. | HE REMEMBERED | EVERY NAME.",
+      "speed": 1.0,
+      "gap": 0.4
+    },
+    {
+      "text": "And something in her went quiet the second he smiled.",
+      "caps": "AND SOMETHING IN HER | WENT *QUIET | THE SECOND | HE SMILED.",
+      "speed": 0.93,
+      "gap": 0.5
+    },
+    {
+      "text": "Why don't I like him? Maybe I'm just jealous.",
+      "caps": "\"WHY DON'T I | LIKE HIM? | MAYBE I'M JUST | *JEALOUS.\"",
+      "speed": 0.97,
+      "gap": 0.45
+    },
+    {
+      "text": "So she stayed polite, kept her distance, and said nothing.",
+      "caps": "SO SHE STAYED POLITE, | KEPT HER *DISTANCE, | AND SAID NOTHING.",
+      "speed": 0.95,
+      "gap": 0.6
+    },
+    {
+      "text": "Three weeks later, he was caught taking credit for everyone's work.",
+      "caps": "THREE WEEKS LATER, | HE WAS *CAUGHT | TAKING CREDIT | FOR EVERYONE'S WORK.",
+      "speed": 0.95,
+      "gap": 0.5
+    },
+    {
+      "text": "And everyone asked her, how did you know?",
+      "caps": "AND EVERYONE | ASKED HER, | \"HOW DID YOU *KNOW?\"",
+      "speed": 0.92,
+      "gap": 0.7
+    },
+    {
+      "text": "Researchers call it thin-slicing: reading people in seconds, before you can explain why.",
+      "caps": "RESEARCHERS CALL IT | *THIN-SLICING: | READING PEOPLE | IN SECONDS, | BEFORE YOU CAN | EXPLAIN WHY.",
+      "speed": 0.95,
+      "gap": 0.5
+    },
+    {
+      "text": "Her body caught what her mind couldn't name yet.",
+      "caps": "HER BODY *CAUGHT | WHAT HER MIND | COULDN'T NAME YET.",
+      "speed": 0.9,
+      "gap": 0.6
+    },
+    {
+      "text": "The hard part was never knowing. It was knowing alone.",
+      "caps": "THE HARD PART | WAS NEVER KNOWING. | IT WAS KNOWING *ALONE.",
+      "speed": 0.88,
+      "gap": 0.7
+    },
+    {
+      "text": "Next time your gut goes quiet, you don't need proof.",
+      "caps": "NEXT TIME YOUR GUT | GOES QUIET, | YOU DON'T NEED *PROOF.",
+      "speed": 0.88,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "Your intuition was never jealousy. It was the first one to know.",
+      "caps": "YOUR INTUITION | WAS NEVER *JEALOUSY. | IT WAS | THE FIRST ONE | TO KNOW.",
+      "speed": 0.84,
+      "gap": 0.3,
+      "vol": 0.9
+    }
+  ],
+  "sources": [
+    "Thin slices: Ambady N, Rosenthal R (1993). Half a minute: predicting teacher evaluations from thin slices of nonverbal behavior and physical attractiveness. Journal of Personality and Social Psychology 64(3):431-441. https://doi.org/10.1037/0022-3514.64.3.431",
+    "Story framing: Felt Sense lived experience (re-make #5 of RECREATE-30). No claim of psychic ability."
+  ],
+  "post": {
+    "caption": "Everyone loved him. Something in you went quiet. Weeks later, everyone asked how you knew. Your intuition was never jealousy. It was the first one to know. 🤍\n\nSend this to the friend who always knows first.",
+    "hashtags": [
+      "feltsense",
+      "empath",
+      "intuition",
+      "gutfeeling",
+      "highlysensitiveperson"
+    ]
+  },
+  "reel_lab": {
+    "variant": "recreate-30 top5-pattern",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "share"
+  }
+}

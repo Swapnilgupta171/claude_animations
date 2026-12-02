@@ -1,0 +1,8304 @@
+{
+ "config": {
+  "port": 8765,
+  "display_tz": "Asia/Kolkata",
+  "channels": {
+   "felt-sense": {
+    "name": "Felt Sense",
+    "adapter": "studio",
+    "root": "D:/cluade-animations/studio",
+    "write_back": false,
+    "color": "#f472b6",
+    "platforms": {
+     "instagram": {
+      "label": "Instagram",
+      "tz": "Asia/Kolkata",
+      "slots": {
+       "reel": {
+        "times": [
+         "09:00",
+         "18:00"
+        ]
+       }
+      },
+      "quiet": [
+       "23:00",
+       "07:00"
+      ],
+      "min_gap_hours": 4,
+      "max_per_day": 2,
+      "checklist": [
+       "Upload the main .mp4, not the _voice-only file",
+       "Set cover.jpg as the cover",
+       "No song added",
+       "Caption pasted"
+      ]
+     },
+     "youtube": {
+      "label": "YouTube Shorts",
+      "tz": "Asia/Kolkata",
+      "slots": {
+       "reel": {
+        "times": [
+         "06:30",
+         "18:30"
+        ]
+       }
+      },
+      "min_gap_hours": 4,
+      "max_per_day": 2,
+      "checklist": [
+       "Upload the main .mp4",
+       "Title and description pasted",
+       "Not made for kids"
+      ],
+      "youtube_upload": {
+       "enabled": true,
+       "category_id": "24",
+       "made_for_kids": false,
+       "synthetic_media": false
+      }
+     }
+    }
+   },
+   "next-word": {
+    "name": "Next Word",
+    "adapter": "nextword",
+    "root": "D:/cluade-animations/ytvideos",
+    "write_back": true,
+    "color": "#ef4444",
+    "platforms": {
+     "youtube": {
+      "label": "YouTube",
+      "tz": "America/New_York",
+      "slots": {
+       "short": {
+        "times": [
+         "11:00",
+         "17:00"
+        ]
+       },
+       "long": {
+        "times": [
+         "14:00"
+        ],
+        "weekdays": [
+         "Tue",
+         "Fri"
+        ]
+       }
+      },
+      "ahead_target": 14,
+      "checklist": [
+       "Title and description pasted",
+       "Not made for kids",
+       "Related video set (if any)",
+       "Pinned comment posted after it goes live"
+      ],
+      "youtube_upload": {
+       "enabled": true,
+       "category_id": "24",
+       "made_for_kids": false,
+       "synthetic_media": false
+      }
+     }
+    }
+   }
+  },
+  "challenge": {
+   "name": "100 Days",
+   "start": "2026-11-13",
+   "days": 100,
+   "milestones": [
+    7,
+    30,
+    50,
+    75,
+    100
+   ],
+   "targets": [
+    {
+     "channel": "felt-sense",
+     "platform": "instagram",
+     "kind": "reel",
+     "per_day": 2,
+     "from": "2026-11-13"
+    },
+    {
+     "channel": "felt-sense",
+     "platform": "youtube",
+     "kind": "reel",
+     "per_day": 2,
+     "from": "2026-11-16"
+    },
+    {
+     "channel": "next-word",
+     "platform": "youtube",
+     "kind": "short",
+     "per_day": 1,
+     "from": "2026-11-14"
+    },
+    {
+     "channel": "next-word",
+     "platform": "youtube",
+     "kind": "short",
+     "per_day": 2,
+     "from": "2026-11-16"
+    },
+    {
+     "channel": "next-word",
+     "platform": "youtube",
+     "kind": "long",
+     "per_week": 2,
+     "from": "2026-11-16"
+    }
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "fs:2026-11-10_old-hook-test",
+   "channel": "felt-sense",
+   "kind": "reel",
+   "title": "Hook Test That Did Not Pass",
+   "made": "2026-11-10",
+   "shelf": "old",
+   "source": {
+    "dir": "D:/cluade-animations/studio/videos/old/2026-11-10_old-hook-test",
+    "video": "2026-11-10_old-hook-test.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "caption.txt"
+   },
+   "duration_s": 19.0,
+   "production": {
+    "stage": "rendered",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "instagram": {
+     "status": "skipped",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    },
+    "youtube": {
+     "status": "skipped",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "fs:2026-11-12_self-sabotaging-empath",
+   "channel": "felt-sense",
+   "kind": "reel",
+   "title": "The Self-Sabotaging Empath",
+   "made": "2026-11-12",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/studio/videos/new/2026-11-12_self-sabotaging-empath",
+    "video": "2026-11-12_self-sabotaging-empath.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "caption.txt"
+   },
+   "duration_s": 24.6,
+   "production": {
+    "stage": "rendered",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "instagram": {
+     "status": "posted",
+     "at": "2026-11-13T17:30:00+05:30",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": "https://www.instagram.com/reel/sample1/",
+     "posted_at": "2026-11-13T17:30:00+05:30",
+     "notes": "",
+     "checks": [],
+     "stats": [
+      {
+       "views": 320,
+       "likes": 41,
+       "comments": 6,
+       "saves": 8,
+       "taken_at": "2026-11-14T09:30:00+05:30"
+      },
+      {
+       "views": 1180,
+       "likes": 133,
+       "comments": 19,
+       "saves": 26,
+       "taken_at": "2026-11-14T21:00:00+05:30"
+      },
+      {
+       "views": 2410,
+       "likes": 260,
+       "comments": 31,
+       "saves": 52,
+       "taken_at": "2026-11-15T09:00:00+05:30"
+      }
+     ]
+    },
+    "youtube": {
+     "status": "ready",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "fs:2026-11-13_november-theory",
+   "channel": "felt-sense",
+   "kind": "reel",
+   "title": "The November Theory",
+   "made": "2026-11-13",
+   "shelf": "old",
+   "source": {
+    "dir": "D:/cluade-animations/studio/videos/old/2026-11-13_november-theory",
+    "video": "2026-11-13_november-theory.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "caption.txt"
+   },
+   "duration_s": 31.4,
+   "production": {
+    "stage": "rendered",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "instagram": {
+     "status": "posted",
+     "at": "2026-11-13T23:30:00+05:30",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": "https://www.instagram.com/reel/sample2/",
+     "posted_at": "2026-11-13T23:30:00+05:30",
+     "notes": "",
+     "checks": [],
+     "stats": [
+      {
+       "views": 150,
+       "likes": 12,
+       "comments": 1,
+       "saves": 2,
+       "taken_at": "2026-11-14T09:30:00+05:30"
+      },
+      {
+       "views": 402,
+       "likes": 30,
+       "comments": 4,
+       "saves": 6,
+       "taken_at": "2026-11-14T21:00:00+05:30"
+      }
+     ]
+    },
+    "youtube": {
+     "status": "skipped",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "fs:2026-11-13_social-hangover-v2",
+   "channel": "felt-sense",
+   "kind": "reel",
+   "title": "Why You Need Days Alone After a Fun Night",
+   "made": "2026-11-13",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/studio/videos/new/2026-11-13_social-hangover-v2",
+    "video": "2026-11-13_social-hangover-v2.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "caption.txt"
+   },
+   "duration_s": 28.2,
+   "production": {
+    "stage": "rendered",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "instagram": {
+     "status": "posted",
+     "at": "2026-11-14T09:00:00+05:30",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": "https://www.instagram.com/reel/sample3/",
+     "posted_at": "2026-11-14T09:00:00+05:30",
+     "notes": "",
+     "checks": [],
+     "stats": [
+      {
+       "views": 980,
+       "likes": 120,
+       "comments": 15,
+       "saves": 24,
+       "taken_at": "2026-11-14T09:30:00+05:30"
+      },
+      {
+       "views": 3120,
+       "likes": 402,
+       "comments": 48,
+       "saves": 80,
+       "taken_at": "2026-11-14T21:00:00+05:30"
+      }
+     ]
+    },
+    "youtube": {
+     "status": "ready",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "fs:2026-11-14_called-crazy-once",
+   "channel": "felt-sense",
+   "kind": "reel",
+   "title": "Called Crazy the One Time You React",
+   "made": "2026-11-14",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/studio/videos/new/2026-11-14_called-crazy-once",
+    "video": "2026-11-14_called-crazy-once.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "caption.txt"
+   },
+   "duration_s": 23.3,
+   "production": {
+    "stage": "rendered",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "instagram": {
+     "status": "scheduled",
+     "at": "2026-11-15T18:00:00+05:30",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    },
+    "youtube": {
+     "status": "planned",
+     "at": "2026-11-16T06:30:00+05:30",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "fs:2026-11-14_stop-explaining-the-hurt",
+   "channel": "felt-sense",
+   "kind": "reel",
+   "title": "Stop Explaining How Much They Hurt You",
+   "made": "2026-11-14",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/studio/videos/new/2026-11-14_stop-explaining-the-hurt",
+    "video": "2026-11-14_stop-explaining-the-hurt.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "caption.txt"
+   },
+   "duration_s": 26.0,
+   "production": {
+    "stage": "rendered",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "instagram": {
+     "status": "posted",
+     "at": "2026-11-14T18:00:00+05:30",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": "https://www.instagram.com/reel/sample/",
+     "posted_at": "2026-11-14T18:00:00+05:30",
+     "notes": "",
+     "checks": [],
+     "stats": [
+      {
+       "views": 540,
+       "likes": 61,
+       "comments": 7,
+       "saves": 12,
+       "taken_at": "2026-11-14T09:30:00+05:30"
+      }
+     ]
+    },
+    "youtube": {
+     "status": "ready",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "fs:2026-11-14_what-they-have",
+   "channel": "felt-sense",
+   "kind": "reel",
+   "title": "People Can Only Give You What They Have",
+   "made": "2026-11-14",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/studio/videos/new/2026-11-14_what-they-have",
+    "video": "2026-11-14_what-they-have.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "caption.txt"
+   },
+   "duration_s": 20.3,
+   "production": {
+    "stage": "rendered",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "instagram": {
+     "status": "ready",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    },
+    "youtube": {
+     "status": "ready",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "fs:2026-11-15_not-too-much",
+   "channel": "felt-sense",
+   "kind": "reel",
+   "title": "You Are Not Too Much, They Are Too Little",
+   "made": "2026-11-15",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/studio/videos/new/2026-11-15_not-too-much",
+    "video": "2026-11-15_not-too-much.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "caption.txt"
+   },
+   "duration_s": 27.8,
+   "production": {
+    "stage": "rendered",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "instagram": {
+     "status": "planned",
+     "at": "2026-11-16T09:00:00+05:30",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    },
+    "youtube": {
+     "status": "planned",
+     "at": "2026-11-16T18:30:00+05:30",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "fs:2026-11-15_quiet-room",
+   "channel": "felt-sense",
+   "kind": "reel",
+   "title": "The Quiet Room Inside You",
+   "made": "2026-11-15",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/studio/videos/new/2026-11-15_quiet-room",
+    "video": "2026-11-15_quiet-room.mp4",
+    "cover": null,
+    "copy_file": "caption.txt"
+   },
+   "duration_s": 35.0,
+   "production": {
+    "stage": "rendered",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "instagram": {
+     "status": "ready",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    },
+    "youtube": {
+     "status": "ready",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "nw:001-v2-assistant-family",
+   "channel": "next-word",
+   "kind": "long",
+   "title": "The V2 Assistant Joined the Family",
+   "made": "2026-11-11",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/ytvideos/videos/long/001-v2-assistant-family",
+    "video": "001-v2-assistant-family.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "upload.md"
+   },
+   "duration_s": 612.0,
+   "production": {
+    "stage": "packaged",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "youtube": {
+     "status": "ready",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "nw:002-the-basement-update",
+   "channel": "next-word",
+   "kind": "long",
+   "title": "The Basement Update Nobody Approved",
+   "made": "2026-11-13",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/ytvideos/videos/long/002-the-basement-update",
+    "video": "002-the-basement-update.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "upload.md"
+   },
+   "duration_s": 744.0,
+   "production": {
+    "stage": "packaged",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "youtube": {
+     "status": "planned",
+     "at": "2026-11-17T14:00:00-05:00",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "nw:003-lost-checklist",
+   "channel": "next-word",
+   "kind": "long",
+   "title": "The Checklist We Lost in March",
+   "made": "2026-11-14",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/ytvideos/videos/long/003-lost-checklist",
+    "video": null,
+    "cover": null,
+    "copy_file": "upload.md"
+   },
+   "duration_s": null,
+   "production": {
+    "stage": "build",
+    "next": "Render scene 4",
+    "blocked_by": "Waiting on the voice pass",
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "youtube": {
+     "status": "making",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "nw:S01-the-hallway",
+   "channel": "next-word",
+   "kind": "short",
+   "title": "The Hallway Has One More Door",
+   "made": "2026-11-12",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/ytvideos/videos/shorts/S01-the-hallway",
+    "video": "S01-the-hallway.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "upload.md"
+   },
+   "duration_s": 48.0,
+   "production": {
+    "stage": "scheduled",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": "packaged"
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "youtube": {
+     "status": "posted",
+     "at": "2026-11-14T17:00:00-05:00",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": "https://youtu.be/sampleS01",
+     "posted_at": "2026-11-14T17:00:00-05:00",
+     "notes": "",
+     "checks": [],
+     "stats": [
+      {
+       "views": 212,
+       "likes": 14,
+       "comments": 3,
+       "taken_at": "2026-11-15T03:40:00+05:30",
+       "by": "youtube"
+      },
+      {
+       "views": 688,
+       "likes": 41,
+       "comments": 9,
+       "taken_at": "2026-11-15T09:45:00+05:30",
+       "by": "youtube"
+      }
+     ],
+     "youtube": {
+      "video_id": "sampleS01",
+      "uploaded_at": "2026-11-13T20:10:00+05:30",
+      "publish_at": "2026-11-14T22:00:00Z",
+      "channel_title": "Next Word (sample channel)"
+     }
+    }
+   }
+  },
+  {
+   "id": "nw:S02-rule-seven",
+   "channel": "next-word",
+   "kind": "short",
+   "title": "Rule 7: Never Answer Your Own Name",
+   "made": "2026-11-12",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/ytvideos/videos/shorts/S02-rule-seven",
+    "video": "S02-rule-seven.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "upload.md"
+   },
+   "duration_s": 44.5,
+   "production": {
+    "stage": "scheduled",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": "packaged"
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "youtube": {
+     "status": "scheduled",
+     "at": "2026-11-15T17:00:00-05:00",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": "https://youtu.be/sampleS02",
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": [],
+     "youtube": {
+      "video_id": "sampleS02",
+      "uploaded_at": "2026-11-13T20:10:00+05:30",
+      "publish_at": "2026-11-15T22:00:00Z",
+      "channel_title": "Next Word (sample channel)"
+     }
+    }
+   }
+  },
+  {
+   "id": "nw:S03-the-assistant",
+   "channel": "next-word",
+   "kind": "short",
+   "title": "The Assistant Knows Your Schedule",
+   "made": "2026-11-13",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/ytvideos/videos/shorts/S03-the-assistant",
+    "video": "S03-the-assistant.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "upload.md"
+   },
+   "duration_s": 52.1,
+   "production": {
+    "stage": "scheduled",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": "packaged"
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "youtube": {
+     "status": "scheduled",
+     "at": "2026-11-16T11:00:00-05:00",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": "https://youtu.be/sampleS03",
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": [],
+     "youtube": {
+      "video_id": "sampleS03",
+      "uploaded_at": "2026-11-13T20:10:00+05:30",
+      "publish_at": "2026-11-16T16:00:00Z",
+      "channel_title": "Next Word (sample channel)"
+     }
+    }
+   }
+  },
+  {
+   "id": "nw:S04-night-shift",
+   "channel": "next-word",
+   "kind": "short",
+   "title": "Night Shift: Do Not Open the Server Room",
+   "made": "2026-11-13",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/ytvideos/videos/shorts/S04-night-shift",
+    "video": "S04-night-shift.mp4",
+    "cover": "cover.jpg",
+    "copy_file": "upload.md"
+   },
+   "duration_s": 39.7,
+   "production": {
+    "stage": "packaged",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "youtube": {
+     "status": "planned",
+     "at": "2026-11-16T17:00:00-05:00",
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "nw:S05-skinwalker-sister",
+   "channel": "next-word",
+   "kind": "short",
+   "title": "Skinwalker Becomes Your Sister",
+   "made": "2026-11-14",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/ytvideos/videos/shorts/S05-skinwalker-sister",
+    "video": "S05-skinwalker-sister.mp4",
+    "cover": null,
+    "copy_file": "upload.md"
+   },
+   "duration_s": 57.3,
+   "production": {
+    "stage": "packaged",
+    "next": null,
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "youtube": {
+     "status": "ready",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  },
+  {
+   "id": "nw:S06-sleep-mode",
+   "channel": "next-word",
+   "kind": "short",
+   "title": "Sleep Mode Is Not Sleeping",
+   "made": "2026-11-15",
+   "shelf": null,
+   "source": {
+    "dir": "D:/cluade-animations/ytvideos/videos/shorts/S06-sleep-mode",
+    "video": null,
+    "cover": null,
+    "copy_file": "upload.md"
+   },
+   "duration_s": null,
+   "production": {
+    "stage": "script",
+    "next": "Write the narration",
+    "blocked_by": null,
+    "stage_before": null
+   },
+   "missing": false,
+   "notes": "",
+   "posts": {
+    "youtube": {
+     "status": "making",
+     "at": null,
+     "suggested_at": null,
+     "confirmed": true,
+     "url": null,
+     "posted_at": null,
+     "notes": "",
+     "checks": [],
+     "stats": []
+    }
+   }
+  }
+ ],
+ "warnings": [
+  {
+   "level": "warn",
+   "code": "empty_slot",
+   "message": "Felt Sense on YouTube Shorts has 4 empty slots in the next 3 days.",
+   "items": [],
+   "at": "2026-11-15T18:30:00+05:30"
+  },
+  {
+   "level": "warn",
+   "code": "empty_slot",
+   "message": "Next Word on YouTube has 3 empty slots in the next 3 days.",
+   "items": [],
+   "at": "2026-11-15T11:00:00-05:00"
+  },
+  {
+   "level": "warn",
+   "code": "empty_slot",
+   "message": "Felt Sense on Instagram has 4 empty slots in the next 3 days.",
+   "items": [],
+   "at": "2026-11-16T18:00:00+05:30"
+  },
+  {
+   "level": "warn",
+   "code": "runway",
+   "message": "Only 3 Next Word Shorts are lined up ahead; the target is 14.",
+   "items": [],
+   "at": null
+  }
+ ],
+ "challenge": {
+  "name": "100 Days",
+  "start": "2026-11-13",
+  "days_total": 100,
+  "today_n": 3,
+  "today": "2026-11-15",
+  "days_done": 2,
+  "streak": 2,
+  "best_streak": 2,
+  "posted_total": 5,
+  "milestones": [
+   {
+    "n": 7,
+    "date": "2026-11-19",
+    "reached": false
+   },
+   {
+    "n": 30,
+    "date": "2026-12-12",
+    "reached": false
+   },
+   {
+    "n": 50,
+    "date": "2027-01-01",
+    "reached": false
+   },
+   {
+    "n": 75,
+    "date": "2027-01-26",
+    "reached": false
+   },
+   {
+    "n": 100,
+    "date": "2027-02-20",
+    "reached": false
+   }
+  ],
+  "days": [
+   {
+    "n": 1,
+    "date": "2026-11-13",
+    "weekday": "Fri",
+    "state": "done",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 2,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-13T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-13T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": [
+       {
+        "at": "2026-11-13T17:30:00+05:30",
+        "item_id": "fs:2026-11-12_self-sabotaging-empath",
+        "status": "posted"
+       },
+       {
+        "at": "2026-11-13T23:30:00+05:30",
+        "item_id": "fs:2026-11-13_november-theory",
+        "status": "posted"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "date": "2026-11-14",
+    "weekday": "Sat",
+    "state": "done",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 2,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-14T09:00:00+05:30",
+        "item_id": "fs:2026-11-13_social-hangover-v2",
+        "status": "posted"
+       },
+       {
+        "at": "2026-11-14T18:00:00+05:30",
+        "item_id": "fs:2026-11-14_stop-explaining-the-hurt",
+        "status": "posted"
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 1,
+      "posted": 1,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-14T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-14T17:00:00-05:00",
+        "item_id": "nw:S01-the-hallway",
+        "status": "posted"
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "date": "2026-11-15",
+    "weekday": "Sun",
+    "state": "today",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 1,
+      "slots": [
+       {
+        "at": "2026-11-15T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-15T18:00:00+05:30",
+        "item_id": "fs:2026-11-14_called-crazy-once",
+        "status": "scheduled"
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 1,
+      "posted": 0,
+      "lined_up": 1,
+      "slots": [
+       {
+        "at": "2026-11-15T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-15T17:00:00-05:00",
+        "item_id": "nw:S02-rule-seven",
+        "status": "scheduled"
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "date": "2026-11-16",
+    "weekday": "Mon",
+    "state": "thin",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 1,
+      "slots": [
+       {
+        "at": "2026-11-16T09:00:00+05:30",
+        "item_id": "fs:2026-11-15_not-too-much",
+        "status": "planned"
+       },
+       {
+        "at": "2026-11-16T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 2,
+      "slots": [
+       {
+        "at": "2026-11-16T06:30:00+05:30",
+        "item_id": "fs:2026-11-14_called-crazy-once",
+        "status": "planned"
+       },
+       {
+        "at": "2026-11-16T18:30:00+05:30",
+        "item_id": "fs:2026-11-15_not-too-much",
+        "status": "planned"
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 2,
+      "slots": [
+       {
+        "at": "2026-11-16T11:00:00-05:00",
+        "item_id": "nw:S03-the-assistant",
+        "status": "scheduled"
+       },
+       {
+        "at": "2026-11-16T17:00:00-05:00",
+        "item_id": "nw:S04-night-shift",
+        "status": "planned"
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "date": "2026-11-17",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-17T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-17T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-17T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-17T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-17T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-17T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "date": "2026-11-18",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-18T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-18T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-18T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-18T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-18T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-18T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "date": "2026-11-19",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-19T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-19T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-19T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-19T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-19T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-19T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "date": "2026-11-20",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-20T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-20T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-20T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-20T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-20T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-20T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "date": "2026-11-21",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-21T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-21T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-21T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-21T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-21T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-21T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "date": "2026-11-22",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-22T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-22T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-22T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-22T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-22T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-22T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "date": "2026-11-23",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-23T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-23T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-23T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-23T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-23T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-23T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "date": "2026-11-24",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-24T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-24T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-24T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-24T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-24T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-24T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "date": "2026-11-25",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-25T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-25T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-25T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-25T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-25T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-25T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "date": "2026-11-26",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-26T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-26T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-26T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-26T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-26T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-26T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "date": "2026-11-27",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-27T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-27T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-27T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-27T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-27T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-27T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "date": "2026-11-28",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-28T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-28T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-28T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-28T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-28T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-28T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "date": "2026-11-29",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-29T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-29T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-29T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-29T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-29T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-29T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "date": "2026-11-30",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-30T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-30T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-30T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-30T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-11-30T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-11-30T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "date": "2026-12-01",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-01T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-01T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-01T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-01T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-01T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-01T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "date": "2026-12-02",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-02T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-02T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-02T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-02T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-02T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-02T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "date": "2026-12-03",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-03T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-03T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-03T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-03T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-03T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-03T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "date": "2026-12-04",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-04T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-04T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-04T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-04T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-04T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-04T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "date": "2026-12-05",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-05T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-05T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-05T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-05T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-05T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-05T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "date": "2026-12-06",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-06T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-06T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-06T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-06T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-06T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-06T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "date": "2026-12-07",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-07T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-07T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-07T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-07T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-07T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-07T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "date": "2026-12-08",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-08T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-08T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-08T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-08T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-08T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-08T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "date": "2026-12-09",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-09T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-09T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-09T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-09T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-09T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-09T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "date": "2026-12-10",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-10T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-10T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-10T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-10T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-10T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-10T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "date": "2026-12-11",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-11T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-11T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-11T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-11T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-11T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-11T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "date": "2026-12-12",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-12T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-12T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-12T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-12T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-12T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-12T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "date": "2026-12-13",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-13T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-13T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-13T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-13T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-13T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-13T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "date": "2026-12-14",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-14T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-14T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-14T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-14T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-14T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-14T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "date": "2026-12-15",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-15T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-15T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-15T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-15T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-15T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-15T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "date": "2026-12-16",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-16T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-16T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-16T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-16T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-16T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-16T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 35,
+    "date": "2026-12-17",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-17T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-17T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-17T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-17T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-17T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-17T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 36,
+    "date": "2026-12-18",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-18T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-18T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-18T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-18T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-18T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-18T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 37,
+    "date": "2026-12-19",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-19T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-19T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-19T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-19T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-19T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-19T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 38,
+    "date": "2026-12-20",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-20T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-20T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-20T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-20T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-20T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-20T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 39,
+    "date": "2026-12-21",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-21T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-21T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-21T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-21T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-21T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-21T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 40,
+    "date": "2026-12-22",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-22T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-22T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-22T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-22T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-22T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-22T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 41,
+    "date": "2026-12-23",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-23T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-23T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-23T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-23T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-23T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-23T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 42,
+    "date": "2026-12-24",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-24T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-24T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-24T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-24T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-24T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-24T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 43,
+    "date": "2026-12-25",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-25T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-25T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-25T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-25T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-25T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-25T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 44,
+    "date": "2026-12-26",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-26T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-26T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-26T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-26T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-26T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-26T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 45,
+    "date": "2026-12-27",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-27T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-27T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-27T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-27T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-27T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-27T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 46,
+    "date": "2026-12-28",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-28T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-28T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-28T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-28T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-28T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-28T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 47,
+    "date": "2026-12-29",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-29T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-29T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-29T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-29T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-29T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-29T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 48,
+    "date": "2026-12-30",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-30T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-30T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-30T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-30T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-30T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-30T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 49,
+    "date": "2026-12-31",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-31T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-31T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-31T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-31T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2026-12-31T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2026-12-31T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 50,
+    "date": "2027-01-01",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-01T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-01T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-01T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-01T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-01T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-01T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 51,
+    "date": "2027-01-02",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-02T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-02T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-02T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-02T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-02T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-02T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 52,
+    "date": "2027-01-03",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-03T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-03T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-03T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-03T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-03T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-03T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 53,
+    "date": "2027-01-04",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-04T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-04T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-04T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-04T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-04T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-04T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 54,
+    "date": "2027-01-05",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-05T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-05T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-05T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-05T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-05T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-05T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 55,
+    "date": "2027-01-06",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-06T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-06T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-06T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-06T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-06T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-06T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 56,
+    "date": "2027-01-07",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-07T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-07T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-07T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-07T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-07T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-07T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 57,
+    "date": "2027-01-08",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-08T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-08T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-08T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-08T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-08T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-08T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 58,
+    "date": "2027-01-09",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-09T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-09T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-09T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-09T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-09T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-09T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 59,
+    "date": "2027-01-10",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-10T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-10T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-10T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-10T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-10T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-10T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 60,
+    "date": "2027-01-11",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-11T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-11T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-11T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-11T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-11T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-11T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 61,
+    "date": "2027-01-12",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-12T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-12T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-12T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-12T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-12T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-12T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 62,
+    "date": "2027-01-13",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-13T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-13T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-13T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-13T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-13T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-13T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 63,
+    "date": "2027-01-14",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-14T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-14T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-14T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-14T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-14T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-14T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 64,
+    "date": "2027-01-15",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-15T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-15T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-15T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-15T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-15T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-15T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 65,
+    "date": "2027-01-16",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-16T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-16T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-16T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-16T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-16T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-16T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 66,
+    "date": "2027-01-17",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-17T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-17T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-17T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-17T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-17T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-17T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 67,
+    "date": "2027-01-18",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-18T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-18T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-18T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-18T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-18T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-18T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 68,
+    "date": "2027-01-19",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-19T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-19T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-19T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-19T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-19T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-19T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 69,
+    "date": "2027-01-20",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-20T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-20T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-20T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-20T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-20T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-20T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 70,
+    "date": "2027-01-21",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-21T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-21T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-21T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-21T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-21T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-21T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 71,
+    "date": "2027-01-22",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-22T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-22T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-22T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-22T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-22T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-22T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 72,
+    "date": "2027-01-23",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-23T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-23T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-23T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-23T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-23T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-23T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 73,
+    "date": "2027-01-24",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-24T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-24T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-24T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-24T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-24T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-24T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 74,
+    "date": "2027-01-25",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-25T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-25T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-25T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-25T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-25T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-25T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 75,
+    "date": "2027-01-26",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-26T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-26T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-26T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-26T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-26T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-26T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 76,
+    "date": "2027-01-27",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-27T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-27T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-27T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-27T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-27T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-27T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 77,
+    "date": "2027-01-28",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-28T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-28T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-28T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-28T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-28T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-28T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 78,
+    "date": "2027-01-29",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-29T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-29T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-29T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-29T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-29T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-29T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 79,
+    "date": "2027-01-30",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-30T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-30T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-30T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-30T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-30T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-30T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 80,
+    "date": "2027-01-31",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-31T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-31T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-31T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-31T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-01-31T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-01-31T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 81,
+    "date": "2027-02-01",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-01T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-01T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-01T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-01T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-01T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-01T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 82,
+    "date": "2027-02-02",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-02T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-02T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-02T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-02T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-02T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-02T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 83,
+    "date": "2027-02-03",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-03T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-03T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-03T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-03T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-03T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-03T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 84,
+    "date": "2027-02-04",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-04T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-04T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-04T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-04T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-04T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-04T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 85,
+    "date": "2027-02-05",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-05T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-05T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-05T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-05T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-05T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-05T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 86,
+    "date": "2027-02-06",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-06T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-06T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-06T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-06T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-06T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-06T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 87,
+    "date": "2027-02-07",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-07T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-07T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-07T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-07T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-07T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-07T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 88,
+    "date": "2027-02-08",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-08T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-08T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-08T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-08T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-08T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-08T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 89,
+    "date": "2027-02-09",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-09T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-09T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-09T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-09T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-09T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-09T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 90,
+    "date": "2027-02-10",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-10T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-10T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-10T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-10T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-10T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-10T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 91,
+    "date": "2027-02-11",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-11T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-11T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-11T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-11T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-11T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-11T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 92,
+    "date": "2027-02-12",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-12T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-12T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-12T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-12T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-12T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-12T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 93,
+    "date": "2027-02-13",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-13T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-13T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-13T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-13T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-13T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-13T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 94,
+    "date": "2027-02-14",
+    "weekday": "Sun",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-14T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-14T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-14T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-14T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-14T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-14T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 95,
+    "date": "2027-02-15",
+    "weekday": "Mon",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-15T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-15T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-15T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-15T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-15T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-15T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 96,
+    "date": "2027-02-16",
+    "weekday": "Tue",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-16T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-16T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-16T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-16T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-16T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-16T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 97,
+    "date": "2027-02-17",
+    "weekday": "Wed",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-17T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-17T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-17T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-17T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-17T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-17T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 98,
+    "date": "2027-02-18",
+    "weekday": "Thu",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-18T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-18T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-18T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-18T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-18T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-18T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 99,
+    "date": "2027-02-19",
+    "weekday": "Fri",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-19T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-19T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-19T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-19T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-19T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-19T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   },
+   {
+    "n": 100,
+    "date": "2027-02-20",
+    "weekday": "Sat",
+    "state": "empty",
+    "targets": [
+     {
+      "channel": "felt-sense",
+      "platform": "instagram",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-20T09:00:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-20T18:00:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "felt-sense",
+      "platform": "youtube",
+      "kind": "reel",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-20T06:30:00+05:30",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-20T18:30:00+05:30",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     },
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "short",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "slots": [
+       {
+        "at": "2027-02-20T11:00:00-05:00",
+        "item_id": null,
+        "status": null
+       },
+       {
+        "at": "2027-02-20T17:00:00-05:00",
+        "item_id": null,
+        "status": null
+       }
+      ],
+      "extra": []
+     }
+    ]
+   }
+  ],
+  "weeks": [
+   {
+    "start": "2026-11-09",
+    "targets": []
+   },
+   {
+    "start": "2026-11-16",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 1,
+      "item_ids": [
+       "nw:002-the-basement-update"
+      ]
+     }
+    ]
+   },
+   {
+    "start": "2026-11-23",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   },
+   {
+    "start": "2026-11-30",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   },
+   {
+    "start": "2026-12-07",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   },
+   {
+    "start": "2026-12-14",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   },
+   {
+    "start": "2026-12-21",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   },
+   {
+    "start": "2026-12-28",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   },
+   {
+    "start": "2027-01-04",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   },
+   {
+    "start": "2027-01-11",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   },
+   {
+    "start": "2027-01-18",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   },
+   {
+    "start": "2027-01-25",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   },
+   {
+    "start": "2027-02-01",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   },
+   {
+    "start": "2027-02-08",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   },
+   {
+    "start": "2027-02-15",
+    "targets": [
+     {
+      "channel": "next-word",
+      "platform": "youtube",
+      "kind": "long",
+      "need": 2,
+      "posted": 0,
+      "lined_up": 0,
+      "item_ids": []
+     }
+    ]
+   }
+  ],
+  "ask_live": []
+ },
+ "now": "2026-11-15T10:42:00+05:30",
+ "last_sync": "2026-11-15T10:30:00+05:30"
+}

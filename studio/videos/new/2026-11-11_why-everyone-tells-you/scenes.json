@@ -1,0 +1,295 @@
+{
+ "palette": "dusk",
+ "warm_turn": {
+  "from_line": 9,
+  "to": "red",
+  "over_lines": 3
+ },
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "circle",
+   "cast": {
+    "me": "girl",
+    "f1": {
+     "preset": "woman",
+     "mood": "sad"
+    },
+    "f2": {
+     "preset": "boy",
+     "mood": "sad",
+     "muted": 0.15
+    },
+    "f3": {
+     "preset": "man",
+     "mood": "sad"
+    },
+    "f4": {
+     "preset": "elder",
+     "mood": "sad",
+     "muted": 0.1
+    }
+   },
+   "beats": [
+    {
+     "on": "everyone",
+     "do": "thread_draw"
+    },
+    {
+     "on": "friends",
+     "do": "pop_in",
+     "who": "f2"
+    },
+    {
+     "on": "coworkers",
+     "do": "pop_in",
+     "who": "f3",
+     "sound": false
+    },
+    {
+     "on": "strangers",
+     "do": "pop_in",
+     "who": "f4"
+    }
+   ],
+   "camera": "pull_out"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "portrait",
+   "cast": {
+    "me": "girl"
+   },
+   "beats": [
+    {
+     "on": "listen",
+     "do": "thread_in"
+    },
+    {
+     "on": "listen",
+     "do": "light_on",
+     "sound": false
+    }
+   ],
+   "camera": "push_in"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "man",
+     "facing": -1,
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "pause",
+     "do": "look_down"
+    },
+    {
+     "on": "fine",
+     "do": "forced_smile"
+    }
+   ],
+   "transition": "iris",
+   "camera": "push_in"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": "portrait",
+   "cast": {
+    "me": "girl"
+   },
+   "beats": [
+    {
+     "on": "feel",
+     "do": "cloud_in"
+    },
+    {
+     "on": "own",
+     "do": "sad",
+     "sound": false
+    },
+    {
+     "on": "own",
+     "do": "cloud_heavy"
+    }
+   ],
+   "camera": "push_in"
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "inner_window",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "sad",
+     "start": {
+      "cloud": 0
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "contagion",
+     "do": "transfer"
+    },
+    {
+     "on": "deeply",
+     "do": "light_bright"
+    }
+   ],
+   "transition": "iris",
+   "camera": "hold"
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "scene": "room",
+   "cast": {
+    "me": "girl"
+   },
+   "beats": [
+    {
+     "on": "storms",
+     "do": "clouds_stack"
+    },
+    {
+     "on": "heavy",
+     "do": "light_dim"
+    },
+    {
+     "on": "heavy",
+     "do": "sad",
+     "sound": false
+    }
+   ],
+   "camera": "push_in"
+  },
+  {
+   "lines": [
+    9,
+    10
+   ],
+   "scene": "portrait",
+   "cast": {
+    "me": "girl"
+   },
+   "beats": [
+    {
+     "on": "boundaries",
+     "do": "halo"
+    },
+    {
+     "on": "not",
+     "do": "wall"
+    }
+   ],
+   "camera": "pull_out"
+  },
+  {
+   "lines": [
+    11
+   ],
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "halo": 1,
+      "stack": 3
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "mine",
+     "do": "clouds_away"
+    },
+    {
+     "on": "mine",
+     "do": "light_on",
+     "sound": false
+    }
+   ],
+   "camera": "hold"
+  },
+  {
+   "lines": [
+    12
+   ],
+   "scene": "room",
+   "cast": {
+    "me": "girl"
+   },
+   "beats": [
+    {
+     "on": "rest",
+     "do": "eyes_close"
+    },
+    {
+     "on": "no",
+     "do": "phone_down"
+    }
+   ],
+   "camera": "pull_out"
+  },
+  {
+   "lines": [
+    13,
+    14
+   ],
+   "scene": "circle",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "halo": 1,
+      "light": 1.2
+     }
+    },
+    "f1": "woman",
+    "f2": {
+     "preset": "boy",
+     "muted": 0.15
+    },
+    "f3": "man",
+    "f4": {
+     "preset": "elder",
+     "muted": 0.1
+    }
+   },
+   "start": {
+    "thread": 1
+   },
+   "beats": [
+    {
+     "on": "kindest",
+     "do": "ease_all"
+    },
+    {
+     "on": "kind",
+     "do": "smile"
+    }
+   ],
+   "camera": "settle"
+  }
+ ]
+}

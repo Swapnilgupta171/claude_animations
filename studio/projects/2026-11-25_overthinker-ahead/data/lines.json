@@ -1,0 +1,79 @@
+{
+ "duration": 42.068,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Almost anyone can be fooled. Except an overthinker.",
+   "start": 0.15,
+   "end": 3.129
+  },
+  {
+   "i": 1,
+   "text": "While they think they're playing games, you're already ten steps ahead.",
+   "start": 3.53,
+   "end": 6.615
+  },
+  {
+   "i": 2,
+   "text": "You've seen every ending before anything has even happened.",
+   "start": 6.915,
+   "end": 9.979
+  },
+  {
+   "i": 3,
+   "text": "You don't just hear their words.",
+   "start": 10.429,
+   "end": 11.859
+  },
+  {
+   "i": 4,
+   "text": "You catch the pause, the smile that stayed too long, the story that changed.",
+   "start": 12.159,
+   "end": 16.515
+  },
+  {
+   "i": 5,
+   "text": "It isn't paranoia. It's awareness.",
+   "start": 16.965,
+   "end": 19.096
+  },
+  {
+   "i": 6,
+   "text": "But that awareness has a price.",
+   "start": 19.796,
+   "end": 21.415
+  },
+  {
+   "i": 7,
+   "text": "You live through fights that never happen, and hurt over things that never came.",
+   "start": 21.815,
+   "end": 25.873
+  },
+  {
+   "i": 8,
+   "text": "So when something feels off, you don't argue.",
+   "start": 26.323,
+   "end": 28.648
+  },
+  {
+   "i": 9,
+   "text": "You just go quiet, and slowly step away.",
+   "start": 28.948,
+   "end": 31.405
+  },
+  {
+   "i": 10,
+   "text": "The right people won't make you read between the lines.",
+   "start": 32.205,
+   "end": 34.897
+  },
+  {
+   "i": 11,
+   "text": "You were never paranoid. You just notice what others hide.",
+   "start": 35.497,
+   "end": 38.968
+  }
+ ]
+}

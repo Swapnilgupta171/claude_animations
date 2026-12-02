@@ -1,0 +1,26 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Review panel demo</title><link rel="stylesheet" href="review-panel.css"><style>
+*{box-sizing:border-box}body{margin:0;background:#101215;color:#e8e6e3;font:14px "Segoe UI",sans-serif}.layout{display:flex;height:100vh}.stage{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px}.preview{width:min(750px,100%);aspect-ratio:16/9;background:linear-gradient(135deg,#34383e,#1c2025);display:grid;place-items:center;border:1px solid #444951;border-radius:8px;text-align:center}.preview strong{font-size:clamp(24px,5vw,48px);letter-spacing:-.04em}.preview span{display:block;color:#b7bcc2;margin-top:8px}.controls{display:flex;gap:12px;align-items:center;margin-top:20px}.controls button{background:#ff5a1f;border:0;border-radius:5px;color:white;padding:9px 20px;cursor:pointer}.controls input{width:min(400px,40vw);accent-color:#ff5a1f}.hint{color:#999fa6;text-align:center;font-size:12px}.sidebar{height:100%}@media(max-width:700px){.layout{height:auto;min-height:100vh;display:block}.stage{height:45vh}.sidebar{height:75vh}.rp{width:100%}}
+</style></head><body><div class="layout"><main class="stage"><div class="preview"><div><strong>THE PREVIEW</strong><span>A fake 60-second video clock</span></div></div><div class="controls"><button id="play" type="button">Play</button><input id="scrub" type="range" min="0" max="60" step="0.1" value="0" aria-label="Playhead"><span id="clock">0:00.0 / 1:00.0</span></div><p class="hint">N: new note · J / L: skip 2 seconds · [ / ]: jump between elements</p></main><div class="sidebar" id="panel"></div></div><script src="review-panel.js"></script><script>
+const elements = [
+{id:'sec-1',t0:0,t1:20,kind:'section',section:'Cold open',label:'Cold open',detail:'Opening sequence'},
+{id:'music-1',t0:0,t1:20,kind:'music',section:'Cold open',label:'Opening pulse',detail:'Instrumental bed'},
+{id:'clip-1',t0:0,t1:6,kind:'clip',section:'Cold open',label:'City at dawn',detail:'Wide establishing shot'},
+{id:'text-1',t0:2,t1:5,kind:'text',section:'Cold open',label:'The beginning',detail:'Title overlay'},
+{id:'clip-2',t0:6,t1:13,kind:'clip',section:'Cold open',label:'Morning routine',detail:'Handheld close-ups'},
+{id:'vo-1',t0:7,t1:15,kind:'vo',section:'Cold open',label:'Opening narration',detail:'First voiceover line'},
+{id:'clip-3',t0:13,t1:20,kind:'clip',section:'Cold open',label:'Hayley: What is this?',detail:'K03L.mp4, cool grade'},
+{id:'caption-1',t0:13.5,t1:16,kind:'caption',section:'Cold open',label:'What is this?',detail:'Dialogue caption'},
+{id:'sec-2',t0:20,t1:40,kind:'section',section:'The story',label:'The story',detail:'Main sequence'},
+{id:'clip-4',t0:20,t1:30,kind:'clip',section:'The story',label:'Inside the studio',detail:'Interview angle A'},
+{id:'sfx-1',t0:24,t1:27,kind:'sfx',section:'The story',label:'Door opens',detail:'Soft room transition'},
+{id:'clip-5',t0:30,t1:40,kind:'clip',section:'The story',label:'Making the work',detail:'Detail montage'},
+{id:'fx-1',t0:35,t1:38,kind:'fx',section:'The story',label:'Light leak',detail:'Transition effect'},
+{id:'sec-3',t0:40,t1:60,kind:'section',section:'Closing',label:'Closing',detail:'Final sequence'},
+{id:'clip-6',t0:40,t1:55,kind:'clip',section:'Closing',label:'Final thoughts',detail:'Interview angle B'},
+{id:'grade-1',t0:40,t1:60,kind:'grade',section:'Closing',label:'Warm finish',detail:'Closing color grade'},
+{id:'text-2',t0:55,t1:60,kind:'text',section:'Closing',label:'End card',detail:'Logo and credits'}];
+let time=0,playing=false,last=performance.now(); const play=document.getElementById('play'),scrub=document.getElementById('scrub'),clock=document.getElementById('clock');
+function format(t){const n=Math.floor(t*10);return Math.floor(n/600)+':'+String(Math.floor(n/10)%60).padStart(2,'0')+'.'+n%10} function draw(){scrub.value=time;clock.textContent=format(time)+' / 1:00.0';panel.update(time)} function pause(){playing=false;play.textContent='Play'} function seek(t){time=Math.max(0,Math.min(60,t));draw()} const panel=ReviewPanel.mount(document.getElementById('panel'),{version:'v3',storageKey:'review-panel-demo-v3',getTime:()=>time,seek,pause,elements});
+play.addEventListener('click',()=>{if(playing)pause();else{if(time>=60)time=0;playing=true;last=performance.now();play.textContent='Pause'}});scrub.addEventListener('input',()=>seek(Number(scrub.value)));function tick(now){if(playing){time=Math.min(60,time+(now-last)/1000);if(time>=60)pause();draw()}last=now;requestAnimationFrame(tick)}draw();requestAnimationFrame(tick);
+</script></body></html>

@@ -1,0 +1,310 @@
+{
+  "kit": 3,
+  "palette": "dusk",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "red",
+    "over_lines": 3
+  },
+  "shots": [
+    {
+      "lines": [
+        0,
+        1
+      ],
+      "role": "hook",
+      "scene": "circle",
+      "cast": {
+        "me": "girl",
+        "f1": {
+          "preset": "woman",
+          "mood": "sad"
+        },
+        "f2": {
+          "preset": "boy",
+          "mood": "sad",
+          "muted": 0.15
+        },
+        "f3": {
+          "preset": "man",
+          "mood": "sad"
+        },
+        "f4": {
+          "preset": "elder",
+          "mood": "sad",
+          "muted": 0.1
+        }
+      },
+      "beats": [
+        {
+          "on": "everyone",
+          "do": "thread_draw",
+          "key": true
+        },
+        {
+          "on": "friends",
+          "do": "pop_in",
+          "who": "f2"
+        },
+        {
+          "on": "coworkers",
+          "do": "pop_in",
+          "who": "f3",
+          "sound": false
+        },
+        {
+          "on": "strangers",
+          "do": "pop_in",
+          "who": "f4"
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "feel",
+          "do": "thread_draw"
+        },
+        {
+          "on": "listen",
+          "do": "lean_in",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "facing": -1,
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "pause",
+          "do": "look_down"
+        },
+        {
+          "on": "fine",
+          "do": "forced_smile",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "cost",
+      "scene": "bench",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "sad",
+          "start": {
+            "cloud": 0
+          }
+        }
+      },
+      "start": {
+        "thread": 1
+      },
+      "beats": [
+        {
+          "on": "sadness",
+          "do": "cloud_in",
+          "who": "other"
+        },
+        {
+          "on": "own",
+          "do": "sad",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "fact",
+      "scene": "inner_window",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "sad",
+          "start": {
+            "cloud": 0
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "contagion",
+          "do": "transfer",
+          "key": true
+        },
+        {
+          "on": "deeply",
+          "do": "light_bright"
+        }
+      ]
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "room",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "storms",
+          "do": "clouds_stack",
+          "sound": false
+        },
+        {
+          "on": "heavy",
+          "do": "slump",
+          "key": true
+        },
+        {
+          "on": "empty",
+          "do": "light_dim"
+        }
+      ]
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "boundaries",
+          "do": "halo",
+          "key": true
+        },
+        {
+          "on": "not",
+          "do": "wall"
+        }
+      ]
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "help",
+      "scene": "scales",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "left": "heart",
+        "right": "cloud"
+      },
+      "beats": [
+        {
+          "on": "feeling",
+          "do": "weigh_theirs"
+        },
+        {
+          "on": "pick",
+          "do": "level",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        12
+      ],
+      "role": "help",
+      "scene": "room",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "rest",
+          "do": "eyes_close"
+        },
+        {
+          "on": "no",
+          "do": "phone_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        13,
+        14
+      ],
+      "role": "warm",
+      "scene": "circle",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "halo": 1,
+            "light": 1.2
+          }
+        },
+        "f1": "woman",
+        "f2": {
+          "preset": "boy",
+          "muted": 0.15
+        },
+        "f3": "man",
+        "f4": {
+          "preset": "elder",
+          "muted": 0.1
+        }
+      },
+      "start": {
+        "thread": 1
+      },
+      "beats": [
+        {
+          "on": "kindest",
+          "do": "ease_all"
+        },
+        {
+          "on": "kind",
+          "do": "smile",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

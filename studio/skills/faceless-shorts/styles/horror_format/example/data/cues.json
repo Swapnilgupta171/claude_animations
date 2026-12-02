@@ -1,0 +1,73 @@
+{
+ "duration": 31.162,
+ "cues": [
+  {
+   "t": 0,
+   "type": "sub_drone"
+  },
+  {
+   "t": 0.1,
+   "type": "cctv_beep"
+  },
+  {
+   "t": 8.044,
+   "type": "power_fail"
+  },
+  {
+   "t": 8.244,
+   "type": "heartbeat"
+  },
+  {
+   "t": 8.799,
+   "type": "whoosh"
+  },
+  {
+   "t": 9.599,
+   "type": "footstep"
+  },
+  {
+   "t": 10.399,
+   "type": "footstep"
+  },
+  {
+   "t": 12.204,
+   "type": "door_jiggle"
+  },
+  {
+   "t": 12.604,
+   "type": "heartbeat"
+  },
+  {
+   "t": 17.018,
+   "type": "whoosh"
+  },
+  {
+   "t": 17.318,
+   "type": "sub_drone"
+  },
+  {
+   "t": 21.511000000000003,
+   "type": "heartbeat"
+  },
+  {
+   "t": 22.311,
+   "type": "sub_pulse"
+  },
+  {
+   "t": 24.269000000000002,
+   "type": "glitch_burst"
+  },
+  {
+   "t": 24.669,
+   "type": "static_noise"
+  },
+  {
+   "t": 27.25,
+   "type": "tape_stop"
+  },
+  {
+   "t": 27.75,
+   "type": "sub_drone"
+  }
+ ]
+}

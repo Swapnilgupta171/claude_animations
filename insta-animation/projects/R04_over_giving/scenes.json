@@ -1,0 +1,449 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "plum",
+ "warm_turn": {
+  "from_line": 8,
+  "to": "red",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "circle",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "f1": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f2": {
+     "preset": "bob",
+     "mood": "calm"
+    },
+    "f3": {
+     "preset": "man",
+     "mood": "happy"
+    },
+    "f4": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "rare",
+     "do": "light_on"
+    },
+    {
+     "on": "empath",
+     "do": "thread_draw",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "role": "feel",
+   "scene": "cafe",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "happy"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "texts",
+     "do": "lean_in"
+    },
+    {
+     "on": "birthday",
+     "do": "thread_draw",
+     "key": true
+    },
+    {
+     "on": "hard",
+     "do": "smile"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "battery",
+     "on": "texts",
+     "to": 0.8
+    },
+    {
+     "show": "battery",
+     "on": "birthday",
+     "to": 0.5
+    },
+    {
+     "show": "battery",
+     "on": "hard",
+     "to": 0.3
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "role": "cost",
+   "scene": "home",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "nothing",
+     "do": "phone_flip",
+     "key": true
+    },
+    {
+     "on": "asks",
+     "do": "weary"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "wrong",
+     "label": "what did i do wrong?"
+    }
+   ],
+   "path": [
+    {
+     "at": "phone",
+     "size": "detail"
+    },
+    {
+     "on": "asks",
+     "at": "me",
+     "size": "mid",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "role": "cost",
+   "scene": "umbrella",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "more",
+     "do": "shelter_other",
+     "key": true
+    },
+    {
+     "on": "feel",
+     "do": "sad"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "role": "cost",
+   "scene": "stage",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "calm",
+     "start": {
+      "light": 0.8
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "hurt",
+     "do": "sad"
+    },
+    {
+     "on": "empty",
+     "do": "light_dim",
+     "who": "other",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "heart",
+     "at": "other",
+     "on": "cruel",
+     "to": 1
+    },
+    {
+     "show": "heart",
+     "at": "other",
+     "on": "empty",
+     "gone": true
+    }
+   ],
+   "path": [
+    {
+     "at": "top",
+     "size": "wide"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "fact",
+   "scene": "scales",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "left": "heart",
+    "right": "light"
+   },
+   "beats": [
+    {
+     "on": "give",
+     "do": "weigh_mine"
+    },
+    {
+     "on": "deserve",
+     "do": "look_down",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "cost",
+   "scene": "details",
+   "cast": {
+    "other": {
+     "preset": "girl",
+     "mood": "sad"
+    }
+   },
+   "options": {
+    "items": [
+     "mug",
+     "heart"
+    ]
+   },
+   "beats": [
+    {
+     "on": "cup",
+     "do": "open",
+     "key": true
+    },
+    {
+     "on": "enough",
+     "do": "open2"
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "close"
+    },
+    {
+     "on": "cup",
+     "at": "clue",
+     "size": "detail",
+     "dur": 0.8
+    },
+    {
+     "on": "enough",
+     "at": "clue2",
+     "size": "detail",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "role": "help",
+   "scene": "mirror",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "start": {
+    "fog": 0.7
+   },
+   "beats": [
+    {
+     "on": "giving",
+     "do": "unfog"
+    },
+    {
+     "on": "problem",
+     "do": "reflect_glow",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "at": "top",
+     "on": "giving",
+     "label": "NOT ENOUGH"
+    },
+    {
+     "show": "tag",
+     "at": "top",
+     "on": "problem",
+     "cross": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "role": "help",
+   "scene": "bench",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "heart",
+     "do": "thread_draw"
+    },
+    {
+     "on": "hands",
+     "do": "turn_away",
+     "key": true,
+     "who": "other"
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "role": "help",
+   "scene": "scales",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "happy"
+    }
+   },
+   "options": {
+    "left": "heart",
+    "right": "heart"
+   },
+   "start": {
+    "tip": -1
+   },
+   "beats": [
+    {
+     "on": "back",
+     "do": "level",
+     "key": true
+    },
+    {
+     "on": "yourself",
+     "do": "smile"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "battery",
+     "on": "give",
+     "to": 0.3
+    },
+    {
+     "show": "battery",
+     "on": "yourself",
+     "to": 1
+    }
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "role": "warm",
+   "scene": "lineup",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "set": "library"
+   },
+   "beats": [
+    {
+     "on": "one",
+     "do": "glow"
+    },
+    {
+     "on": "first",
+     "do": "signals",
+     "key": true
+    }
+   ]
+  }
+ ]
+}

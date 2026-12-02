@@ -1,0 +1,67 @@
+{
+ "duration": 40.799,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Walk into any room, and an empath already knows who's hurting.",
+   "start": 0.15,
+   "end": 3.4
+  },
+  {
+   "i": 1,
+   "text": "Not from what anyone says. From how the room feels.",
+   "start": 3.8,
+   "end": 6.6
+  },
+  {
+   "i": 2,
+   "text": "The loudest laugh at the table? That's the one falling apart.",
+   "start": 7.05,
+   "end": 10.39
+  },
+  {
+   "i": 3,
+   "text": "She says she's fine, but she's holding that cup like it's holding her.",
+   "start": 10.79,
+   "end": 14.318
+  },
+  {
+   "i": 4,
+   "text": "And the charming one everyone loves? You felt the cold the second he smiled.",
+   "start": 14.818,
+   "end": 19.058
+  },
+  {
+   "i": 5,
+   "text": "Nobody else noticed. You couldn't stop noticing.",
+   "start": 19.558,
+   "end": 22.355
+  },
+  {
+   "i": 6,
+   "text": "That's why you can't be fooled by a performance.",
+   "start": 22.905,
+   "end": 25.172
+  },
+  {
+   "i": 7,
+   "text": "Liars feel uneasy around you. Hurting people feel safe.",
+   "start": 25.622,
+   "end": 29.354
+  },
+  {
+   "i": 8,
+   "text": "So you sit next to the quiet one, and simply ask, are you okay?",
+   "start": 29.904,
+   "end": 33.623
+  },
+  {
+   "i": 9,
+   "text": "You were never too sensitive. You were just paying attention.",
+   "start": 34.223,
+   "end": 37.699
+  }
+ ]
+}

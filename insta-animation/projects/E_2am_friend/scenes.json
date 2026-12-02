@@ -1,0 +1,328 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "olive",
+ "warm_turn": {
+  "from_line": 9,
+  "to": "red",
+  "over_lines": 3
+ },
+ "shots": [
+  {
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "role": "hook",
+   "scene": "home",
+   "options": {
+    "dark": true,
+    "mode": "call",
+    "jar": true
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "2",
+     "do": "notify",
+     "key": true
+    },
+    {
+     "on": "2",
+     "do": "msgs",
+     "slow": 0.6
+    },
+    {
+     "on": "listen",
+     "do": "help_reply"
+    },
+    {
+     "on": "listen",
+     "do": "weary"
+    },
+    {
+     "on": "but",
+     "do": "type_delete",
+     "slow": 0.65
+    },
+    {
+     "on": "nothing",
+     "do": "sad"
+    }
+   ],
+   "path": [
+    {
+     "at": "phone",
+     "size": "detail"
+    },
+    {
+     "on": "call",
+     "at": "me",
+     "size": "close",
+     "after": 0.1,
+     "dur": 1.0
+    },
+    {
+     "on": "listen",
+     "at": "phone",
+     "size": "detail",
+     "after": 0.1,
+     "dur": 1.0
+    },
+    {
+     "on": "nothing",
+     "at": "me",
+     "size": "close",
+     "after": 0.25,
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "role": "cost",
+   "scene": "kidhome",
+   "chapter": "where it started",
+   "cast": {
+    "me": {
+     "preset": "child",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "beats": [
+    {
+     "on": "tear",
+     "do": "tear",
+     "key": true
+    },
+    {
+     "on": "home",
+     "do": "door_shut"
+    },
+    {
+     "on": "kept",
+     "do": "stone_add"
+    }
+   ],
+   "path": [
+    {
+     "at": "kitchen",
+     "size": "mid"
+    },
+    {
+     "on": "burden",
+     "at": "child",
+     "size": "close",
+     "dur": 1.4
+    },
+    {
+     "on": "kept",
+     "at": "jar",
+     "size": "detail",
+     "after": 0.2,
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "cost",
+   "scene": "home",
+   "options": {
+    "dark": true,
+    "mode": "call",
+    "jar": true
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "start": {
+    "stones": 1,
+    "msg": 2,
+    "help": 1.5
+   },
+   "beats": [
+    {
+     "on": "breaks",
+     "do": "crack",
+     "key": true
+    },
+    {
+     "on": "breaks",
+     "do": "slump"
+    },
+    {
+     "on": "and",
+     "do": "weary"
+    }
+   ],
+   "path": [
+    {
+     "at": "jar",
+     "size": "detail"
+    },
+    {
+     "on": "until",
+     "at": "me",
+     "size": "mid",
+     "after": 0.0,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "role": "feel",
+   "scene": "circle",
+   "chapter": "alone in the room",
+   "move": "withdraw",
+   "options": {
+    "alone": true
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "f1": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f2": {
+     "preset": "man",
+     "mood": "happy"
+    },
+    "f3": {
+     "preset": "bob",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "holding",
+     "do": "thread_draw",
+     "key": true
+    },
+    {
+     "on": "surrounded",
+     "do": "weary"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "role": "warm",
+   "scene": "home",
+   "options": {
+    "morning": true,
+    "mode": "ask",
+    "jar": true,
+    "blanket": true
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "start": {
+    "stones": 1,
+    "dishes": 0
+   },
+   "beats": [
+    {
+     "on": "feelings",
+     "do": "lamp_on"
+    },
+    {
+     "on": "texts",
+     "do": "type_clear"
+    },
+    {
+     "on": "too",
+     "nth": 2,
+     "do": "sent",
+     "key": true
+    },
+    {
+     "on": "love",
+     "do": "reply"
+    },
+    {
+     "on": "hold",
+     "do": "stones_lift"
+    },
+    {
+     "on": "burden",
+     "do": "open_smile"
+    },
+    {
+     "on": "asked",
+     "do": "light_on"
+    }
+   ],
+   "path": [
+    {
+     "at": "window",
+     "size": "mid"
+    },
+    {
+     "on": "feelings",
+     "at": "me",
+     "size": "close"
+    },
+    {
+     "on": "tonight",
+     "at": "phone",
+     "size": "detail"
+    },
+    {
+     "on": "hold",
+     "at": "couch",
+     "size": "mid",
+     "after": 0.1,
+     "dur": 1.2
+    },
+    {
+     "on": "burden",
+     "at": "me",
+     "size": "close",
+     "dur": 1.2
+    },
+    {
+     "on": "asked",
+     "at": "room",
+     "size": "wide",
+     "dur": 2.8
+    }
+   ]
+  }
+ ]
+}

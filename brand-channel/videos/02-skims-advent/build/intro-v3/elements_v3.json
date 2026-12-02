@@ -1,0 +1,1905 @@
+{
+ "version": "v3",
+ "duration": 131.025,
+ "elements": [
+  {
+   "id": "sec-statement",
+   "t0": 0,
+   "t1": 6.02,
+   "kind": "section",
+   "section": "Statement (TODAY)",
+   "label": "Statement (TODAY)",
+   "detail": ""
+  },
+  {
+   "id": "clip-K08a",
+   "t0": 0.0,
+   "t1": 6.02,
+   "kind": "clip",
+   "section": "Statement (TODAY)",
+   "label": "TODAY clip",
+   "detail": "K08a.mp4 0.00-6.02 \u00b7 base grade"
+  },
+  {
+   "id": "grade-K08a",
+   "t0": 0.0,
+   "t1": 6.02,
+   "kind": "grade",
+   "section": "Statement (TODAY)",
+   "label": "base grade + grain",
+   "detail": "TODAY on YouTube, Nov 2026"
+  },
+  {
+   "id": "fx-0",
+   "t0": 5.145,
+   "t1": 6.0,
+   "kind": "fx",
+   "section": "Statement (TODAY)",
+   "label": "punch 7%",
+   "detail": "{\"amt\": 0.07, \"until\": 6.0, \"cx\": 960, \"cy\": 512, \"in\": 0.35}"
+  },
+  {
+   "id": "sec-headline",
+   "t0": 6.02,
+   "t1": 11.62,
+   "kind": "section",
+   "section": "Headline montage",
+   "label": "Headline montage",
+   "detail": ""
+  },
+  {
+   "id": "montage-hl",
+   "t0": 6.02,
+   "t1": 11.62,
+   "kind": "clip",
+   "section": "Headline montage",
+   "label": "Headline montage (real headlines, TODAY broadcast)",
+   "detail": "4 cards slam in, then line up"
+  },
+  {
+   "id": "hl-1",
+   "t0": 6.02,
+   "t1": 11.62,
+   "kind": "text",
+   "section": "Headline montage",
+   "label": "Headline 1: TODAY: \u201cSkims Offers Refunds After Facing Backlash for $148\u2026\u201d",
+   "detail": "orange underline on the key words"
+  },
+  {
+   "id": "sfx-0",
+   "t0": 6.02,
+   "t1": 6.52,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "riser-2s-strong",
+   "detail": "riser under \"\u2026wrong reasons\" into the first headline \u00b7 -11 dB"
+  },
+  {
+   "id": "sfx-1",
+   "t0": 6.02,
+   "t1": 6.52,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "cinematic-drum-massive",
+   "detail": "score + first headline hit together \u00b7 -2 dB"
+  },
+  {
+   "id": "sfx-2",
+   "t0": 6.02,
+   "t1": 6.52,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "impact-heavy-hard",
+   "detail": "headline 1 lands \u00b7 -7 dB"
+  },
+  {
+   "id": "fx-1",
+   "t0": 6.02,
+   "t1": 6.27,
+   "kind": "fx",
+   "section": "Headline montage",
+   "label": "flash",
+   "detail": "{\"dur\": 0.12, \"a\": 0.9}"
+  },
+  {
+   "id": "music-0",
+   "t0": 6.02,
+   "t1": 66.487,
+   "kind": "music",
+   "section": "Headline montage",
+   "label": "Music: tense bed (original, synthesised)",
+   "detail": "fade in 0.02 s, hard stop"
+  },
+  {
+   "id": "fx-2",
+   "t0": 6.04,
+   "t1": 6.34,
+   "kind": "fx",
+   "section": "Headline montage",
+   "label": "shake",
+   "detail": "{\"amp\": 18, \"rot\": 0.6}"
+  },
+  {
+   "id": "sfx-3",
+   "t0": 6.05,
+   "t1": 6.55,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "foley-paper-touch",
+   "detail": "paper \u00b7 -10 dB"
+  },
+  {
+   "id": "sfx-4",
+   "t0": 6.32,
+   "t1": 6.82,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "writing-marker-draw",
+   "detail": "headline 1 key words underlined \u00b7 -16 dB"
+  },
+  {
+   "id": "sfx-5",
+   "t0": 7.15,
+   "t1": 7.65,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "whoosh-fast-hard",
+   "detail": "headline 2 flies in \u00b7 -9 dB"
+  },
+  {
+   "id": "hl-2",
+   "t0": 7.17,
+   "t1": 11.62,
+   "kind": "text",
+   "section": "Headline montage",
+   "label": "Headline 2: Page Six: \u201c\u2026fury over \u2018scam\u2019 $148 advent calendar\u2026\u201d",
+   "detail": "orange underline on the key words"
+  },
+  {
+   "id": "sfx-6",
+   "t0": 7.17,
+   "t1": 7.67,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "cinematic-drum-big",
+   "detail": "headline 2 drum \u00b7 -5 dB"
+  },
+  {
+   "id": "sfx-7",
+   "t0": 7.17,
+   "t1": 7.67,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "impact-heavy-hard",
+   "detail": "headline 2 lands \u00b7 -7 dB"
+  },
+  {
+   "id": "fx-3",
+   "t0": 7.19,
+   "t1": 7.49,
+   "kind": "fx",
+   "section": "Headline montage",
+   "label": "shake",
+   "detail": "{\"amp\": 16, \"rot\": 0.6}"
+  },
+  {
+   "id": "sfx-8",
+   "t0": 7.2,
+   "t1": 7.7,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "foley-paper-touch",
+   "detail": "paper \u00b7 -10 dB"
+  },
+  {
+   "id": "sfx-9",
+   "t0": 7.47,
+   "t1": 7.97,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "writing-marker-draw",
+   "detail": "headline 2 key words underlined \u00b7 -16 dB"
+  },
+  {
+   "id": "sfx-10",
+   "t0": 8.3,
+   "t1": 8.8,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "whoosh-fast-hard",
+   "detail": "headline 3 flies in \u00b7 -9 dB"
+  },
+  {
+   "id": "hl-3",
+   "t0": 8.32,
+   "t1": 11.62,
+   "kind": "text",
+   "section": "Headline montage",
+   "label": "Headline 3: The New York Times: \u201cFor $150, an Advent Calendar Full of Hair Ties, Pins and \u2018Junk\u2019\u201d",
+   "detail": "orange underline on the key words"
+  },
+  {
+   "id": "sfx-11",
+   "t0": 8.32,
+   "t1": 8.82,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "cinematic-drum-big",
+   "detail": "headline 3 drum \u00b7 -5 dB"
+  },
+  {
+   "id": "sfx-12",
+   "t0": 8.32,
+   "t1": 8.82,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "impact-heavy-hard",
+   "detail": "headline 3 lands \u00b7 -7 dB"
+  },
+  {
+   "id": "fx-4",
+   "t0": 8.34,
+   "t1": 8.64,
+   "kind": "fx",
+   "section": "Headline montage",
+   "label": "shake",
+   "detail": "{\"amp\": 14, \"rot\": 0.6}"
+  },
+  {
+   "id": "sfx-13",
+   "t0": 8.35,
+   "t1": 8.85,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "foley-paper-touch",
+   "detail": "paper \u00b7 -10 dB"
+  },
+  {
+   "id": "sfx-14",
+   "t0": 8.62,
+   "t1": 9.12,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "writing-marker-draw",
+   "detail": "headline 3 key words underlined \u00b7 -16 dB"
+  },
+  {
+   "id": "sfx-15",
+   "t0": 9.45,
+   "t1": 9.95,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "whoosh-fast-hard",
+   "detail": "headline 4 flies in \u00b7 -9 dB"
+  },
+  {
+   "id": "hl-4",
+   "t0": 9.47,
+   "t1": 11.62,
+   "kind": "text",
+   "section": "Headline montage",
+   "label": "Headline 4: Bloomberg: \u201cSkims Pulls $148 Advent Calendar Over Customer Complaints\u201d",
+   "detail": "orange underline on the key words"
+  },
+  {
+   "id": "sfx-16",
+   "t0": 9.47,
+   "t1": 9.97,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "cinematic-drum-big",
+   "detail": "headline 4 drum \u00b7 -5 dB"
+  },
+  {
+   "id": "sfx-17",
+   "t0": 9.47,
+   "t1": 9.97,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "impact-heavy-hard",
+   "detail": "headline 4 lands \u00b7 -7 dB"
+  },
+  {
+   "id": "fx-5",
+   "t0": 9.49,
+   "t1": 9.79,
+   "kind": "fx",
+   "section": "Headline montage",
+   "label": "shake",
+   "detail": "{\"amp\": 12, \"rot\": 0.6}"
+  },
+  {
+   "id": "sfx-18",
+   "t0": 9.5,
+   "t1": 10.0,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "foley-paper-touch",
+   "detail": "paper \u00b7 -10 dB"
+  },
+  {
+   "id": "sfx-19",
+   "t0": 9.77,
+   "t1": 10.27,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "writing-marker-draw",
+   "detail": "headline 4 key words underlined \u00b7 -16 dB"
+  },
+  {
+   "id": "sfx-20",
+   "t0": 10.52,
+   "t1": 11.02,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "whoosh-medium-hard",
+   "detail": "headlines line up \u00b7 -8 dB"
+  },
+  {
+   "id": "hl-wall",
+   "t0": 10.57,
+   "t1": 11.62,
+   "kind": "text",
+   "section": "Headline montage",
+   "label": "All four headlines line up",
+   "detail": "source tag: Headlines as shown on TODAY, November 2026"
+  },
+  {
+   "id": "sfx-21",
+   "t0": 10.97,
+   "t1": 11.47,
+   "kind": "sfx",
+   "section": "Headline montage",
+   "label": "boom-drop-medium",
+   "detail": "four outlets, one story \u00b7 -5 dB"
+  },
+  {
+   "id": "fx-6",
+   "t0": 10.97,
+   "t1": 11.57,
+   "kind": "fx",
+   "section": "Headline montage",
+   "label": "punch 5%",
+   "detail": "{\"amt\": 0.05, \"until\": 11.569999999999999, \"in\": 0.5}"
+  },
+  {
+   "id": "fx-7",
+   "t0": 11.5,
+   "t1": 11.87,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "zoomblur",
+   "detail": "{\"amt\": 0.2}"
+  },
+  {
+   "id": "sec-cold",
+   "t0": 11.62,
+   "t1": 54.493,
+   "kind": "section",
+   "section": "Cold open",
+   "label": "Cold open",
+   "detail": ""
+  },
+  {
+   "id": "vo-v1",
+   "t0": 11.62,
+   "t1": 21.865,
+   "kind": "vo",
+   "section": "Cold open",
+   "label": "Narration v1",
+   "detail": "4 lines"
+  },
+  {
+   "id": "sfx-22",
+   "t0": 11.62,
+   "t1": 12.12,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "reverse-whoosh-short-strong",
+   "detail": "headlines -> calendar: zoom-blur cut \u00b7 -4 dB"
+  },
+  {
+   "id": "line-v1-0",
+   "t0": 11.72,
+   "t1": 14.876,
+   "kind": "vo",
+   "section": "Cold open",
+   "label": "So in November, Skims drops an advent calendar.",
+   "detail": ""
+  },
+  {
+   "id": "text-0",
+   "t0": 12.02,
+   "t1": 19.86,
+   "kind": "text",
+   "section": "Cold open",
+   "label": "Skims accessories advent calendar, 2026",
+   "detail": ""
+  },
+  {
+   "id": "line-v1-1",
+   "t0": 15.226,
+   "t1": 17.29,
+   "kind": "vo",
+   "section": "Cold open",
+   "label": "A hundred and forty-eight dollars.",
+   "detail": ""
+  },
+  {
+   "id": "text-1",
+   "t0": 15.824,
+   "t1": 19.86,
+   "kind": "text",
+   "section": "Cold open",
+   "label": "$148 (slams in)",
+   "detail": ""
+  },
+  {
+   "id": "sfx-23",
+   "t0": 15.824,
+   "t1": 16.324,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "impact-deep-hard",
+   "detail": "\"$148\" hit \u00b7 -2 dB"
+  },
+  {
+   "id": "fx-8",
+   "t0": 15.824,
+   "t1": 17.59,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "punch 12%",
+   "detail": "{\"amt\": 0.12, \"until\": 17.59, \"cx\": 420, \"cy\": 470}"
+  },
+  {
+   "id": "fx-9",
+   "t0": 15.854,
+   "t1": 16.154,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "shake",
+   "detail": "{\"amp\": 12}"
+  },
+  {
+   "id": "line-v1-2",
+   "t0": 17.69,
+   "t1": 19.41,
+   "kind": "vo",
+   "section": "Cold open",
+   "label": "Twelve days of surprises.",
+   "detail": ""
+  },
+  {
+   "id": "text-2",
+   "t0": 17.69,
+   "t1": 19.86,
+   "kind": "text",
+   "section": "Cold open",
+   "label": "Twelve days of \u201csurprises.\u201d",
+   "detail": ""
+  },
+  {
+   "id": "sfx-24",
+   "t0": 17.69,
+   "t1": 18.19,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "pop-medium-in",
+   "detail": "\"Twelve days of surprises\" lands \u00b7 -10 dB"
+  },
+  {
+   "id": "line-v1-3",
+   "t0": 19.86,
+   "t1": 21.705,
+   "kind": "vo",
+   "section": "Cold open",
+   "label": "And then people actually opened it.",
+   "detail": ""
+  },
+  {
+   "id": "text-3",
+   "t0": 19.86,
+   "t1": 21.865,
+   "kind": "text",
+   "section": "Cold open",
+   "label": "Then people opened it.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-25",
+   "t0": 20.01,
+   "t1": 20.51,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "props-box-open",
+   "detail": "doors open \u00b7 -8 dB"
+  },
+  {
+   "id": "fx-10",
+   "t0": 21.745,
+   "t1": 22.115,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "whip",
+   "detail": "{\"dir\": \"left\"}"
+  },
+  {
+   "id": "clip-K03",
+   "t0": 21.865,
+   "t1": 25.255,
+   "kind": "clip",
+   "section": "Cold open",
+   "label": "Haylo Hayley clip",
+   "detail": "K03L.mp4 8.36-10.30 + K03L.mp4 14.50-15.95 \u00b7 cool grade"
+  },
+  {
+   "id": "sfx-26",
+   "t0": 21.865,
+   "t1": 22.365,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "whoosh-fast-hard",
+   "detail": "whip into Haylo Hayley \u00b7 -3 dB"
+  },
+  {
+   "id": "grade-K03",
+   "t0": 21.865,
+   "t1": 25.255,
+   "kind": "grade",
+   "section": "Cold open",
+   "label": "cool grade + grain",
+   "detail": "Haylo Hayley on YouTube, Nov 2026"
+  },
+  {
+   "id": "cap-K03-0",
+   "t0": 21.948,
+   "t1": 25.255,
+   "kind": "caption",
+   "section": "Cold open",
+   "label": "\u201cWhat is this? A hair tie? \u2026A bra strap\u201d",
+   "detail": "pops word by word; orange: bra, strap"
+  },
+  {
+   "id": "fx-11",
+   "t0": 25.135,
+   "t1": 25.505,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "whip",
+   "detail": "{\"dir\": \"right\"}"
+  },
+  {
+   "id": "clip-K13",
+   "t0": 25.255,
+   "t1": 28.405,
+   "kind": "clip",
+   "section": "Cold open",
+   "label": "@lodixonn clip",
+   "detail": "K13.mp4 3.30-6.45 \u00b7 cool grade"
+  },
+  {
+   "id": "sfx-27",
+   "t0": 25.255,
+   "t1": 25.755,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "whoosh-fast-hard",
+   "detail": "whip into the TikTok \u00b7 -3 dB"
+  },
+  {
+   "id": "grade-K13",
+   "t0": 25.255,
+   "t1": 28.405,
+   "kind": "grade",
+   "section": "Cold open",
+   "label": "cool grade + grain",
+   "detail": "@lodixonn on TikTok, Nov 2026"
+  },
+  {
+   "id": "sfx-28",
+   "t0": 25.335,
+   "t1": 25.835,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "notification-message-in-clear",
+   "detail": "TikTok notification pop \u00b7 -6 dB"
+  },
+  {
+   "id": "cap-K13-0",
+   "t0": 25.498,
+   "t1": 28.405,
+   "kind": "caption",
+   "section": "Cold open",
+   "label": "\u201c\u2026they spent all their money on the packaging.\u201d",
+   "detail": "pops word by word; orange: packaging."
+  },
+  {
+   "id": "clip-K02",
+   "t0": 28.405,
+   "t1": 32.145,
+   "kind": "clip",
+   "section": "Cold open",
+   "label": "Kiki Chanel clip",
+   "detail": "K02L.mp4 6.56-10.30 \u00b7 cool grade"
+  },
+  {
+   "id": "sfx-29",
+   "t0": 28.405,
+   "t1": 28.905,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "swish-hard",
+   "detail": "flash into Kiki Chanel \u00b7 -4 dB"
+  },
+  {
+   "id": "sfx-30",
+   "t0": 28.405,
+   "t1": 28.905,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "impact-medium-hard",
+   "detail": "flash hit \u00b7 -8 dB"
+  },
+  {
+   "id": "fx-12",
+   "t0": 28.405,
+   "t1": 28.655,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "flash",
+   "detail": "{\"dur\": 0.1, \"a\": 0.85}"
+  },
+  {
+   "id": "grade-K02",
+   "t0": 28.405,
+   "t1": 32.145,
+   "kind": "grade",
+   "section": "Cold open",
+   "label": "cool grade + grain",
+   "detail": "Kiki Chanel on YouTube, Nov 2026"
+  },
+  {
+   "id": "cap-K02-0",
+   "t0": 28.46,
+   "t1": 32.145,
+   "kind": "caption",
+   "section": "Cold open",
+   "label": "\u201c\u2018Essentials\u2019\u2026 they think we\u2019re stupid.\u201d",
+   "detail": "pops word by word; orange: stupid."
+  },
+  {
+   "id": "sfx-31",
+   "t0": 30.581,
+   "t1": 31.081,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "impact-medium-hard",
+   "detail": "\"stupid\" punch-in \u00b7 -6 dB"
+  },
+  {
+   "id": "fx-13",
+   "t0": 30.581,
+   "t1": 32.145,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "punch 13%",
+   "detail": "{\"amt\": 0.13, \"until\": 32.145, \"cx\": 960, \"cy\": 475}"
+  },
+  {
+   "id": "fx-14",
+   "t0": 30.581,
+   "t1": 30.881,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "shake",
+   "detail": "{\"amp\": 10}"
+  },
+  {
+   "id": "fx-15",
+   "t0": 32.025,
+   "t1": 32.395,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "zoomblur",
+   "detail": "{\"amt\": 0.22}"
+  },
+  {
+   "id": "vo-v2",
+   "t0": 32.145,
+   "t1": 40.95,
+   "kind": "vo",
+   "section": "Cold open",
+   "label": "Narration v2",
+   "detail": "4 lines"
+  },
+  {
+   "id": "sfx-32",
+   "t0": 32.145,
+   "t1": 32.645,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "whoosh-medium-hard",
+   "detail": "into the headlines \u00b7 -5 dB"
+  },
+  {
+   "id": "line-v2-4",
+   "t0": 32.245,
+   "t1": 32.795,
+   "kind": "vo",
+   "section": "Cold open",
+   "label": "Yeah.",
+   "detail": ""
+  },
+  {
+   "id": "line-v2-5",
+   "t0": 33.095,
+   "t1": 34.515,
+   "kind": "vo",
+   "section": "Cold open",
+   "label": "The internet said scam.",
+   "detail": ""
+  },
+  {
+   "id": "text-4",
+   "t0": 34.047,
+   "t1": 36.001,
+   "kind": "text",
+   "section": "Cold open",
+   "label": "Headline: Page Six \u201cScam\u201d",
+   "detail": ""
+  },
+  {
+   "id": "sfx-33",
+   "t0": 34.087,
+   "t1": 34.587,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "foley-paper-touch",
+   "detail": "paper \u00b7 -8 dB"
+  },
+  {
+   "id": "sfx-34",
+   "t0": 34.097,
+   "t1": 34.597,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "sting-bold-short",
+   "detail": "headline 1 slams \u00b7 -8 dB"
+  },
+  {
+   "id": "fx-16",
+   "t0": 34.097,
+   "t1": 34.397,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "shake",
+   "detail": "{\"amp\": 16, \"rot\": 0.5}"
+  },
+  {
+   "id": "line-v2-6",
+   "t0": 34.665,
+   "t1": 35.6,
+   "kind": "vo",
+   "section": "Cold open",
+   "label": "Like, loudly.",
+   "detail": ""
+  },
+  {
+   "id": "text-5",
+   "t0": 34.708,
+   "t1": 36.001,
+   "kind": "text",
+   "section": "Cold open",
+   "label": "Headline: Daily Beast \u201cHumiliating backlash\u201d",
+   "detail": ""
+  },
+  {
+   "id": "sfx-35",
+   "t0": 34.748,
+   "t1": 35.248,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "foley-paper-touch",
+   "detail": "paper \u00b7 -8 dB"
+  },
+  {
+   "id": "sfx-36",
+   "t0": 34.758,
+   "t1": 35.258,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "impact-heavy-hard",
+   "detail": "headline 2 slams \u00b7 -8 dB"
+  },
+  {
+   "id": "fx-17",
+   "t0": 34.758,
+   "t1": 35.058,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "shake",
+   "detail": "{\"amp\": 14, \"rot\": 0.5}"
+  },
+  {
+   "id": "text-6",
+   "t0": 35.009,
+   "t1": 36.001,
+   "kind": "text",
+   "section": "Cold open",
+   "label": "Headline: Cheat Sheet \u201cSkams\u201d",
+   "detail": ""
+  },
+  {
+   "id": "sfx-37",
+   "t0": 35.049,
+   "t1": 35.549,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "foley-paper-touch",
+   "detail": "paper \u00b7 -8 dB"
+  },
+  {
+   "id": "sfx-38",
+   "t0": 35.059,
+   "t1": 35.559,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "impact-heavy-hard",
+   "detail": "headline 3 slams \u00b7 -7 dB"
+  },
+  {
+   "id": "fx-18",
+   "t0": 35.059,
+   "t1": 35.359,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "shake",
+   "detail": "{\"amp\": 12, \"rot\": 0.5}"
+  },
+  {
+   "id": "line-v2-7",
+   "t0": 36.001,
+   "t1": 40.79,
+   "kind": "vo",
+   "section": "Cold open",
+   "label": "And in about ten days, Skims was offering every single buyer their money back.",
+   "detail": ""
+  },
+  {
+   "id": "text-7",
+   "t0": 36.001,
+   "t1": 40.95,
+   "kind": "text",
+   "section": "Cold open",
+   "label": "Date line 29 Oct \u2192 8 Nov, \u201cabout ten days\u201d",
+   "detail": ""
+  },
+  {
+   "id": "sfx-39",
+   "t0": 36.601,
+   "t1": 37.101,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "whoosh-medium-soft",
+   "detail": "date line draws \u00b7 -10 dB"
+  },
+  {
+   "id": "sfx-40",
+   "t0": 37.601,
+   "t1": 38.101,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "data-number-land",
+   "detail": "\"8 November\" lands \u00b7 -6 dB"
+  },
+  {
+   "id": "text-8",
+   "t0": 38.801,
+   "t1": 40.95,
+   "kind": "text",
+   "section": "Cold open",
+   "label": "Full refund or store credit, offered to every buyer.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-41",
+   "t0": 40.181,
+   "t1": 40.681,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "money-register",
+   "detail": "cash register on the refund \u00b7 -4 dB"
+  },
+  {
+   "id": "fx-19",
+   "t0": 40.83,
+   "t1": 41.2,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "whip",
+   "detail": "{\"dir\": \"left\"}"
+  },
+  {
+   "id": "clip-K16",
+   "t0": 40.95,
+   "t1": 47.34,
+   "kind": "clip",
+   "section": "Cold open",
+   "label": "anna oop clip",
+   "detail": "K16L.mp4 7.76-14.15 \u00b7 cool grade"
+  },
+  {
+   "id": "sfx-42",
+   "t0": 40.95,
+   "t1": 41.45,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "whoosh-fast-hard",
+   "detail": "whip into anna oop \u00b7 -3 dB"
+  },
+  {
+   "id": "grade-K16",
+   "t0": 40.95,
+   "t1": 47.34,
+   "kind": "grade",
+   "section": "Cold open",
+   "label": "cool grade + grain",
+   "detail": "anna oop on YouTube, Nov 2026"
+  },
+  {
+   "id": "cap-K16-0",
+   "t0": 41.052,
+   "t1": 47.34,
+   "kind": "caption",
+   "section": "Cold open",
+   "label": "\u201cSkims actually caved!\u201d",
+   "detail": "pops word by word; orange: caved!"
+  },
+  {
+   "id": "sfx-43",
+   "t0": 43.054,
+   "t1": 43.554,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "impact-heavy-hard",
+   "detail": "\"caved\" punch-in \u00b7 -4 dB"
+  },
+  {
+   "id": "fx-20",
+   "t0": 43.054,
+   "t1": 43.896,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "punch 14%",
+   "detail": "{\"amt\": 0.14, \"until\": 43.896, \"cx\": 960, \"cy\": 475}"
+  },
+  {
+   "id": "fx-21",
+   "t0": 43.054,
+   "t1": 43.354,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "shake",
+   "detail": "{\"amp\": 14}"
+  },
+  {
+   "id": "text-10",
+   "t0": 44.276,
+   "t1": 47.34,
+   "kind": "text",
+   "section": "Cold open",
+   "label": "Counter: 60,000,000 views of pure roasting. (same line as the caption, right side)",
+   "detail": ""
+  },
+  {
+   "id": "sfx-44",
+   "t0": 44.276,
+   "t1": 44.776,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "impact-deep-hard",
+   "detail": "\"60 million\" lands \u00b7 -5 dB"
+  },
+  {
+   "id": "fx-22",
+   "t0": 44.276,
+   "t1": 47.34,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "punch 10%",
+   "detail": "{\"amt\": 0.1, \"until\": 47.34, \"cx\": 1260, \"cy\": 675}"
+  },
+  {
+   "id": "fx-23",
+   "t0": 44.276,
+   "t1": 44.576,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "shake",
+   "detail": "{\"amp\": 10}"
+  },
+  {
+   "id": "sfx-45",
+   "t0": 45.126,
+   "t1": 45.626,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "data-number-land",
+   "detail": "counter stops at 60,000,000 \u00b7 -8 dB"
+  },
+  {
+   "id": "vo-v3",
+   "t0": 47.34,
+   "t1": 49.703,
+   "kind": "vo",
+   "section": "Cold open",
+   "label": "Narration v3",
+   "detail": "1 lines"
+  },
+  {
+   "id": "text-9",
+   "t0": 47.34,
+   "t1": 49.703,
+   "kind": "text",
+   "section": "Cold open",
+   "label": "TMZ card: Emma Grede, Skims co-founder",
+   "detail": ""
+  },
+  {
+   "id": "sfx-46",
+   "t0": 47.34,
+   "t1": 47.84,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "digital-glitch-clear",
+   "detail": "TMZ card glitch-in \u00b7 -4 dB"
+  },
+  {
+   "id": "fx-24",
+   "t0": 47.34,
+   "t1": 47.64,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "glitch",
+   "detail": "{\"dur\": 0.3, \"amp\": 20}"
+  },
+  {
+   "id": "fx-25",
+   "t0": 47.34,
+   "t1": 47.59,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "flash",
+   "detail": "{\"dur\": 0.06, \"a\": 0.5}"
+  },
+  {
+   "id": "line-v3-8",
+   "t0": 47.44,
+   "t1": 49.543,
+   "kind": "vo",
+   "section": "Cold open",
+   "label": "And then TMZ caught the co-founder.",
+   "detail": ""
+  },
+  {
+   "id": "clip-K06",
+   "t0": 49.703,
+   "t1": 54.493,
+   "kind": "clip",
+   "section": "Cold open",
+   "label": "TMZ clip",
+   "detail": "K06q.mp4 0.08-1.52 + K06.mp4 5.05-8.40 \u00b7 cool grade"
+  },
+  {
+   "id": "sfx-47",
+   "t0": 49.703,
+   "t1": 50.203,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "digital-glitch-subtle",
+   "detail": "glitch into the TMZ clip \u00b7 -5 dB"
+  },
+  {
+   "id": "fx-26",
+   "t0": 49.703,
+   "t1": 49.953,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "glitch",
+   "detail": "{\"dur\": 0.22, \"amp\": 14}"
+  },
+  {
+   "id": "grade-K06",
+   "t0": 49.703,
+   "t1": 54.493,
+   "kind": "grade",
+   "section": "Cold open",
+   "label": "cool grade + grain",
+   "detail": "TMZ on Instagram, Nov 2026"
+  },
+  {
+   "id": "cap-K06-0",
+   "t0": 49.775,
+   "t1": 54.493,
+   "kind": "caption",
+   "section": "Cold open",
+   "label": "\u201cWhat do you want to say to the haters?\u201d",
+   "detail": "pops word by word; orange: haters?"
+  },
+  {
+   "id": "sfx-48",
+   "t0": 50.681,
+   "t1": 51.181,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "impact-medium-hard",
+   "detail": "\"haters\" punch-in \u00b7 -6 dB"
+  },
+  {
+   "id": "fx-27",
+   "t0": 50.681,
+   "t1": 51.143,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "punch 12%",
+   "detail": "{\"amt\": 0.12, \"until\": 51.143, \"cx\": 660, \"cy\": 540}"
+  },
+  {
+   "id": "sfx-49",
+   "t0": 51.143,
+   "t1": 51.643,
+   "kind": "sfx",
+   "section": "Cold open",
+   "label": "digital-glitch-subtle",
+   "detail": "question -> answer \u00b7 -9 dB"
+  },
+  {
+   "id": "fx-28",
+   "t0": 51.143,
+   "t1": 51.393,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "glitch",
+   "detail": "{\"dur\": 0.12, \"amp\": 10}"
+  },
+  {
+   "id": "cap-K06-1",
+   "t0": 51.217,
+   "t1": 54.493,
+   "kind": "caption",
+   "section": "Cold open",
+   "label": "\u201cI don\u2019t worry about that. It\u2019s a new day.\u201d",
+   "detail": "pops word by word; orange: that."
+  },
+  {
+   "id": "fx-29",
+   "t0": 51.739,
+   "t1": 54.493,
+   "kind": "fx",
+   "section": "Cold open",
+   "label": "punch 6%",
+   "detail": "{\"amt\": 0.06, \"until\": 54.493, \"cx\": 660, \"cy\": 540, \"in\": 0.25}"
+  },
+  {
+   "id": "sec-the",
+   "t0": 54.493,
+   "t1": 66.527,
+   "kind": "section",
+   "section": "The easy take",
+   "label": "The easy take",
+   "detail": ""
+  },
+  {
+   "id": "vo-v4",
+   "t0": 54.493,
+   "t1": 66.527,
+   "kind": "vo",
+   "section": "The easy take",
+   "label": "Narration v4",
+   "detail": "5 lines"
+  },
+  {
+   "id": "sfx-50",
+   "t0": 54.493,
+   "t1": 54.993,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "whoosh-medium-soft",
+   "detail": "into the calmer half: clean cut \u00b7 -9 dB"
+  },
+  {
+   "id": "line-v4-9",
+   "t0": 54.793,
+   "t1": 56.967,
+   "kind": "vo",
+   "section": "The easy take",
+   "label": "Okay so the easy take is right there.",
+   "detail": ""
+  },
+  {
+   "id": "text-11",
+   "t0": 54.793,
+   "t1": 66.527,
+   "kind": "text",
+   "section": "The easy take",
+   "label": "The easy take (list)",
+   "detail": ""
+  },
+  {
+   "id": "line-v4-10",
+   "t0": 57.267,
+   "t1": 58.485,
+   "kind": "vo",
+   "section": "The easy take",
+   "label": "Skims got greedy.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-51",
+   "t0": 57.317,
+   "t1": 57.817,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "pop-small-in",
+   "detail": "easy-take row 1 \u00b7 -12 dB"
+  },
+  {
+   "id": "sfx-52",
+   "t0": 58.635,
+   "t1": 59.135,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "whoosh-medium-soft",
+   "detail": "tag swings in \u00b7 -13 dB"
+  },
+  {
+   "id": "line-v4-11",
+   "t0": 58.735,
+   "t1": 62.233,
+   "kind": "vo",
+   "section": "The easy take",
+   "label": "Slapped a logo on cheap stuff and charged way too much.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-53",
+   "t0": 58.785,
+   "t1": 59.285,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "pop-small-in",
+   "detail": "easy-take row 2 \u00b7 -12 dB"
+  },
+  {
+   "id": "sfx-54",
+   "t0": 58.885,
+   "t1": 59.385,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "pop-large-bubble",
+   "detail": "hair tie bounces \u00b7 -9 dB"
+  },
+  {
+   "id": "sfx-55",
+   "t0": 60.585,
+   "t1": 61.085,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "pop-small-in",
+   "detail": "easy-take row 3 \u00b7 -12 dB"
+  },
+  {
+   "id": "sfx-56",
+   "t0": 60.937,
+   "t1": 61.437,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "click-rocker-firm",
+   "detail": "price gun stamps $148 \u00b7 -6 dB"
+  },
+  {
+   "id": "sfx-57",
+   "t0": 60.937,
+   "t1": 61.437,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "impact-medium-hard",
+   "detail": "stamp weight \u00b7 -11 dB"
+  },
+  {
+   "id": "line-v4-12",
+   "t0": 62.533,
+   "t1": 64.547,
+   "kind": "vo",
+   "section": "The easy take",
+   "label": "Overpriced basics always flop.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-58",
+   "t0": 62.533,
+   "t1": 63.033,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "whoosh-medium-soft",
+   "detail": "chart draws \u00b7 -13 dB"
+  },
+  {
+   "id": "sfx-59",
+   "t0": 62.583,
+   "t1": 63.083,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "pop-small-in",
+   "detail": "easy-take row 4 \u00b7 -12 dB"
+  },
+  {
+   "id": "sfx-60",
+   "t0": 64.073,
+   "t1": 64.573,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "swish-hard",
+   "detail": "line crashes \u00b7 -9 dB"
+  },
+  {
+   "id": "sfx-61",
+   "t0": 64.573,
+   "t1": 65.073,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "impact-medium-soft",
+   "detail": "\"Flop\" lands \u00b7 -9 dB"
+  },
+  {
+   "id": "line-v4-13",
+   "t0": 64.797,
+   "t1": 65.727,
+   "kind": "vo",
+   "section": "The easy take",
+   "label": "Case closed.",
+   "detail": ""
+  },
+  {
+   "id": "text-12",
+   "t0": 64.797,
+   "t1": 66.527,
+   "kind": "text",
+   "section": "The easy take",
+   "label": "Case closed.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-62",
+   "t0": 64.797,
+   "t1": 65.297,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "impact-medium-soft",
+   "detail": "\"Case closed.\" \u00b7 -8 dB"
+  },
+  {
+   "id": "sfx-63",
+   "t0": 66.507,
+   "t1": 67.007,
+   "kind": "sfx",
+   "section": "The easy take",
+   "label": "riser-2s-strong",
+   "detail": "riser into \"Except\u2026\", cut dead to silence \u00b7 -6 dB"
+  },
+  {
+   "id": "sec-except\u2026",
+   "t0": 66.527,
+   "t1": 98.69,
+   "kind": "section",
+   "section": "Except\u2026 the plinths",
+   "label": "Except\u2026 the plinths",
+   "detail": ""
+  },
+  {
+   "id": "vo-v5",
+   "t0": 66.527,
+   "t1": 98.69,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "Narration v5",
+   "detail": "12 lines"
+  },
+  {
+   "id": "line-v5-14",
+   "t0": 66.627,
+   "t1": 67.511,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "Except...",
+   "detail": ""
+  },
+  {
+   "id": "text-13",
+   "t0": 66.627,
+   "t1": 69.349,
+   "kind": "text",
+   "section": "Except\u2026 the plinths",
+   "label": "Except\u2026 / be so for real.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-64",
+   "t0": 66.727,
+   "t1": 67.227,
+   "kind": "sfx",
+   "section": "Except\u2026 the plinths",
+   "label": "writing-marker-draw",
+   "detail": "the easy take is crossed out \u00b7 -14 dB"
+  },
+  {
+   "id": "line-v5-15",
+   "t0": 67.861,
+   "t1": 68.949,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "be so for real.",
+   "detail": ""
+  },
+  {
+   "id": "music-1",
+   "t0": 68.949,
+   "t1": 93.866,
+   "kind": "music",
+   "section": "Except\u2026 the plinths",
+   "label": "Music: pluck bed (original, synthesised)",
+   "detail": "fade in 0.3 s, hard stop"
+  },
+  {
+   "id": "line-v5-16",
+   "t0": 69.349,
+   "t1": 72.532,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "In twenty sixteen, Supreme sold a literal brick.",
+   "detail": ""
+  },
+  {
+   "id": "text-14",
+   "t0": 69.349,
+   "t1": 78.311,
+   "kind": "text",
+   "section": "Except\u2026 the plinths",
+   "label": "Plinth 1: Supreme brick $30, Sold out",
+   "detail": ""
+  },
+  {
+   "id": "sfx-65",
+   "t0": 69.449,
+   "t1": 69.949,
+   "kind": "sfx",
+   "section": "Except\u2026 the plinths",
+   "label": "impact-medium-soft",
+   "detail": "brick on its plinth \u00b7 -9 dB"
+  },
+  {
+   "id": "line-v5-17",
+   "t0": 72.782,
+   "t1": 75.174,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "A red clay brick, with their logo on it.",
+   "detail": ""
+  },
+  {
+   "id": "line-v5-18",
+   "t0": 75.424,
+   "t1": 76.548,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "Thirty dollars.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-66",
+   "t0": 75.474,
+   "t1": 75.974,
+   "kind": "sfx",
+   "section": "Except\u2026 the plinths",
+   "label": "data-number-land",
+   "detail": "price lands \u00b7 -9 dB"
+  },
+  {
+   "id": "line-v5-19",
+   "t0": 76.848,
+   "t1": 77.861,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "And it sold out.",
+   "detail": ""
+  },
+  {
+   "id": "line-v5-20",
+   "t0": 78.311,
+   "t1": 81.932,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "In twenty twenty-one, Apple sold a nineteen-dollar cloth.",
+   "detail": ""
+  },
+  {
+   "id": "text-15",
+   "t0": 78.311,
+   "t1": 84.962,
+   "kind": "text",
+   "section": "Except\u2026 the plinths",
+   "label": "Plinth 2: Apple cloth $19, Sold out",
+   "detail": ""
+  },
+  {
+   "id": "sfx-67",
+   "t0": 78.411,
+   "t1": 78.911,
+   "kind": "sfx",
+   "section": "Except\u2026 the plinths",
+   "label": "impact-medium-soft",
+   "detail": "cloth on its plinth \u00b7 -9 dB"
+  },
+  {
+   "id": "line-v5-21",
+   "t0": 82.132,
+   "t1": 83.461,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "For wiping your screen.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-68",
+   "t0": 82.182,
+   "t1": 82.682,
+   "kind": "sfx",
+   "section": "Except\u2026 the plinths",
+   "label": "data-number-land",
+   "detail": "price lands \u00b7 -9 dB"
+  },
+  {
+   "id": "line-v5-22",
+   "t0": 83.711,
+   "t1": 84.512,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "Sold out.",
+   "detail": ""
+  },
+  {
+   "id": "line-v5-23",
+   "t0": 84.962,
+   "t1": 93.486,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "In twenty twenty-two, Balenciaga put a seventeen-hundred-and-ninety-dollar price on a bag that looks exactly like a trash bag.",
+   "detail": ""
+  },
+  {
+   "id": "text-16",
+   "t0": 84.962,
+   "t1": 93.986,
+   "kind": "text",
+   "section": "Except\u2026 the plinths",
+   "label": "Plinth 3: Balenciaga $1,790 + actual trash bag",
+   "detail": ""
+  },
+  {
+   "id": "sfx-69",
+   "t0": 85.062,
+   "t1": 85.562,
+   "kind": "sfx",
+   "section": "Except\u2026 the plinths",
+   "label": "impact-medium-soft",
+   "detail": "bag on its plinth \u00b7 -9 dB"
+  },
+  {
+   "id": "sfx-70",
+   "t0": 90.162,
+   "t1": 90.662,
+   "kind": "sfx",
+   "section": "Except\u2026 the plinths",
+   "label": "whoosh-medium-soft",
+   "detail": "the actual trash bag slides in \u00b7 -11 dB"
+  },
+  {
+   "id": "line-v5-24",
+   "t0": 93.986,
+   "t1": 96.74,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "And nobody got a refund for any of those.",
+   "detail": ""
+  },
+  {
+   "id": "text-17",
+   "t0": 93.986,
+   "t1": 98.69,
+   "kind": "text",
+   "section": "Except\u2026 the plinths",
+   "label": "Nobody got a refund. / Nobody.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-71",
+   "t0": 93.986,
+   "t1": 94.486,
+   "kind": "sfx",
+   "section": "Except\u2026 the plinths",
+   "label": "boom-hit-soft",
+   "detail": "\"Nobody got a refund.\" \u00b7 -6 dB"
+  },
+  {
+   "id": "fx-30",
+   "t0": 93.986,
+   "t1": 98.091,
+   "kind": "fx",
+   "section": "Except\u2026 the plinths",
+   "label": "punch 5%",
+   "detail": "{\"amt\": 0.05, \"until\": 98.09100000000001, \"in\": 0.3}"
+  },
+  {
+   "id": "music-2",
+   "t0": 94.586,
+   "t1": 131.025,
+   "kind": "music",
+   "section": "Except\u2026 the plinths",
+   "label": "Music: soft bed (original, synthesised)",
+   "detail": "fade in 2.5 s, fade out 2.0 s"
+  },
+  {
+   "id": "line-v5-25",
+   "t0": 97.04,
+   "t1": 97.891,
+   "kind": "vo",
+   "section": "Except\u2026 the plinths",
+   "label": "Nobody.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-72",
+   "t0": 97.04,
+   "t1": 97.54,
+   "kind": "sfx",
+   "section": "Except\u2026 the plinths",
+   "label": "impact-medium-firm",
+   "detail": "\"Nobody.\" \u00b7 -8 dB"
+  },
+  {
+   "id": "sec-hear",
+   "t0": 98.69,
+   "t1": 110.366,
+   "kind": "section",
+   "section": "Hear me out",
+   "label": "Hear me out",
+   "detail": ""
+  },
+  {
+   "id": "vo-v6",
+   "t0": 98.69,
+   "t1": 110.366,
+   "kind": "vo",
+   "section": "Hear me out",
+   "label": "Narration v6",
+   "detail": "5 lines"
+  },
+  {
+   "id": "line-v6-26",
+   "t0": 98.79,
+   "t1": 99.828,
+   "kind": "vo",
+   "section": "Hear me out",
+   "label": "So hear me out.",
+   "detail": ""
+  },
+  {
+   "id": "text-18",
+   "t0": 98.79,
+   "t1": 110.366,
+   "kind": "text",
+   "section": "Hear me out",
+   "label": "Hear me out. Big name + High price + Simple product \u2260 the problem",
+   "detail": ""
+  },
+  {
+   "id": "line-v6-27",
+   "t0": 100.128,
+   "t1": 103.259,
+   "kind": "vo",
+   "section": "Hear me out",
+   "label": "A big brand charging way too much for something simple?",
+   "detail": ""
+  },
+  {
+   "id": "line-v6-28",
+   "t0": 103.609,
+   "t1": 104.808,
+   "kind": "vo",
+   "section": "Hear me out",
+   "label": "That's not the problem.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-73",
+   "t0": 103.609,
+   "t1": 104.109,
+   "kind": "sfx",
+   "section": "Hear me out",
+   "label": "impact-medium-soft",
+   "detail": "\"\u2260 the problem\" \u00b7 -8 dB"
+  },
+  {
+   "id": "line-v6-29",
+   "t0": 105.108,
+   "t1": 107.179,
+   "kind": "vo",
+   "section": "Hear me out",
+   "label": "Brands do that all the time, and it eats.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-74",
+   "t0": 105.758,
+   "t1": 106.258,
+   "kind": "sfx",
+   "section": "Hear me out",
+   "label": "writing-pen-tick",
+   "detail": "winner ticked \u00b7 -9 dB"
+  },
+  {
+   "id": "sfx-75",
+   "t0": 106.058,
+   "t1": 106.558,
+   "kind": "sfx",
+   "section": "Hear me out",
+   "label": "writing-pen-tick",
+   "detail": "winner ticked \u00b7 -9 dB"
+  },
+  {
+   "id": "sfx-76",
+   "t0": 106.358,
+   "t1": 106.858,
+   "kind": "sfx",
+   "section": "Hear me out",
+   "label": "writing-pen-tick",
+   "detail": "winner ticked \u00b7 -9 dB"
+  },
+  {
+   "id": "line-v6-30",
+   "t0": 107.579,
+   "t1": 109.566,
+   "kind": "vo",
+   "section": "Hear me out",
+   "label": "Something else went wrong for Skims.",
+   "detail": ""
+  },
+  {
+   "id": "text-19",
+   "t0": 107.579,
+   "t1": 110.366,
+   "kind": "text",
+   "section": "Hear me out",
+   "label": "Skims alone in the light: Something else went wrong.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-77",
+   "t0": 107.579,
+   "t1": 108.079,
+   "kind": "sfx",
+   "section": "Hear me out",
+   "label": "boom-hit-soft",
+   "detail": "Skims alone in the light \u00b7 -9 dB"
+  },
+  {
+   "id": "sec-the",
+   "t0": 110.366,
+   "t1": 131.025,
+   "kind": "section",
+   "section": "The plan",
+   "label": "The plan",
+   "detail": ""
+  },
+  {
+   "id": "vo-v7",
+   "t0": 110.366,
+   "t1": 131.025,
+   "kind": "vo",
+   "section": "The plan",
+   "label": "Narration v7",
+   "detail": "5 lines"
+  },
+  {
+   "id": "line-v7-31",
+   "t0": 110.466,
+   "t1": 111.62,
+   "kind": "vo",
+   "section": "The plan",
+   "label": "So here's the plan.",
+   "detail": ""
+  },
+  {
+   "id": "text-20",
+   "t0": 110.466,
+   "t1": 131.025,
+   "kind": "text",
+   "section": "The plan",
+   "label": "Here\u2019s the plan (4 steps)",
+   "detail": ""
+  },
+  {
+   "id": "line-v7-32",
+   "t0": 111.92,
+   "t1": 115.663,
+   "kind": "vo",
+   "section": "The plan",
+   "label": "First, how this whole thing fell apart, basically day by day.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-78",
+   "t0": 111.92,
+   "t1": 112.42,
+   "kind": "sfx",
+   "section": "The plan",
+   "label": "tone-step-1",
+   "detail": "plan step 1 \u00b7 -12 dB"
+  },
+  {
+   "id": "line-v7-33",
+   "t0": 115.963,
+   "t1": 118.177,
+   "kind": "vo",
+   "section": "The plan",
+   "label": "Then the one idea that explains all of it.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-79",
+   "t0": 115.963,
+   "t1": 116.463,
+   "kind": "sfx",
+   "section": "The plan",
+   "label": "tone-step-2",
+   "detail": "plan step 2 \u00b7 -12 dB"
+  },
+  {
+   "id": "line-v7-34",
+   "t0": 118.477,
+   "t1": 123.139,
+   "kind": "vo",
+   "section": "The plan",
+   "label": "Then eight brands that tried the same move: who got away with it, and who got cooked.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-80",
+   "t0": 118.477,
+   "t1": 118.977,
+   "kind": "sfx",
+   "section": "The plan",
+   "label": "tone-step-3",
+   "detail": "plan step 3 \u00b7 -12 dB"
+  },
+  {
+   "id": "line-v7-35",
+   "t0": 123.489,
+   "t1": 130.125,
+   "kind": "vo",
+   "section": "The plan",
+   "label": "And by the end, you'll have a four-question test you can use on literally anything that goes viral for its price.",
+   "detail": ""
+  },
+  {
+   "id": "sfx-81",
+   "t0": 123.489,
+   "t1": 123.989,
+   "kind": "sfx",
+   "section": "The plan",
+   "label": "tone-step-4",
+   "detail": "plan step 4 \u00b7 -12 dB"
+  }
+ ]
+}

@@ -1,0 +1,259 @@
+{
+  "kit": 3,
+  "palette": "plum",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "red",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "scene": "split",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "everyone",
+          "do": "light_on",
+          "who": "me"
+        },
+        {
+          "on": "nobody",
+          "do": "divider",
+          "key": true
+        }
+      ],
+      "lines": [
+        0
+      ],
+      "role": "hook"
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "fine",
+          "do": "forced_smile",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "late",
+          "do": "thread_draw"
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "circle",
+      "cast": {
+        "me": "girl",
+        "f1": {
+          "preset": "woman",
+          "mood": "sad"
+        },
+        "f2": {
+          "preset": "man",
+          "mood": "tired"
+        },
+        "f3": "bob"
+      },
+      "beats": [
+        {
+          "on": "check",
+          "do": "thread_draw",
+          "key": true
+        },
+        {
+          "on": "them",
+          "do": "clouds_stack",
+          "who": "me"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "cost",
+      "scene": "stage",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "crowd": 4,
+        "crowd_side": "around"
+      },
+      "beats": [
+        {
+          "on": "flat",
+          "do": "slump",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "voice",
+          "label": "i'm fine"
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "inner_window",
+      "chapter": "why they miss it",
+      "cast": {
+        "me": "girl",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "research",
+          "do": "open"
+        },
+        {
+          "on": "read",
+          "do": "bubbles",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "fact",
+      "scene": "split",
+      "chapter": "why they miss it",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "day",
+          "do": "light_bright",
+          "who": "me"
+        },
+        {
+          "on": "most",
+          "do": "divider",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "sad"
+        }
+      },
+      "chapter": "what nobody tells you",
+      "beats": [
+        {
+          "on": "tells",
+          "do": "look_up",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "bench",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "say",
+          "do": "thread_draw",
+          "key": true
+        },
+        {
+          "on": "today",
+          "do": "tear",
+          "who": "me"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "fine",
+          "label": "not fine today"
+        }
+      ]
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "role": "warm",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "happy"
+        }
+      },
+      "beats": [
+        {
+          "on": "learn",
+          "do": "lean_in",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "patterns",
+          "do": "ease_all"
+        },
+        {
+          "on": "notices",
+          "do": "smile"
+        }
+      ]
+    }
+  ]
+}

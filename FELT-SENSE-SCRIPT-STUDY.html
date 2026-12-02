@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felt Sense: Script Study Guide</title>
+<style>
+:root{--bg:#faf6f0;--fg:#2b2622;--mut:#7a6f66;--card:#fff;--line:#e8dfd4;--acc:#b8403a;--good:#2f7a4f;--chip:#f3ece3}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#eee6dc;--mut:#a59a8f;--card:#26221f;--line:#3a332e;--acc:#e0706a;--good:#6fc08f;--chip:#302a26}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:1.6rem;margin:.2em 0}
+h2{font-size:1.25rem;margin:1.8em 0 .5em;padding-bottom:.3em;border-bottom:2px solid var(--acc)}
+h3{font-size:1.05rem;margin:1.2em 0 .3em}
+.sub{color:var(--mut);margin:0 0 1em}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+nav a{background:var(--chip);color:var(--fg);text-decoration:none;padding:5px 11px;border-radius:99px;font-size:.88rem}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{text-align:left;vertical-align:top;padding:7px 6px;border-bottom:1px solid var(--line)}
+code{background:var(--chip);padding:1px 5px;border-radius:4px;font-size:.85em;word-break:break-all}
+ul,ol{padding-left:1.3em}li{margin:.25em 0}
+.small{color:var(--mut);font-size:.85rem}
+.reel{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:10px 0;padding:0 14px}
+.reel summary{cursor:pointer;display:flex;gap:10px;align-items:baseline;padding:12px 0;list-style:none}
+.reel summary::-webkit-details-marker{display:none}
+.rank{color:var(--acc);font-weight:700;min-width:2.2em}
+.t{flex:1;font-weight:600}
+.v{color:var(--mut);font-size:.9rem;white-space:nowrap}
+.stats{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.st{background:var(--chip);border-radius:6px;padding:2px 8px;font-size:.82rem;color:var(--mut)}
+.st b{color:var(--fg)}.st.good b{color:var(--good)}
+.meta{font-size:.88rem;margin:4px 0;color:var(--mut)}
+.tag{display:inline-block;border-radius:4px;padding:0 7px;font-size:.78rem;font-weight:600;color:#fff}
+.tag.classic{background:#8a7f75}.tag.open-loop{background:var(--acc)}
+.card{font-weight:700;color:var(--fg);letter-spacing:.02em}
+.note{font-size:.88rem;border-left:3px solid var(--acc);padding-left:8px;margin:6px 0}
+.script{margin:8px 0 14px}.script li{padding:2px 0}
+.script li.rv{font-weight:600}.script li.rv::after{content:"  ← reveal";color:var(--acc);font-weight:400;font-size:.8rem}
+.same{color:var(--mut);font-style:italic;margin:4px 0 14px}
+</style></head>
+<body><main>
+<h1>Felt Sense: Script Study Guide</h1>
+<p class="sub">How the reels are written, why, and the top 20 scripts ranked by views. Instagram numbers from 1 Dec 2026.</p>
+<nav><a href="#guide">Study guide</a><a href="#scripts">Top 20 scripts</a></nav>
+<div id="guide">
+<section>
+<h2>1. The reference documents</h2>
+<table>
+<tr><th>File</th><th>What it is</th><th>When</th></tr>
+<tr><td><code>studio/SCRIPT-PLAYBOOK.md</code></td><td>The <b>classic</b> method (20 Nov): Seen → Snapback → Deeper. Built from 6 hook/script videos (Kallaway and others), checked against your own retention graphs.</td><td>Reels up to 28 Nov</td></tr>
+<tr><td><code>insta-animation/SCRIPT-RULES.md</code></td><td>The <b>open-loop</b> method (29 Nov): promise + mirror hook, her inner voice in the middle, the "why" held back to about 70%.</td><td>New reels since 29 Nov</td></tr>
+<tr><td><code>reel-lab/pages/felt-sense/persona.md</code></td><td>Who she is: Meera, 28, "explaining it away" stage, English often her second language, asks "any solution?"</td><td>Before every topic</td></tr>
+<tr><td><code>FELT-SENSE-CHANGES_LOG.md</code></td><td>Why each rule was added</td><td>Background</td></tr>
+</table>
+</section>
+
+<section>
+<h2>2. The logic</h2>
+<h3>What we know about the viewer</h3>
+<ul>
+<li>About <b>50% leave by 5 s</b> and about <b>85% are gone by 24 s</b>.</li>
+<li>Only 5-10% hear the last third.</li>
+<li>So the first 5 s decide how many stay, and the middle decides how long they watch.</li>
+</ul>
+
+<h3>The classic arc (playbook §3b)</h3>
+<ol class="arc">
+<li><b>Seen (0-3 s):</b> who she is plus her pain, one line, 12 words or fewer. A 3-5 word hook card on screen from frame 0.</li>
+<li><b>Cost or belief (3-6 s):</b> what it costs her, or what the world calls it. Never a flattering trait: a trait says <i>who</i>, a pain gives a reason to stay.</li>
+<li><b>Snapback (6-10 s):</b> "It isn't X. It's Y."</li>
+<li><b>Example (10-16 s):</b> three concrete, named tells ("He's just avoidant. She's overwhelmed. They had a hard childhood.").</li>
+<li><b>Deeper:</b> one psychology term, explained simply.</li>
+<li><b>Re-hook (~60%):</b> "But here's what nobody tells you…"</li>
+<li><b>Payoff:</b> "Your X was never the problem."</li>
+<li><b>Warm close:</b> a permission line ("You can understand someone and still…"), then a line that makes her feel seen, plus a share line.</li>
+</ol>
+<p><b>Hook checklist</b> (Kallaway's four mistakes): no delay, no confusion, uses "you", and a contrast word (but / isn't / not…it's) by line 2.</p>
+
+<h3>The open-loop changes (29 Nov)</h3>
+<p><b>The problem it fixes:</b> viewers got the message in 7-11 s and had no reason to stay.</p>
+<ul>
+<li><b>Rule 0:</b> start from how the viewer feels right now, not from the topic.</li>
+<li><b>Hook = promise + mirror:</b> line 0 promises an answer at the end and names her private feeling.</li>
+<li><b>Inner voice:</b> the middle is her own thoughts in quotes ("did I say it too harshly?"), never explained.</li>
+<li><b>Hold the why:</b> no line states the message before about 70% (<code>"reveal"</code> in script.json).</li>
+<li><b>One question</b> just before the reveal, after a 0.7 s pause.</li>
+<li><b>The hook card asks</b> the question instead of answering it.</li>
+<li><b>Rotate the opener</b> (H1-H7: STOP card, inside the head, numbered loop, unfinished question, call-out, quote drop-in, contradiction).</li>
+</ul>
+<p><b>Voice:</b> quick on busy moments, slower on the reveal, slowest and softest on the last two lines. <b>Ending:</b> always calm, on a "you are seen" line, never on a to-do.</p>
+
+<h3>The topic rule (persona.md)</h3>
+<p>The reels that work are about <b>a relationship where her understanding is used against her</b>. Generic HSP traits and reels aimed at men fall flat. Saves follow a pain she is still living. Shares follow a line she wants someone else to see.</p>
+</section>
+
+<section>
+<h2>3. What the numbers say (Instagram, 1 Dec)</h2>
+<ul>
+<li><b>Same body, different hook:</b> "The Empath Who Knows His Childhood" and "He Just Had It Hard" share lines 2-11. The identity hook held <b>19.1 s</b>; the quote hook held <b>10.8 s</b>. The first line alone almost doubled watch time.</li>
+<li><b>Same script, different engine:</b> "Days Alone After a Fun Night" got 2,180 views / 15.6 s in the studio engine and 2,131 / 15.7 s in the 3D lab. The engine didn't move the numbers; the script does.</li>
+<li><b>Longest watch:</b> Manipulator (19.3 s), Knows His Childhood (19.1 s), Self-Sabotaging (17.7 s). All three name the pattern in a concrete, slightly accusing way.</li>
+<li><b>Winner bars:</b> only Self-Sabotaging passes share ≥1.5% (<b>2.08%</b>). Six pass save ≥2.5%: Self-Sabotaging, Can't Hate, Stop Explaining, Not Staying For Them, Manipulator, Cold Empath.</li>
+<li><b>Open-loop so far:</b> 1 of 3 open-loop reels makes the top 20, at #20, with the highest skip rate (48.9%) and 10.2 s watch. They are only 1-2 days old and every reel had a different number of days to collect views, so this isn't proof yet.</li>
+</ul>
+<p class="small">Share and save rates are % of reach. Green numbers pass the winner bars (share ≥1.5%, save ≥2.5%) or the 17 s watch mark.</p>
+</section>
+
+<section>
+<h2>4. What the winners have in common</h2>
+<ul>
+<li><b>Line 0 is an identity or an accusation, said to "you"</b>, with a twist built in ("defend someone else… faster than their own feelings").</li>
+<li><b>A concrete list of three by line 3-5:</b> "He's just avoidant. She's overwhelmed. They had a hard childhood."</li>
+<li><b>A reframe:</b> "Your ___ was never the ___. You just ___."</li>
+<li><b>A permission line:</b> "You can [understand / love / be kind] and still [walk away / leave]." It's in 7 of the top 10.</li>
+<li><b>The topic is her understanding used against her.</b> Every reel in the top 6.</li>
+</ul>
+<p><b>Weaker scripts</b> open on a theory, a body trait or a quote instead of an identity, name a psychology term early, and end on a to-do ("Send this to…") instead of a line that makes her feel seen.</p>
+</section>
+</div>
+<section id="scripts">
+<h2>5. The 20 scripts, best to okay</h2>
+<p class="small">Ranked by the best post of each script. Tap a title to open or close it. All classic method except #20.</p>
+
+<details class="reel" open>
+<summary><span class="rank">#1</span><span class="t">The Self-Sabotaging Empath</span><span class="v">160,069</span></summary>
+<div class="stats"><span class="st"><b>160,069</b> views</span><span class="st good"><b>17.7</b> s avg watch</span><span class="st"><b>33.8</b> % skip</span><span class="st good"><b>2.08</b> % share</span><span class="st good"><b>2.94</b> % save</span><span class="st"><b>51</b> comments</span></div><p class="meta"><span class="tag classic">classic</span></p><p class="note">The hit. Only reel above the 1.5% share bar.</p><ol class="script"><li>There&#x27;s a rare kind of person: the self-sabotaging empath.</li><li>They defend someone else&#x27;s bad behavior,</li><li>faster than they defend their own feelings.</li><li>They read people so well they can explain away anything.</li><li>He&#x27;s just avoidant. She&#x27;s overwhelmed. They had a hard childhood.</li><li>And they&#x27;re usually right, which is what makes it dangerous.</li><li>Because the understanding never becomes a boundary.</li><li>It becomes a whole profile on why they get to hurt you.</li><li>So you reason your way into staying,</li><li>and into forgiving what you haven&#x27;t forgiven.</li><li>Your empathy was never the problem.</li><li>You just let their pain outrank your reality.</li><li>You can understand someone completely,</li><li>and still decide they don&#x27;t get access to your life.</li><li>If this is you, welcome. You just found your people.</li></ol>
+</details>
+<details class="reel" open>
+<summary><span class="rank">#2</span><span class="t">Why an Empath Wins Against a Manipulator</span><span class="v">8,791</span></summary>
+<div class="stats"><span class="st"><b>8,791</b> views</span><span class="st good"><b>19.3</b> s avg watch</span><span class="st"><b>38.9</b> % skip</span><span class="st"><b>0.64</b> % share</span><span class="st good"><b>2.63</b> % save</span><span class="st"><b>0</b> comments</span></div><p class="meta"><span class="tag classic">classic</span> Hook card: <span class="card">THEY ONLY CRY | WHEN THEY&#x27;RE CAUGHT.</span></p><p class="note">Longest watch time on the page.</p><ol class="script"><li>A manipulator can out-talk almost anyone. But they can&#x27;t out-feel an empath.</li><li>The moment they&#x27;re caught, the tears arrive.</li><li>Suddenly, they&#x27;re the hurt one. The innocent one. The real empath.</li><li>But their feelings only show up when they&#x27;re at fault.</li><li>And they vanish the second you say sorry.</li><li>Somehow, their mistake always becomes your guilt.</li><li>Keep you busy feeling for them, and you forget what they did.</li><li>But an empath feels everything. Even what&#x27;s missing.</li><li>Real pain is heavy. You&#x27;ve carried it.</li><li>Theirs is loud, but it weighs nothing.</li><li>So you stop picking up the guilt they hand you.</li><li>You can still be kind, and never buy the act again.</li><li>Your soft heart was never the weakness. It&#x27;s how you knew.</li></ol>
+</details>
+<details class="reel" open>
+<summary><span class="rank">#3</span><span class="t">Why Does Everyone Tell YOU Their Problems?</span><span class="v">8,437</span></summary>
+<div class="stats"><span class="st"><b>8,437</b> views (11,681 over 2 posts)</span><span class="st"><b>10.6</b> s avg watch</span><span class="st"><b>38.3</b> % skip</span><span class="st"><b>0.87</b> % share</span><span class="st"><b>1.52</b> % save</span><span class="st"><b>4</b> comments</span></div><p class="meta"><span class="tag classic">classic</span></p><ol class="script"><li>Why does everyone tell you their problems?</li><li>Friends, coworkers, even strangers on the bus.</li><li>Because people can feel it. You actually listen.</li><li>You hear the pause before I&#x27;m fine,</li><li>and you feel their sadness like it&#x27;s your own.</li><li>Psychologists call it emotional contagion,</li><li>and sensitive people tend to feel it more deeply.</li><li>But if you soak up everyone&#x27;s storms,</li><li>you end up heavy and empty at the same time.</li><li>That&#x27;s why empaths need strong boundaries.</li><li>Not walls. Just one quiet question.</li><li>Is this feeling mine, or did I pick it up?</li><li>Rest after people. Say no without a speech.</li><li>Because the kindest hearts</li><li>need the strongest boundaries to stay kind.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#4</span><span class="t">Stop Explaining How Much They Hurt You</span><span class="v">7,772</span></summary>
+<div class="stats"><span class="st"><b>7,772</b> views (11,546 over 2 posts)</span><span class="st"><b>14.6</b> s avg watch</span><span class="st"><b>39</b> % skip</span><span class="st"><b>0.8</b> % share</span><span class="st good"><b>2.83</b> % save</span><span class="st"><b>2</b> comments</span></div><p class="meta"><span class="tag classic">classic</span></p><ol class="script"><li>Explaining how badly they hurt you will never make them value you more.</li><li>But you keep trying anyway.</li><li>One more calm message. One more careful explanation.</li><li>Because if they could just see it, they&#x27;d finally be sorry.</li><li>So you write paragraphs at two a.m. and delete them.</li><li>You make your pain smaller, so it&#x27;s easier to hear.</li><li>Here&#x27;s the hard part. They already understand.</li><li>People who care don&#x27;t need a case file to stop hurting you.</li><li>Every explanation just teaches them you&#x27;ll stay.</li><li>Your hurt is real, even if they never say sorry.</li><li>You don&#x27;t need their understanding to walk away.</li><li>Close the chat. Keep the lesson.</li><li>You were never meant to earn kindness by hurting longer.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#5</span><span class="t">The Pattern-Recognizing Empath</span><span class="v">6,369</span></summary>
+<div class="stats"><span class="st"><b>6,369</b> views (9,341 over 2 posts)</span><span class="st"><b>15.2</b> s avg watch</span><span class="st"><b>37.6</b> % skip</span><span class="st"><b>0.83</b> % share</span><span class="st"><b>1.88</b> % save</span><span class="st"><b>2</b> comments</span></div><p class="meta"><span class="tag classic">classic</span></p><ol class="script"><li>There&#x27;s a rare kind of person: the pattern-recognizing empath.</li><li>They know someone is off months before anyone else catches on.</li><li>They catch the micro-shifts: a flat tone, a story that bends.</li><li>People call you paranoid, because you can&#x27;t explain the math yet.</li><li>So you second-guess your gut, and wait for the crash.</li><li>Psychologists call it cognitive empathy paired with rapid pattern recognition.</li><li>Your mind isn&#x27;t guessing. It&#x27;s connecting twenty micro-cues at once.</li><li>You feel what they hide, and your logic maps where it leads.</li><li>You don&#x27;t need their permission to trust your own detector.</li><li>You&#x27;re allowed to step back before the storm proves you right.</li><li>Your gift was never suspicion. It&#x27;s quiet clarity.</li><li>If this is you, welcome. You just found your people.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#6</span><span class="t">You&#x27;re Not Staying For Them</span><span class="v">4,211</span></summary>
+<div class="stats"><span class="st"><b>4,211</b> views</span><span class="st"><b>11.3</b> s avg watch</span><span class="st"><b>47</b> % skip</span><span class="st"><b>0.68</b> % share</span><span class="st good"><b>2.76</b> % save</span><span class="st"><b>2</b> comments</span></div><p class="meta"><span class="tag classic">classic</span> Hook card: <span class="card">YOU&#x27;RE NOT | STAYING FOR THEM</span></p><ol class="script"><li>You keep going back to someone who hurts you.</li><li>Not because you&#x27;re weak.</li><li>You see the child hiding inside them.</li><li>The anger that&#x27;s really fear.</li><li>The silence that&#x27;s really shame.</li><li>The joke that hides a kid nobody listened to.</li><li>So leaving feels like abandoning that child all over again.</li><li>Most of us were taught that love means fixing people.</li><li>But here&#x27;s what nobody tells you.</li><li>You can love the child, and still leave the adult.</li><li>He was never yours to raise.</li><li>Stop going back to them.</li><li>Go back to you.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#7</span><span class="t">The November Theory</span><span class="v">4,162</span></summary>
+<div class="stats"><span class="st"><b>4,162</b> views</span><span class="st"><b>13.1</b> s avg watch</span><span class="st"><b>43.4</b> % skip</span><span class="st"><b>0.82</b> % share</span><span class="st"><b>1.2</b> % save</span><span class="st"><b>2</b> comments</span></div><p class="meta"><span class="tag classic">classic</span></p><ol class="script"><li>There&#x27;s a theory that November shows you who&#x27;s really staying.</li><li>The trees let go first. Then, quietly, some people do too.</li><li>You felt it before anyone said a word.</li><li>The replies got slower. The plans stopped including you.</li><li>Everyone&#x27;s planning the holidays, and you&#x27;re counting empty chairs.</li><li>And you smile anyway, so nobody has to worry.</li><li>It isn&#x27;t fate. A year ending makes us take stock.</li><li>Researchers call it the fresh start effect: turning points make us begin again.</li><li>So let November be gentle with you.</li><li>Let what&#x27;s leaving leave. Hold the ones who stayed.</li><li>Because the theory was never about who leaves.</li><li>It&#x27;s about who you became while they did.</li><li>Still soft. Still here. Still glowing.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#8</span><span class="t">The Cold Empath</span><span class="v">3,773</span></summary>
+<div class="stats"><span class="st"><b>3,773</b> views</span><span class="st"><b>11.9</b> s avg watch</span><span class="st"><b>45</b> % skip</span><span class="st"><b>0.64</b> % share</span><span class="st good"><b>2.54</b> % save</span><span class="st"><b>1</b> comments</span></div><p class="meta"><span class="tag classic">classic</span></p><ol class="script"><li>There&#x27;s a kind of person people call heartless: the cold empath.</li><li>They still feel everything. They just stopped showing it.</li><li>They see what you feel, and keep their face still.</li><li>Don&#x27;t react. Don&#x27;t explain. Don&#x27;t let them in.</li><li>They&#x27;re not cold because they feel nothing.</li><li>They&#x27;re cold because caring always hurt.</li><li>And the coldness works. That&#x27;s what makes it dangerous.</li><li>So you keep the wall up, even with the gentle ones.</li><li>You didn&#x27;t go quiet to hurt anyone. It just felt safe.</li><li>Your coldness was never emptiness. It&#x27;s armour that stayed on too long.</li><li>You can keep the armour for the ones who hurt you,</li><li>and let the safe ones see you feel.</li><li>If this is you, welcome. You just found your people.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#9</span><span class="t">Why You Can&#x27;t Hate People Who Hurt You</span><span class="v">2,945</span></summary>
+<div class="stats"><span class="st"><b>2,945</b> views</span><span class="st"><b>12.9</b> s avg watch</span><span class="st"><b>46.1</b> % skip</span><span class="st"><b>1.32</b> % share</span><span class="st good"><b>2.9</b> % save</span><span class="st"><b>0</b> comments</span></div><p class="meta"><span class="tag classic">classic</span></p><p class="note">Highest like rate on the page (6.4%).</p><ol class="script"><li>Do you find it hard to hate anyone, because you understand why?</li><li>Psychologists call that cognitive empathy.</li><li>You don&#x27;t just see what they did, you see why.</li><li>It&#x27;s a gift that sometimes feels like a curse.</li><li>So you can&#x27;t unsee their pain, even when they hurt you.</li><li>You know the childhood wound behind the sarcasm.</li><li>The fear behind the distance.</li><li>The self-hate behind the betrayal.</li><li>Too aware to stay angry, you carry the scar quietly.</li><li>Wishing someone saw you as deeply as you see them.</li><li>But just because something makes sense,</li><li>doesn&#x27;t mean it gets to stay in your life.</li><li>You can forgive someone&#x27;s humanity and still protect your peace.</li><li>You&#x27;re allowed to understand someone, and still walk away.</li><li>That&#x27;s not cold. That&#x27;s clarity.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#10</span><span class="t">You Don&#x27;t Hate Love. You Hate Calm.</span><span class="v">2,880</span></summary>
+<div class="stats"><span class="st"><b>2,880</b> views</span><span class="st"><b>10.3</b> s avg watch</span><span class="st"><b>43.5</b> % skip</span><span class="st"><b>0.39</b> % share</span><span class="st"><b>1.69</b> % save</span><span class="st"><b>0</b> comments</span></div><p class="meta"><span class="tag classic">classic</span> Hook card: <span class="card">YOU DON&#x27;T HATE LOVE. | YOU HATE CALM</span></p><ol class="script"><li>You don&#x27;t hate love. You hate calm.</li><li>He texts back. He keeps his plans. He asks about your day.</li><li>And somehow, you feel nothing.</li><li>The one who made you wait? You felt everything.</li><li>That wasn&#x27;t love. That was your body on alert.</li><li>Therapists say: when love was never steady, calm feels strange.</li><li>So you pick a small fight, just to feel something.</li><li>It&#x27;s not cruel. It&#x27;s old fear, looking for what it knows.</li><li>Next time calm feels boring, don&#x27;t leave. Stay one more week.</li><li>You&#x27;re not hard to love. You&#x27;re just new to safe.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#11</span><span class="t">The Empath Who Sees Right Through You</span><span class="v">2,723</span></summary>
+<div class="stats"><span class="st"><b>2,723</b> views</span><span class="st"><b>12.4</b> s avg watch</span><span class="st"><b>41</b> % skip</span><span class="st"><b>0.8</b> % share</span><span class="st"><b>1.64</b> % save</span><span class="st"><b>2</b> comments</span></div><p class="meta"><span class="tag classic">classic</span></p><p class="note">Posted 4 times, about 7.6K views in total.</p><ol class="script"><li>There&#x27;s a rare kind of person: the empath who sees right through you.</li><li>They see through the people closest to them, fast.</li><li>The story that keeps changing. The kindness with a motive.</li><li>It breaks their heart, and they still say nothing.</li><li>Not because they&#x27;re fooled.</li><li>They&#x27;re quietly watching how far someone will take the act.</li><li>Because losing that person scares them more than the lie.</li><li>And they&#x27;re almost never wrong, which makes it lonely.</li><li>So you play along, and you carry the truth by yourself.</li><li>Your silence was never blindness.</li><li>You just put their comfort above what you know.</li><li>You can see someone clearly, and love them,</li><li>and still stop pretending you don&#x27;t see.</li><li>If this is you, welcome. You just found your people.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#12</span><span class="t">You Left Before They Could</span><span class="v">2,694</span></summary>
+<div class="stats"><span class="st"><b>2,694</b> views</span><span class="st"><b>11.7</b> s avg watch</span><span class="st"><b>38.9</b> % skip</span><span class="st"><b>0.34</b> % share</span><span class="st"><b>1.63</b> % save</span><span class="st"><b>4</b> comments</span></div><p class="meta"><span class="tag classic">classic</span> Hook card: <span class="card">YOU LEFT FIRST. | CALLED IT INTUITION</span></p><ol class="script"><li>You left before they could. And called it intuition.</li><li>A dry text. A late reply. A slightly different face.</li><li>And you&#x27;re sure. They&#x27;re leaving.</li><li>You call it intuition. And you&#x27;re often right about people.</li><li>But a hurt heart rings the alarm too early.</li><li>Psychologists call it rejection sensitivity.</li><li>You see no in things that are only unclear.</li><li>So you leave first. And it feels like safety.</li><li>Here&#x27;s the difference. Intuition is calm. Fear is in a hurry.</li><li>Before you decide what it means, ask one question.</li><li>Your gift is real. Give it a calm minute.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#13</span><span class="t">The Empath Who Knows His Childhood</span><span class="v">2,421</span></summary>
+<div class="stats"><span class="st"><b>2,421</b> views</span><span class="st good"><b>19.1</b> s avg watch</span><span class="st"><b>43.7</b> % skip</span><span class="st"><b>0.5</b> % share</span><span class="st"><b>0.94</b> % save</span><span class="st"><b>0</b> comments</span></div><p class="meta"><span class="tag classic">classic</span> Hook card: <span class="card">KNOWS HIS CHILDHOOD | BETTER THAN HE DOES</span></p><ol class="script"><li>The empath who knows his childhood better than he does.</li><li>You know why he goes quiet.</li><li>His childhood. His stress. His bad week.</li><li>You explain him before he explains himself.</li><li>Maybe as a child, reading moods kept you safe.</li><li>Psychologists call this emotional parentification.</li><li>So a cold person doesn&#x27;t feel wrong. He feels like your job.</li><li>Next time you explain him, ask one more thing.</li><li>And how did it make me feel?</li><li>Your understanding is not a promise to stay.</li><li>Send this to someone who always explains him.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#14</span><span class="t">You Just Know Why She&#x27;s Crying</span><span class="v">2,412</span></summary>
+<div class="stats"><span class="st"><b>2,412</b> views</span><span class="st"><b>14.9</b> s avg watch</span><span class="st"><b>42.1</b> % skip</span><span class="st"><b>0.29</b> % share</span><span class="st"><b>1.02</b> % save</span><span class="st"><b>1</b> comments</span></div><p class="meta"><span class="tag classic">classic</span></p><p class="note">Same body as #16. The identity hook held 19.1 s vs 10.8 s.</p><ol class="script"><li>Ever looked at a stranger and known she might cry?</li><li>Nobody said a word. You felt it anyway.</li><li>The way she held her cup with both hands.</li><li>The phone face down. A smile that never reached her eyes.</li><li>Everyone else saw a woman drinking coffee.</li><li>You saw someone holding it together by a thread.</li><li>Psychologists think about one in five people notice like this.</li><li>We catch feelings from tiny cues, without trying.</li><li>So you carry a stranger&#x27;s sadness all the way home.</li><li>And nobody knows why you&#x27;re so tired tonight.</li><li>Research says feeling with someone drains you.</li><li>Feeling for them, with warmth, lets you stay.</li><li>I see you. I care. And I&#x27;m still me.</li><li>That quiet knowing isn&#x27;t too much. It&#x27;s how kindness finds people.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#15</span><span class="t">He Just Had It Hard</span><span class="v">2,380</span></summary>
+<div class="stats"><span class="st"><b>2,380</b> views (4,019 over 2 posts)</span><span class="st"><b>10.8</b> s avg watch</span><span class="st"><b>35.9</b> % skip</span><span class="st"><b>0.1</b> % share</span><span class="st"><b>0.88</b> % save</span><span class="st"><b>0</b> comments</span></div><p class="meta"><span class="tag classic">classic</span> Hook card: <span class="card">&quot;HE JUST | HAD IT HARD.&quot;</span></p><ol class="script"><li>He just had it hard. You say it for him every time.</li><li>You know why he goes quiet.</li><li>His childhood. His stress. His bad week.</li><li>You explain him before he explains himself.</li><li>Maybe as a child, reading moods kept you safe.</li><li>Psychologists call this emotional parentification.</li><li>So a cold person doesn&#x27;t feel wrong. He feels like your job.</li><li>Next time you explain him, ask one more thing.</li><li>And how did it make me feel?</li><li>Your understanding is not a promise to stay.</li><li>Send this to someone who always explains him.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#16</span><span class="t">You Can&#x27;t Fool an Overthinker</span><span class="v">2,331</span></summary>
+<div class="stats"><span class="st"><b>2,331</b> views</span><span class="st"><b>11.0</b> s avg watch</span><span class="st"><b>41.4</b> % skip</span><span class="st"><b>0.89</b> % share</span><span class="st"><b>1.73</b> % save</span><span class="st"><b>0</b> comments</span></div><p class="meta"><span class="tag classic">classic</span> Hook card: <span class="card">YOU CAN&#x27;T FOOL | AN OVERTHINKER</span></p><p class="note">Same lines 2-11 as #14. Only line 1 is different.</p><ol class="script"><li>Almost anyone can be fooled. Except an overthinker.</li></ol><p class="same">Lines 2 onward: the same as #14.</p>
+</details>
+<details class="reel">
+<summary><span class="rank">#17</span><span class="t">You Can&#x27;t Fool an Overthinker</span><span class="v">2,309</span></summary>
+<div class="stats"><span class="st"><b>2,309</b> views (5,297 over 3 posts)</span><span class="st"><b>11.5</b> s avg watch</span><span class="st"><b>40.5</b> % skip</span><span class="st"><b>0.44</b> % share</span><span class="st"><b>0.84</b> % save</span><span class="st"><b>0</b> comments</span></div><p class="meta"><span class="tag classic">classic</span> Hook card: <span class="card">NOBODY CHECKS | ON HER</span></p><p class="note">Posted with the caption &quot;You were never paranoid…&quot;.</p><ol class="script"><li>Every friend group has one listener. Nobody checks on her.</li><li>Her breakup. You stayed on the phone for two hours.</li><li>Your bad day? One sad emoji. Then back to her story.</li><li>People who only take don&#x27;t find you by chance.</li><li>You listen well, and you never ask for anything back.</li><li>Studies show that giving more than you get slowly hurts.</li><li>So I&#x27;m fine becomes your answer to everything.</li><li>Tonight, when someone asks how you are, tell the truth.</li><li>The ones who stay for your truth are your people.</li><li>Send this to the friend who always listens.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#18</span><span class="t">Why You Need Days Alone After a Fun Night</span><span class="v">2,180</span></summary>
+<div class="stats"><span class="st"><b>2,180</b> views</span><span class="st"><b>15.6</b> s avg watch</span><span class="st"><b>35.3</b> % skip</span><span class="st"><b>0.33</b> % share</span><span class="st"><b>0.65</b> % save</span><span class="st"><b>2</b> comments</span></div><p class="meta"><span class="tag classic">classic</span></p><p class="note">Studio engine version.</p><ol class="script"><li>Ever notice your body aches after a night you enjoyed?</li><li>You laughed, you listened, you loved every minute.</li><li>Then you came home and went silent for days.</li><li>Friends think you didn&#x27;t care, and you start calling yourself lazy.</li><li>Nobody sees how much it took to show up at all.</li><li>Psychologists call it overstimulation.</li><li>A sensitive mind takes in every face, every voice.</li><li>One study found socialising lifts your mood, then tires you later.</li><li>The quiet day after is your body finishing what the night started.</li><li>Make it soft: warm light, slow tea, nobody to read.</li><li>Then tell them, I had fun. I just need a day.</li><li>Whoever truly sees you will wait.</li><li>That ache was never regret. It&#x27;s proof you were really there.</li></ol>
+</details>
+<details class="reel">
+<summary><span class="rank">#19</span><span class="t">You Weren&#x27;t Faking the Fun (3D lab version of #18)</span><span class="v">2,131</span></summary>
+<div class="stats"><span class="st"><b>2,131</b> views</span><span class="st"><b>15.7</b> s avg watch</span><span class="st"><b>41.8</b> % skip</span><span class="st"><b>0.33</b> % share</span><span class="st"><b>1.1</b> % save</span><span class="st"><b>2</b> comments</span></div><p class="meta"><span class="tag classic">classic</span> Hook card: <span class="card">FUN NIGHT. | SORE BODY.</span></p><p class="note">Same script as #18, made in the 3D lab. Numbers are almost identical.</p><p class="same">Script: the same as #18.</p>
+</details>
+<details class="reel">
+<summary><span class="rank">#20</span><span class="t">Why Every Fight Hurts You the Most</span><span class="v">1,887</span></summary>
+<div class="stats"><span class="st"><b>1,887</b> views</span><span class="st"><b>10.2</b> s avg watch</span><span class="st"><b>48.9</b> % skip</span><span class="st"><b>0.75</b> % share</span><span class="st"><b>1.37</b> % save</span><span class="st"><b>1</b> comments</span></div><p class="meta"><span class="tag open-loop">open-loop</span> Hook card: <span class="card">WHY EVERY FIGHT | HURTS YOU MOST</span></p><p class="note">Open-loop method. Reveal at line 9. Highest skip rate of the 20.</p><ol class="script"><li>Stop. By the end, you&#x27;ll know why every fight hurts you the most.</li><li>The fight ends. He falls asleep in minutes.</li><li>And you&#x27;re awake at 2 AM, thinking, did I say it too harshly?</li><li>You replay his face. Maybe he had a point.</li><li>By morning, you&#x27;re arguing his side better than he did.</li><li>You rewrite one text five times. Sorry if I overreacted.</li><li>He reads it, says it&#x27;s fine, and never asks how you are.</li><li>So why does it always land on you?</li><li class=rv>Because your strongest weapon is feeling everything.</li><li>And you&#x27;ve never once turned it toward yourself.</li><li>Tonight, put the phone down. Feel your own side for once.</li><li>You&#x27;ve understood everyone. It&#x27;s your turn to be understood.</li></ol>
+</details>
+<p class="small">Just below the cut: "Explained Herself for Years" (1,863), "What an Empath Notices…" (open-loop, 1,812, 13.7 s) and "Who Notices When You Go Quiet?" (1,754).</p>
+</section>
+</main></body></html>

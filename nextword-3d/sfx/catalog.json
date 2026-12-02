@@ -1,0 +1,3596 @@
+[
+ {
+  "ref": "L:music/01-main-crime-beat/studiokolomna-west-coast-632665.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/music/01-main-crime-beat/studiokolomna-west-coast-632665.mp3",
+  "source": "L",
+  "category": "music",
+  "tags": [
+   "music",
+   "hiphop",
+   "beat",
+   "city"
+  ],
+  "duration_s": 131.42,
+  "description": "West-coast hip-hop instrumental, no vocals, 85-100 BPM style crime-city beat.",
+  "use": "Not horror. Only for crime/city/gaming-story Shorts; keep low under voice.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/music/studiokolomna-west-coast-632665.mp3"
+  ]
+ },
+ {
+  "ref": "L:music/02-tension-beat/alex-morgan-trap-591318.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/music/02-tension-beat/alex-morgan-trap-591318.mp3",
+  "source": "L",
+  "category": "music",
+  "tags": [
+   "music",
+   "trap",
+   "tense",
+   "beat"
+  ],
+  "duration_s": 83.95,
+  "description": "Dark trap/suspense beat, no vocals.",
+  "use": "Tense chase / incident bed for crime-flavoured stories.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/music/alex-morgan-trap-591318.mp3"
+  ]
+ },
+ {
+  "ref": "L:music/03-eerie-ending/atlasaudio-horror-ambience-512255.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/music/03-eerie-ending/atlasaudio-horror-ambience-512255.mp3",
+  "source": "L",
+  "category": "music",
+  "tags": [
+   "music",
+   "eerie",
+   "drone",
+   "dark-ambient"
+  ],
+  "duration_s": 92.03,
+  "description": "Dark ambient horror drone / eerie synth pad.",
+  "use": "Eerie bed under the whole Short or the twist and ending; the safe default horror bed.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/music/atlasaudio-horror-ambience-512255.mp3"
+  ]
+ },
+ {
+  "ref": "L:music/04-creepy-music-box.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/music/04-creepy-music-box.mp3",
+  "source": "L",
+  "category": "music",
+  "tags": [
+   "music",
+   "music-box",
+   "creepy",
+   "lullaby"
+  ],
+  "duration_s": 110.03,
+  "description": "Creepy music box / eerie lullaby (about 1:50).",
+  "use": "Quiet, unsettling bed for child/bedroom/'Welcome.' reveals.",
+  "licence": "No credit line in CREDITS.txt (SOUND-LIST says optional download); verify source",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:music/05-the-song/mixkit-sleepy-cat-135.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/music/05-the-song/mixkit-sleepy-cat-135.mp3",
+  "source": "L",
+  "category": "music",
+  "tags": [
+   "music",
+   "lofi",
+   "sleepy",
+   "calm"
+  ],
+  "duration_s": 119.16,
+  "description": "Soft lo-fi, about 67.5 BPM, sleepy.",
+  "use": "Calm/sleepover opening before things go wrong. Not scary on its own.",
+  "licence": "Mixkit License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:music/05-the-song/mixkit-sweet-september-282.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/music/05-the-song/mixkit-sweet-september-282.mp3",
+  "source": "L",
+  "category": "music",
+  "tags": [
+   "music",
+   "lofi",
+   "indie-pop",
+   "song"
+  ],
+  "duration_s": 98.69,
+  "description": "Soft bedroom-pop/lo-fi, steady 76 BPM, no vocals.",
+  "use": "'The song' in story 003: muffle/slow/detune it for a creepy in-world song; knocks on the beat.",
+  "licence": "Mixkit License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/01-city-ambience-day.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/01-city-ambience-day.mp3",
+  "source": "L",
+  "category": "ambience",
+  "tags": [
+   "city",
+   "traffic",
+   "day"
+  ],
+  "duration_s": 1725.74,
+  "description": "Daytime city street and traffic ambience (very long, 29 min).",
+  "use": "Under any daytime street scene; cut a slice.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/01-city-ambience-day/01-city-ambience-day.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/02-city-ambience-night.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/02-city-ambience-night.mp3",
+  "source": "L",
+  "category": "ambience",
+  "tags": [
+   "city",
+   "night",
+   "traffic"
+  ],
+  "duration_s": 85.9,
+  "description": "Night city / night street ambience (86 s).",
+  "use": "Late-evening street scenes; pair with a drone for dread.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/02-city-ambience-night/02-city-ambience-night.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/03-sports-car-rev-accelerate.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/03-sports-car-rev-accelerate.mp3",
+  "source": "L",
+  "category": "vehicle",
+  "tags": [
+   "car",
+   "engine",
+   "rev"
+  ],
+  "duration_s": 3.08,
+  "description": "Sports car revving and accelerating.",
+  "use": "Car launching away, engine as threat, vehicle chase start.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/03-sports-car-rev-accelerate/03-sports-car-rev-accelerate.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/04-tire-screech.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/04-tire-screech.mp3",
+  "source": "L",
+  "category": "vehicle",
+  "tags": [
+   "car",
+   "skid",
+   "screech"
+  ],
+  "duration_s": 9.94,
+  "description": "Tyre screech / car skid (about 10 s, can be trimmed).",
+  "use": "Sudden stop, near-miss, swerve; sharp hook hit.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/04-tire-screech/04-tire-screech.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/05-car-crash-metal.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/05-car-crash-metal.mp3",
+  "source": "L",
+  "category": "impact",
+  "tags": [
+   "car",
+   "crash",
+   "metal"
+  ],
+  "duration_s": 2.12,
+  "description": "Car crash impact, metal.",
+  "use": "Crash moment; loud, use as a payoff.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/05-car-crash-metal/05-car-crash-metal.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/06-glass-shatter.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/06-glass-shatter.mp3",
+  "source": "L",
+  "category": "impact",
+  "tags": [
+   "glass",
+   "break"
+  ],
+  "duration_s": 3.12,
+  "description": "Glass shattering.",
+  "use": "Window/bus-stop glass breaking, scare sting.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/06-glass-shatter/06-glass-shatter.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/07-car-drive-by.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/07-car-drive-by.mp3",
+  "source": "L",
+  "category": "vehicle",
+  "tags": [
+   "car",
+   "pass-by"
+  ],
+  "duration_s": 3.42,
+  "description": "Car passing by.",
+  "use": "A car arriving or driving away on a road; something following.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/07-car-drive-by/07-car-drive-by.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/08-car-brake-stop.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/08-car-brake-stop.mp3",
+  "source": "L",
+  "category": "vehicle",
+  "tags": [
+   "car",
+   "brake"
+  ],
+  "duration_s": 2.17,
+  "description": "Car braking to a stop.",
+  "use": "Car stopping beside you, climactic stop.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/08-car-brake-stop/08-car-brake-stop.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/09-car-door.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/09-car-door.mp3",
+  "source": "L",
+  "category": "vehicle",
+  "tags": [
+   "car",
+   "door",
+   "slam"
+  ],
+  "duration_s": 1.1,
+  "description": "Car door opening/closing/slam.",
+  "use": "Getting in/out, abduction beat, 'the back door opened'.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/09-car-door/09-car-door.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/10-punch.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/10-punch.mp3",
+  "source": "L",
+  "category": "impact",
+  "tags": [
+   "punch",
+   "hit"
+  ],
+  "duration_s": 1.52,
+  "description": "Punch impact.",
+  "use": "Fight hit.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/10-punch/10-punch.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/11-body-fall.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/11-body-fall.mp3",
+  "source": "L",
+  "category": "impact",
+  "tags": [
+   "body",
+   "fall",
+   "thud"
+  ],
+  "duration_s": 2.4,
+  "description": "Body falling / hitting the ground.",
+  "use": "Someone collapsing.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/11-body-fall/11-body-fall.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/12-crowd-panic-scream.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/12-crowd-panic-scream.mp3",
+  "source": "L",
+  "category": "voices",
+  "tags": [
+   "crowd",
+   "scream",
+   "panic"
+  ],
+  "duration_s": 136.25,
+  "description": "Crowd panic and screaming (long, 2:16).",
+  "use": "Mass panic; 'everyone screams the same scream'. Very loud, trim.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/12-crowd-panic-scream/12-crowd-panic-scream.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/13-running-footsteps.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/13-running-footsteps.mp3",
+  "source": "L",
+  "category": "footsteps",
+  "tags": [
+   "footsteps",
+   "running",
+   "concrete"
+  ],
+  "duration_s": 59.95,
+  "description": "Running footsteps on concrete, 1 minute.",
+  "use": "Chases, running away, something following.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/13-running-footsteps/13-running-footsteps.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/14-police-siren.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/14-police-siren.mp3",
+  "source": "L",
+  "category": "vehicle",
+  "tags": [
+   "siren",
+   "police"
+  ],
+  "duration_s": 18.49,
+  "description": "American police siren wail, about 18 s.",
+  "use": "Police arriving, emergency scenes.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/14-police-siren/14-police-siren.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/15-gunshots-pistol.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/15-gunshots-pistol.mp3",
+  "source": "L",
+  "category": "impact",
+  "tags": [
+   "gunshot",
+   "pistol"
+  ],
+  "duration_s": 1.06,
+  "description": "Pistol gunshots.",
+  "use": "Shots, a hard hook or stinger.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/15-gunshots-pistol/15-gunshots-pistol.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/16-bullet-hits-glass.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/16-bullet-hits-glass.mp3",
+  "source": "L",
+  "category": "impact",
+  "tags": [
+   "bullet",
+   "glass"
+  ],
+  "duration_s": 3.12,
+  "description": "Bullet impacts through glass.",
+  "use": "Window shot at.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/16-bullet-hits-glass/16-bullet-hits-glass.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/17-evil-laugh-male.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/17-evil-laugh-male.mp3",
+  "source": "L",
+  "category": "voices",
+  "tags": [
+   "laugh",
+   "evil",
+   "male"
+  ],
+  "duration_s": 2.33,
+  "description": "Deep male evil laugh.",
+  "use": "Villain reveal / 'the player laughs'.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/17-evil-laugh-male/17-evil-laugh-male.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/18-door-knock.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/18-door-knock.mp3",
+  "source": "L",
+  "category": "door",
+  "tags": [
+   "knock",
+   "wood",
+   "door"
+  ],
+  "duration_s": 2.23,
+  "description": "Knocking on a wooden door.",
+  "use": "A knock that should not be there; mother/stranger at the door.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/18-door-knock/18-door-knock.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/19-heartbeat.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/19-heartbeat.mp3",
+  "source": "L",
+  "category": "tension",
+  "tags": [
+   "heartbeat",
+   "pulse"
+  ],
+  "duration_s": 21.39,
+  "description": "Slow heartbeat (21 s).",
+  "use": "Fear rising, hiding, the moment before the jumpscare; loop and fade up.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/19-heartbeat/19-heartbeat.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/20-cinematic-boom-hit.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/20-cinematic-boom-hit.mp3",
+  "source": "L",
+  "category": "impact",
+  "tags": [
+   "boom",
+   "cinematic",
+   "hit"
+  ],
+  "duration_s": 15.91,
+  "description": "Cinematic boom / horror impact with a long tail (16 s).",
+  "use": "Title slam, hook hit, jumpscare hit; trim the tail.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/20-cinematic-boom-hit/20-cinematic-boom-hit.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/21-digital-glitch.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/21-digital-glitch.mp3",
+  "source": "L",
+  "category": "digital",
+  "tags": [
+   "glitch",
+   "digital"
+  ],
+  "duration_s": 3.1,
+  "description": "Digital glitch (3 s).",
+  "use": "Reality breaking, people despawning, 'switched off'.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/21-digital-glitch/21-digital-glitch.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/22-whoosh.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/22-whoosh.mp3",
+  "source": "L",
+  "category": "whoosh",
+  "tags": [
+   "whoosh",
+   "transition"
+  ],
+  "duration_s": 0.57,
+  "description": "Short whoosh (0.6 s).",
+  "use": "Camera move / transition.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/22-whoosh/22-whoosh.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/25-house-night-ambience/25-house-night-ambience.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/25-house-night-ambience/25-house-night-ambience.mp3",
+  "source": "L",
+  "category": "ambience",
+  "tags": [
+   "house",
+   "night",
+   "room-tone"
+  ],
+  "duration_s": 120.16,
+  "description": "Quiet house at night, room tone / crickets at the window (2 min).",
+  "use": "Low bed under every indoor night shot; the default 'it is quiet and wrong' layer.",
+  "licence": "Pixabay Content License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/26-footsteps-wood-stairs.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/26-footsteps-wood-stairs.mp3",
+  "source": "L",
+  "category": "footsteps",
+  "tags": [
+   "footsteps",
+   "wood",
+   "stairs",
+   "slow"
+  ],
+  "duration_s": 13.66,
+  "description": "Slow footsteps on wooden stairs/floor (searched as 'slippers footsteps').",
+  "use": "Sleepwalker, someone coming down the stairs at night.",
+  "licence": "NO credit line in any CREDITS file; source/licence unknown, verify before publishing",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/26-footsteps-wood-stairs/26-footsteps-wood-stairs.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/27-wind-gust.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/27-wind-gust.mp3",
+  "source": "L",
+  "category": "ambience",
+  "tags": [
+   "wind",
+   "gust",
+   "door"
+  ],
+  "duration_s": 27.06,
+  "description": "Wind gust / howling wind (27 s).",
+  "use": "Front door opening, outdoor dread, ghostly breath.",
+  "licence": "NO credit line in any CREDITS file; source/licence unknown, verify before publishing",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/27-wind-gust/27-wind-gust.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/28-door-unlock-click.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/28-door-unlock-click.mp3",
+  "source": "L",
+  "category": "door",
+  "tags": [
+   "lock",
+   "unlock",
+   "click"
+  ],
+  "duration_s": 2.11,
+  "description": "Door lock / deadbolt click.",
+  "use": "Unlocking beat, smart-lock, 'someone is inside'.",
+  "licence": "NO credit line in any CREDITS file; source/licence unknown, verify before publishing",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/28-door-unlock-click/28-door-unlock-click.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/29-doorbell-chime.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/29-doorbell-chime.mp3",
+  "source": "L",
+  "category": "door",
+  "tags": [
+   "doorbell",
+   "chime"
+  ],
+  "duration_s": 3.03,
+  "description": "Doorbell chime.",
+  "use": "Doorbell alert, 'familiar face detected'.",
+  "licence": "NO credit line in any CREDITS file; source/licence unknown, verify before publishing",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/29-doorbell-chime/29-doorbell-chime.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/30-clock-ticking.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/30-clock-ticking.mp3",
+  "source": "L",
+  "category": "tension",
+  "tags": [
+   "clock",
+   "tick"
+  ],
+  "duration_s": 9.4,
+  "description": "Wall clock ticking (9 s, loop it).",
+  "use": "Countdown to 3:12, time pressure under a rule list.",
+  "licence": "NO credit line in any CREDITS file; source/licence unknown, verify before publishing",
+  "guess": false,
+  "duplicate_paths": [
+   "D:/ytvideos/assets/sound-library/sfx/30-clock-ticking/30-clock-ticking.mp3"
+  ]
+ },
+ {
+  "ref": "L:sfx/31-breathing-close/mixkit-sleep-breathing-1914.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/31-breathing-close/mixkit-sleep-breathing-1914.mp3",
+  "source": "L",
+  "category": "breathing",
+  "tags": [
+   "breathing",
+   "sleep",
+   "calm"
+  ],
+  "duration_s": 17.91,
+  "description": "Slow sleeping breath, close mic (18 s).",
+  "use": "Someone asleep in the room; the listening-log beat.",
+  "licence": "Mixkit License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/31-breathing-close/mixkit-strong-breathing-2232.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/31-breathing-close/mixkit-strong-breathing-2232.mp3",
+  "source": "L",
+  "category": "breathing",
+  "tags": [
+   "breathing",
+   "panic",
+   "strong"
+  ],
+  "duration_s": 5.11,
+  "description": "Strong heavy breathing (5 s).",
+  "use": "Panic, hiding, being chased; loop it.",
+  "licence": "Mixkit License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/32-door-handle-rattle/freesound-door-handle-rattle-406229.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/32-door-handle-rattle/freesound-door-handle-rattle-406229.mp3",
+  "source": "L",
+  "category": "door",
+  "tags": [
+   "handle",
+   "rattle",
+   "door"
+  ],
+  "duration_s": 14.93,
+  "description": "Door handle rattling (15 s).",
+  "use": "Something trying to get in; locked door.",
+  "licence": "Freesound: per-file licence NOT recorded in CREDITS; check the page (CC-BY would need credit)",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/32-door-handle-rattle/freesound-door-wood-handle-turn-407306.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/32-door-handle-rattle/freesound-door-wood-handle-turn-407306.mp3",
+  "source": "L",
+  "category": "door",
+  "tags": [
+   "handle",
+   "turn",
+   "wood",
+   "door"
+  ],
+  "duration_s": 41.75,
+  "description": "Wooden door handle turning (42 s; long file, cut the turn you need).",
+  "use": "The handle slowly turns on the beat; creeping entry.",
+  "licence": "Freesound: per-file licence NOT recorded in CREDITS; check the page (CC-BY would need credit)",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/33-girls-laugh/mixkit-female-cheerful-laughter-416.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/33-girls-laugh/mixkit-female-cheerful-laughter-416.mp3",
+  "source": "L",
+  "category": "voices",
+  "tags": [
+   "laugh",
+   "female",
+   "cheerful"
+  ],
+  "duration_s": 5.49,
+  "description": "Cheerful female laughter (5.5 s).",
+  "use": "Innocent laugh turned sinister when slowed/pitched down.",
+  "licence": "Mixkit License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/33-girls-laugh/mixkit-females-laugh-425.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/33-girls-laugh/mixkit-females-laugh-425.mp3",
+  "source": "L",
+  "category": "voices",
+  "tags": [
+   "laugh",
+   "female"
+  ],
+  "duration_s": 0.97,
+  "description": "Short female laugh (1 s).",
+  "use": "Single laugh stab.",
+  "licence": "Mixkit License (free, commercial, no credit needed)",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/34-humming-female/freesound-woman-humming-712112.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/34-humming-female/freesound-woman-humming-712112.mp3",
+  "source": "L",
+  "category": "voices",
+  "tags": [
+   "humming",
+   "female",
+   "melody"
+  ],
+  "duration_s": 25.92,
+  "description": "Woman humming a melody (26 s).",
+  "use": "Eerie humming from another room; pitch it down.",
+  "licence": "Freesound: per-file licence NOT recorded in CREDITS; check the page (CC-BY would need credit)",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/34-humming-female/freesound-woman-humming-softly-646179.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/34-humming-female/freesound-woman-humming-softly-646179.mp3",
+  "source": "L",
+  "category": "voices",
+  "tags": [
+   "humming",
+   "female",
+   "soft"
+  ],
+  "duration_s": 38.37,
+  "description": "Woman humming softly (38 s).",
+  "use": "Lullaby-like humming under a creepy reveal.",
+  "licence": "Freesound: per-file licence NOT recorded in CREDITS; check the page (CC-BY would need credit)",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/dragon-studio-epic-dragon-roar-364481.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/dragon-studio-epic-dragon-roar-364481.mp3",
+  "source": "L",
+  "category": "impact",
+  "tags": [
+   "roar",
+   "dragon",
+   "monster"
+  ],
+  "duration_s": 3.45,
+  "description": "Epic dragon roar (3.4 s). Used as the 'roar' cue in mix.py.",
+  "use": "Monster roar sting; deep and big.",
+  "licence": "NO credit line in any CREDITS file; source/licence unknown, verify before publishing (file-name pattern suggests Pixabay)",
+  "guess": true,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/freesound_community-fluoresent_light_hum_and_refrigerator-48831.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/freesound_community-fluoresent_light_hum_and_refrigerator-48831.mp3",
+  "source": "L",
+  "category": "ambience",
+  "tags": [
+   "hum",
+   "fluorescent",
+   "fridge",
+   "room-tone"
+  ],
+  "duration_s": 156.5,
+  "description": "Fluorescent light hum with a refrigerator (2:36). Used as the 'hum' cue in mix.py.",
+  "use": "Kitchen/office at night, sterile dread bed.",
+  "licence": "NO credit line in any CREDITS file; source/licence unknown, verify before publishing (freesound_community prefix = Pixabay re-host)",
+  "guess": true,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/kaazoom-embers-on-the-flagstone-stinger-medieval-tavern-rpg-game-music-616104.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/kaazoom-embers-on-the-flagstone-stinger-medieval-tavern-rpg-game-music-616104.mp3",
+  "source": "L",
+  "category": "music",
+  "tags": [
+   "stinger",
+   "medieval",
+   "rpg"
+  ],
+  "duration_s": 15.0,
+  "description": "15 s medieval tavern RPG music stinger.",
+  "use": "Fantasy/medieval Shorts only; not a horror fit.",
+  "licence": "NO credit line in any CREDITS file; source/licence unknown, verify before publishing",
+  "guess": true,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/scottishperson-sound-effect-old-phone-191761.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/scottishperson-sound-effect-old-phone-191761.mp3",
+  "source": "L",
+  "category": "phone",
+  "tags": [
+   "phone",
+   "ring",
+   "old",
+   "landline"
+  ],
+  "duration_s": 20.19,
+  "description": "Old telephone ringing (20 s). Used as the 'ring' cue in mix.py.",
+  "use": "Unanswered landline at night, 'the call is coming from inside'.",
+  "licence": "NO credit line in any CREDITS file; source/licence unknown, verify before publishing",
+  "guess": true,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "L:sfx/yodguard-coin-collect-3-540190.mp3",
+  "abs_path": "D:/ytvideos/assets/sound-library/sfx/yodguard-coin-collect-3-540190.mp3",
+  "source": "L",
+  "category": "ui",
+  "tags": [
+   "coin",
+   "game",
+   "pickup"
+  ],
+  "duration_s": 1.54,
+  "description": "Game coin collect blip (1.5 s).",
+  "use": "Gaming-flavoured stories only.",
+  "licence": "NO credit line in any CREDITS file; source/licence unknown, verify before publishing",
+  "guess": true,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:dragon-studio-creek-trickling-over-stones-472382.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/dragon-studio-creek-trickling-over-stones-472382.mp3",
+  "source": "N",
+  "category": "ambience",
+  "tags": [
+   "water",
+   "creek",
+   "nature"
+  ],
+  "duration_s": 28.03,
+  "description": "Creek trickling over stones (28 s).",
+  "use": "Forest/riverbank calm before something happens.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:dragon-studio-deep-haunting-drone-482880.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/dragon-studio-deep-haunting-drone-482880.mp3",
+  "source": "N",
+  "category": "tension",
+  "tags": [
+   "drone",
+   "haunting",
+   "dark"
+  ],
+  "duration_s": 6.82,
+  "description": "Deep haunting drone (6.8 s). Cue 'drone_deep'.",
+  "use": "Short dread swell under a reveal; loop/crossfade for longer.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:dragon-studio-dragon-wings-flapping-478385.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/dragon-studio-dragon-wings-flapping-478385.mp3",
+  "source": "N",
+  "category": "creature",
+  "tags": [
+   "wings",
+   "flap",
+   "dragon"
+  ],
+  "duration_s": 9.5,
+  "description": "Large wings flapping (9.5 s).",
+  "use": "Huge creature overhead.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": true,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:dragon-studio-heavy-boulder-thud-515257.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/dragon-studio-heavy-boulder-thud-515257.mp3",
+  "source": "N",
+  "category": "impact",
+  "tags": [
+   "thud",
+   "boulder",
+   "heavy"
+  ],
+  "duration_s": 2.11,
+  "description": "Heavy boulder thud (2.1 s).",
+  "use": "Deep thud/body drop/door slam under a beat.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:dragon-studio-knocking-door-1-397992.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/dragon-studio-knocking-door-1-397992.mp3",
+  "source": "N",
+  "category": "door",
+  "tags": [
+   "knock",
+   "door"
+  ],
+  "duration_s": 2.85,
+  "description": "Knocking on a door (2.8 s). Cue 'knock_door2'.",
+  "use": "Knock at the door, second knock variant.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:dragon-studio-radio-static-323621.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/dragon-studio-radio-static-323621.mp3",
+  "source": "N",
+  "category": "radio",
+  "tags": [
+   "static",
+   "radio",
+   "noise"
+  ],
+  "duration_s": 8.1,
+  "description": "Radio static (8 s).",
+  "use": "Walkie/radio channel, signal lost; cue 'radio_static'.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:freesound_community-bird-flapping-wings-6046.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/freesound_community-bird-flapping-wings-6046.mp3",
+  "source": "N",
+  "category": "creature",
+  "tags": [
+   "bird",
+   "wings",
+   "flap"
+  ],
+  "duration_s": 72.22,
+  "description": "Bird flapping wings (72 s, long).",
+  "use": "Flock of birds taking off, crow startle. Cut a slice.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:freesound_community-footsteps-in-wet-coarse-sand-63970.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/freesound_community-footsteps-in-wet-coarse-sand-63970.mp3",
+  "source": "N",
+  "category": "footsteps",
+  "tags": [
+   "footsteps",
+   "sand",
+   "beach",
+   "wet"
+  ],
+  "duration_s": 52.61,
+  "description": "Footsteps in wet coarse sand (53 s).",
+  "use": "Beach/shore walking, steady slow steps.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:freesound_community-fox-scream-in-the-forest-26634.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/freesound_community-fox-scream-in-the-forest-26634.mp3",
+  "source": "N",
+  "category": "creature",
+  "tags": [
+   "fox",
+   "scream",
+   "forest",
+   "animal"
+  ],
+  "duration_s": 18.83,
+  "description": "Fox scream in the forest (19 s), a human-like shriek.",
+  "use": "Forest jump-scare / 'what was that scream?'.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:freesound_community-metal-knock-2-103060.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/freesound_community-metal-knock-2-103060.mp3",
+  "source": "N",
+  "category": "door",
+  "tags": [
+   "metal",
+   "knock",
+   "clang"
+  ],
+  "duration_s": 7.78,
+  "description": "Metal knock (7.8 s).",
+  "use": "Knocking on a metal door/hatch/pipe.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:freesound_community-night-cricket-ambience-22484.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/freesound_community-night-cricket-ambience-22484.mp3",
+  "source": "N",
+  "category": "ambience",
+  "tags": [
+   "crickets",
+   "night",
+   "insects"
+  ],
+  "duration_s": 82.08,
+  "description": "Night cricket ambience (82 s).",
+  "use": "Outdoor night bed, calm-before-fear.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:freesound_community-radio-static-6382.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/freesound_community-radio-static-6382.mp3",
+  "source": "N",
+  "category": "radio",
+  "tags": [
+   "static",
+   "radio",
+   "noise"
+  ],
+  "duration_s": 6.24,
+  "description": "Radio static (6 s).",
+  "use": "Radio/walkie static; second variant.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:freesound_community-tossing-pen-down-78369.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/freesound_community-tossing-pen-down-78369.mp3",
+  "source": "N",
+  "category": "ui",
+  "tags": [
+   "pen",
+   "drop",
+   "desk"
+  ],
+  "duration_s": 26.28,
+  "description": "Pen tossed down on a desk (26 s).",
+  "use": "Detective/desk/office detail. Low value for horror.",
+  "licence": "NO credit line in any CREDITS file; source/licence unknown, verify before publishing",
+  "guess": true,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:lazychillzone-owl-hooting-223549.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/lazychillzone-owl-hooting-223549.mp3",
+  "source": "N",
+  "category": "creature",
+  "tags": [
+   "owl",
+   "hoot",
+   "night"
+  ],
+  "duration_s": 3.58,
+  "description": "Owl hooting (3.6 s).",
+  "use": "Night forest establisher.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:soundsforyou-door-creaking-121673.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/soundsforyou-door-creaking-121673.mp3",
+  "source": "N",
+  "category": "door",
+  "tags": [
+   "creak",
+   "door"
+  ],
+  "duration_s": 9.93,
+  "description": "Door creaking (9.9 s). Cue 'creak2'.",
+  "use": "Slow creepy door opening.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:universfield-dark-music-box-tension-30s-476685.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/universfield-dark-music-box-tension-30s-476685.mp3",
+  "source": "N",
+  "category": "music",
+  "tags": [
+   "music-box",
+   "dark",
+   "tension"
+  ],
+  "duration_s": 30.07,
+  "description": "Dark music box with tension (30 s). Cue 'musicbox_dark'.",
+  "use": "Tense bed or loop for reveal/mystery; very effective for horror.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "N:universfield-music-box-for-suspenseful-stories-15s-158419.mp3",
+  "abs_path": "D:/ytvideos/night-atlas/sounds/universfield-music-box-for-suspenseful-stories-15s-158419.mp3",
+  "source": "N",
+  "category": "music",
+  "tags": [
+   "music-box",
+   "suspense"
+  ],
+  "duration_s": 14.92,
+  "description": "Suspenseful music box (15 s). Cue 'musicbox'.",
+  "use": "Short suspense sting/loop.",
+  "licence": "Pixabay Content License (no credit needed); link derived from file name, not confirmed",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "E:creaking-door.wav",
+  "abs_path": "D:/ytvideos/engine/engine/sfx/src/creaking-door.wav",
+  "source": "E",
+  "category": "door",
+  "tags": [
+   "creak",
+   "door"
+  ],
+  "duration_s": 1.54,
+  "description": "Real recording of a door creak, 1.5 s (WAV).",
+  "use": "Door creak; mix.py can slow it for a heavier door.",
+  "licence": "Supplied by the user per engine README; licence/source not recorded, verify",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "E:creaking-door.mp3",
+  "abs_path": "D:/ytvideos/engine/engine/sfx/src/creaking-door.mp3",
+  "source": "E",
+  "category": "door",
+  "tags": [
+   "creak",
+   "door"
+  ],
+  "duration_s": 1.54,
+  "description": "Same recording as creaking-door.wav (MP3).",
+  "use": "Same.",
+  "licence": "Supplied by the user per engine README; licence/source not recorded, verify",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "E:dog-barking.wav",
+  "abs_path": "D:/ytvideos/engine/engine/sfx/src/dog-barking.wav",
+  "source": "E",
+  "category": "creature",
+  "tags": [
+   "dog",
+   "bark"
+  ],
+  "duration_s": 12.62,
+  "description": "Real recording of dog barks, 12.6 s (WAV).",
+  "use": "Dog barking outside / at the door.",
+  "licence": "Supplied by the user per engine README; licence/source not recorded, verify",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "E:dog-barking.mp3",
+  "abs_path": "D:/ytvideos/engine/engine/sfx/src/dog-barking.mp3",
+  "source": "E",
+  "category": "creature",
+  "tags": [
+   "dog",
+   "bark"
+  ],
+  "duration_s": 12.62,
+  "description": "Same as dog-barking.wav (MP3).",
+  "use": "Same.",
+  "licence": "Supplied by the user per engine README; licence/source not recorded, verify",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "E:laugh.wav",
+  "abs_path": "D:/ytvideos/engine/engine/sfx/src/laugh.wav",
+  "source": "E",
+  "category": "voices",
+  "tags": [
+   "laugh"
+  ],
+  "duration_s": 2.83,
+  "description": "Laugh sample, 2.8 s; used slowed with echo in episode 002 (WAV).",
+  "use": "Distorted laugh when slowed.",
+  "licence": "Supplied by the user per engine README; licence/source not recorded, verify",
+  "guess": true,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "E:laugh.mp3",
+  "abs_path": "D:/ytvideos/engine/engine/sfx/src/laugh.mp3",
+  "source": "E",
+  "category": "voices",
+  "tags": [
+   "laugh"
+  ],
+  "duration_s": 2.83,
+  "description": "Same as laugh.wav (MP3).",
+  "use": "Same.",
+  "licence": "Supplied by the user per engine README; licence/source not recorded, verify",
+  "guess": true,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:booms-and-bass/boom-hit-strong",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/booms-and-bass/boom-hit-strong.wav",
+  "source": "W",
+  "category": "booms-and-bass",
+  "tags": [
+   "boom",
+   "hit",
+   "sub",
+   "deep",
+   "low",
+   "reveal",
+   "strong",
+   "natural"
+  ],
+  "duration_s": 1.69,
+  "description": "A big, deep boom that fills the room.",
+  "use": "A title card or logo landing with weight, A big statement or a key number, A scene change with impact",
+  "horror_use": "Hook hits, jumpscare under-hit, sub drops into silence, rumbles for dread.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:booms-and-bass/boom-hit-medium",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/booms-and-bass/boom-hit-medium.wav",
+  "source": "W",
+  "category": "booms-and-bass",
+  "tags": [
+   "boom",
+   "hit",
+   "sub",
+   "deep",
+   "low",
+   "reveal",
+   "medium",
+   "natural"
+  ],
+  "duration_s": 1.3,
+  "description": "A deep, rounded boom with a warm hall.",
+  "use": "A title card or logo landing with weight, A big statement or a key number, A scene change with impact",
+  "horror_use": "Hook hits, jumpscare under-hit, sub drops into silence, rumbles for dread.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:booms-and-bass/boom-drop-soft",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/booms-and-bass/boom-drop-soft.wav",
+  "source": "W",
+  "category": "booms-and-bass",
+  "tags": [
+   "boom",
+   "drop",
+   "sub",
+   "deep",
+   "low",
+   "reveal",
+   "soft",
+   "natural"
+  ],
+  "duration_s": 2.9,
+  "description": "A soft boom that sinks away.",
+  "use": "The reveal after a build (a riser or reverse whoosh into it), A bold opening or a section opener, A dramatic pause: the bottom dropping out",
+  "horror_use": "Hook hits, jumpscare under-hit, sub drops into silence, rumbles for dread.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:booms-and-bass/boom-drop-strong",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/booms-and-bass/boom-drop-strong.wav",
+  "source": "W",
+  "category": "booms-and-bass",
+  "tags": [
+   "boom",
+   "drop",
+   "sub",
+   "deep",
+   "low",
+   "reveal",
+   "strong",
+   "natural"
+  ],
+  "duration_s": 4.29,
+  "description": "A huge, sinking drop with a rolling rumble: the biggest moment.",
+  "use": "The reveal after a build (a riser or reverse whoosh into it), A bold opening or a section opener, A dramatic pause: the bottom dropping out",
+  "horror_use": "Hook hits, jumpscare under-hit, sub drops into silence, rumbles for dread.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:booms-and-bass/bass-sub-drop-short",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/booms-and-bass/bass-sub-drop-short.wav",
+  "source": "W",
+  "category": "booms-and-bass",
+  "tags": [
+   "bass",
+   "sub",
+   "low",
+   "sub drop",
+   "drop",
+   "short",
+   "cinematic"
+  ],
+  "duration_s": 1.18,
+  "description": "A short sub drop: a deep tone dropping away, about a second.",
+  "use": "The moment after a build: a reveal, a logo or a big statement, Scene changes and title cards with weight, The bottom dropping out",
+  "horror_use": "Hook hits, jumpscare under-hit, sub drops into silence, rumbles for dread.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:booms-and-bass/bass-sub-drop-medium",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/booms-and-bass/bass-sub-drop-medium.wav",
+  "source": "W",
+  "category": "booms-and-bass",
+  "tags": [
+   "bass",
+   "sub",
+   "low",
+   "sub drop",
+   "drop",
+   "medium",
+   "cinematic"
+  ],
+  "duration_s": 2.15,
+  "description": "A sub drop of about two seconds: deep and falling, felt more than heard.",
+  "use": "The moment after a build: a reveal, a logo or a big statement, Scene changes and title cards with weight, The bottom dropping out",
+  "horror_use": "Hook hits, jumpscare under-hit, sub drops into silence, rumbles for dread.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:booms-and-bass/bass-rumble-long",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/booms-and-bass/bass-rumble-long.wav",
+  "source": "W",
+  "category": "booms-and-bass",
+  "tags": [
+   "bass",
+   "sub",
+   "low",
+   "rumble",
+   "tension",
+   "long",
+   "cinematic"
+  ],
+  "duration_s": 4.68,
+  "description": "A long, deep rumble: a quake building and settling.",
+  "use": "Tension building under a scene, Something huge approaching, or the ground shaking, Under a dramatic reveal",
+  "horror_use": "Hook hits, jumpscare under-hit, sub drops into silence, rumbles for dread.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:booms-and-bass/bass-808-long",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/booms-and-bass/bass-808-long.wav",
+  "source": "W",
+  "category": "booms-and-bass",
+  "tags": [
+   "bass",
+   "sub",
+   "low",
+   "808",
+   "drop",
+   "long",
+   "cinematic"
+  ],
+  "duration_s": 2.55,
+  "description": "A long 808-style bass that slides down to F at the end.",
+  "use": "A punchy accent on a beat or a cut, Modern, energetic edits and social videos, A title or a number hitting with bass",
+  "horror_use": "Hook hits, jumpscare under-hit, sub drops into silence, rumbles for dread.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:cinematic-hits/cinematic-slam-big",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/cinematic-hits/cinematic-slam-big.wav",
+  "source": "W",
+  "category": "cinematic-hits",
+  "tags": [
+   "cinematic",
+   "impact",
+   "hit",
+   "trailer",
+   "bass",
+   "sub",
+   "slam",
+   "big",
+   "natural"
+  ],
+  "duration_s": 2.23,
+  "description": "A big slam: a heavy wooden door crashing shut in a hall.",
+  "use": "A door closing on a scene, or an ending, Something final: done, locked, decided, A hard cut to black",
+  "horror_use": "Door slam, metal clang, thunder; big jumpscare/title hits.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:cinematic-hits/cinematic-slam-massive",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/cinematic-hits/cinematic-slam-massive.wav",
+  "source": "W",
+  "category": "cinematic-hits",
+  "tags": [
+   "cinematic",
+   "impact",
+   "hit",
+   "trailer",
+   "bass",
+   "sub",
+   "slam",
+   "massive",
+   "natural"
+  ],
+  "duration_s": 3.14,
+  "description": "A massive slam: a huge door crashing shut, its frame rattling, the hall booming.",
+  "use": "A door closing on a scene, or an ending, Something final: done, locked, decided, A hard cut to black",
+  "horror_use": "Door slam, metal clang, thunder; big jumpscare/title hits.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:cinematic-hits/cinematic-metal-big",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/cinematic-hits/cinematic-metal-big.wav",
+  "source": "W",
+  "category": "cinematic-hits",
+  "tags": [
+   "cinematic",
+   "impact",
+   "hit",
+   "trailer",
+   "bass",
+   "sub",
+   "metal",
+   "big",
+   "natural"
+  ],
+  "duration_s": 2.12,
+  "description": "A big metal hit: a deep clang of steel ringing on.",
+  "use": "Industrial, engineering and tech reveals, A heavy, hard statement, Strength, machines and steel",
+  "horror_use": "Door slam, metal clang, thunder; big jumpscare/title hits.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:cinematic-hits/cinematic-thunder-big",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/cinematic-hits/cinematic-thunder-big.wav",
+  "source": "W",
+  "category": "cinematic-hits",
+  "tags": [
+   "cinematic",
+   "impact",
+   "hit",
+   "trailer",
+   "bass",
+   "sub",
+   "thunder",
+   "big",
+   "natural"
+  ],
+  "duration_s": 3.81,
+  "description": "A thunderclap: a sharp crack and a rolling rumble.",
+  "use": "A shock or a big turn in the story, A dramatic warning or reveal, Power, scale and storms",
+  "horror_use": "Door slam, metal clang, thunder; big jumpscare/title hits.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:cinematic-hits/cinematic-thunder-massive",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/cinematic-hits/cinematic-thunder-massive.wav",
+  "source": "W",
+  "category": "cinematic-hits",
+  "tags": [
+   "cinematic",
+   "impact",
+   "hit",
+   "trailer",
+   "bass",
+   "sub",
+   "thunder",
+   "massive",
+   "natural"
+  ],
+  "duration_s": 4.94,
+  "description": "A massive thunderclap overhead: a crack tearing into a long, deep roll.",
+  "use": "A shock or a big turn in the story, A dramatic warning or reveal, Power, scale and storms",
+  "horror_use": "Door slam, metal clang, thunder; big jumpscare/title hits.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:cinematic-hits/cinematic-drum-massive",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/cinematic-hits/cinematic-drum-massive.wav",
+  "source": "W",
+  "category": "cinematic-hits",
+  "tags": [
+   "cinematic",
+   "impact",
+   "hit",
+   "trailer",
+   "bass",
+   "sub",
+   "drum",
+   "massive",
+   "natural"
+  ],
+  "duration_s": 3.33,
+  "description": "A colossal drum hit: a crack, then a huge boom sinking into a vast hall.",
+  "use": "Title slams and trailer beats, A logo or product landing with force, Dramatic reveals",
+  "horror_use": "Door slam, metal clang, thunder; big jumpscare/title hits.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:impacts/impact-deep-hard",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/impacts/impact-deep-hard.wav",
+  "source": "W",
+  "category": "impacts",
+  "tags": [
+   "impact",
+   "hit",
+   "land",
+   "drop",
+   "crisp",
+   "deep",
+   "bass",
+   "sub",
+   "cinematic",
+   "natural"
+  ],
+  "duration_s": 1.21,
+  "description": "A deep, hard hit: a crisp crack over a heavy, rumbling low end.",
+  "use": "Big, weighty landings with real bass, A title or object slamming down, Moments that need to be felt",
+  "horror_use": "Thuds, body/object drops, small taps; deep ones for scare accents.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:impacts/impact-deep-soft",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/impacts/impact-deep-soft.wav",
+  "source": "W",
+  "category": "impacts",
+  "tags": [
+   "impact",
+   "hit",
+   "land",
+   "drop",
+   "thud",
+   "deep",
+   "bass",
+   "sub",
+   "cinematic",
+   "natural"
+  ],
+  "duration_s": 1.28,
+  "description": "A deep, bass-heavy thud: something big landing on something soft.",
+  "use": "Big, weighty landings with real bass, A title or object slamming down, Moments that need to be felt",
+  "horror_use": "Thuds, body/object drops, small taps; deep ones for scare accents.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:impacts/impact-heavy-firm",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/impacts/impact-heavy-firm.wav",
+  "source": "W",
+  "category": "impacts",
+  "tags": [
+   "impact",
+   "hit",
+   "land",
+   "drop",
+   "knock",
+   "heavy",
+   "natural"
+  ],
+  "duration_s": 0.3,
+  "description": "A deep, weighty knock: a heavy object landing on a wooden floor.",
+  "use": "Big elements landing, A product or device set down with weight, Section openers and emphatic beats",
+  "horror_use": "Thuds, body/object drops, small taps; deep ones for scare accents.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:impacts/impact-medium-hard",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/impacts/impact-medium-hard.wav",
+  "source": "W",
+  "category": "impacts",
+  "tags": [
+   "impact",
+   "hit",
+   "land",
+   "drop",
+   "crisp",
+   "medium",
+   "natural"
+  ],
+  "duration_s": 0.16,
+  "description": "A crisp, solid hit with a short, bright edge.",
+  "use": "Cards and panels landing, Objects dropping into frame, A title setting into place",
+  "horror_use": "Thuds, body/object drops, small taps; deep ones for scare accents.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:impacts/impact-light-firm",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/impacts/impact-light-firm.wav",
+  "source": "W",
+  "category": "impacts",
+  "tags": [
+   "impact",
+   "hit",
+   "land",
+   "drop",
+   "knock",
+   "light",
+   "natural"
+  ],
+  "duration_s": 0.1,
+  "description": "A light wooden tap: a small object set down on a table.",
+  "use": "Small elements landing or snapping into place, Icons dropping into a grid, Labels and tags settling",
+  "horror_use": "Thuds, body/object drops, small taps; deep ones for scare accents.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:risers-and-fallers/riser-4s-soft",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/risers-and-fallers/riser-4s-soft.wav",
+  "source": "W",
+  "category": "risers-and-fallers",
+  "tags": [
+   "riser",
+   "build",
+   "swell",
+   "4s",
+   "soft",
+   "air",
+   "natural"
+  ],
+  "duration_s": 4.18,
+  "description": "A 4-second soft, airy rise that builds to its peak at the end.",
+  "use": "Building up to a reveal: a logo, a product, a big number, Leading into a new section, A long build under a title sequence",
+  "horror_use": "Tension builds into a hit (riser) or release after it (faller). A riser's sync point is its end.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:risers-and-fallers/riser-4s-strong",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/risers-and-fallers/riser-4s-strong.wav",
+  "source": "W",
+  "category": "risers-and-fallers",
+  "tags": [
+   "riser",
+   "build",
+   "swell",
+   "4s",
+   "strong",
+   "air",
+   "natural"
+  ],
+  "duration_s": 4.19,
+  "description": "A 4-second strong, bright rise that builds to its peak at the end.",
+  "use": "Building up to a reveal: a logo, a product, a big number, Leading into a new section, A long build under a title sequence",
+  "horror_use": "Tension builds into a hit (riser) or release after it (faller). A riser's sync point is its end.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:risers-and-fallers/riser-2s-strong",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/risers-and-fallers/riser-2s-strong.wav",
+  "source": "W",
+  "category": "risers-and-fallers",
+  "tags": [
+   "riser",
+   "build",
+   "swell",
+   "2s",
+   "strong",
+   "air",
+   "natural"
+  ],
+  "duration_s": 2.19,
+  "description": "A 2-second strong, bright rise that builds to its peak at the end.",
+  "use": "Building up to a reveal: a logo, a product, a big number, Leading into a new section, A short lift before something appears",
+  "horror_use": "Tension builds into a hit (riser) or release after it (faller). A riser's sync point is its end.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:risers-and-fallers/faller-4s-soft",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/risers-and-fallers/faller-4s-soft.wav",
+  "source": "W",
+  "category": "risers-and-fallers",
+  "tags": [
+   "faller",
+   "drop",
+   "swell",
+   "4s",
+   "soft",
+   "air",
+   "natural"
+  ],
+  "duration_s": 3.86,
+  "description": "A 4-second soft, airy fall from its peak, descending and settling.",
+  "use": "Something leaving, dropping or powering down, The release after a reveal, Transitions out of a section",
+  "horror_use": "Tension builds into a hit (riser) or release after it (faller). A riser's sync point is its end.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:risers-and-fallers/faller-2s-strong",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/risers-and-fallers/faller-2s-strong.wav",
+  "source": "W",
+  "category": "risers-and-fallers",
+  "tags": [
+   "faller",
+   "drop",
+   "swell",
+   "2s",
+   "strong",
+   "air",
+   "natural"
+  ],
+  "duration_s": 1.88,
+  "description": "A 2-second strong, bright fall from its peak, descending and settling.",
+  "use": "Something leaving, dropping or powering down, The release after a reveal, Transitions out of a section",
+  "horror_use": "Tension builds into a hit (riser) or release after it (faller). A riser's sync point is its end.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:reverse-whooshes/reverse-whoosh-long-strong",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/reverse-whooshes/reverse-whoosh-long-strong.wav",
+  "source": "W",
+  "category": "reverse-whooshes",
+  "tags": [
+   "reverse",
+   "whoosh",
+   "suck",
+   "build",
+   "collapse",
+   "air",
+   "long",
+   "strong",
+   "natural"
+  ],
+  "duration_s": 1.36,
+  "description": "A long strong, bright reverse whoosh: air drawn in, building to a sudden stop.",
+  "use": "Something collapsing or shrinking into a point, The build into a hard cut, a hit or a reveal, An element pulled back into a button or icon",
+  "horror_use": "Suck-in before a hit; pulls attention into a jump cut; closest thing to a tape rewind.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:reverse-whooshes/reverse-whoosh-medium-strong",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/reverse-whooshes/reverse-whoosh-medium-strong.wav",
+  "source": "W",
+  "category": "reverse-whooshes",
+  "tags": [
+   "reverse",
+   "whoosh",
+   "suck",
+   "build",
+   "collapse",
+   "air",
+   "medium",
+   "strong",
+   "natural"
+  ],
+  "duration_s": 0.84,
+  "description": "A strong, bright reverse whoosh: air drawn in, building to a sudden stop.",
+  "use": "Something collapsing or shrinking into a point, The build into a hard cut, a hit or a reveal, An element pulled back into a button or icon",
+  "horror_use": "Suck-in before a hit; pulls attention into a jump cut; closest thing to a tape rewind.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:reverse-whooshes/reverse-whoosh-short-soft",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/reverse-whooshes/reverse-whoosh-short-soft.wav",
+  "source": "W",
+  "category": "reverse-whooshes",
+  "tags": [
+   "reverse",
+   "whoosh",
+   "suck",
+   "build",
+   "collapse",
+   "air",
+   "short",
+   "soft",
+   "natural"
+  ],
+  "duration_s": 0.51,
+  "description": "A short soft reverse whoosh: air drawn in, building to a sudden stop.",
+  "use": "Something collapsing or shrinking into a point, The build into a hard cut, a hit or a reveal, An element pulled back into a button or icon",
+  "horror_use": "Suck-in before a hit; pulls attention into a jump cut; closest thing to a tape rewind.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:whooshes/whoosh-fast-hard",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/whooshes/whoosh-fast-hard.wav",
+  "source": "W",
+  "category": "whooshes",
+  "tags": [
+   "whoosh",
+   "swish",
+   "transition",
+   "movement",
+   "air",
+   "natural",
+   "quick",
+   "strong"
+  ],
+  "duration_s": 0.25,
+  "description": "A fast, crisp whip of air with a bright edge and a little push behind it.",
+  "use": "Whip pans, Fast cuts between scenes, Quick zooms",
+  "horror_use": "Camera moves/transitions; slow soft ones for creeping drifts.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:whooshes/whoosh-medium-medium",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/whooshes/whoosh-medium-medium.wav",
+  "source": "W",
+  "category": "whooshes",
+  "tags": [
+   "whoosh",
+   "swish",
+   "transition",
+   "movement",
+   "air",
+   "natural",
+   "standard",
+   "balanced"
+  ],
+  "duration_s": 0.52,
+  "description": "A balanced swish of air: a clear rise, a defined peak and a smooth fade.",
+  "use": "Standard scene transitions, Cards and screens sliding across, A device moving into frame",
+  "horror_use": "Camera moves/transitions; slow soft ones for creeping drifts.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:whooshes/whoosh-slow-soft",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/whooshes/whoosh-slow-soft.wav",
+  "source": "W",
+  "category": "whooshes",
+  "tags": [
+   "whoosh",
+   "swish",
+   "transition",
+   "movement",
+   "air",
+   "natural",
+   "slow",
+   "subtle"
+  ],
+  "duration_s": 1.05,
+  "description": "A long, soft breath of air drifting past.",
+  "use": "Slow camera drifts, Large shapes moving gently, Soft moves between calm scenes",
+  "horror_use": "Camera moves/transitions; slow soft ones for creeping drifts.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:swishes-and-zips/swish-hard",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/swishes-and-zips/swish-hard.wav",
+  "source": "W",
+  "category": "swishes-and-zips",
+  "tags": [
+   "swish",
+   "movement",
+   "air",
+   "quick",
+   "hard",
+   "natural"
+  ],
+  "duration_s": 0.17,
+  "description": "A fast, sharp swish: a thin rod cutting the air.",
+  "use": "Text, icons or arrows flicked into place, Quick cuts, wipes and whip transitions, A line or pointer sweeping across",
+  "horror_use": "Quick flicks for text pops/cuts; low horror value.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:swishes-and-zips/zip-in-hard",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/swishes-and-zips/zip-in-hard.wav",
+  "source": "W",
+  "category": "swishes-and-zips",
+  "tags": [
+   "zip",
+   "movement",
+   "air",
+   "quick",
+   "zip in",
+   "hard",
+   "natural"
+  ],
+  "duration_s": 0.28,
+  "description": "A fast, bright zip that lands with a snap.",
+  "use": "Icons, labels or badges zipping in and stopping, A line drawing to its end, Arrows reaching a target (add a light impact)",
+  "horror_use": "Quick flicks for text pops/cuts; low horror value.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:swishes-and-zips/zip-out-medium",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/swishes-and-zips/zip-out-medium.wav",
+  "source": "W",
+  "category": "swishes-and-zips",
+  "tags": [
+   "zip",
+   "movement",
+   "air",
+   "quick",
+   "zip out",
+   "medium",
+   "natural"
+  ],
+  "duration_s": 0.26,
+  "description": "A quick zip out: off it goes, falling away.",
+  "use": "Elements leaving the frame quickly, Something sent flying: a message, a file, Swiping an item away",
+  "horror_use": "Quick flicks for text pops/cuts; low horror value.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:digital/digital-static",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/digital/digital-static.wav",
+  "source": "W",
+  "category": "digital",
+  "tags": [
+   "digital",
+   "glitch",
+   "static",
+   "error",
+   "tech"
+  ],
+  "duration_s": 0.65,
+  "description": "A burst of TV static: bright snow with a faint buzz in it.",
+  "use": "A screen fuzzing or switching channel, A glitchy transition between scenes, Lost signal or old technology",
+  "horror_use": "Glitch, static, radio tuning, signal loss, power failure, error beeps: tech-horror staple.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:digital/digital-interference",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/digital/digital-interference.wav",
+  "source": "W",
+  "category": "digital",
+  "tags": [
+   "digital",
+   "glitch",
+   "interference",
+   "static",
+   "error",
+   "tech"
+  ],
+  "duration_s": 0.87,
+  "description": "Electrical interference: a buzz stuttering on and off with crackle.",
+  "use": "A signal being disrupted or hacked, Faulty electronics or a power problem, Tension in a tech scene",
+  "horror_use": "Glitch, static, radio tuning, signal loss, power failure, error beeps: tech-horror staple.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:digital/digital-glitch-clear",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/digital/digital-glitch-clear.wav",
+  "source": "W",
+  "category": "digital",
+  "tags": [
+   "digital",
+   "glitch",
+   "clear",
+   "tech",
+   "data"
+  ],
+  "duration_s": 0.24,
+  "description": "A crisp little glitch, stepping in pitch.",
+  "use": "A digital error or interference, A screen or text glitching, Switching between digital states",
+  "horror_use": "Glitch, static, radio tuning, signal loss, power failure, error beeps: tech-horror staple.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:digital/digital-corrupt",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/digital/digital-corrupt.wav",
+  "source": "W",
+  "category": "digital",
+  "tags": [
+   "digital",
+   "glitch",
+   "corrupt",
+   "static",
+   "error",
+   "tech"
+  ],
+  "duration_s": 0.65,
+  "description": "Data corrupting: a slice of data stuttering, crushed and smeared.",
+  "use": "A data error or a corrupted file, A screen or text breaking up, Glitch transitions",
+  "horror_use": "Glitch, static, radio tuning, signal loss, power failure, error beeps: tech-horror staple.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:digital/digital-signal-drop",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/digital/digital-signal-drop.wav",
+  "source": "W",
+  "category": "digital",
+  "tags": [
+   "digital",
+   "glitch",
+   "signal drop",
+   "static",
+   "error",
+   "tech"
+  ],
+  "duration_s": 0.79,
+  "description": "A signal failing: a tone stuttering, sagging and cutting out.",
+  "use": "A connection lost: a call, a stream, a network, Something switching off or failing, The moment before a cut to black",
+  "horror_use": "Glitch, static, radio tuning, signal loss, power failure, error beeps: tech-horror staple.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:digital/digital-radio",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/digital/digital-radio.wav",
+  "source": "W",
+  "category": "digital",
+  "tags": [
+   "digital",
+   "glitch",
+   "radio",
+   "static",
+   "error",
+   "tech"
+  ],
+  "duration_s": 1.62,
+  "description": "A radio being tuned: static, whistles sweeping past, snatches of stations.",
+  "use": "Searching for a signal, scanning channels, Retro or broadcast moments, Something tuning in to the right answer",
+  "horror_use": "Glitch, static, radio tuning, signal loss, power failure, error beeps: tech-horror staple.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:digital/digital-power-down",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/digital/digital-power-down.wav",
+  "source": "W",
+  "category": "digital",
+  "tags": [
+   "digital",
+   "power",
+   "device",
+   "power down",
+   "on off",
+   "tech"
+  ],
+  "duration_s": 0.88,
+  "description": "A device powering down: a click, then its hum sinking away.",
+  "use": "A device or screen switching off, Shutting down, ending a session, Losing power, running out",
+  "horror_use": "Glitch, static, radio tuning, signal loss, power failure, error beeps: tech-horror staple.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:digital/digital-breach",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/digital/digital-breach.wav",
+  "source": "W",
+  "category": "digital",
+  "tags": [
+   "digital",
+   "glitch",
+   "breach",
+   "alert",
+   "security",
+   "tech"
+  ],
+  "duration_s": 0.92,
+  "description": "A security breach: an urgent two-tone alarm, three times.",
+  "use": "A security breach or threat detected, A system alert or alarm, Something urgent going wrong",
+  "horror_use": "Glitch, static, radio tuning, signal loss, power failure, error beeps: tech-horror staple.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:digital/digital-denied",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/digital/digital-denied.wav",
+  "source": "W",
+  "category": "digital",
+  "tags": [
+   "digital",
+   "glitch",
+   "denied",
+   "alert",
+   "security",
+   "tech"
+  ],
+  "duration_s": 0.35,
+  "description": "Access denied: two short, low buzzes.",
+  "use": "Access denied, a wrong password, a blocked action, A security block or firewall, A rejected payment or login",
+  "horror_use": "Glitch, static, radio tuning, signal loss, power failure, error beeps: tech-horror staple.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:phone/phone-vibrate-table",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/phone/phone-vibrate-table.wav",
+  "source": "W",
+  "category": "phone",
+  "tags": [
+   "phone",
+   "mobile",
+   "call",
+   "vibrate table",
+   "vibration",
+   "buzz",
+   "natural"
+  ],
+  "duration_s": 1.12,
+  "description": "A phone vibrating on a table, twice: a buzzing rattle.",
+  "use": "A message or call arriving on a phone, Notifications piling up, A phone on a desk in a scene",
+  "horror_use": "Phone buzz/ring beats in found-footage and tech-horror stories.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:phone/phone-ring-classic",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/phone/phone-ring-classic.wav",
+  "source": "W",
+  "category": "phone",
+  "tags": [
+   "phone",
+   "mobile",
+   "call",
+   "ring classic",
+   "natural"
+  ],
+  "duration_s": 2.91,
+  "description": "A classic telephone ring: bells rattling, twice.",
+  "use": "A call in a classic or retro scene, Phones ringing off the hook: demand, Old ways of doing things",
+  "horror_use": "Phone buzz/ring beats in found-footage and tech-horror stories.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:phone/phone-ring-modern",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/phone/phone-ring-modern.wav",
+  "source": "W",
+  "category": "phone",
+  "tags": [
+   "phone",
+   "mobile",
+   "call",
+   "ring modern",
+   "natural"
+  ],
+  "duration_s": 2.08,
+  "description": "A modern ringtone: a short kalimba figure, played twice.",
+  "use": "An incoming call on a smartphone, Customers calling, sales and support, Answering, connecting",
+  "horror_use": "Phone buzz/ring beats in found-footage and tech-horror stories.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:phone/phone-vibrate-hand",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/phone/phone-vibrate-hand.wav",
+  "source": "W",
+  "category": "phone",
+  "tags": [
+   "phone",
+   "mobile",
+   "call",
+   "vibrate hand",
+   "vibration",
+   "buzz",
+   "natural"
+  ],
+  "duration_s": 0.34,
+  "description": "A phone buzzing once in the hand.",
+  "use": "A quick alert on a phone in hand, Haptic feedback in an app demo, A reminder",
+  "horror_use": "Phone buzz/ring beats in found-footage and tech-horror stories.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:phone/phone-keypad",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/phone/phone-keypad.wav",
+  "source": "W",
+  "category": "phone",
+  "tags": [
+   "phone",
+   "mobile",
+   "call",
+   "keypad",
+   "dial",
+   "digital"
+  ],
+  "duration_s": 1.12,
+  "description": "Six keys dialled, each with its keypad tone.",
+  "use": "Dialling a number, Calling support or sales, Entering a code",
+  "horror_use": "Phone buzz/ring beats in found-footage and tech-horror stories.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:notifications/notification-failure-low",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/notifications/notification-failure-low.wav",
+  "source": "W",
+  "category": "notifications",
+  "tags": [
+   "notification",
+   "failure",
+   "wrong",
+   "low",
+   "ui",
+   "tone",
+   "natural"
+  ],
+  "duration_s": 0.7,
+  "description": "A single low, soft note: a quiet no.",
+  "use": "A wrong answer, a mistake or a failed attempt, A cross, a warning or something that didn't work, Before and after: the 'before' moment",
+  "horror_use": "Message arrives / something is wrong UI pings; low failure notes are ominous.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:notifications/notification-failure-thud",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/notifications/notification-failure-thud.wav",
+  "source": "W",
+  "category": "notifications",
+  "tags": [
+   "notification",
+   "failure",
+   "wrong",
+   "thud",
+   "ui",
+   "tone",
+   "natural"
+  ],
+  "duration_s": 0.98,
+  "description": "A dull, low bonk: that didn't work.",
+  "use": "A wrong answer, a mistake or a failed attempt, A cross, a warning or something that didn't work, Before and after: the 'before' moment",
+  "horror_use": "Message arrives / something is wrong UI pings; low failure notes are ominous.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:notifications/notification-attention-soft",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/notifications/notification-attention-soft.wav",
+  "source": "W",
+  "category": "notifications",
+  "tags": [
+   "notification",
+   "attention",
+   "soft",
+   "ui",
+   "tone",
+   "marimba",
+   "natural"
+  ],
+  "duration_s": 0.33,
+  "description": "A knock-knock on wood.",
+  "use": "Asking the viewer to look, A gentle prompt or tip, Knocking: someone's here, something new",
+  "horror_use": "Message arrives / something is wrong UI pings; low failure notes are ominous.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:notifications/notification-message-in-soft",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/notifications/notification-message-in-soft.wav",
+  "source": "W",
+  "category": "notifications",
+  "tags": [
+   "notification",
+   "message in",
+   "soft",
+   "ui",
+   "tone",
+   "marimba",
+   "natural"
+  ],
+  "duration_s": 0.42,
+  "description": "A little bubble and a warm note: a new message.",
+  "use": "A message or email arriving, A chat bubble appearing, A new notification on a phone",
+  "horror_use": "Message arrives / something is wrong UI pings; low failure notes are ominous.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:notifications/notification-error-soft",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/notifications/notification-error-soft.wav",
+  "source": "W",
+  "category": "notifications",
+  "tags": [
+   "notification",
+   "error",
+   "soft",
+   "ui",
+   "tone",
+   "marimba",
+   "natural"
+  ],
+  "duration_s": 0.57,
+  "description": "A soft, falling two-note marimba: something's not right, gently.",
+  "use": "A failed action or a wrong input, A cross or warning icon, Something that needs fixing",
+  "horror_use": "Message arrives / something is wrong UI pings; low failure notes are ominous.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:mechanical/mechanical-lock-heavy",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/mechanical/mechanical-lock-heavy.wav",
+  "source": "W",
+  "category": "mechanical",
+  "tags": [
+   "mechanical",
+   "lock",
+   "heavy",
+   "physical",
+   "natural"
+  ],
+  "duration_s": 0.46,
+  "description": "A deadbolt locking: pins turning, then a heavy clunk.",
+  "use": "Security and privacy moments: data locked, account secured, Unlocking a feature, A padlock icon closing",
+  "horror_use": "Deadbolt, latch, light switch, drawer, camera shutter.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:mechanical/mechanical-latch-heavy",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/mechanical/mechanical-latch-heavy.wav",
+  "source": "W",
+  "category": "mechanical",
+  "tags": [
+   "mechanical",
+   "latch",
+   "heavy",
+   "physical",
+   "natural"
+  ],
+  "duration_s": 0.19,
+  "description": "A door latch catching: a slide and a solid click home.",
+  "use": "A door, lid or panel closing, Something clicking securely into place, Locking a card or module in",
+  "horror_use": "Deadbolt, latch, light switch, drawer, camera shutter.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:mechanical/mechanical-switch-heavy",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/mechanical/mechanical-switch-heavy.wav",
+  "source": "W",
+  "category": "mechanical",
+  "tags": [
+   "mechanical",
+   "switch",
+   "heavy",
+   "physical",
+   "natural"
+  ],
+  "duration_s": 0.1,
+  "description": "A heavy switch thrown: a deep, solid clack.",
+  "use": "A setting switched on, Lights or power coming on, A physical-feeling toggle",
+  "horror_use": "Deadbolt, latch, light switch, drawer, camera shutter.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:mechanical/mechanical-slider-heavy",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/mechanical/mechanical-slider-heavy.wav",
+  "source": "W",
+  "category": "mechanical",
+  "tags": [
+   "mechanical",
+   "slider",
+   "heavy",
+   "physical",
+   "natural"
+  ],
+  "duration_s": 0.73,
+  "description": "A wooden drawer sliding shut.",
+  "use": "A drawer or panel sliding shut, A slider control moving to its end, Sliding a tray or card into place",
+  "horror_use": "Deadbolt, latch, light switch, drawer, camera shutter.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:mechanical/mechanical-shutter-heavy",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/mechanical/mechanical-shutter-heavy.wav",
+  "source": "W",
+  "category": "mechanical",
+  "tags": [
+   "mechanical",
+   "shutter",
+   "heavy",
+   "physical",
+   "natural"
+  ],
+  "duration_s": 0.18,
+  "description": "A camera's mirror and shutter: a fuller, slower ka-chunk.",
+  "use": "A screenshot or photo being taken, Capturing a moment, snapshot transitions, Camera icons",
+  "horror_use": "Deadbolt, latch, light switch, drawer, camera shutter.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:foley/foley-wood-touch",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/foley/foley-wood-touch.wav",
+  "source": "W",
+  "category": "foley",
+  "tags": [
+   "foley",
+   "wood",
+   "touch",
+   "material",
+   "natural"
+  ],
+  "duration_s": 0.13,
+  "description": "A knuckle knock on wood.",
+  "use": "Wooden objects and furniture, Knocking on a surface, Natural, crafted products",
+  "horror_use": "Small close-up noises: a knock on wood, cloth rustle, paper.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:foley/foley-wood-slide",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/foley/foley-wood-slide.wav",
+  "source": "W",
+  "category": "foley",
+  "tags": [
+   "foley",
+   "wood",
+   "slide",
+   "material",
+   "natural"
+  ],
+  "duration_s": 0.58,
+  "description": "Wood sliding on wood: a grainy rub.",
+  "use": "Wooden objects and furniture, Knocking on a surface, Natural, crafted products",
+  "horror_use": "Small close-up noises: a knock on wood, cloth rustle, paper.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:foley/foley-fabric-slide",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/foley/foley-fabric-slide.wav",
+  "source": "W",
+  "category": "foley",
+  "tags": [
+   "foley",
+   "fabric",
+   "slide",
+   "material",
+   "natural"
+  ],
+  "duration_s": 0.44,
+  "description": "A cloth swish, soft and airy.",
+  "use": "Clothing, bags and soft products, Gentle, human touches, Covers lifting",
+  "horror_use": "Small close-up noises: a knock on wood, cloth rustle, paper.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:foley/foley-paper-slide",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/foley/foley-paper-slide.wav",
+  "source": "W",
+  "category": "foley",
+  "tags": [
+   "foley",
+   "paper",
+   "slide",
+   "material",
+   "natural"
+  ],
+  "duration_s": 0.49,
+  "description": "Paper sliding across a desk: a soft, dry hiss.",
+  "use": "Documents, letters and invoices appearing, Pages turning or notes being handled, Paperwork and forms",
+  "horror_use": "Small close-up noises: a knock on wood, cloth rustle, paper.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:foley/foley-glass-touch",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/foley/foley-glass-touch.wav",
+  "source": "W",
+  "category": "foley",
+  "tags": [
+   "foley",
+   "glass",
+   "touch",
+   "material",
+   "natural"
+  ],
+  "duration_s": 0.47,
+  "description": "A glass clink that rings out.",
+  "use": "Glasses and bottles, Glass screens and panels, A toast or a clink of success",
+  "horror_use": "Small close-up noises: a knock on wood, cloth rustle, paper.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:everyday-props/props-drip",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/everyday-props/props-drip.wav",
+  "source": "W",
+  "category": "everyday-props",
+  "tags": [
+   "props",
+   "objects",
+   "foley",
+   "drip",
+   "water",
+   "natural"
+  ],
+  "duration_s": 1.42,
+  "description": "Water dripping into a basin: plink, plink.",
+  "use": "A leak, a drip, waste, Water, plumbing and saving water, Time passing slowly",
+  "horror_use": "Drip in a dark room, doorbell, page turn, splash.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:everyday-props/props-doorbell",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/everyday-props/props-doorbell.wav",
+  "source": "W",
+  "category": "everyday-props",
+  "tags": [
+   "props",
+   "objects",
+   "foley",
+   "doorbell",
+   "natural"
+  ],
+  "duration_s": 1.71,
+  "description": "A doorbell: two chime bars, ding and dong.",
+  "use": "Someone at the door: a visitor, a delivery, Opportunity knocking, Home and deliveries",
+  "horror_use": "Drip in a dark room, doorbell, page turn, splash.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:everyday-props/props-page-turn",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/everyday-props/props-page-turn.wav",
+  "source": "W",
+  "category": "everyday-props",
+  "tags": [
+   "props",
+   "objects",
+   "foley",
+   "page turn",
+   "natural"
+  ],
+  "duration_s": 0.54,
+  "description": "A page turning: lifted at the corner, swung over and falling flat.",
+  "use": "Turning to the next page or chapter, Reports, documents and guides, Moving on to the next step",
+  "horror_use": "Drip in a dark room, doorbell, page turn, splash.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:everyday-props/props-book-close",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/everyday-props/props-book-close.wav",
+  "source": "W",
+  "category": "everyday-props",
+  "tags": [
+   "props",
+   "objects",
+   "foley",
+   "book close",
+   "natural"
+  ],
+  "duration_s": 0.2,
+  "description": "A book closing: a puff of air and a thud of its cover.",
+  "use": "Closing a chapter or a case, Finished: done reading or learning, Education and books",
+  "horror_use": "Drip in a dark room, doorbell, page turn, splash.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:everyday-props/props-splash",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/everyday-props/props-splash.wav",
+  "source": "W",
+  "category": "everyday-props",
+  "tags": [
+   "props",
+   "objects",
+   "foley",
+   "splash",
+   "water",
+   "natural"
+  ],
+  "duration_s": 0.67,
+  "description": "Something dropping into water: a plop, a splash and drops falling back.",
+  "use": "Something dropping into water, Diving in, taking the plunge, Drinks, water and cleaning",
+  "horror_use": "Drip in a dark room, doorbell, page turn, splash.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:time/time-clock",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/time/time-clock.wav",
+  "source": "W",
+  "category": "time",
+  "tags": [
+   "time",
+   "clock",
+   "natural"
+  ],
+  "duration_s": 3.04,
+  "description": "A clock ticking: tick, tock, once a second.",
+  "use": "Time passing, waiting, Saving time, deadlines, schedules, Loop it under a scene",
+  "horror_use": "Ticking, countdowns, alarm: time-pressure beats.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:time/time-clock-fast",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/time/time-clock-fast.wav",
+  "source": "W",
+  "category": "time",
+  "tags": [
+   "time",
+   "clock",
+   "clock fast",
+   "natural"
+  ],
+  "duration_s": 2.53,
+  "description": "Fast, urgent ticking: twice a second.",
+  "use": "Time running out, urgency, A deadline approaching, Tension before a reveal",
+  "horror_use": "Ticking, countdowns, alarm: time-pressure beats.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:time/time-countdown",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/time/time-countdown.wav",
+  "source": "W",
+  "category": "time",
+  "tags": [
+   "time",
+   "clock",
+   "countdown",
+   "beep",
+   "321",
+   "digital"
+  ],
+  "duration_s": 3.6,
+  "description": "A countdown: three beeps a second apart, then a higher beep on go.",
+  "use": "3, 2, 1, go: launches and starts, Counting down to a reveal, Races and challenges",
+  "horror_use": "Ticking, countdowns, alarm: time-pressure beats.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:time/time-alarm",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/time/time-alarm.wav",
+  "source": "W",
+  "category": "time",
+  "tags": [
+   "time",
+   "clock",
+   "alarm",
+   "natural"
+  ],
+  "duration_s": 2.31,
+  "description": "An alarm clock ringing: a hammer rattling between two bells.",
+  "use": "Wake-up calls, reminders, A problem demanding attention, Starting the day",
+  "horror_use": "Ticking, countdowns, alarm: time-pressure beats.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:time/time-timer",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/time/time-timer.wav",
+  "source": "W",
+  "category": "time",
+  "tags": [
+   "time",
+   "clock",
+   "timer",
+   "natural"
+  ],
+  "duration_s": 1.1,
+  "description": "A timer finishing: a click and a bright ting-ting.",
+  "use": "Time's up, done, ready, Cooking and processes finishing, A task complete",
+  "horror_use": "Ticking, countdowns, alarm: time-pressure beats.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:keyboard/keyboard-typing-steady-medium",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/keyboard/keyboard-typing-steady-medium.wav",
+  "source": "W",
+  "category": "keyboard",
+  "tags": [
+   "keyboard",
+   "typing",
+   "key",
+   "steady",
+   "medium",
+   "natural"
+  ],
+  "duration_s": 1.53,
+  "description": "Steady typing, about a short phrase.",
+  "use": "Text being typed into a field or document, Typing that lasts about 1.6 seconds, Calm, deliberate typing: forms, documents",
+  "horror_use": "Typing for on-screen text, chat or terminal reveals.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:keyboard/keyboard-typing-quick-long",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/keyboard/keyboard-typing-quick-long.wav",
+  "source": "W",
+  "category": "keyboard",
+  "tags": [
+   "keyboard",
+   "typing",
+   "key",
+   "quick",
+   "long",
+   "natural"
+  ],
+  "duration_s": 3.15,
+  "description": "Quick typing for a full line of text.",
+  "use": "Text being typed into a field or document, Typing that lasts about 3.1 seconds, Fast, confident typing: search boxes, chat",
+  "horror_use": "Typing for on-screen text, chat or terminal reveals.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:keyboard/keyboard-return-firm",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/keyboard/keyboard-return-firm.wav",
+  "source": "W",
+  "category": "keyboard",
+  "tags": [
+   "keyboard",
+   "typing",
+   "key",
+   "return",
+   "firm",
+   "natural"
+  ],
+  "duration_s": 0.09,
+  "description": "A firm, decisive Return: send, submit, done.",
+  "use": "Pressing Enter to send, submit or search, The end of a typed line, A decisive keyboard moment",
+  "horror_use": "Typing for on-screen text, chat or terminal reveals.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:interface/click-toggle-off-firm",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/interface/click-toggle-off-firm.wav",
+  "source": "W",
+  "category": "interface",
+  "tags": [
+   "click",
+   "toggle off",
+   "firm",
+   "ui",
+   "interface",
+   "switch",
+   "toggle",
+   "natural"
+  ],
+  "duration_s": 0.05,
+  "description": "A firm switch off: a crisp tick and a low, solid snap.",
+  "use": "Turning a setting or feature off, A switch or checkbox going inactive, Disabling, muting, stopping",
+  "horror_use": "Clicks for UI/screen-recording scenes.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:interface/click-latch-firm",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/interface/click-latch-firm.wav",
+  "source": "W",
+  "category": "interface",
+  "tags": [
+   "click",
+   "latch",
+   "firm",
+   "ui",
+   "interface",
+   "switch",
+   "toggle",
+   "natural"
+  ],
+  "duration_s": 0.04,
+  "description": "A firm latch: a sharp, definite click with a metal tick.",
+  "use": "A push button locking in: record, power, select, A pen click: writing, signing, noting, Something set and held",
+  "horror_use": "Clicks for UI/screen-recording scenes.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:interface/click-button-firm",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/interface/click-button-firm.wav",
+  "source": "W",
+  "category": "interface",
+  "tags": [
+   "click",
+   "button",
+   "firm",
+   "ui",
+   "interface",
+   "natural"
+  ],
+  "duration_s": 0.02,
+  "description": "A firm, bright button click with a little snap.",
+  "use": "Pressing on-screen buttons, Submitting a form, Confirming a choice",
+  "horror_use": "Clicks for UI/screen-recording scenes.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:interface/click-mouse-medium",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/interface/click-mouse-medium.wav",
+  "source": "W",
+  "category": "interface",
+  "tags": [
+   "click",
+   "mouse",
+   "medium",
+   "ui",
+   "interface",
+   "natural"
+  ],
+  "duration_s": 0.09,
+  "description": "A natural mouse click: the press and its release.",
+  "use": "Mouse clicks in software demos, A cursor clicking a link or button, Selecting text or an item",
+  "horror_use": "Clicks for UI/screen-recording scenes.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:logo-stings/sting-bold-short",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/logo-stings/sting-bold-short.wav",
+  "source": "W",
+  "category": "logo-stings",
+  "tags": [
+   "sting",
+   "logo",
+   "reveal",
+   "signature",
+   "ending",
+   "musical",
+   "bold",
+   "short",
+   "natural"
+  ],
+  "duration_s": 1.71,
+  "description": "A bold sting: a quick pull of air into a deep drum, a knock and a struck chord.",
+  "use": "Energetic, confident brands, Big openings and launch films, A title card that should land hard",
+  "horror_use": "End/intro stings; bold and minimal fit a dark channel tag.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:logo-stings/sting-airy-long",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/logo-stings/sting-airy-long.wav",
+  "source": "W",
+  "category": "logo-stings",
+  "tags": [
+   "sting",
+   "logo",
+   "reveal",
+   "signature",
+   "ending",
+   "musical",
+   "airy",
+   "long",
+   "natural"
+  ],
+  "duration_s": 4.65,
+  "description": "An airy sting: air swelling slowly into a soft bell and glass tones that hang in a big room.",
+  "use": "Calm, caring brands: health, wellbeing, finance, Soft, elegant end cards, Reflective or hopeful endings",
+  "horror_use": "End/intro stings; bold and minimal fit a dark channel tag.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:logo-stings/sting-minimal-long",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/logo-stings/sting-minimal-long.wav",
+  "source": "W",
+  "category": "logo-stings",
+  "tags": [
+   "sting",
+   "logo",
+   "reveal",
+   "signature",
+   "ending",
+   "musical",
+   "minimal",
+   "long",
+   "natural"
+  ],
+  "duration_s": 2.22,
+  "description": "A minimal sting: a breath of air into a single bell over a soft low note.",
+  "use": "Understated, elegant brands, A quiet end card, Calm films where a big sting would jar",
+  "horror_use": "End/intro stings; bold and minimal fit a dark channel tag.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:logo-stings/sting-tech-short",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/logo-stings/sting-tech-short.wav",
+  "source": "W",
+  "category": "logo-stings",
+  "tags": [
+   "sting",
+   "logo",
+   "reveal",
+   "signature",
+   "ending",
+   "musical",
+   "tech",
+   "short",
+   "natural"
+  ],
+  "duration_s": 3.14,
+  "description": "A tech sting: a few data pips and a flick of glitch into a clean digital chord.",
+  "use": "Software, SaaS and tech brands, Product and feature launches, Data, AI and digital services",
+  "horror_use": "End/intro stings; bold and minimal fit a dark channel tag.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:writing-and-drawing/writing-pen-write",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/writing-and-drawing/writing-pen-write.wav",
+  "source": "W",
+  "category": "writing-and-drawing",
+  "tags": [
+   "writing",
+   "drawing",
+   "pen",
+   "write",
+   "handwriting",
+   "natural"
+  ],
+  "duration_s": 1.33,
+  "description": "A pen on paper, writing a word or two.",
+  "use": "Handwritten words appearing, Whiteboard and hand-drawn explainers, Notes, signatures and labels being written",
+  "horror_use": "Writing on screen/notes: pencil scribble, chalk.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:writing-and-drawing/writing-pencil-write",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/writing-and-drawing/writing-pencil-write.wav",
+  "source": "W",
+  "category": "writing-and-drawing",
+  "tags": [
+   "writing",
+   "drawing",
+   "pencil",
+   "write",
+   "handwriting",
+   "natural"
+  ],
+  "duration_s": 1.19,
+  "description": "A pencil on paper, writing a word or two.",
+  "use": "Handwritten words appearing, Whiteboard and hand-drawn explainers, Notes, signatures and labels being written",
+  "horror_use": "Writing on screen/notes: pencil scribble, chalk.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:writing-and-drawing/writing-scribble",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/writing-and-drawing/writing-scribble.wav",
+  "source": "W",
+  "category": "writing-and-drawing",
+  "tags": [
+   "writing",
+   "drawing",
+   "scribble",
+   "handwriting",
+   "natural"
+  ],
+  "duration_s": 1.0,
+  "description": "A quick, busy pencil scribble.",
+  "use": "Scribbling out a mistake, Busy brainstorming",
+  "horror_use": "Writing on screen/notes: pencil scribble, chalk.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:writing-and-drawing/writing-chalk-write",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/writing-and-drawing/writing-chalk-write.wav",
+  "source": "W",
+  "category": "writing-and-drawing",
+  "tags": [
+   "writing",
+   "drawing",
+   "chalk",
+   "write",
+   "handwriting",
+   "whiteboard",
+   "natural"
+  ],
+  "duration_s": 1.37,
+  "description": "Chalk on a blackboard, writing a word or two.",
+  "use": "Handwritten words appearing, Whiteboard and hand-drawn explainers, Notes, signatures and labels being written",
+  "horror_use": "Writing on screen/notes: pencil scribble, chalk.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:shimmers/shimmer-medium-soft",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/shimmers/shimmer-medium-soft.wav",
+  "source": "W",
+  "category": "shimmers",
+  "tags": [
+   "shimmer",
+   "sparkle",
+   "glint",
+   "reveal",
+   "magic",
+   "soft",
+   "medium",
+   "natural"
+  ],
+  "duration_s": 1.13,
+  "description": "A shimmer: a few soft, glassy glints that ring out gently.",
+  "use": "Gentle highlights: a feature, a benefit, a tick, Elements lighting up or being highlighted, A quick highlight",
+  "horror_use": "Soft magical tail; rarely horror, can mark a reveal.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:shimmers/shimmer-long-soft",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/shimmers/shimmer-long-soft.wav",
+  "source": "W",
+  "category": "shimmers",
+  "tags": [
+   "shimmer",
+   "sparkle",
+   "glint",
+   "reveal",
+   "magic",
+   "soft",
+   "long",
+   "natural"
+  ],
+  "duration_s": 1.92,
+  "description": "A long shimmer: a few soft, glassy glints that ring out gently.",
+  "use": "Gentle highlights: a feature, a benefit, a tick, Elements lighting up or being highlighted, A slow, lingering reveal",
+  "horror_use": "Soft magical tail; rarely horror, can mark a reveal.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:tones/tone-ding-low",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/tones/tone-ding-low.wav",
+  "source": "W",
+  "category": "tones",
+  "tags": [
+   "tone",
+   "ding",
+   "bell",
+   "low",
+   "note",
+   "musical",
+   "natural"
+  ],
+  "duration_s": 1.14,
+  "description": "A small bell's clear ding (G, low).",
+  "use": "Highlighting a key point, a feature or a benefit, A tick, an answer or a result appearing, An idea: the lightbulb moment",
+  "horror_use": "Single pings; a low ding works as an eerie tolling note.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:tones/tone-ding-mid",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/tones/tone-ding-mid.wav",
+  "source": "W",
+  "category": "tones",
+  "tags": [
+   "tone",
+   "ding",
+   "bell",
+   "mid",
+   "note",
+   "musical",
+   "natural"
+  ],
+  "duration_s": 1.06,
+  "description": "A small bell's clear ding (C, middle).",
+  "use": "Highlighting a key point, a feature or a benefit, A tick, an answer or a result appearing, An idea: the lightbulb moment",
+  "horror_use": "Single pings; a low ding works as an eerie tolling note.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:tones/tone-step-1",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/tones/tone-step-1.wav",
+  "source": "W",
+  "category": "tones",
+  "tags": [
+   "tone",
+   "step",
+   "marimba",
+   "step 1",
+   "note",
+   "musical",
+   "natural"
+  ],
+  "duration_s": 0.51,
+  "description": "Step 1 of 5: a soft marimba note (C), each one higher.",
+  "use": "Words, lines or list items appearing one by one: step 1 for the first, 2 for the second\u00e2\u20ac\u00a6, Bullet points and checklists building up, Icons or cards appearing in a row",
+  "horror_use": "Single pings; a low ding works as an eerie tolling note.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:pops/pop-small-in",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/pops/pop-small-in.wav",
+  "source": "W",
+  "category": "pops",
+  "tags": [
+   "pop",
+   "appear",
+   "small",
+   "natural"
+  ],
+  "duration_s": 0.04,
+  "description": "A tiny, bright pop that lifts as it appears.",
+  "use": "Elements appearing or scaling up into view, Icons, badges and stickers popping in, Points on a chart appearing",
+  "horror_use": "UI pops for text; low horror value.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:pops/pop-medium-out",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/pops/pop-medium-out.wav",
+  "source": "W",
+  "category": "pops",
+  "tags": [
+   "pop",
+   "disappear",
+   "medium",
+   "natural"
+  ],
+  "duration_s": 0.07,
+  "description": "A soft pop that falls away as something disappears.",
+  "use": "Elements disappearing or scaling down, Closing or dismissing something, Removing an item from a list",
+  "horror_use": "UI pops for text; low horror value.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:appear-and-vanish/appear-poof",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/appear-and-vanish/appear-poof.wav",
+  "source": "W",
+  "category": "appear-and-vanish",
+  "tags": [
+   "appear",
+   "disappear",
+   "reveal",
+   "poof",
+   "motion graphics",
+   "natural"
+  ],
+  "duration_s": 0.62,
+  "description": "A poof: something vanishing in a puff of smoke, a few glints as it clears.",
+  "use": "Something vanishing, magically, An icon or problem disappearing, A quick change of scene",
+  "horror_use": "Things appearing/vanishing: ghost appears, object disappears.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:appear-and-vanish/appear-dissolve",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/appear-and-vanish/appear-dissolve.wav",
+  "source": "W",
+  "category": "appear-and-vanish",
+  "tags": [
+   "appear",
+   "disappear",
+   "reveal",
+   "dissolve",
+   "motion graphics",
+   "natural"
+  ],
+  "duration_s": 1.15,
+  "description": "Something dissolving into fine particles that drift away.",
+  "use": "An element dissolving or breaking into particles, Problems or data fading away, Soft exits",
+  "horror_use": "Things appearing/vanishing: ghost appears, object disappears.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:appear-and-vanish/appear-materialise",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/appear-and-vanish/appear-materialise.wav",
+  "source": "W",
+  "category": "appear-and-vanish",
+  "tags": [
+   "appear",
+   "disappear",
+   "reveal",
+   "materialise",
+   "motion graphics",
+   "natural"
+  ],
+  "duration_s": 1.21,
+  "description": "Something materialising: particles gathering in and settling.",
+  "use": "An element appearing out of particles, A product or idea taking shape, Soft, magical entrances",
+  "horror_use": "Things appearing/vanishing: ghost appears, object disappears.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:shape-changes/transform-morph",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/shape-changes/transform-morph.wav",
+  "source": "W",
+  "category": "shape-changes",
+  "tags": [
+   "shape",
+   "transform",
+   "morph",
+   "motion graphics",
+   "natural"
+  ],
+  "duration_s": 0.8,
+  "description": "A soft, liquid morph: a shape reshaping itself.",
+  "use": "A shape morphing into another, Icons transforming, Liquid, playful transitions",
+  "horror_use": "Morphing/growing; rarely horror.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:shape-changes/transform-shrink",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/shape-changes/transform-shrink.wav",
+  "source": "W",
+  "category": "shape-changes",
+  "tags": [
+   "shape",
+   "transform",
+   "morph",
+   "shrink",
+   "motion graphics",
+   "natural"
+  ],
+  "duration_s": 0.6,
+  "description": "Something shrinking: air falling away, tucking in at the end.",
+  "use": "A shape or icon shrinking away, Reducing costs, size or effort, Something tucking into a smaller space",
+  "horror_use": "Morphing/growing; rarely horror.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:bounce-spin-zoom/move-zoom-in",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/bounce-spin-zoom/move-zoom-in.wav",
+  "source": "W",
+  "category": "bounce-spin-zoom",
+  "tags": [
+   "motion",
+   "zoom in",
+   "zoom",
+   "camera",
+   "animation",
+   "natural"
+  ],
+  "duration_s": 0.57,
+  "description": "Zooming in: air rushing nearer and rising to the moment it arrives.",
+  "use": "Zooming into a detail or a screen, Pushing in on a scene, Focusing on one thing",
+  "horror_use": "Zoom camera moves.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:bounce-spin-zoom/move-zoom-out",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/bounce-spin-zoom/move-zoom-out.wav",
+  "source": "W",
+  "category": "bounce-spin-zoom",
+  "tags": [
+   "motion",
+   "zoom out",
+   "zoom",
+   "camera",
+   "animation",
+   "natural"
+  ],
+  "duration_s": 0.55,
+  "description": "Zooming out: air falling away as it recedes.",
+  "use": "Zooming out to the bigger picture, Pulling back from a scene, Revealing the whole",
+  "horror_use": "Zoom camera moves.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:swipes/swipe-fast-firm",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/swipes/swipe-fast-firm.wav",
+  "source": "W",
+  "category": "swipes",
+  "tags": [
+   "swipe",
+   "ui",
+   "touch",
+   "screen",
+   "finger",
+   "glass",
+   "fast",
+   "firm",
+   "natural"
+  ],
+  "duration_s": 0.2,
+  "description": "A quick, definite swipe: a fingertip pressed and flicked across glass.",
+  "use": "Swiping between screens or photos, Dismissing a card or notification, Flicking through a carousel",
+  "horror_use": "Phone-screen swipes.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:swipes/swipe-medium-soft",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/swipes/swipe-medium-soft.wav",
+  "source": "W",
+  "category": "swipes",
+  "tags": [
+   "swipe",
+   "ui",
+   "touch",
+   "screen",
+   "finger",
+   "glass",
+   "medium",
+   "soft",
+   "natural"
+  ],
+  "duration_s": 0.29,
+  "description": "A soft fingertip swipe across a screen.",
+  "use": "Swiping a card across in an app demo, Moving between tabs or pages, Swipe-to-unlock and swipe-to-confirm",
+  "horror_use": "Phone-screen swipes.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:data/data-tick",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/data/data-tick.wav",
+  "source": "W",
+  "category": "data",
+  "tags": [
+   "data",
+   "tick",
+   "numbers",
+   "chart",
+   "natural"
+  ],
+  "duration_s": 0.02,
+  "description": "A single soft, woody tick: one step of a number changing.",
+  "use": "A number stepping up or down, Each value of a counter (repeat it, a little varied), Chart points appearing one by one",
+  "horror_use": "Numbers counting up/landing; stats on screen.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:data/data-countup-medium",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/data/data-countup-medium.wav",
+  "source": "W",
+  "category": "data",
+  "tags": [
+   "data",
+   "countup",
+   "medium",
+   "numbers",
+   "chart",
+   "natural"
+  ],
+  "duration_s": 1.22,
+  "description": "A count-up of about 1.2 seconds: ticks that speed up and settle.",
+  "use": "A statistic counting up to its value, A percentage climbing, A price or total adding up",
+  "horror_use": "Numbers counting up/landing; stats on screen.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:data/data-number-land",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/data/data-number-land.wav",
+  "source": "W",
+  "category": "data",
+  "tags": [
+   "data",
+   "land",
+   "numbers",
+   "chart",
+   "natural"
+  ],
+  "duration_s": 0.23,
+  "description": "A woody knock with a small, bright ping: a number landing.",
+  "use": "The final number of a count-up landing, A key figure appearing, A result confirmed",
+  "horror_use": "Numbers counting up/landing; stats on screen.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:money/money-register",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/money/money-register.wav",
+  "source": "W",
+  "category": "money",
+  "tags": [
+   "money",
+   "cash",
+   "payment",
+   "register",
+   "natural"
+  ],
+  "duration_s": 0.91,
+  "description": "A cash register: a key, the bell's ching and the drawer sliding open.",
+  "use": "A sale made, revenue in, Ka-ching: profit, pricing and offers, Shops and retail",
+  "horror_use": "Money: not a horror fit.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:money/money-coin-drop",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/money/money-coin-drop.wav",
+  "source": "W",
+  "category": "money",
+  "tags": [
+   "money",
+   "cash",
+   "payment",
+   "coin drop",
+   "coin",
+   "natural"
+  ],
+  "duration_s": 0.68,
+  "description": "A coin dropped on a table: it rings, bounces and rattles flat.",
+  "use": "A saving or a small payment, Tips, change, a coin of the realm, One coin landing on a graph or pile",
+  "horror_use": "Money: not a horror fit.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ },
+ {
+  "ref": "W:celebration/celebration-applause-small",
+  "abs_path": "D:/cluade-animations/studio/sfx/wyzowl/sounds/celebration/celebration-applause-small.wav",
+  "source": "W",
+  "category": "celebration",
+  "tags": [
+   "celebration",
+   "party",
+   "success",
+   "applause small",
+   "applause",
+   "clapping",
+   "crowd",
+   "natural"
+  ],
+  "duration_s": 2.94,
+  "description": "A few people applauding warmly.",
+  "use": "Praise for a person or a team, A small win or a milestone, A presentation or a demo ending",
+  "horror_use": "Cheer/applause; only for ironic contrast.",
+  "licence": "CC0 (credit not required; optional 'SFX Kit by Wyzowl')",
+  "guess": false,
+  "duplicate_paths": []
+ }
+]

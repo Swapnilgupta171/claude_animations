@@ -1,0 +1,243 @@
+{
+  "kit": 3,
+  "palette": "teal",
+  "warm_turn": {
+    "from_line": 8,
+    "to": "amber",
+    "over_lines": 3
+  },
+  "shots": [
+    {
+      "scene": "lineup",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "set": "library"
+      },
+      "beats": [
+        {
+          "on": "first",
+          "do": "glow",
+          "key": true
+        }
+      ],
+      "lines": [
+        0
+      ],
+      "role": "hook"
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "options": {
+        "items": [
+          "phone_up",
+          "clock"
+        ]
+      },
+      "beats": [
+        {
+          "on": "story",
+          "do": "open"
+        },
+        {
+          "on": "detail",
+          "do": "open2",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "dropped",
+          "do": "slump",
+          "key": true
+        },
+        {
+          "on": "explain",
+          "do": "light_on"
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "cost",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "quiet",
+          "do": "door_try",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "paranoia",
+          "label": "paranoid"
+        },
+        {
+          "show": "tag",
+          "on": "much",
+          "label": "too much"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "fact",
+      "scene": "inner_window",
+      "chapter": "what your body knows",
+      "cast": {
+        "me": "girl",
+        "other": "woman"
+      },
+      "beats": [
+        {
+          "on": "study",
+          "do": "open"
+        },
+        {
+          "on": "flinched",
+          "do": "thread_tangle",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "fact",
+      "scene": "umbrella",
+      "chapter": "what your body knows",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "first",
+          "do": "shelter_me",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "dots",
+          "on": "math"
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "stage",
+      "cast": {
+        "me": "girl"
+      },
+      "chapter": "what nobody tells you",
+      "beats": [
+        {
+          "on": "tells",
+          "do": "look_up",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "spotlight",
+          "on": "nobody"
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "scales",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "left": "heart",
+        "right": "stone"
+      },
+      "beats": [
+        {
+          "on": "protect",
+          "do": "weigh_mine",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "role": "warm",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "close",
+          "do": "door_close",
+          "key": true
+        },
+        {
+          "on": "door",
+          "do": "halo"
+        },
+        {
+          "on": "send",
+          "do": "smile"
+        }
+      ]
+    }
+  ]
+}

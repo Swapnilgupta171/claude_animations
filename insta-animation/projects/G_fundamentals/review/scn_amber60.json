@@ -1,0 +1,446 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "dusk",
+  "warm_turn": {
+    "from_line": 10,
+    "to": "amber",
+    "over_lines": 2,
+    "env": 0.6
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "overthinker",
+          "do": "light_on",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "fooled",
+          "label": "trust me"
+        },
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "overthinker",
+          "cross": true
+        }
+      ],
+      "path": [
+        {
+          "at": "other",
+          "size": "mid"
+        },
+        {
+          "on": "overthinker",
+          "at": "me",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "pinboard",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "cards": [
+          "face",
+          "clock",
+          "crack"
+        ]
+      },
+      "beats": [
+        {
+          "on": "games",
+          "do": "pin"
+        },
+        {
+          "on": "ahead",
+          "do": "pin2"
+        },
+        {
+          "on": "ending",
+          "do": "pin3"
+        },
+        {
+          "on": "happened",
+          "do": "connect",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "card",
+          "size": "close"
+        },
+        {
+          "on": "games",
+          "at": "card",
+          "size": "detail",
+          "dur": 0.9
+        },
+        {
+          "on": "ahead",
+          "at": "card2",
+          "size": "close",
+          "dur": 0.9
+        },
+        {
+          "on": "ending",
+          "at": "card3",
+          "size": "close",
+          "dur": 0.9
+        },
+        {
+          "on": "happened",
+          "at": "me",
+          "size": "mid",
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "options": {
+        "items": [
+          "clock",
+          "grip_cup"
+        ]
+      },
+      "beats": [
+        {
+          "on": "pause",
+          "do": "open"
+        },
+        {
+          "on": "smile",
+          "do": "open2",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "words",
+          "label": "i'm fine"
+        },
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "changed",
+          "cross": true
+        }
+      ],
+      "path": [
+        {
+          "at": "other",
+          "size": "close"
+        },
+        {
+          "on": "pause",
+          "at": "clue",
+          "size": "detail",
+          "dur": 0.8
+        },
+        {
+          "on": "smile",
+          "at": "clue2",
+          "size": "detail",
+          "dur": 0.8
+        },
+        {
+          "on": "story",
+          "at": "other",
+          "size": "close",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "awareness",
+          "do": "light_bright",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "paranoia",
+          "label": "paranoid"
+        },
+        {
+          "show": "tag",
+          "on": "awareness",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "role": "cost",
+      "scene": "home",
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "11:48",
+          "from": "PM \u00c2\u00b7 Sam",
+          "in": [
+            "you seem off today",
+            "did i do something?"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "why did you lie to me"
+        }
+      },
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "price",
+          "do": "slump",
+          "key": true
+        },
+        {
+          "on": "fights",
+          "do": "notify"
+        },
+        {
+          "on": "fights",
+          "do": "msgs",
+          "slow": 0.7
+        },
+        {
+          "on": "hurt",
+          "do": "weary"
+        }
+      ],
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "fights",
+          "at": "phone",
+          "size": "detail",
+          "after": 0.1,
+          "dur": 1.0
+        },
+        {
+          "on": "hurt",
+          "at": "me",
+          "size": "close",
+          "dur": 1.0
+        }
+      ]
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "role": "cost",
+      "scene": "home",
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "11:48",
+          "from": "PM \u00c2\u00b7 Sam",
+          "in": [
+            "you seem off today",
+            "did i do something?"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "why did you lie to me"
+        }
+      },
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "argue",
+          "do": "type_delete",
+          "slow": 0.7
+        },
+        {
+          "on": "quiet",
+          "do": "phone_flip",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "phone",
+          "size": "detail"
+        },
+        {
+          "on": "quiet",
+          "at": "me",
+          "size": "close",
+          "after": 0.2,
+          "dur": 1.0
+        },
+        {
+          "on": "away",
+          "at": "room",
+          "size": "wide",
+          "dur": 1.6
+        }
+      ],
+      "start": {
+        "msg": 2,
+        "dy": 30
+      },
+      "transition": "soft"
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "help",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "happy"
+        }
+      },
+      "start": {
+        "thread": 1
+      },
+      "beats": [
+        {
+          "on": "people",
+          "do": "thread_calm"
+        },
+        {
+          "on": "lines",
+          "do": "smile",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "read",
+          "label": "i'll tell you"
+        }
+      ],
+      "path": [
+        {
+          "at": "other",
+          "size": "mid"
+        },
+        {
+          "on": "lines",
+          "at": "me",
+          "size": "mid",
+          "dur": 1.0
+        }
+      ]
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "notice",
+          "do": "smile"
+        },
+        {
+          "on": "hide",
+          "do": "light_bright",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "dots",
+          "at": "top",
+          "on": "notice"
+        }
+      ]
+    }
+  ]
+}

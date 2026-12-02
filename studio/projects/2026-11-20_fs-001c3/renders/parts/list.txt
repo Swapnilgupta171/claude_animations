@@ -1,0 +1,7 @@
+file 'D:/cluade-animations/studio/projects/2026-11-20_fs-001c3/renders/parts/part00.mp4'
+file 'D:/cluade-animations/studio/projects/2026-11-20_fs-001c3/renders/parts/part01.mp4'
+file 'D:/cluade-animations/studio/projects/2026-11-20_fs-001c3/renders/parts/part02.mp4'
+file 'D:/cluade-animations/studio/projects/2026-11-20_fs-001c3/renders/parts/part03.mp4'
+file 'D:/cluade-animations/studio/projects/2026-11-20_fs-001c3/renders/parts/part04.mp4'
+file 'D:/cluade-animations/studio/projects/2026-11-20_fs-001c3/renders/parts/part05.mp4'
+file 'D:/cluade-animations/studio/projects/2026-11-20_fs-001c3/renders/parts/part06.mp4'

@@ -1,0 +1,103 @@
+{
+  "title": "The Pattern-Recognizing Empath",
+  "series": "intuition",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "lead": 0.1,
+  "outro": 2.0,
+  "gap": 0.3,
+  "music": "felt",
+  "cover": "They Said You Were *Wrong",
+  "cover_t": 2.0,
+  "lines": [
+    {
+      "text": "You said, something's off. They said, you're overthinking.",
+      "caps": "YOU SAID, | SOMETHING'S OFF. | THEY SAID, | YOU'RE *OVERTHINKING.",
+      "gap": 0.5
+    },
+    {
+      "text": "Three months later, you were right. Again.",
+      "caps": "THREE MONTHS LATER, | YOU WERE *RIGHT. | AGAIN.",
+      "gap": 0.4
+    },
+    {
+      "text": "Ever been called dramatic, then proven right? Stay.",
+      "caps": "EVER BEEN CALLED | *DRAMATIC, | THEN PROVEN RIGHT? | STAY.",
+      "gap": 0.4
+    },
+    {
+      "text": "I'll show you what you saw.",
+      "caps": "I'LL SHOW YOU | WHAT YOU | *SAW.",
+      "gap": 0.45
+    },
+    {
+      "text": "His story changed. Her smile stayed too long. His laugh landed late.",
+      "caps": "HIS STORY CHANGED. | HER SMILE STAYED | TOO LONG. | HIS LAUGH | LANDED *LATE.",
+      "gap": 0.4
+    },
+    {
+      "text": "Nobody else noticed. You couldn't unsee it.",
+      "caps": "NOBODY ELSE NOTICED. | YOU COULDN'T *UNSEE IT.",
+      "gap": 0.5
+    },
+    {
+      "text": "So why did nobody believe you?",
+      "caps": "SO WHY DID | NOBODY *BELIEVE YOU?",
+      "gap": 0.55
+    },
+    {
+      "text": "You said, don't trust that deal. They said negative. It collapsed.",
+      "caps": "YOU SAID, | DON'T TRUST THAT DEAL. | THEY SAID NEGATIVE. | IT *COLLAPSED.",
+      "gap": 0.45
+    },
+    {
+      "text": "You said, she's not okay. They said dramatic.",
+      "caps": "YOU SAID, | SHE'S NOT OKAY. | THEY SAID | *DRAMATIC.",
+      "gap": 0.45
+    },
+    {
+      "text": "Then she broke down. You had already called.",
+      "caps": "THEN SHE | BROKE DOWN. | YOU HAD | *ALREADY CALLED.",
+      "gap": 0.5
+    },
+    {
+      "text": "So why do you still doubt yourself?",
+      "caps": "SO WHY DO YOU | STILL *DOUBT YOURSELF?",
+      "gap": 0.55
+    },
+    {
+      "text": "You wait for proof. But proof arrives after the crash.",
+      "caps": "YOU WAIT | FOR PROOF. | BUT PROOF ARRIVES | *AFTER THE CRASH.",
+      "gap": 0.45
+    },
+    {
+      "text": "So you replay it at night. Was I imagining it?",
+      "caps": "SO YOU REPLAY IT | AT NIGHT. | WAS I | *IMAGINING IT?",
+      "gap": 0.5
+    },
+    {
+      "text": "You weren't imagining it. You weren't paranoid. You were early.",
+      "caps": "YOU WEREN'T | IMAGINING IT. | YOU WEREN'T PARANOID. | YOU WERE *EARLY.",
+      "gap": 0.55
+    },
+    {
+      "text": "Comment EARLY, and I'll send the checklist.",
+      "caps": "COMMENT *EARLY, | AND I'LL SEND | THE CHECKLIST."
+    }
+  ],
+  "sources": [
+    "Lived experience: adapted from creator Nate Gaffney's reel on empathy and pattern recognition (Instagram: https://www.instagram.com/reel/DccOgRZBmhB/), rewritten in channel voice",
+    "Cognitive empathy vs affective empathy: https://psychologytoday.com/sg/blog/empathic-intervision/202209/the-big-idea-no-more-cognitive-and-affective-empathy",
+    "Sensory processing sensitivity and sensing subtleties (Aron's DOES model): https://www.simplypsychology.org/highly-sensitive-persons-traits.html"
+  ],
+  "post": {
+    "caption": "They called you dramatic. Then it happened exactly how you said. 🤍\n\nComment EARLY and I'll send you the checklist.\n\nWhat's something you were told you were wrong about, until you weren't?",
+    "hashtags": [
+      "feltsense",
+      "empath",
+      "intuition",
+      "patternrecognition",
+      "highlysensitiveperson"
+    ]
+  }
+}

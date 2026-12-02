@@ -1,0 +1,292 @@
+{
+  "kit": 3,
+  "palette": "rose",
+  "warm_turn": {
+    "from_line": 7,
+    "to": "amber",
+    "over_lines": 3
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "shadow",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "childhood",
+          "do": "shadow_child",
+          "key": true
+        },
+        {
+          "on": "better",
+          "do": "shadow_hold"
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "bench",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "know",
+          "do": "thread_draw"
+        },
+        {
+          "on": "quiet",
+          "do": "cloud_in",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "chapter": "the reasons you give",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "stress",
+          "do": "look_up",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "card",
+          "on": "childhood",
+          "label": "his childhood"
+        },
+        {
+          "show": "card",
+          "on": "stress",
+          "label": "his stress"
+        },
+        {
+          "show": "card",
+          "on": "week",
+          "label": "bad week"
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "cost",
+      "scene": "cafe",
+      "chapter": "the reasons you give",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "explain",
+          "do": "lean_in",
+          "key": true
+        },
+        {
+          "on": "himself",
+          "do": "look_down",
+          "who": "other"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "explain",
+          "label": "he had it hard"
+        }
+      ]
+    },
+    {
+      "lines": [
+        4,
+        5
+      ],
+      "role": "fact",
+      "scene": "memory",
+      "chapter": "where it started",
+      "cast": {
+        "me": "child",
+        "other": {
+          "preset": "woman",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "moods",
+          "do": "cloud_in",
+          "who": "other"
+        },
+        {
+          "on": "safe",
+          "do": "light_on",
+          "key": true
+        },
+        {
+          "on": "parentification",
+          "do": "thread_draw"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "parentification",
+          "label": "little parent",
+          "at": "top"
+        }
+      ],
+      "at": "scene",
+      "move": "rest",
+      "capY": 1560
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "umbrella",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "wrong",
+          "do": "sad"
+        },
+        {
+          "on": "job",
+          "do": "shelter_other",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "job",
+          "label": "your job"
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "help",
+      "scene": "stage",
+      "chapter": "one more question",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "ask",
+          "do": "straighten",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "card",
+          "on": "one",
+          "label": "one more question"
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "chapter": "one more question",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "night": true
+      },
+      "beats": [
+        {
+          "on": "me",
+          "do": "cloud_in",
+          "key": true
+        },
+        {
+          "on": "feel",
+          "do": "look_up"
+        }
+      ]
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "warm",
+      "scene": "bench",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "understanding",
+          "do": "ease_all"
+        },
+        {
+          "on": "promise",
+          "do": "smile",
+          "key": true
+        },
+        {
+          "on": "always",
+          "do": "light_on"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "ring",
+          "on": "stay"
+        }
+      ]
+    }
+  ]
+}

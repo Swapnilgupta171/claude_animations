@@ -1,0 +1,184 @@
+{
+  "kit": 3,
+  "palette": "dusk",
+  "warm_turn": {
+    "from_line": 8,
+    "to": "red",
+    "over_lines": 3
+  },
+  "shots": [
+    {
+      "lines": [0],
+      "role": "hook",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": { "preset": "man", "mood": "calm" }
+      },
+      "beats": [
+        { "on": "person", "do": "thread_draw", "key": true }
+      ],
+      "symbols": [
+        { "show": "dots", "on": "empath", "at": "me" }
+      ]
+    },
+    {
+      "lines": [1, 2],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": { "preset": "man", "mood": "calm" }
+      },
+      "options": {
+        "items": ["clock", "cloud"]
+      },
+      "beats": [
+        { "on": "off", "do": "open", "key": true },
+        { "on": "micro-shifts", "do": "open2" }
+      ]
+    },
+    {
+      "lines": [3],
+      "role": "cost",
+      "chapter": "THE HIDDEN COST",
+      "scene": "stage",
+      "cast": {
+        "me": { "preset": "girl", "mood": "sad" }
+      },
+      "options": {
+        "crowd": 3,
+        "crowd_side": "around"
+      },
+      "beats": [
+        { "on": "paranoid", "do": "slump", "who": "me", "key": true }
+      ],
+      "symbols": [
+        { "show": "tag", "on": "paranoid", "label": "PARANOID", "at": "me" }
+      ]
+    },
+    {
+      "lines": [4],
+      "role": "cost",
+      "chapter": "THE HIDDEN COST",
+      "scene": "pinboard",
+      "cast": {
+        "me": { "preset": "girl", "mood": "sad" }
+      },
+      "options": {
+        "cards": ["face", "cloud", "crack", "heart"]
+      },
+      "beats": [
+        { "on": "gut", "do": "pin" },
+        { "on": "crash", "do": "thread_tangle", "key": true }
+      ],
+      "symbols": [
+        { "show": "hourglass", "on": "wait", "at": "me" }
+      ]
+    },
+    {
+      "lines": [5],
+      "role": "fact",
+      "chapter": "HOW IT WORKS",
+      "scene": "inner_window",
+      "cast": {
+        "me": "girl",
+        "other": "man"
+      },
+      "beats": [
+        { "on": "cognitive", "do": "open", "key": true },
+        { "on": "empathy", "do": "transfer" }
+      ],
+      "symbols": [
+        { "show": "card", "on": "cognitive", "label": "EMPATHY", "at": "me" },
+        { "show": "card", "on": "rapid", "label": "PATTERNS", "at": "me" }
+      ]
+    },
+    {
+      "lines": [6, 7],
+      "role": "fact",
+      "chapter": "HOW IT WORKS",
+      "scene": "pinboard",
+      "cast": {
+        "me": { "preset": "girl", "mood": "calm" }
+      },
+      "options": {
+        "cards": ["face", "cloud", "crack", "light"]
+      },
+      "beats": [
+        { "on": "connecting", "do": "connect", "key": true },
+        { "on": "maps", "do": "thread_calm" }
+      ],
+      "symbols": [
+        { "show": "dots", "on": "micro-cues", "at": "me" }
+      ]
+    },
+    {
+      "lines": [8],
+      "role": "help",
+      "chapter": "WHAT HELPS",
+      "scene": "mirror",
+      "cast": {
+        "me": { "preset": "girl", "mood": "calm" }
+      },
+      "beats": [
+        { "on": "permission", "do": "unfog", "key": true },
+        { "on": "detector", "do": "reflect_glow" }
+      ],
+      "symbols": [
+        { "show": "tag", "on": "need", "label": "PARANOID", "at": "me" },
+        { "show": "tag", "on": "permission", "label": "PARANOID", "cross": true, "at": "me" }
+      ]
+    },
+    {
+      "lines": [9],
+      "role": "help",
+      "chapter": "WHAT HELPS",
+      "scene": "road",
+      "cast": {
+        "me": "girl",
+        "other": "man"
+      },
+      "options": {
+        "mist": 0.5,
+        "sun": 0.3
+      },
+      "beats": [
+        { "on": "step", "do": "walk", "key": true },
+        { "on": "proves", "do": "clear" }
+      ],
+      "symbols": [
+        { "show": "ring", "on": "storm", "at": "me" }
+      ]
+    },
+    {
+      "lines": [10],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": { "preset": "girl", "mood": "calm" }
+      },
+      "beats": [
+        { "on": "quiet", "do": "smile", "who": "me" },
+        { "on": "clarity", "do": "light_bright", "who": "me", "key": true }
+      ]
+    },
+    {
+      "lines": [11],
+      "role": "warm",
+      "scene": "lineup",
+      "cast": {
+        "me": { "preset": "girl", "mood": "calm" }
+      },
+      "options": {
+        "set": "library"
+      },
+      "beats": [
+        { "on": "welcome", "do": "glow", "key": true },
+        { "on": "people", "do": "signals" }
+      ],
+      "symbols": [
+        { "show": "dots", "on": "people", "at": "me" }
+      ]
+    }
+  ]
+}

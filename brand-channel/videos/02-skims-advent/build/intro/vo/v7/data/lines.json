@@ -1,0 +1,37 @@
+{
+ "duration": 20.659,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "So here's the plan.",
+   "start": 0.1,
+   "end": 1.254
+  },
+  {
+   "i": 1,
+   "text": "First, how this whole thing fell apart, basically day by day.",
+   "start": 1.554,
+   "end": 5.297
+  },
+  {
+   "i": 2,
+   "text": "Then the one idea that explains all of it.",
+   "start": 5.597,
+   "end": 7.811
+  },
+  {
+   "i": 3,
+   "text": "Then eight brands that tried the same move: who got away with it, and who got cooked.",
+   "start": 8.111,
+   "end": 12.773
+  },
+  {
+   "i": 4,
+   "text": "And by the end, you'll have a four-question test you can use on literally anything that goes viral for its price.",
+   "start": 13.123,
+   "end": 19.759
+  }
+ ]
+}

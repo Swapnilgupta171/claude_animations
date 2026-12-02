@@ -1,0 +1,452 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "teal",
+ "warm_turn": {
+  "from_line": 10,
+  "to": "amber",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "cafe",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "empath",
+     "do": "light_on",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "at": "other",
+     "on": "almost",
+     "label": "you hurt ME"
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "mid"
+    },
+    {
+     "on": "empath",
+     "at": "me",
+     "size": "mid",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "role": "feel",
+   "scene": "details",
+   "cast": {
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "caught",
+     "do": "sob",
+     "who": "other",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "mid"
+    },
+    {
+     "on": "caught",
+     "at": "other",
+     "size": "close",
+     "dur": 0.6,
+     "ease": "snap"
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "role": "feel",
+   "scene": "stage",
+   "cast": {
+    "me": {
+     "preset": "man",
+     "start": {
+      "sob": 1,
+      "sad": 1
+     }
+    }
+   },
+   "options": {
+    "spot": true
+   },
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "hurt",
+     "label": "THE HURT ONE"
+    },
+    {
+     "show": "tag",
+     "on": "innocent",
+     "label": "INNOCENT"
+    },
+    {
+     "show": "tag",
+     "on": "real",
+     "label": "REAL EMPATH"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "role": "fact",
+   "scene": "split",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "fault",
+     "do": "sob",
+     "who": "other"
+    },
+    {
+     "on": "vanish",
+     "do": "sad"
+    },
+    {
+     "on": "sorry",
+     "do": "sob_off",
+     "who": "other",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "second",
+     "label": "i'm sorry",
+     "at": "top"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "role": "cost",
+   "scene": "portrait",
+   "cast": {
+    "me": "girl"
+   },
+   "beats": [
+    {
+     "on": "mistake",
+     "do": "sad"
+    },
+    {
+     "on": "guilt",
+     "do": "look_down",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "guilt",
+     "label": "YOUR FAULT"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "cost",
+   "scene": "cafe",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "man",
+     "start": {
+      "sob": 1,
+      "sad": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "feeling",
+     "do": "thread_draw"
+    },
+    {
+     "on": "forget",
+     "do": "thread_tangle",
+     "key": true
+    },
+    {
+     "on": "did",
+     "do": "clouds_stack"
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "mid"
+    },
+    {
+     "on": "forget",
+     "at": "me",
+     "size": "mid",
+     "dur": 1.0,
+     "ease": "soft"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "fact",
+   "scene": "stage",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "start": {
+      "sob": 1,
+      "sad": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "everything",
+     "do": "light_on"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "at": "other",
+     "on": "empath",
+     "label": "REAL EMPATH"
+    },
+    {
+     "show": "tag",
+     "at": "other",
+     "on": "missing",
+     "cross": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "role": "fact",
+   "scene": "scales",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "start": {
+      "sob": 1,
+      "sad": 1
+     }
+    }
+   },
+   "options": {
+    "left": "crack",
+    "right": "tear"
+   },
+   "beats": [
+    {
+     "on": "heavy",
+     "do": "weigh_mine",
+     "key": true
+    },
+    {
+     "on": "loud",
+     "do": "tears_land"
+    },
+    {
+     "on": "nothing",
+     "do": "light_on"
+    }
+   ],
+   "path": [
+    {
+     "at": "beam",
+     "size": "wide"
+    },
+    {
+     "on": "loud",
+     "at": "theirs",
+     "size": "mid",
+     "dur": 0.8
+    },
+    {
+     "on": "nothing",
+     "at": "beam",
+     "size": "wide",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "role": "help",
+   "scene": "stage",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "hand",
+     "do": "step_in"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "stop",
+     "label": "YOUR FAULT"
+    },
+    {
+     "show": "tag",
+     "on": "guilt",
+     "gone": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "role": "warm",
+   "scene": "bench",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "kind",
+     "do": "open_smile",
+     "key": true
+    },
+    {
+     "on": "act",
+     "do": "sob",
+     "who": "other"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "at": "other",
+     "on": "buy",
+     "label": "you hurt ME"
+    },
+    {
+     "show": "bubble",
+     "at": "other",
+     "on": "act",
+     "cross": true
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    },
+    {
+     "on": "act",
+     "at": "gap",
+     "size": "wide",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "role": "warm",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "weakness",
+     "do": "smile"
+    },
+    {
+     "on": "knew",
+     "do": "light_bright",
+     "key": true
+    },
+    {
+     "on": "knew",
+     "do": "halo"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "heart",
+     "on": "heart"
+    }
+   ]
+  }
+ ]
+}

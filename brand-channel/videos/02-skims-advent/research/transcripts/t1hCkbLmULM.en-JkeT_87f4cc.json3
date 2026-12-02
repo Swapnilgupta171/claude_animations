@@ -1,0 +1,3693 @@
+{
+  "wireMagic": "pb3",
+  "pens": [ {
+  
+  } ],
+  "wsWinStyles": [ {
+  
+  }, {
+    "juJustifCode": 0
+  } ],
+  "wpWinPositions": [ {
+  
+  }, {
+    "apPoint": 7,
+    "ahHorPos": 50,
+    "avVerPos": 99,
+    "rcRows": 1,
+    "ccCols": 31
+  } ],
+  "events": [ {
+    "tStartMs": 2669,
+    "dDurationMs": 500,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 2836,
+    "dDurationMs": 1067,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " G",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "OW",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "NS",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " T",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "O ",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "EM",
+      "tOffsetMs": 233
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 267
+    } ]
+  }, {
+    "tStartMs": 3169,
+    "dDurationMs": 601,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 3336,
+    "dDurationMs": 1301,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "A "
+    }, {
+      "utf8": "LI",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "TT",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "LE",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " B",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "IT",
+      "tOffsetMs": 167
+    }, {
+      "utf8": " O",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "F ",
+      "tOffsetMs": 234
+    }, {
+      "utf8": "A ",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "RO",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "CK",
+      "tOffsetMs": 334
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 367
+    } ]
+  }, {
+    "tStartMs": 3770,
+    "dDurationMs": 734,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 3937,
+    "dDurationMs": 1868,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "LI"
+    }, {
+      "utf8": "KE",
+      "tOffsetMs": 33
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "A ",
+      "tOffsetMs": 233
+    }, {
+      "utf8": "RO",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "CK",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "IN",
+      "tOffsetMs": 333
+    }, {
+      "utf8": "G ",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "ST",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "OO",
+      "tOffsetMs": 434
+    }, {
+      "utf8": "L.",
+      "tOffsetMs": 467
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 500
+    } ]
+  }, {
+    "tStartMs": 4504,
+    "dDurationMs": 1168,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 4671,
+    "dDurationMs": 2202,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " W",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "AR",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "GE",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "TT",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "IN",
+      "tOffsetMs": 233
+    }, {
+      "utf8": "G ",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "US",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "ED",
+      "tOffsetMs": 334
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "TO",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 734
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 767
+    }, {
+      "utf8": "EM",
+      "tOffsetMs": 801
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 934
+    } ]
+  }, {
+    "tStartMs": 5672,
+    "dDurationMs": 1068,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 5839,
+    "dDurationMs": 5305,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "WH"
+    }, {
+      "utf8": "O ",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "CA",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "RE",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "S?",
+      "tOffsetMs": 834
+    } ]
+  }, {
+    "tStartMs": 6740,
+    "dDurationMs": 4271,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 6906,
+    "dDurationMs": 4805,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "WE"
+    }, {
+      "utf8": "LL",
+      "tOffsetMs": 34
+    }, {
+      "utf8": ", ",
+      "tOffsetMs": 1602
+    }, {
+      "utf8": "NO",
+      "tOffsetMs": 1635
+    }, {
+      "utf8": "W,",
+      "tOffsetMs": 1669
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1735
+    }, {
+      "utf8": "AR",
+      "tOffsetMs": 1769
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 1802
+    }, {
+      "utf8": "YO",
+      "tOffsetMs": 1836
+    }, {
+      "utf8": "U ",
+      "tOffsetMs": 2269
+    }, {
+      "utf8": "AN",
+      "tOffsetMs": 2303
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 2736
+    }, {
+      "utf8": "AD",
+      "tOffsetMs": 2770
+    }, {
+      "utf8": "VE",
+      "tOffsetMs": 2803
+    }, {
+      "utf8": "NT",
+      "tOffsetMs": 3871
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 4038
+    } ]
+  }, {
+    "tStartMs": 11011,
+    "dDurationMs": 567,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 11177,
+    "dDurationMs": 2036,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "CA"
+    }, {
+      "utf8": "LE",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "AR",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "GU",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "Y?",
+      "tOffsetMs": 334
+    } ]
+  }, {
+    "tStartMs": 11578,
+    "dDurationMs": 1501,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 11745,
+    "dDurationMs": 3136,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " S",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "OM",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "EO",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "NE",
+      "tOffsetMs": 133
+    }, {
+      "utf8": " A",
+      "tOffsetMs": 166
+    }, {
+      "utf8": "SK",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "ED",
+      "tOffsetMs": 233
+    }, {
+      "utf8": " M",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 1067
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 1101
+    }, {
+      "utf8": "AT",
+      "tOffsetMs": 1134
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1268
+    } ]
+  }, {
+    "tStartMs": 13079,
+    "dDurationMs": 1669,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 13246,
+    "dDurationMs": 3103,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "EA"
+    }, {
+      "utf8": "RL",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "IE",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "R,",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "WH",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "O ",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "IS",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "N'",
+      "tOffsetMs": 434
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 501
+    }, {
+      "utf8": "AN",
+      "tOffsetMs": 534
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1235
+    }, {
+      "utf8": "AD",
+      "tOffsetMs": 1268
+    }, {
+      "utf8": "VE",
+      "tOffsetMs": 1301
+    }, {
+      "utf8": "NT",
+      "tOffsetMs": 1335
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1435
+    } ]
+  }, {
+    "tStartMs": 14748,
+    "dDurationMs": 1468,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 14914,
+    "dDurationMs": 3971,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "CA"
+    }, {
+      "utf8": "LE",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "AR",
+      "tOffsetMs": 101
+    }, {
+      "utf8": " G",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "UY",
+      "tOffsetMs": 167
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 434
+    }, {
+      "utf8": "OR",
+      "tOffsetMs": 468
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 601
+    }, {
+      "utf8": "GA",
+      "tOffsetMs": 634
+    }, {
+      "utf8": "LL",
+      "tOffsetMs": 668
+    }, {
+      "utf8": "ON",
+      "tOffsetMs": 701
+    }, {
+      "utf8": "?",
+      "tOffsetMs": 1235
+    } ]
+  }, {
+    "tStartMs": 16216,
+    "dDurationMs": 2035,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 16383,
+    "dDurationMs": 4371,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "WH",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "EN",
+      "tOffsetMs": 133
+    }, {
+      "utf8": " W",
+      "tOffsetMs": 166
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 900
+    }, {
+      "utf8": "WE",
+      "tOffsetMs": 934
+    }, {
+      "utf8": "RE",
+      "tOffsetMs": 967
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1434
+    }, {
+      "utf8": "YO",
+      "tOffsetMs": 1468
+    }, {
+      "utf8": "UN",
+      "tOffsetMs": 1501
+    }, {
+      "utf8": "G ",
+      "tOffsetMs": 1601
+    }, {
+      "utf8": "WE",
+      "tOffsetMs": 1635
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1701
+    }, {
+      "utf8": "WO",
+      "tOffsetMs": 1735
+    }, {
+      "utf8": "UL",
+      "tOffsetMs": 1768
+    }, {
+      "utf8": "D ",
+      "tOffsetMs": 1801
+    } ]
+  }, {
+    "tStartMs": 18251,
+    "dDurationMs": 1969,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 18918,
+    "dDurationMs": 3104,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "GE"
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "EM",
+      "tOffsetMs": 201
+    }, {
+      "utf8": " F",
+      "tOffsetMs": 234
+    }, {
+      "utf8": "RO",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "M ",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 401
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 534
+    }, {
+      "utf8": "GR",
+      "tOffsetMs": 568
+    }, {
+      "utf8": "OC",
+      "tOffsetMs": 601
+    }, {
+      "utf8": "ER",
+      "tOffsetMs": 634
+    }, {
+      "utf8": "Y ",
+      "tOffsetMs": 1068
+    }, {
+      "utf8": "ST",
+      "tOffsetMs": 1102
+    }, {
+      "utf8": "OR",
+      "tOffsetMs": 1135
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 1235
+    } ]
+  }, {
+    "tStartMs": 20220,
+    "dDurationMs": 1668,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 20787,
+    "dDurationMs": 2069,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "WI"
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 33
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 701
+    }, {
+      "utf8": "LI",
+      "tOffsetMs": 734
+    }, {
+      "utf8": "TT",
+      "tOffsetMs": 767
+    }, {
+      "utf8": "LE",
+      "tOffsetMs": 801
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 834
+    }, {
+      "utf8": "CH",
+      "tOffsetMs": 867
+    }, {
+      "utf8": "OC",
+      "tOffsetMs": 901
+    }, {
+      "utf8": "OL",
+      "tOffsetMs": 934
+    }, {
+      "utf8": "AT",
+      "tOffsetMs": 968
+    }, {
+      "utf8": "ES",
+      "tOffsetMs": 1001
+    }, {
+      "utf8": ". ",
+      "tOffsetMs": 1034
+    } ]
+  }, {
+    "tStartMs": 21888,
+    "dDurationMs": 834,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 22055,
+    "dDurationMs": 2202,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "OP",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "EN",
+      "tOffsetMs": 334
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 434
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 467
+    }, {
+      "utf8": "WI",
+      "tOffsetMs": 500
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 534
+    }, {
+      "utf8": "OW",
+      "tOffsetMs": 567
+    }, {
+      "utf8": ". ",
+      "tOffsetMs": 600
+    } ]
+  }, {
+    "tStartMs": 22722,
+    "dDurationMs": 1402,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 22889,
+    "dDurationMs": 3737,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "RI",
+      "tOffsetMs": 334
+    }, {
+      "utf8": "GH",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "T,",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 868
+    }, {
+      "utf8": "OP",
+      "tOffsetMs": 901
+    }, {
+      "utf8": "EN",
+      "tOffsetMs": 934
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 968
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 1001
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 1034
+    }, {
+      "utf8": "WI",
+      "tOffsetMs": 1068
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 1101
+    }, {
+      "utf8": "OW",
+      "tOffsetMs": 1135
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 1168
+    } ]
+  }, {
+    "tStartMs": 24124,
+    "dDurationMs": 2335,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 24290,
+    "dDurationMs": 3971,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "TH"
+    }, {
+      "utf8": "ER",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "WA",
+      "tOffsetMs": 101
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "ON",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 668
+    }, {
+      "utf8": "IN",
+      "tOffsetMs": 701
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 835
+    }, {
+      "utf8": "LI",
+      "tOffsetMs": 868
+    }, {
+      "utf8": "KE",
+      "tOffsetMs": 901
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1402
+    }, {
+      "utf8": "AS",
+      "tOffsetMs": 1435
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1535
+    }, {
+      "utf8": "A ",
+      "tOffsetMs": 1936
+    }, {
+      "utf8": "MU",
+      "tOffsetMs": 1969
+    }, {
+      "utf8": "G,",
+      "tOffsetMs": 2036
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 2103
+    } ]
+  }, {
+    "tStartMs": 26459,
+    "dDurationMs": 1669,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 26659,
+    "dDurationMs": 2236,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ON"
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 101
+    }, {
+      "utf8": "--",
+      "tOffsetMs": 434
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 935
+    }, {
+      "utf8": "I ",
+      "tOffsetMs": 1035
+    }, {
+      "utf8": "CO",
+      "tOffsetMs": 1068
+    }, {
+      "utf8": "UL",
+      "tOffsetMs": 1102
+    }, {
+      "utf8": "DN",
+      "tOffsetMs": 1135
+    }, {
+      "utf8": "'T",
+      "tOffsetMs": 1168
+    }, {
+      "utf8": " W",
+      "tOffsetMs": 1202
+    }, {
+      "utf8": "AI",
+      "tOffsetMs": 1235
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 1268
+    }, {
+      "utf8": "FO",
+      "tOffsetMs": 1302
+    }, {
+      "utf8": "R ",
+      "tOffsetMs": 1335
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 1369
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 1402
+    } ]
+  }, {
+    "tStartMs": 28128,
+    "dDurationMs": 367,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 28294,
+    "dDurationMs": 1802,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "CA"
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "ON",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "E.",
+      "tOffsetMs": 101
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 134
+    } ]
+  }, {
+    "tStartMs": 28495,
+    "dDurationMs": 1468,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 28928,
+    "dDurationMs": 2203,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 534
+    }, {
+      "utf8": "YE",
+      "tOffsetMs": 568
+    }, {
+      "utf8": "S,",
+      "tOffsetMs": 601
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 634
+    }, {
+      "utf8": "VE",
+      "tOffsetMs": 668
+    }, {
+      "utf8": "RY",
+      "tOffsetMs": 701
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 801
+    }, {
+      "utf8": "SI",
+      "tOffsetMs": 835
+    }, {
+      "utf8": "MP",
+      "tOffsetMs": 868
+    }, {
+      "utf8": "LE",
+      "tOffsetMs": 901
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 935
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 968
+    } ]
+  }, {
+    "tStartMs": 29963,
+    "dDurationMs": 767,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 30130,
+    "dDurationMs": 3270,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "RI",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "GH",
+      "tOffsetMs": 166
+    }, {
+      "utf8": "T?",
+      "tOffsetMs": 533
+    } ]
+  }, {
+    "tStartMs": 30730,
+    "dDurationMs": 1935,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 31164,
+    "dDurationMs": 2769,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "NO"
+    }, {
+      "utf8": "W ",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "EY",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " H",
+      "tOffsetMs": 234
+    }, {
+      "utf8": "AV",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 601
+    }, {
+      "utf8": "AL",
+      "tOffsetMs": 634
+    }, {
+      "utf8": "L ",
+      "tOffsetMs": 767
+    }, {
+      "utf8": "SO",
+      "tOffsetMs": 801
+    }, {
+      "utf8": "RT",
+      "tOffsetMs": 834
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 1268
+    }, {
+      "utf8": "OF",
+      "tOffsetMs": 1301
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1435
+    } ]
+  }, {
+    "tStartMs": 32665,
+    "dDurationMs": 1135,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 33433,
+    "dDurationMs": 1735,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "AD"
+    }, {
+      "utf8": "VE",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "NT",
+      "tOffsetMs": 67
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "CA",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "LE",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "AR",
+      "tOffsetMs": 233
+    }, {
+      "utf8": "S.",
+      "tOffsetMs": 267
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 300
+    } ]
+  }, {
+    "tStartMs": 33800,
+    "dDurationMs": 400,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 33967,
+    "dDurationMs": 3070,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "YE",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "AH",
+      "tOffsetMs": 100
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 133
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 167
+    } ]
+  }, {
+    "tStartMs": 34200,
+    "dDurationMs": 2236,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 35201,
+    "dDurationMs": 6073,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "IN",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "CL",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "UD",
+      "tOffsetMs": 201
+    }, {
+      "utf8": "IN",
+      "tOffsetMs": 234
+    }, {
+      "utf8": "G ",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "KI",
+      "tOffsetMs": 301
+    }, {
+      "utf8": "M ",
+      "tOffsetMs": 935
+    }, {
+      "utf8": "KA",
+      "tOffsetMs": 968
+    }, {
+      "utf8": "RD",
+      "tOffsetMs": 1001
+    }, {
+      "utf8": "AS",
+      "tOffsetMs": 1035
+    }, {
+      "utf8": "HI",
+      "tOffsetMs": 1068
+    }, {
+      "utf8": "AN",
+      "tOffsetMs": 1101
+    }, {
+      "utf8": "'S",
+      "tOffsetMs": 1135
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1168
+    } ]
+  }, {
+    "tStartMs": 36436,
+    "dDurationMs": 4705,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 37070,
+    "dDurationMs": 4905,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "SK"
+    }, {
+      "utf8": "IM",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "BR",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "AN",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "D ",
+      "tOffsetMs": 1535
+    }, {
+      "utf8": "IS",
+      "tOffsetMs": 1568
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1668
+    }, {
+      "utf8": "MA",
+      "tOffsetMs": 1702
+    }, {
+      "utf8": "KI",
+      "tOffsetMs": 1735
+    }, {
+      "utf8": "NG",
+      "tOffsetMs": 1768
+    }, {
+      "utf8": " -",
+      "tOffsetMs": 1802
+    }, {
+      "utf8": "-",
+      "tOffsetMs": 3003
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 3804
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 3837
+    }, {
+      "utf8": "EY",
+      "tOffsetMs": 3870
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 4004
+    } ]
+  }, {
+    "tStartMs": 41141,
+    "dDurationMs": 700,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 41307,
+    "dDurationMs": 2303,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "TR"
+    }, {
+      "utf8": "AI",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "TD",
+      "tOffsetMs": 67
+    }, {
+      "utf8": " C",
+      "tOffsetMs": 101
+    }, {
+      "utf8": "RE",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "AT",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "ED",
+      "tOffsetMs": 201
+    }, {
+      "utf8": " T",
+      "tOffsetMs": 234
+    }, {
+      "utf8": "HE",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "IR",
+      "tOffsetMs": 301
+    }, {
+      "utf8": " O",
+      "tOffsetMs": 334
+    }, {
+      "utf8": "WN",
+      "tOffsetMs": 367
+    }, {
+      "utf8": " A",
+      "tOffsetMs": 401
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 434
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 468
+    } ]
+  }, {
+    "tStartMs": 41841,
+    "dDurationMs": 1202,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 42008,
+    "dDurationMs": 3971,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "UN"
+    }, {
+      "utf8": "FO",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "RT",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "UN",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "AT",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "EL",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "Y ",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "IT",
+      "tOffsetMs": 234
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "WE",
+      "tOffsetMs": 401
+    }, {
+      "utf8": "NT",
+      "tOffsetMs": 434
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 501
+    }, {
+      "utf8": "VI",
+      "tOffsetMs": 534
+    }, {
+      "utf8": "RA",
+      "tOffsetMs": 567
+    }, {
+      "utf8": "L ",
+      "tOffsetMs": 801
+    }, {
+      "utf8": "FO",
+      "tOffsetMs": 834
+    }, {
+      "utf8": "R ",
+      "tOffsetMs": 968
+    } ]
+  }, {
+    "tStartMs": 43043,
+    "dDurationMs": 2202,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 43643,
+    "dDurationMs": 4671,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "AL"
+    }, {
+      "utf8": "L ",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 1235
+    }, {
+      "utf8": "WR",
+      "tOffsetMs": 1268
+    }, {
+      "utf8": "ON",
+      "tOffsetMs": 1301
+    }, {
+      "utf8": "G ",
+      "tOffsetMs": 1368
+    }, {
+      "utf8": "RE",
+      "tOffsetMs": 1402
+    }, {
+      "utf8": "AS",
+      "tOffsetMs": 1435
+    }, {
+      "utf8": "ON",
+      "tOffsetMs": 1468
+    }, {
+      "utf8": "S.",
+      "tOffsetMs": 1502
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1535
+    } ]
+  }, {
+    "tStartMs": 45245,
+    "dDurationMs": 2636,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 46012,
+    "dDurationMs": 6774,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "$1",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "48",
+      "tOffsetMs": 134
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 434
+    }, {
+      "utf8": "IT",
+      "tOffsetMs": 467
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 567
+    }, {
+      "utf8": "CO",
+      "tOffsetMs": 601
+    }, {
+      "utf8": "ST",
+      "tOffsetMs": 634
+    }, {
+      "utf8": "S,",
+      "tOffsetMs": 667
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 934
+    }, {
+      "utf8": "FI",
+      "tOffsetMs": 968
+    }, {
+      "utf8": "RS",
+      "tOffsetMs": 1001
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 1368
+    }, {
+      "utf8": "OF",
+      "tOffsetMs": 1635
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1735
+    }, {
+      "utf8": "AL",
+      "tOffsetMs": 1769
+    }, {
+      "utf8": "L.",
+      "tOffsetMs": 1802
+    } ]
+  }, {
+    "tStartMs": 47881,
+    "dDurationMs": 4771,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 48348,
+    "dDurationMs": 4805,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "IT"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "PR",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "OM",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "IS",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "ED",
+      "tOffsetMs": 200
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 934
+    }, {
+      "utf8": "A ",
+      "tOffsetMs": 1068
+    }, {
+      "utf8": "MI",
+      "tOffsetMs": 1101
+    }, {
+      "utf8": "X ",
+      "tOffsetMs": 1768
+    }, {
+      "utf8": "OF",
+      "tOffsetMs": 4071
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 4171
+    }, {
+      "utf8": "FU",
+      "tOffsetMs": 4204
+    }, {
+      "utf8": "N ",
+      "tOffsetMs": 4237
+    } ]
+  }, {
+    "tStartMs": 52652,
+    "dDurationMs": 367,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 52819,
+    "dDurationMs": 1001,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "SU"
+    }, {
+      "utf8": "RP",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "RI",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "SE",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "S.",
+      "tOffsetMs": 133
+    } ]
+  }, {
+    "tStartMs": 53019,
+    "dDurationMs": 667,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 53186,
+    "dDurationMs": 3537,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "BU"
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "IT",
+      "tOffsetMs": 67
+    }, {
+      "utf8": " D",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "IS",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "AP",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "PO",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "IN",
+      "tOffsetMs": 234
+    }, {
+      "utf8": "TE",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "D ",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "BU",
+      "tOffsetMs": 334
+    }, {
+      "utf8": "YE",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "RS",
+      "tOffsetMs": 400
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 434
+    } ]
+  }, {
+    "tStartMs": 53686,
+    "dDurationMs": 2903,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 53853,
+    "dDurationMs": 3537,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "BE"
+    }, {
+      "utf8": "CA",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "US",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 1035
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 1068
+    }, {
+      "utf8": "E",
+      "tOffsetMs": 2236
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 2336
+    }, {
+      "utf8": "FU",
+      "tOffsetMs": 2369
+    }, {
+      "utf8": "N ",
+      "tOffsetMs": 2403
+    }, {
+      "utf8": "SU",
+      "tOffsetMs": 2436
+    }, {
+      "utf8": "RP",
+      "tOffsetMs": 2469
+    }, {
+      "utf8": "RI",
+      "tOffsetMs": 2503
+    }, {
+      "utf8": "SE",
+      "tOffsetMs": 2536
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 2570
+    }, {
+      "utf8": "WE",
+      "tOffsetMs": 2603
+    }, {
+      "utf8": "RE",
+      "tOffsetMs": 2636
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 2670
+    } ]
+  }, {
+    "tStartMs": 56589,
+    "dDurationMs": 668,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 56756,
+    "dDurationMs": 1535,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "HA"
+    }, {
+      "utf8": "IR",
+      "tOffsetMs": 34
+    }, {
+      "utf8": " T",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "IE",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "S,",
+      "tOffsetMs": 134
+    }, {
+      "utf8": " B",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "OB",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "BY",
+      "tOffsetMs": 234
+    }, {
+      "utf8": " P",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "IN",
+      "tOffsetMs": 301
+    }, {
+      "utf8": "S,",
+      "tOffsetMs": 334
+    }, {
+      "utf8": " K",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "EY",
+      "tOffsetMs": 401
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 434
+    } ]
+  }, {
+    "tStartMs": 57257,
+    "dDurationMs": 901,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 57424,
+    "dDurationMs": 1501,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "CH"
+    }, {
+      "utf8": "AI",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "NS",
+      "tOffsetMs": 66
+    }, {
+      "utf8": ", ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "A ",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "LI",
+      "tOffsetMs": 166
+    }, {
+      "utf8": "TT",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "LE",
+      "tOffsetMs": 233
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 467
+    }, {
+      "utf8": "ST",
+      "tOffsetMs": 500
+    }, {
+      "utf8": "UF",
+      "tOffsetMs": 533
+    }, {
+      "utf8": "FE",
+      "tOffsetMs": 567
+    }, {
+      "utf8": "D ",
+      "tOffsetMs": 667
+    } ]
+  }, {
+    "tStartMs": 58158,
+    "dDurationMs": 634,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 58324,
+    "dDurationMs": 1569,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "OR"
+    }, {
+      "utf8": "NA",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "ME",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "NT",
+      "tOffsetMs": 101
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 401
+    } ]
+  }, {
+    "tStartMs": 58792,
+    "dDurationMs": 967,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 58958,
+    "dDurationMs": 3804,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "LI"
+    }, {
+      "utf8": "KE",
+      "tOffsetMs": 34
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 401
+    }, {
+      "utf8": "NO",
+      "tOffsetMs": 434
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 534
+    }, {
+      "utf8": "$1",
+      "tOffsetMs": 568
+    }, {
+      "utf8": "50",
+      "tOffsetMs": 601
+    }, {
+      "utf8": " V",
+      "tOffsetMs": 634
+    }, {
+      "utf8": "AL",
+      "tOffsetMs": 668
+    }, {
+      "utf8": "UE",
+      "tOffsetMs": 701
+    }, {
+      "utf8": ". ",
+      "tOffsetMs": 734
+    } ]
+  }, {
+    "tStartMs": 59759,
+    "dDurationMs": 2536,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 59926,
+    "dDurationMs": 4071,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "IT",
+      "tOffsetMs": 434
+    }, {
+      "utf8": "'S",
+      "tOffsetMs": 467
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1034
+    }, {
+      "utf8": "A ",
+      "tOffsetMs": 1168
+    }, {
+      "utf8": "LO",
+      "tOffsetMs": 1201
+    }, {
+      "utf8": "T,",
+      "tOffsetMs": 1235
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1401
+    }, {
+      "utf8": "RI",
+      "tOffsetMs": 1435
+    }, {
+      "utf8": "GH",
+      "tOffsetMs": 1468
+    }, {
+      "utf8": "T.",
+      "tOffsetMs": 2302
+    } ]
+  }, {
+    "tStartMs": 62295,
+    "dDurationMs": 1568,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 62796,
+    "dDurationMs": 2702,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "AN"
+    }, {
+      "utf8": "D ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "ER",
+      "tOffsetMs": 166
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "WE",
+      "tOffsetMs": 233
+    }, {
+      "utf8": "RE",
+      "tOffsetMs": 267
+    }, {
+      "utf8": " M",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "EM",
+      "tOffsetMs": 333
+    }, {
+      "utf8": "ES",
+      "tOffsetMs": 367
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 800
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 834
+    }, {
+      "utf8": "AT",
+      "tOffsetMs": 867
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 900
+    }, {
+      "utf8": "WE",
+      "tOffsetMs": 934
+    }, {
+      "utf8": "NT",
+      "tOffsetMs": 967
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1001
+    } ]
+  }, {
+    "tStartMs": 63863,
+    "dDurationMs": 1435,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 64030,
+    "dDurationMs": 4171,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "AR"
+    }, {
+      "utf8": "OU",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 67
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "LI",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "KE",
+      "tOffsetMs": 167
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 234
+    }, {
+      "utf8": "IS",
+      "tOffsetMs": 267
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 1201
+    } ]
+  }, {
+    "tStartMs": 65298,
+    "dDurationMs": 2770,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 65532,
+    "dDurationMs": 3036,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "PO"
+    }, {
+      "utf8": "V,",
+      "tOffsetMs": 33
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "YO",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "U ",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "GO",
+      "tOffsetMs": 433
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 1201
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 1234
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 1535
+    }, {
+      "utf8": "SK",
+      "tOffsetMs": 1568
+    }, {
+      "utf8": "IM",
+      "tOffsetMs": 1601
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 1668
+    }, {
+      "utf8": "AD",
+      "tOffsetMs": 1701
+    }, {
+      "utf8": "VE",
+      "tOffsetMs": 1735
+    }, {
+      "utf8": "NT",
+      "tOffsetMs": 1768
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 2469
+    } ]
+  }, {
+    "tStartMs": 68068,
+    "dDurationMs": 367,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 68234,
+    "dDurationMs": 2736,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "CA"
+    }, {
+      "utf8": "LE",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "AR",
+      "tOffsetMs": 100
+    }, {
+      "utf8": ". ",
+      "tOffsetMs": 134
+    } ]
+  }, {
+    "tStartMs": 68435,
+    "dDurationMs": 2402,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 68601,
+    "dDurationMs": 2970,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "ST",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "UF",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "F ",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "UN",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "DE",
+      "tOffsetMs": 201
+    }, {
+      "utf8": "R ",
+      "tOffsetMs": 1802
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 1836
+    }, {
+      "utf8": "E",
+      "tOffsetMs": 1936
+    }, {
+      "utf8": " C",
+      "tOffsetMs": 1969
+    }, {
+      "utf8": "US",
+      "tOffsetMs": 2002
+    }, {
+      "utf8": "HI",
+      "tOffsetMs": 2036
+    }, {
+      "utf8": "ON",
+      "tOffsetMs": 2069
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 2102
+    }, {
+      "utf8": "IN",
+      "tOffsetMs": 2136
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 2169
+    } ]
+  }, {
+    "tStartMs": 70837,
+    "dDurationMs": 601,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 71004,
+    "dDurationMs": 1568,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "TH"
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "CO",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "UC",
+      "tOffsetMs": 233
+    }, {
+      "utf8": "H.",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 367
+    } ]
+  }, {
+    "tStartMs": 71438,
+    "dDurationMs": 1001,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 71604,
+    "dDurationMs": 3537,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "HE",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "RE",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "IS",
+      "tOffsetMs": 201
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 534
+    }, {
+      "utf8": "AN",
+      "tOffsetMs": 568
+    }, {
+      "utf8": "OT",
+      "tOffsetMs": 601
+    }, {
+      "utf8": "HE",
+      "tOffsetMs": 634
+    }, {
+      "utf8": "R ",
+      "tOffsetMs": 701
+    }, {
+      "utf8": "ON",
+      "tOffsetMs": 734
+    }, {
+      "utf8": "E.",
+      "tOffsetMs": 768
+    } ]
+  }, {
+    "tStartMs": 72439,
+    "dDurationMs": 2569,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 72605,
+    "dDurationMs": 3003,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "TH"
+    }, {
+      "utf8": "IS",
+      "tOffsetMs": 34
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 601
+    }, {
+      "utf8": "IS",
+      "tOffsetMs": 634
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 734
+    }, {
+      "utf8": "MY",
+      "tOffsetMs": 768
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 868
+    }, {
+      "utf8": "CA",
+      "tOffsetMs": 901
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 1135
+    }, {
+      "utf8": "AN",
+      "tOffsetMs": 1168
+    }, {
+      "utf8": "D ",
+      "tOffsetMs": 1569
+    }, {
+      "utf8": "HE",
+      "tOffsetMs": 1602
+    }, {
+      "utf8": "R ",
+      "tOffsetMs": 2169
+    }, {
+      "utf8": "SK",
+      "tOffsetMs": 2203
+    }, {
+      "utf8": "IM",
+      "tOffsetMs": 2236
+    }, {
+      "utf8": "S",
+      "tOffsetMs": 2269
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 2336
+    } ]
+  }, {
+    "tStartMs": 75008,
+    "dDurationMs": 467,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 75175,
+    "dDurationMs": 4704,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "AD"
+    }, {
+      "utf8": "VE",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "NT",
+      "tOffsetMs": 66
+    }, {
+      "utf8": " C",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "AL",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "EN",
+      "tOffsetMs": 166
+    }, {
+      "utf8": "DA",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "R.",
+      "tOffsetMs": 233
+    } ]
+  }, {
+    "tStartMs": 75475,
+    "dDurationMs": 3971,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 75642,
+    "dDurationMs": 8141,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "WE"
+    }, {
+      "utf8": " F",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "OU",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "UN",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "DE",
+      "tOffsetMs": 233
+    }, {
+      "utf8": "R ",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 333
+    }, {
+      "utf8": "ST",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "OV",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "E.",
+      "tOffsetMs": 3737
+    } ]
+  }, {
+    "tStartMs": 79446,
+    "dDurationMs": 4204,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 79913,
+    "dDurationMs": 5172,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "SL",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "IM",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 767
+    }, {
+      "utf8": "NO",
+      "tOffsetMs": 800
+    }, {
+      "utf8": "W ",
+      "tOffsetMs": 867
+    }, {
+      "utf8": "--",
+      "tOffsetMs": 901
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1101
+    }, {
+      "utf8": "SK",
+      "tOffsetMs": 1134
+    }, {
+      "utf8": "IM",
+      "tOffsetMs": 1168
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 1868
+    }, {
+      "utf8": "SA",
+      "tOffsetMs": 1902
+    }, {
+      "utf8": "YS",
+      "tOffsetMs": 3470
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 3603
+    }, {
+      "utf8": "IT",
+      "tOffsetMs": 3637
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 3670
+    } ]
+  }, {
+    "tStartMs": 83650,
+    "dDurationMs": 867,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 83817,
+    "dDurationMs": 2168,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "WI"
+    }, {
+      "utf8": "LL",
+      "tOffsetMs": 33
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "RE",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "FU",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 166
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "CU",
+      "tOffsetMs": 333
+    }, {
+      "utf8": "ST",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "OM",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "ER",
+      "tOffsetMs": 433
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 467
+    }, {
+      "utf8": "WH",
+      "tOffsetMs": 500
+    }, {
+      "utf8": "O ",
+      "tOffsetMs": 634
+    } ]
+  }, {
+    "tStartMs": 84517,
+    "dDurationMs": 1335,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 85118,
+    "dDurationMs": 2803,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "PU"
+    }, {
+      "utf8": "RC",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "HA",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "SE",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "D ",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 500
+    }, {
+      "utf8": "CA",
+      "tOffsetMs": 534
+    }, {
+      "utf8": "LE",
+      "tOffsetMs": 567
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 600
+    }, {
+      "utf8": "AR",
+      "tOffsetMs": 634
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 667
+    } ]
+  }, {
+    "tStartMs": 85852,
+    "dDurationMs": 1935,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 86486,
+    "dDurationMs": 2970,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "I "
+    }, {
+      "utf8": "FE",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "EL",
+      "tOffsetMs": 67
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 634
+    }, {
+      "utf8": "LI",
+      "tOffsetMs": 667
+    }, {
+      "utf8": "KE",
+      "tOffsetMs": 701
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 767
+    }, {
+      "utf8": "SO",
+      "tOffsetMs": 801
+    }, {
+      "utf8": "ME",
+      "tOffsetMs": 834
+    }, {
+      "utf8": "TI",
+      "tOffsetMs": 867
+    }, {
+      "utf8": "ME",
+      "tOffsetMs": 901
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 934
+    }, {
+      "utf8": "YO",
+      "tOffsetMs": 968
+    }, {
+      "utf8": "U ",
+      "tOffsetMs": 1068
+    }, {
+      "utf8": "RE",
+      "tOffsetMs": 1101
+    }, {
+      "utf8": "AL",
+      "tOffsetMs": 1134
+    }, {
+      "utf8": "LY",
+      "tOffsetMs": 1234
+    } ]
+  }, {
+    "tStartMs": 87787,
+    "dDurationMs": 1535,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 87954,
+    "dDurationMs": 2336,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "LO"
+    }, {
+      "utf8": "SE",
+      "tOffsetMs": 33
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "RE",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "AS",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "ON",
+      "tOffsetMs": 234
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 968
+    }, {
+      "utf8": "FO",
+      "tOffsetMs": 1001
+    }, {
+      "utf8": "R ",
+      "tOffsetMs": 1101
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 1135
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 1168
+    }, {
+      "utf8": "SE",
+      "tOffsetMs": 1201
+    }, {
+      "utf8": "AS",
+      "tOffsetMs": 1235
+    }, {
+      "utf8": "ON",
+      "tOffsetMs": 1268
+    }, {
+      "utf8": ". ",
+      "tOffsetMs": 1301
+    } ]
+  }, {
+    "tStartMs": 89322,
+    "dDurationMs": 834,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 89489,
+    "dDurationMs": 4671,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "YE",
+      "tOffsetMs": 434
+    }, {
+      "utf8": "AH",
+      "tOffsetMs": 467
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 534
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 601
+    } ]
+  }, {
+    "tStartMs": 90156,
+    "dDurationMs": 1936,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 90323,
+    "dDurationMs": 5005,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "IT",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "'S",
+      "tOffsetMs": 434
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 534
+    }, {
+      "utf8": "NO",
+      "tOffsetMs": 567
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 1301
+    }, {
+      "utf8": "$1",
+      "tOffsetMs": 1335
+    }, {
+      "utf8": "50",
+      "tOffsetMs": 1368
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1435
+    }, {
+      "utf8": "HA",
+      "tOffsetMs": 1468
+    }, {
+      "utf8": "IR",
+      "tOffsetMs": 1502
+    }, {
+      "utf8": " T",
+      "tOffsetMs": 1535
+    }, {
+      "utf8": "IE",
+      "tOffsetMs": 1568
+    }, {
+      "utf8": " T",
+      "tOffsetMs": 1602
+    }, {
+      "utf8": "HI",
+      "tOffsetMs": 1635
+    }, {
+      "utf8": "NG",
+      "tOffsetMs": 1668
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 1702
+    } ]
+  }, {
+    "tStartMs": 92092,
+    "dDurationMs": 3103,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 94861,
+    "dDurationMs": 1201,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "EX",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "AC",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "TL",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "Y.",
+      "tOffsetMs": 234
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 267
+    } ]
+  }, {
+    "tStartMs": 95195,
+    "dDurationMs": 734,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 95361,
+    "dDurationMs": 2269,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "T'",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 101
+    }, {
+      "utf8": "TO",
+      "tOffsetMs": 134
+    }, {
+      "utf8": " R",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "EM",
+      "tOffsetMs": 201
+    }, {
+      "utf8": "EM",
+      "tOffsetMs": 234
+    }, {
+      "utf8": "BE",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "R ",
+      "tOffsetMs": 301
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 334
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "SE",
+      "tOffsetMs": 401
+    }, {
+      "utf8": "AS",
+      "tOffsetMs": 434
+    }, {
+      "utf8": "ON",
+      "tOffsetMs": 468
+    }, {
+      "utf8": ", ",
+      "tOffsetMs": 501
+    } ]
+  }, {
+    "tStartMs": 95929,
+    "dDurationMs": 1568,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 96096,
+    "dDurationMs": 3670,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "CO"
+    }, {
+      "utf8": "UN",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "DO",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "WN",
+      "tOffsetMs": 133
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 333
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 433
+    }, {
+      "utf8": "DA",
+      "tOffsetMs": 467
+    }, {
+      "utf8": "YS",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " T",
+      "tOffsetMs": 533
+    }, {
+      "utf8": "O ",
+      "tOffsetMs": 1134
+    }, {
+      "utf8": "CH",
+      "tOffsetMs": 1167
+    }, {
+      "utf8": "RI",
+      "tOffsetMs": 1201
+    }, {
+      "utf8": "ST",
+      "tOffsetMs": 1234
+    }, {
+      "utf8": "MA",
+      "tOffsetMs": 1267
+    }, {
+      "utf8": "S",
+      "tOffsetMs": 1334
+    } ]
+  }, {
+    "tStartMs": 97497,
+    "dDurationMs": 2135,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 97664,
+    "dDurationMs": 2402,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "AN"
+    }, {
+      "utf8": "D ",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "ST",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "OR",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "Y ",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "OF",
+      "tOffsetMs": 167
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "JE",
+      "tOffsetMs": 233
+    }, {
+      "utf8": "SU",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "AN",
+      "tOffsetMs": 333
+    }, {
+      "utf8": "D ",
+      "tOffsetMs": 834
+    }, {
+      "utf8": "AL",
+      "tOffsetMs": 867
+    }, {
+      "utf8": "L ",
+      "tOffsetMs": 1701
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 1735
+    }, {
+      "utf8": "AT",
+      "tOffsetMs": 1768
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1902
+    } ]
+  }, {
+    "tStartMs": 99632,
+    "dDurationMs": 301,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 99799,
+    "dDurationMs": 2436,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "ST"
+    }, {
+      "utf8": "UF",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "F.",
+      "tOffsetMs": 67
+    } ]
+  }, {
+    "tStartMs": 99933,
+    "dDurationMs": 1368,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 100100,
+    "dDurationMs": 3169,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "SO"
+    }, {
+      "utf8": " I",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "WA",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 500
+    }, {
+      "utf8": "A ",
+      "tOffsetMs": 800
+    }, {
+      "utf8": "DI",
+      "tOffsetMs": 834
+    }, {
+      "utf8": "SA",
+      "tOffsetMs": 867
+    }, {
+      "utf8": "PP",
+      "tOffsetMs": 900
+    }, {
+      "utf8": "OI",
+      "tOffsetMs": 934
+    }, {
+      "utf8": "NT",
+      "tOffsetMs": 967
+    }, {
+      "utf8": "IN",
+      "tOffsetMs": 1001
+    }, {
+      "utf8": "G ",
+      "tOffsetMs": 1034
+    }, {
+      "utf8": "GI",
+      "tOffsetMs": 1067
+    }, {
+      "utf8": "FT",
+      "tOffsetMs": 1101
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1134
+    } ]
+  }, {
+    "tStartMs": 101301,
+    "dDurationMs": 1835,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 102268,
+    "dDurationMs": 2736,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "TO"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "PU",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "IT",
+      "tOffsetMs": 167
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 601
+    }, {
+      "utf8": "MI",
+      "tOffsetMs": 634
+    }, {
+      "utf8": "LD",
+      "tOffsetMs": 668
+    }, {
+      "utf8": "LY",
+      "tOffsetMs": 701
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 768
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 801
+    } ]
+  }, {
+    "tStartMs": 103136,
+    "dDurationMs": 1735,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 103303,
+    "dDurationMs": 2335,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " W",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "HE",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "N ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "EY",
+      "tOffsetMs": 167
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "GE",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 433
+    }, {
+      "utf8": "--",
+      "tOffsetMs": 467
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1301
+    }, {
+      "utf8": "GO",
+      "tOffsetMs": 1334
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 1434
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 1468
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 1501
+    } ]
+  }, {
+    "tStartMs": 104871,
+    "dDurationMs": 300,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 105038,
+    "dDurationMs": 2569,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "SK"
+    }, {
+      "utf8": "IM",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "S.",
+      "tOffsetMs": 67
+    } ]
+  }, {
+    "tStartMs": 105171,
+    "dDurationMs": 2303,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 105672,
+    "dDurationMs": 2436,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "SK"
+    }, {
+      "utf8": "IM",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "S ",
+      "tOffsetMs": 600
+    }, {
+      "utf8": "IS",
+      "tOffsetMs": 634
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 734
+    }, {
+      "utf8": "LI",
+      "tOffsetMs": 767
+    }, {
+      "utf8": "KE",
+      "tOffsetMs": 801
+    }, {
+      "utf8": " A",
+      "tOffsetMs": 834
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1468
+    }, {
+      "utf8": "BR",
+      "tOffsetMs": 1501
+    }, {
+      "utf8": "A ",
+      "tOffsetMs": 1568
+    }, {
+      "utf8": "CO",
+      "tOffsetMs": 1601
+    }, {
+      "utf8": "MP",
+      "tOffsetMs": 1635
+    }, {
+      "utf8": "AN",
+      "tOffsetMs": 1668
+    }, {
+      "utf8": "Y.",
+      "tOffsetMs": 1701
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1735
+    } ]
+  }, {
+    "tStartMs": 107474,
+    "dDurationMs": 500,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 107640,
+    "dDurationMs": 901,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " H",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "UG",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "E,",
+      "tOffsetMs": 100
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "YE",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "AH",
+      "tOffsetMs": 201
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 234
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 267
+    } ]
+  }, {
+    "tStartMs": 107974,
+    "dDurationMs": 434,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 108141,
+    "dDurationMs": 1501,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " A",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 67
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "HU",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "GE",
+      "tOffsetMs": 167
+    }, {
+      "utf8": ".",
+      "tOffsetMs": 200
+    } ]
+  }, {
+    "tStartMs": 108408,
+    "dDurationMs": 1101,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 108575,
+    "dDurationMs": 2869,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "SO"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "I ",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "WO",
+      "tOffsetMs": 166
+    }, {
+      "utf8": "ND",
+      "tOffsetMs": 200
+    }, {
+      "utf8": "ER",
+      "tOffsetMs": 233
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "IF",
+      "tOffsetMs": 300
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "PE",
+      "tOffsetMs": 433
+    }, {
+      "utf8": "OP",
+      "tOffsetMs": 467
+    }, {
+      "utf8": "LE",
+      "tOffsetMs": 500
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 667
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 700
+    }, {
+      "utf8": "OU",
+      "tOffsetMs": 734
+    }, {
+      "utf8": "GH",
+      "tOffsetMs": 767
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 867
+    } ]
+  }, {
+    "tStartMs": 109509,
+    "dDurationMs": 1802,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 109676,
+    "dDurationMs": 2235,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "TH"
+    }, {
+      "utf8": "EY",
+      "tOffsetMs": 33
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 567
+    }, {
+      "utf8": "WO",
+      "tOffsetMs": 600
+    }, {
+      "utf8": "UL",
+      "tOffsetMs": 634
+    }, {
+      "utf8": "D ",
+      "tOffsetMs": 700
+    }, {
+      "utf8": "BE",
+      "tOffsetMs": 734
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1234
+    }, {
+      "utf8": "GE",
+      "tOffsetMs": 1268
+    }, {
+      "utf8": "TT",
+      "tOffsetMs": 1301
+    }, {
+      "utf8": "IN",
+      "tOffsetMs": 1334
+    }, {
+      "utf8": "G ",
+      "tOffsetMs": 1368
+    }, {
+      "utf8": "LI",
+      "tOffsetMs": 1401
+    }, {
+      "utf8": "KE",
+      "tOffsetMs": 1435
+    }, {
+      "utf8": " -",
+      "tOffsetMs": 1468
+    }, {
+      "utf8": "-",
+      "tOffsetMs": 1501
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1568
+    } ]
+  }, {
+    "tStartMs": 111311,
+    "dDurationMs": 467,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 111478,
+    "dDurationMs": 1134,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "RI",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "GH",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "T.",
+      "tOffsetMs": 166
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 233
+    } ]
+  }, {
+    "tStartMs": 111778,
+    "dDurationMs": 701,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 111945,
+    "dDurationMs": 1401,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "RE",
+      "tOffsetMs": 300
+    }, {
+      "utf8": "AL",
+      "tOffsetMs": 333
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "--",
+      "tOffsetMs": 467
+    } ]
+  }, {
+    "tStartMs": 112479,
+    "dDurationMs": 734,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 112645,
+    "dDurationMs": 1936,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "AT",
+      "tOffsetMs": 201
+    }, {
+      "utf8": "'S",
+      "tOffsetMs": 234
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "IN",
+      "tOffsetMs": 301
+    }, {
+      "utf8": "TE",
+      "tOffsetMs": 334
+    }, {
+      "utf8": "RE",
+      "tOffsetMs": 367
+    }, {
+      "utf8": "ST",
+      "tOffsetMs": 401
+    }, {
+      "utf8": "IN",
+      "tOffsetMs": 434
+    }, {
+      "utf8": "G.",
+      "tOffsetMs": 468
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 501
+    } ]
+  }, {
+    "tStartMs": 113213,
+    "dDurationMs": 1234,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 113379,
+    "dDurationMs": 2169,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 34
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 67
+    }, {
+      "utf8": "AT",
+      "tOffsetMs": 101
+    }, {
+      "utf8": "'S",
+      "tOffsetMs": 134
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 801
+    }, {
+      "utf8": "PR",
+      "tOffsetMs": 835
+    }, {
+      "utf8": "OB",
+      "tOffsetMs": 868
+    }, {
+      "utf8": "AB",
+      "tOffsetMs": 901
+    }, {
+      "utf8": "LY",
+      "tOffsetMs": 935
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 968
+    }, {
+      "utf8": "--",
+      "tOffsetMs": 1001
+    } ]
+  }, {
+    "tStartMs": 114447,
+    "dDurationMs": 968,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 114614,
+    "dDurationMs": 1368,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 400
+    }, {
+      "utf8": "GA",
+      "tOffsetMs": 434
+    }, {
+      "utf8": "RM",
+      "tOffsetMs": 467
+    }, {
+      "utf8": "EN",
+      "tOffsetMs": 501
+    }, {
+      "utf8": "TS",
+      "tOffsetMs": 534
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 567
+    }, {
+      "utf8": "AN",
+      "tOffsetMs": 601
+    }, {
+      "utf8": "D ",
+      "tOffsetMs": 634
+    }, {
+      "utf8": "SU",
+      "tOffsetMs": 667
+    }, {
+      "utf8": "CH",
+      "tOffsetMs": 701
+    }, {
+      "utf8": ". ",
+      "tOffsetMs": 734
+    } ]
+  }, {
+    "tStartMs": 115415,
+    "dDurationMs": 434,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 115582,
+    "dDurationMs": 2402,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "RI",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "GH",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "T.",
+      "tOffsetMs": 133
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 200
+    } ]
+  }, {
+    "tStartMs": 115849,
+    "dDurationMs": 2002,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 116015,
+    "dDurationMs": 3437,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "\u003e\u003e"
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 501
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 534
+    }, {
+      "utf8": "EY",
+      "tOffsetMs": 568
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 801
+    }, {
+      "utf8": "TH",
+      "tOffsetMs": 835
+    }, {
+      "utf8": "OU",
+      "tOffsetMs": 868
+    }, {
+      "utf8": "GH",
+      "tOffsetMs": 901
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 935
+    }, {
+      "utf8": "ON",
+      "tOffsetMs": 968
+    }, {
+      "utf8": "E ",
+      "tOffsetMs": 1001
+    }, {
+      "utf8": "DA",
+      "tOffsetMs": 1035
+    }, {
+      "utf8": "Y ",
+      "tOffsetMs": 1268
+    }, {
+      "utf8": "WO",
+      "tOffsetMs": 1302
+    }, {
+      "utf8": "UL",
+      "tOffsetMs": 1335
+    }, {
+      "utf8": "D ",
+      "tOffsetMs": 1769
+    } ]
+  }, {
+    "tStartMs": 117851,
+    "dDurationMs": 1468,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 118017,
+    "dDurationMs": 1635,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "BE"
+    }, {
+      "utf8": ", ",
+      "tOffsetMs": 134
+    }, {
+      "utf8": "LI",
+      "tOffsetMs": 167
+    }, {
+      "utf8": "KE",
+      "tOffsetMs": 201
+    }, {
+      "utf8": ", ",
+      "tOffsetMs": 267
+    }, {
+      "utf8": "A ",
+      "tOffsetMs": 668
+    }, {
+      "utf8": "TA",
+      "tOffsetMs": 701
+    }, {
+      "utf8": "NK",
+      "tOffsetMs": 734
+    }, {
+      "utf8": " ",
+      "tOffsetMs": 1035
+    }, {
+      "utf8": "TO",
+      "tOffsetMs": 1068
+    }, {
+      "utf8": "P.",
+      "tOffsetMs": 1235
+    } ]
+  }, {
+    "tStartMs": 119319,
+    "dDurationMs": 133,
+    "id": 1,
+    "wpWinPosId": 1,
+    "wsWinStyleId": 1
+  }, {
+    "tStartMs": 119486,
+    "dDurationMs": 166,
+    "wWinId": 1,
+    "segs": [ {
+      "utf8": "I "
+    }, {
+      "utf8": "DO",
+      "tOffsetMs": 33
+    }, {
+      "utf8": "N'",
+      "tOffsetMs": 66
+    }, {
+      "utf8": "T ",
+      "tOffsetMs": 100
+    }, {
+      "utf8": "KN",
+      "tOffsetMs": 133
+    }, {
+      "utf8": "OW",
+      "tOffsetMs": 166
+    } ]
+  } ]
+}

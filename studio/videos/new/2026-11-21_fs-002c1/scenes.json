@@ -1,0 +1,298 @@
+{
+  "kit": 3,
+  "palette": "teal",
+  "warm_turn": {
+    "from_line": 8,
+    "to": "rose",
+    "over_lines": 3
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "room",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "still",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "card",
+          "on": "explained",
+          "label": "explained"
+        },
+        {
+          "show": "clock",
+          "on": "years"
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "visit",
+          "do": "slump",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "card",
+          "on": "birthday",
+          "label": "every birthday"
+        },
+        {
+          "show": "card",
+          "on": "doctor",
+          "label": "doctor visit"
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "umbrella",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "fine",
+          "do": "forced_smile"
+        },
+        {
+          "on": "do",
+          "do": "shelter_other",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "fine",
+          "label": "it's fine"
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "cost",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "explained",
+          "do": "lean_in"
+        },
+        {
+          "on": "again",
+          "nth": 2,
+          "do": "turn_away",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "cost",
+      "scene": "room",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "chapter": "why he never learned",
+      "beats": [
+        {
+          "on": "learn",
+          "do": "look_up",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "clock",
+          "on": "never"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "cost",
+      "scene": "scales",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "chapter": "why he never learned",
+      "options": {
+        "left": "heart",
+        "right": "heart"
+      },
+      "beats": [
+        {
+          "on": "both",
+          "do": "weigh_theirs",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "inner_window",
+      "cast": {
+        "me": "girl",
+        "other": "man"
+      },
+      "chapter": "what's really happening",
+      "beats": [
+        {
+          "on": "researchers",
+          "do": "open"
+        },
+        {
+          "on": "pattern",
+          "do": "thread_tangle",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "fact",
+      "scene": "bench",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "chapter": "what's really happening",
+      "beats": [
+        {
+          "on": "asks",
+          "do": "lean_in"
+        },
+        {
+          "on": "back",
+          "do": "lean_away",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "chapter": "what helps",
+      "beats": [
+        {
+          "on": "stop",
+          "do": "straighten"
+        },
+        {
+          "on": "stand",
+          "do": "halo",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "sentence",
+          "label": "i need this"
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "warm",
+      "scene": "road",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "late",
+          "do": "sunrise",
+          "key": true
+        },
+        {
+          "on": "choosing",
+          "do": "clear"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "clock",
+          "on": "not"
+        },
+        {
+          "show": "clock",
+          "on": "late",
+          "to": 0
+        }
+      ]
+    }
+  ]
+}

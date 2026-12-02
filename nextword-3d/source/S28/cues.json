@@ -1,0 +1,216 @@
+{
+ "duration": 42.474,
+ "cues": [
+  {
+   "t": 0,
+   "type": "cab_hum",
+   "gain": 0.5,
+   "dur": 9
+  },
+  {
+   "t": 0,
+   "type": "bed",
+   "name": "music2",
+   "dur": 42.474,
+   "gain": 0.45,
+   "fade": 1.5
+  },
+  {
+   "t": 1.92,
+   "type": "steps_run",
+   "gain": 0.4,
+   "dur": 3
+  },
+  {
+   "t": 1.92,
+   "type": "boom",
+   "gain": 0.85
+  },
+  {
+   "t": 6.48,
+   "type": "boom",
+   "gain": 0.85
+  },
+  {
+   "t": 7.6,
+   "type": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 11.26,
+   "type": "kit:digital-blip-subtle",
+   "gain": 0.8
+  },
+  {
+   "t": 11.78,
+   "type": "kit:digital-blip-subtle",
+   "gain": 0.8
+  },
+  {
+   "t": 12.64,
+   "type": "kit:digital-blip-subtle",
+   "gain": 0.8
+  },
+  {
+   "t": 14,
+   "type": "stamp",
+   "gain": 0.8
+  },
+  {
+   "t": 16,
+   "type": "whoosh",
+   "gain": 0.4
+  },
+  {
+   "t": 17.44,
+   "type": "boom",
+   "gain": 0.85
+  },
+  {
+   "t": 18.36,
+   "type": "stamp",
+   "gain": 0.8
+  },
+  {
+   "t": 22.38,
+   "type": "heart",
+   "gain": 0.5,
+   "dur": 3
+  },
+  {
+   "t": 22.38,
+   "type": "boom",
+   "gain": 0.85
+  },
+  {
+   "t": 23.4,
+   "type": "stamp",
+   "gain": 0.8
+  },
+  {
+   "t": 26.74,
+   "type": "hit",
+   "gain": 0.5
+  },
+  {
+   "t": 27.732,
+   "type": "hush",
+   "dur": 1.388,
+   "gain": 1
+  },
+  {
+   "t": 29.12,
+   "type": "hush",
+   "dur": 1.566,
+   "gain": 1
+  },
+  {
+   "t": 32.04,
+   "type": "kit:notification-alert-soft",
+   "gain": 0.8
+  },
+  {
+   "t": 32.04,
+   "type": "boom",
+   "gain": 0.85
+  },
+  {
+   "t": 33.52,
+   "type": "thud",
+   "gain": 0.8
+  },
+  {
+   "t": 33.52,
+   "type": "kit:impact-heavy-soft",
+   "gain": 0.8
+  },
+  {
+   "t": 33.88,
+   "type": "riser",
+   "dur": 1.1,
+   "gain": 0.7
+  },
+  {
+   "t": 34.98,
+   "type": "sting",
+   "gain": 1
+  },
+  {
+   "t": 34.98,
+   "type": "boom",
+   "gain": 0.7
+  },
+  {
+   "t": 34.98,
+   "type": "boom",
+   "gain": 0.85
+  },
+  {
+   "t": 36.06,
+   "type": "tick",
+   "gain": 0.45
+  },
+  {
+   "t": 36.14,
+   "type": "tick",
+   "gain": 0.45
+  },
+  {
+   "t": 36.22,
+   "type": "tick",
+   "gain": 0.45
+  },
+  {
+   "t": 36.3,
+   "type": "tick",
+   "gain": 0.45
+  },
+  {
+   "t": 36.38,
+   "type": "tick",
+   "gain": 0.45
+  },
+  {
+   "t": 36.46,
+   "type": "tick",
+   "gain": 0.45
+  },
+  {
+   "t": 36.54,
+   "type": "tick",
+   "gain": 0.45
+  },
+  {
+   "t": 36.62,
+   "type": "tick",
+   "gain": 0.45
+  },
+  {
+   "t": 36.7,
+   "type": "tick",
+   "gain": 0.45
+  },
+  {
+   "t": 36.78,
+   "type": "tick",
+   "gain": 0.45
+  },
+  {
+   "t": 36.86,
+   "type": "tick",
+   "gain": 0.45
+  },
+  {
+   "t": 37.74,
+   "type": "heart",
+   "gain": 0.4,
+   "dur": 4
+  },
+  {
+   "t": 39.291,
+   "type": "hush",
+   "dur": 3.183,
+   "gain": 1
+  }
+ ]
+}

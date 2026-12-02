@@ -1,0 +1,399 @@
+{
+ "kit": 3,
+ "palette": "plum",
+ "warm_turn": {
+  "from_line": 10,
+  "to": "red",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "split",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "push",
+     "do": "lean_in",
+     "who": "other"
+    },
+    {
+     "on": "react",
+     "do": "tear",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "crazy",
+     "label": "crazy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "role": "feel",
+   "scene": "stage",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "sighs",
+     "do": "look_down",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "at": "top",
+     "on": "calling",
+     "label": "too sensitive"
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "role": "feel",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 0.8
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "calm",
+     "do": "cover",
+     "key": true
+    },
+    {
+     "on": "calm",
+     "nth": 3,
+     "do": "light_dim"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "hourglass",
+     "on": "stay"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "role": "cost",
+   "scene": "room",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "snap",
+     "do": "cloud_heavy",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "thread",
+     "on": "until"
+    },
+    {
+     "show": "thread",
+     "on": "snap",
+     "cut": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "role": "cost",
+   "scene": "stage",
+   "chapter": "what everyone saw",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    }
+   },
+   "options": {
+    "crowd": 4,
+    "crowd_side": "around"
+   },
+   "beats": [
+    {
+     "on": "story",
+     "do": "look_down",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "spotlight",
+     "on": "moment"
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "role": "fact",
+   "scene": "inner_window",
+   "chapter": "what's really happening",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "psychologists",
+     "do": "open",
+     "sound": false
+    },
+    {
+     "on": "reverse",
+     "do": "transfer",
+     "key": true
+    },
+    {
+     "on": "blaming",
+     "do": "thread_tangle"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "at": "top",
+     "on": "darvo",
+     "label": "DARVO"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "cost",
+   "scene": "bench",
+   "chapter": "what's really happening",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "apologise",
+     "do": "lean_in",
+     "key": true
+    },
+    {
+     "on": "disappears",
+     "do": "turn_away",
+     "who": "other"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "apologise",
+     "label": "I'm sorry"
+    }
+   ]
+  },
+  {
+   "lines": [
+    8,
+    9
+   ],
+   "role": "fact",
+   "scene": "pinboard",
+   "chapter": "the truth",
+   "cast": {
+    "me": "girl"
+   },
+   "options": {
+    "cards": [
+     "cloud",
+     "crack",
+     "stone",
+     "face"
+    ]
+   },
+   "beats": [
+    {
+     "on": "reaction",
+     "do": "pin"
+    },
+    {
+     "on": "proof",
+     "do": "pin2"
+    },
+    {
+     "on": "everything",
+     "do": "connect",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "role": "help",
+   "scene": "lens",
+   "chapter": "what helps",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "options": {
+    "inside": "crack"
+   },
+   "beats": [
+    {
+     "on": "see",
+     "do": "lens_in",
+     "key": true
+    },
+    {
+     "on": "playing",
+     "do": "lens_out"
+    }
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "role": "help",
+   "scene": "split",
+   "chapter": "what helps",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "step",
+     "do": "step_back",
+     "key": true
+    },
+    {
+     "on": "break",
+     "do": "divider"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "ring",
+     "on": "back"
+    }
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "role": "warm",
+   "scene": "split",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm",
+     "start": {
+      "light": 1
+     }
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "start": {
+    "divider": 1
+   },
+   "beats": [
+    {
+     "on": "never",
+     "do": "straighten"
+    },
+    {
+     "on": "truth",
+     "do": "smile",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "much",
+     "label": "crazy"
+    },
+    {
+     "show": "tag",
+     "on": "truth",
+     "cross": true
+    }
+   ]
+  }
+ ]
+}

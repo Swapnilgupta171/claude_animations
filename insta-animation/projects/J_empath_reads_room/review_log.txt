@@ -1,0 +1,12 @@
+✔ check (78 s)
+✔ cues (28 s)
+✔ mix (34 s)
+QA: 5 problem(s)
+  - S1: a face is cut by the frame edge for 2.0 s around 0.8-2.3 s  → frame the person fully (size mid/close on them) or keep them fully out of frame
+  - S2: the caption sits on a face for 3.0 s around 7.8-10.3 s  → raise the framing (smaller size) or set capY
+  - S2: a face is cut by the frame edge for 2.0 s around 8.8-10.3 s  → frame the person fully (size mid/close on them) or keep them fully out of frame
+  - S5: a face is cut by the frame edge for 1.5 s around 21.3-22.3 s  → frame the person fully (size mid/close on them) or keep them fully out of frame
+  - S7: a face is cut by the frame edge for 2.0 s around 26.3-27.8 s  → frame the person fully (size mid/close on them) or keep them fully out of frame
+✔ qa (529 s)
+⚠ QA found problems (above, and in review/qa.json). Fix scenes.json and run --from check. Continuing to the contact sheet.
+✔ sheet (19 s)

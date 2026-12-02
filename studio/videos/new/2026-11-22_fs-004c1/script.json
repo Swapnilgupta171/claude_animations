@@ -1,0 +1,107 @@
+{
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 1.5,
+  "gap": 0.35,
+  "music": "sad",
+  "hook_card_t": 2.2,
+  "cover_t": 2.0,
+  "title": "The Self-Sabotaging Empath at Work",
+  "series": "boundaries",
+  "hook_card": "THE SELF-SABOTAGING | EMPATH AT *WORK",
+  "cover": "The Empath Who *Shrinks at Work",
+  "lines": [
+    {
+      "text": "There's a quiet kind of employee: the self-sabotaging empath.",
+      "caps": "THERE'S A QUIET | KIND OF EMPLOYEE: | THE SELF-SABOTAGING | *EMPATH.",
+      "speed": 1.02,
+      "gap": 0.4,
+      "vol": 1.0
+    },
+    {
+      "text": "Your manager looks stressed, so you don't ask.",
+      "caps": "YOUR MANAGER | LOOKS *STRESSED, | SO YOU DON'T ASK.",
+      "speed": 0.96,
+      "gap": 0.3,
+      "vol": 1.0
+    },
+    {
+      "text": "Not for the raise. Not for the project. Not for help.",
+      "caps": "NOT FOR THE RAISE. | NOT FOR THE PROJECT. | NOT FOR *HELP.",
+      "speed": 0.97,
+      "gap": 0.45,
+      "vol": 1.0
+    },
+    {
+      "text": "Every message gets softer before you send it.",
+      "caps": "EVERY MESSAGE | GETS *SOFTER | BEFORE YOU SEND IT.",
+      "speed": 0.94,
+      "gap": 0.3,
+      "vol": 1.0
+    },
+    {
+      "text": "Sorry to bother you. Just checking in.",
+      "caps": "\"*SORRY TO | BOTHER YOU.\" | \"JUST CHECKING IN.\"",
+      "speed": 0.92,
+      "gap": 0.45,
+      "vol": 1.0
+    },
+    {
+      "text": "You read the room so well, you say no for them.",
+      "caps": "YOU READ THE ROOM | SO WELL, | YOU SAY *NO | FOR THEM.",
+      "speed": 0.93,
+      "gap": 0.4,
+      "vol": 1.0
+    },
+    {
+      "text": "Therapists call it the fawn response. Keep everyone calm, stay safe.",
+      "caps": "THERAPISTS CALL IT | THE *FAWN RESPONSE. | KEEP EVERYONE CALM, | STAY SAFE.",
+      "speed": 0.9,
+      "gap": 0.8,
+      "vol": 0.9
+    },
+    {
+      "text": "Tomorrow, send one email without sorry or just.",
+      "caps": "TOMORROW, SEND | ONE *EMAIL | WITHOUT \"SORRY\" | OR \"JUST.\"",
+      "speed": 0.9,
+      "gap": 0.4,
+      "vol": 1.0
+    },
+    {
+      "text": "Then ask for one thing. Let them say no themselves.",
+      "caps": "THEN *ASK | FOR ONE THING. | LET THEM SAY NO | THEMSELVES.",
+      "speed": 0.9,
+      "gap": 0.45,
+      "vol": 1.0
+    },
+    {
+      "text": "Reading the room is a gift. Don't let it make you small.",
+      "caps": "READING THE ROOM | IS A GIFT. | DON'T LET IT | MAKE YOU *SMALL.",
+      "speed": 0.86,
+      "gap": 0.3,
+      "vol": 0.95
+    }
+  ],
+  "sources": [
+    "Fawn response: Pete Walker's clinical framework (said as 'therapists call it'). Workplace view: Annie Wright, LMFT https://anniewright.com/the-fawn-response-at-work-when-people-pleasing-is-actually-a-trauma-response/",
+    "Background only: Schumann, K. & Ross, M. (2010). Why women apologize more than men. Psychological Science 21(11), 1649-1655.",
+    "Lived experience: persona.md (absorbs her manager's mood, rereads emails, replays meetings)."
+  ],
+  "post": {
+    "caption": "You notice everyone's mood before you notice your own needs. Let them say no themselves, you don't have to do it for them.\n\nType ✉️ if your emails always start with sorry.",
+    "hashtags": [
+      "feltsense",
+      "empath",
+      "peoplepleaser",
+      "workanxiety",
+      "selfsabotage"
+    ]
+  },
+  "reel_lab": {
+    "variant": "FS-004C1",
+    "hook_type": "label"
+  },
+  "music_db": -17,
+  "music_duck": 0.45
+}

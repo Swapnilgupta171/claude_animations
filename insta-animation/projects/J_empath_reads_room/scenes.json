@@ -1,0 +1,401 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "rose",
+ "warm_turn": {
+  "from_line": 8,
+  "to": "amber",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "role": "hook",
+   "scene": "circle",
+   "cast": {
+    "me": "girl",
+    "f1": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f2": {
+     "preset": "bob",
+     "mood": "happy"
+    },
+    "f3": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f4": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "hurting",
+     "do": "cloud_in",
+     "who": "f3",
+     "key": true
+    },
+    {
+     "on": "says",
+     "do": "eyes_close"
+    },
+    {
+     "on": "feels",
+     "do": "thread_draw"
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    },
+    {
+     "on": "hurting",
+     "at": "f3",
+     "size": "mid",
+     "dur": 0.9
+    },
+    {
+     "on": "feels",
+     "at": "heart",
+     "size": "mid",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "role": "feel",
+   "scene": "circle",
+   "cast": {
+    "me": "girl",
+    "f1": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f2": {
+     "preset": "bob",
+     "mood": "happy"
+    },
+    "f3": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f4": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "laugh",
+     "do": "laugh",
+     "who": "f3"
+    },
+    {
+     "on": "apart",
+     "do": "cloud_heavy",
+     "who": "f3",
+     "key": true
+    },
+    {
+     "on": "apart",
+     "do": "eyes_open"
+    }
+   ],
+   "path": [
+    {
+     "at": "f3",
+     "size": "mid"
+    }
+   ],
+   "start": {
+    "thread": 1
+   }
+  },
+  {
+   "lines": [
+    3
+   ],
+   "role": "feel",
+   "scene": "details",
+   "cast": {
+    "other": {
+     "preset": "woman",
+     "mood": "sad"
+    }
+   },
+   "options": {
+    "items": [
+     "grip_cup",
+     "heart"
+    ]
+   },
+   "beats": [
+    {
+     "on": "holding",
+     "do": "open",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "at": "other",
+     "on": "fine",
+     "label": "i'm fine!"
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "close"
+    },
+    {
+     "on": "holding",
+     "at": "clue",
+     "size": "detail",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "role": "feel",
+   "scene": "cafe",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "charming",
+     "do": "smile",
+     "who": "other"
+    },
+    {
+     "on": "cold",
+     "do": "light_dim",
+     "key": true
+    },
+    {
+     "on": "smiled",
+     "do": "lean_away"
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "mid"
+    },
+    {
+     "on": "cold",
+     "at": "me",
+     "size": "close",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "lines": [
+    5
+   ],
+   "role": "cost",
+   "scene": "circle",
+   "cast": {
+    "me": "girl",
+    "f1": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f2": {
+     "preset": "bob",
+     "mood": "happy"
+    },
+    "f3": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f4": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "nobody",
+     "do": "laugh",
+     "who": "f1"
+    },
+    {
+     "on": "else",
+     "do": "laugh",
+     "who": "f2"
+    },
+    {
+     "on": "noticed",
+     "do": "laugh",
+     "who": "f4"
+    },
+    {
+     "on": "noticing",
+     "do": "sad",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "table",
+     "size": "wide"
+    },
+    {
+     "on": "noticing",
+     "at": "me",
+     "size": "mid",
+     "dur": 1.0,
+     "ease": "soft"
+    }
+   ]
+  },
+  {
+   "lines": [
+    6
+   ],
+   "role": "fact",
+   "scene": "split",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "fooled",
+     "do": "forced_smile",
+     "who": "other"
+    },
+    {
+     "on": "performance",
+     "do": "light_on",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "fact",
+   "scene": "stage",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "around",
+     "do": "exit_right",
+     "who": "other"
+    },
+    {
+     "on": "safe",
+     "do": "open_smile",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "role": "help",
+   "scene": "bench",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "woman",
+     "mood": "sad",
+     "start": {
+      "cloud": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "sit",
+     "do": "lean_in"
+    },
+    {
+     "on": "okay",
+     "do": "cloud_ease",
+     "who": "other",
+     "key": true
+    },
+    {
+     "on": "okay",
+     "do": "thread_draw"
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    },
+    {
+     "on": "okay",
+     "at": "gap",
+     "size": "mid",
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "role": "warm",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "sensitive",
+     "do": "smile"
+    },
+    {
+     "on": "attention",
+     "do": "light_bright",
+     "key": true
+    },
+    {
+     "on": "attention",
+     "do": "halo"
+    }
+   ]
+  }
+ ]
+}

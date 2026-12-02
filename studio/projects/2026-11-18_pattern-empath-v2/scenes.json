@@ -1,0 +1,181 @@
+{
+  "kit": 3,
+  "palette": "dusk",
+  "warm_turn": {
+    "from_line": 13,
+    "to": "red",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [0, 1],
+      "role": "hook",
+      "scene": "bench",
+      "cast": {
+        "me": "girl",
+        "other": { "preset": "man", "mood": "calm" }
+      },
+      "beats": [
+        { "on": "off", "do": "thread_draw", "key": true },
+        { "on": "right", "do": "light_on", "who": "me" }
+      ],
+      "symbols": [
+        { "show": "dots", "on": "off", "at": "me" },
+        { "show": "tag", "on": "overthinking", "label": "OVERTHINKING", "at": "me" }
+      ]
+    },
+    {
+      "lines": [2, 3],
+      "role": "feel",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        { "on": "dramatic", "do": "sad", "who": "me" },
+        { "on": "saw", "do": "look_up", "who": "me", "key": true }
+      ],
+      "symbols": [
+        { "show": "tag", "on": "dramatic", "label": "DRAMATIC", "at": "me" }
+      ]
+    },
+    {
+      "lines": [4, 5],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": { "preset": "man", "mood": "calm" }
+      },
+      "options": {
+        "items": ["clock", "cloud"]
+      },
+      "beats": [
+        { "on": "changed", "do": "open", "key": true },
+        { "on": "smile", "do": "open2" }
+      ]
+    },
+    {
+      "lines": [6],
+      "role": "cost",
+      "chapter": "THE DOUBT",
+      "scene": "stage",
+      "cast": {
+        "me": { "preset": "girl", "mood": "sad" }
+      },
+      "options": {
+        "crowd": 3,
+        "crowd_side": "around"
+      },
+      "beats": [
+        { "on": "believe", "do": "slump", "who": "me", "key": true }
+      ],
+      "symbols": [
+        { "show": "tag", "on": "nobody", "label": "NEGATIVE", "at": "me" }
+      ]
+    },
+    {
+      "lines": [7],
+      "role": "cost",
+      "chapter": "THE DOUBT",
+      "scene": "pinboard",
+      "cast": {
+        "me": { "preset": "girl", "mood": "sad" }
+      },
+      "options": {
+        "cards": ["face", "cloud", "crack", "stone"]
+      },
+      "beats": [
+        { "on": "trust", "do": "pin" },
+        { "on": "collapsed", "do": "thread_tangle", "key": true }
+      ],
+      "symbols": [
+        { "show": "hourglass", "on": "deal", "at": "me" }
+      ]
+    },
+    {
+      "lines": [8, 9],
+      "role": "cost",
+      "chapter": "THE DOUBT",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": { "preset": "woman", "mood": "sad" }
+      },
+      "beats": [
+        { "on": "dramatic", "do": "cloud_in", "who": "other" },
+        { "on": "broke", "do": "tear", "who": "other", "key": true },
+        { "on": "called", "do": "lean_in", "who": "me" }
+      ]
+    },
+    {
+      "lines": [10, 11],
+      "role": "fact",
+      "chapter": "HOW IT WORKS",
+      "scene": "inner_window",
+      "cast": {
+        "me": "girl",
+        "other": "man"
+      },
+      "beats": [
+        { "on": "doubt", "do": "open", "key": true },
+        { "on": "crash", "do": "thread_tangle" }
+      ],
+      "symbols": [
+        { "show": "card", "on": "doubt", "label": "INTUITION", "at": "me" },
+        { "show": "card", "on": "proof", "label": "PATTERNS", "at": "me" }
+      ]
+    },
+    {
+      "lines": [12],
+      "role": "fact",
+      "chapter": "HOW IT WORKS",
+      "scene": "room",
+      "cast": {
+        "me": { "preset": "girl", "mood": "sad" }
+      },
+      "beats": [
+        { "on": "replay", "do": "eyes_close", "who": "me" },
+        { "on": "imagining", "do": "look_down", "who": "me", "key": true }
+      ]
+    },
+    {
+      "lines": [13],
+      "role": "help",
+      "chapter": "THE TRUTH",
+      "scene": "pinboard",
+      "cast": {
+        "me": { "preset": "girl", "mood": "calm" }
+      },
+      "options": {
+        "cards": ["face", "cloud", "crack", "light"]
+      },
+      "beats": [
+        { "on": "imagining", "do": "connect" },
+        { "on": "early", "do": "thread_calm", "key": true }
+      ],
+      "symbols": [
+        { "show": "tag", "on": "imagining", "label": "PARANOID", "at": "me" },
+        { "show": "tag", "on": "early", "label": "PARANOID", "cross": true, "at": "me" }
+      ]
+    },
+    {
+      "lines": [14],
+      "role": "warm",
+      "scene": "lineup",
+      "cast": {
+        "me": { "preset": "girl", "mood": "calm" }
+      },
+      "options": {
+        "set": "library"
+      },
+      "beats": [
+        { "on": "early", "do": "glow", "key": true },
+        { "on": "checklist", "do": "signals" }
+      ],
+      "symbols": [
+        { "show": "dots", "on": "early", "at": "me" },
+        { "show": "card", "on": "checklist", "label": "SIGNS", "at": "me" }
+      ]
+    }
+  ]
+}

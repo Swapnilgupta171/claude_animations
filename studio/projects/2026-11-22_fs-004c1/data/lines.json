@@ -1,0 +1,67 @@
+{
+ "duration": 36.524,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "There's a quiet kind of employee: the self-sabotaging empath.",
+   "start": 0.15,
+   "end": 3.583
+  },
+  {
+   "i": 1,
+   "text": "Your manager looks stressed, so you don't ask.",
+   "start": 3.983,
+   "end": 6.348
+  },
+  {
+   "i": 2,
+   "text": "Not for the raise. Not for the project. Not for help.",
+   "start": 6.648,
+   "end": 9.802
+  },
+  {
+   "i": 3,
+   "text": "Every message gets softer before you send it.",
+   "start": 10.252,
+   "end": 12.773
+  },
+  {
+   "i": 4,
+   "text": "Sorry to bother you. Just checking in.",
+   "start": 13.073,
+   "end": 15.287
+  },
+  {
+   "i": 5,
+   "text": "You read the room so well, you say no for them.",
+   "start": 15.737,
+   "end": 18.183
+  },
+  {
+   "i": 6,
+   "text": "Therapists call it the fawn response. Keep everyone calm, stay safe.",
+   "start": 18.583,
+   "end": 23.0
+  },
+  {
+   "i": 7,
+   "text": "Tomorrow, send one email without sorry or just.",
+   "start": 23.8,
+   "end": 26.962
+  },
+  {
+   "i": 8,
+   "text": "Then ask for one thing. Let them say no themselves.",
+   "start": 27.362,
+   "end": 30.464
+  },
+  {
+   "i": 9,
+   "text": "Reading the room is a gift. Don't let it make you small.",
+   "start": 30.914,
+   "end": 34.224
+  }
+ ]
+}

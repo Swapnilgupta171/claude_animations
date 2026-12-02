@@ -1,0 +1,357 @@
+{
+    "kit":  3,
+    "palette":  "plum",
+    "warm_turn":  {
+                      "from_line":  7,
+                      "to":  "red",
+                      "over_lines":  2
+                  },
+    "shots":  [
+                  {
+                      "lines":  [
+                                    0
+                                ],
+                      "role":  "hook",
+                      "scene":  "circle",
+                      "cast":  {
+                                   "me":  "girl",
+                                   "f1":  {
+                                              "preset":  "woman",
+                                              "mood":  "happy"
+                                          },
+                                   "f2":  {
+                                              "preset":  "man",
+                                              "mood":  "happy"
+                                          },
+                                   "f3":  {
+                                              "preset":  "bob",
+                                              "mood":  "happy"
+                                          }
+                               },
+                      "beats":  [
+                                    {
+                                        "on":  "listener",
+                                        "do":  "lean_in"
+                                    },
+                                    {
+                                        "on":  "nobody",
+                                        "do":  "turn_away",
+                                        "who":  "f1",
+                                        "key":  true
+                                    },
+                                    {
+                                        "on":  "checks",
+                                        "do":  "turn_away",
+                                        "who":  "f2"
+                                    }
+                                ],
+                      "symbols":  [
+                                      {
+                                          "show":  "bubble",
+                                          "on":  "nobody",
+                                          "label":  "you ok?",
+                                          "at":  "me",
+                                          "place":  "above"
+                                      },
+                                      {
+                                          "show":  "bubble",
+                                          "on":  "her",
+                                          "label":  "you ok?",
+                                          "at":  "me",
+                                          "cross":  true,
+                                          "place":  "above"
+                                      }
+                                  ]
+                  },
+                  {
+                      "lines":  [
+                                    1
+                                ],
+                      "role":  "feel",
+                      "scene":  "room",
+                      "cast":  {
+                                   "me":  "girl"
+                               },
+                      "beats":  [
+                                    {
+                                        "on":  "breakup",
+                                        "do":  "sad"
+                                    },
+                                    {
+                                        "on":  "hours",
+                                        "do":  "slump",
+                                        "key":  true
+                                    }
+                                ],
+                      "symbols":  [
+                                      {
+                                          "show":  "clock",
+                                          "on":  "phone",
+                                          "to":  1
+                                      }
+                                  ]
+                  },
+                  {
+                      "lines":  [
+                                    2
+                                ],
+                      "role":  "cost",
+                      "scene":  "details",
+                      "cast":  {
+                                   "other":  {
+                                                 "preset":  "woman",
+                                                 "mood":  "calm"
+                                             }
+                               },
+                      "options":  {
+                                      "items":  [
+                                                    "phone_up",
+                                                    "cloud"
+                                                ]
+                                  },
+                      "beats":  [
+                                    {
+                                        "on":  "emoji",
+                                        "do":  "open",
+                                        "key":  true
+                                    },
+                                    {
+                                        "on":  "story",
+                                        "do":  "open2"
+                                    }
+                                ],
+                      "symbols":  [
+                                      {
+                                          "show":  "bubble",
+                                          "on":  "sad",
+                                          "label":  "aww",
+                                          "at":  "other"
+                                      },
+                                      {
+                                          "show":  "bubble",
+                                          "on":  "story",
+                                          "label":  "anyway...",
+                                          "at":  "other"
+                                      }
+                                  ]
+                  },
+                  {
+                      "lines":  [
+                                    3
+                                ],
+                      "role":  "fact",
+                      "scene":  "lineup",
+                      "cast":  {
+                                   "me":  "girl"
+                               },
+                      "options":  {
+                                      "set":  "library"
+                                  },
+                      "chapter":  "why they find you",
+                      "beats":  [
+                                    {
+                                        "on":  "find",
+                                        "do":  "glow",
+                                        "key":  true
+                                    }
+                                ]
+                  },
+                  {
+                      "lines":  [
+                                    4
+                                ],
+                      "role":  "fact",
+                      "scene":  "inner_window",
+                      "chapter":  "why they find you",
+                      "cast":  {
+                                   "me":  "girl",
+                                   "other":  "woman"
+                               },
+                      "beats":  [
+                                    {
+                                        "on":  "listen",
+                                        "do":  "open"
+                                    },
+                                    {
+                                        "on":  "back",
+                                        "do":  "transfer",
+                                        "key":  true
+                                    }
+                                ]
+                  },
+                  {
+                      "lines":  [
+                                    5
+                                ],
+                      "role":  "fact",
+                      "scene":  "scales",
+                      "cast":  {
+                                   "me":  "girl"
+                               },
+                      "options":  {
+                                      "left":  "heart",
+                                      "right":  "stone"
+                                  },
+                      "chapter":  "what it costs",
+                      "beats":  [
+                                    {
+                                        "on":  "giving",
+                                        "do":  "weigh_theirs",
+                                        "key":  true
+                                    }
+                                ],
+                      "symbols":  [
+                                      {
+                                          "show":  "heart",
+                                          "on":  "studies"
+                                      },
+                                      {
+                                          "show":  "heart",
+                                          "on":  "hurts",
+                                          "to":  0
+                                      }
+                                  ]
+                  },
+                  {
+                      "lines":  [
+                                    6
+                                ],
+                      "role":  "cost",
+                      "scene":  "split",
+                      "cast":  {
+                                   "me":  "girl",
+                                   "other":  {
+                                                 "preset":  "woman",
+                                                 "mood":  "calm"
+                                             }
+                               },
+                      "chapter":  "what it costs",
+                      "beats":  [
+                                    {
+                                        "on":  "fine",
+                                        "do":  "cover",
+                                        "key":  true
+                                    },
+                                    {
+                                        "on":  "answer",
+                                        "do":  "divider"
+                                    }
+                                ],
+                      "symbols":  [
+                                      {
+                                          "show":  "tag",
+                                          "on":  "so",
+                                          "label":  "not okay",
+                                          "at":  "top"
+                                      },
+                                      {
+                                          "show":  "tag",
+                                          "on":  "fine",
+                                          "label":  "i am fine",
+                                          "at":  "top"
+                                      }
+                                  ]
+                  },
+                  {
+                      "lines":  [
+                                    7
+                                ],
+                      "role":  "help",
+                      "scene":  "stage",
+                      "chapter":  "what helps",
+                      "cast":  {
+                                   "me":  "girl",
+                                   "other":  {
+                                                 "preset":  "woman",
+                                                 "mood":  "calm"
+                                             }
+                               },
+                      "beats":  [
+                                    {
+                                        "on":  "tonight",
+                                        "do":  "look_up"
+                                    },
+                                    {
+                                        "on":  "truth",
+                                        "do":  "step_in",
+                                        "key":  true
+                                    }
+                                ],
+                      "symbols":  [
+                                      {
+                                          "show":  "bubble",
+                                          "on":  "asks",
+                                          "label":  "how are you?",
+                                          "at":  "top"
+                                      },
+                                      {
+                                          "show":  "bubble",
+                                          "on":  "truth",
+                                          "label":  "not okay",
+                                          "at":  "left"
+                                      }
+                                  ]
+                  },
+                  {
+                      "lines":  [
+                                    8
+                                ],
+                      "role":  "help",
+                      "scene":  "inner_window",
+                      "chapter":  "what helps",
+                      "cast":  {
+                                   "me":  "girl",
+                                   "other":  "woman"
+                               },
+                      "beats":  [
+                                    {
+                                        "on":  "stay",
+                                        "do":  "equal"
+                                    },
+                                    {
+                                        "on":  "people",
+                                        "do":  "hearts",
+                                        "key":  true
+                                    }
+                                ]
+                  },
+                  {
+                      "lines":  [
+                                    9
+                                ],
+                      "role":  "warm",
+                      "scene":  "cafe",
+                      "cast":  {
+                                   "me":  "girl",
+                                   "other":  {
+                                                 "preset":  "woman",
+                                                 "mood":  "happy"
+                                             }
+                               },
+                      "beats":  [
+                                    {
+                                        "on":  "friend",
+                                        "do":  "lean_in",
+                                        "who":  "other"
+                                    },
+                                    {
+                                        "on":  "listens",
+                                        "do":  "ease_all",
+                                        "key":  true
+                                    },
+                                    {
+                                        "on":  "always",
+                                        "do":  "smile"
+                                    }
+                                ],
+                      "symbols":  [
+                                      {
+                                          "show":  "bubble",
+                                          "on":  "send",
+                                          "label":  "you ok?",
+                                          "at":  "other"
+                                      }
+                                  ]
+                  }
+              ]
+}

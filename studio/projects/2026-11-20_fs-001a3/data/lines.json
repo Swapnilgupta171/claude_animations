@@ -1,0 +1,79 @@
+{
+ "duration": 35.92,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Your sharpest gift was built in the house that scared you.",
+   "start": 0.15,
+   "end": 2.982
+  },
+  {
+   "i": 1,
+   "text": "A door closed a little too hard.",
+   "start": 3.332,
+   "end": 5.017
+  },
+  {
+   "i": 2,
+   "text": "A voice went quiet at dinner.",
+   "start": 5.267,
+   "end": 6.741
+  },
+  {
+   "i": 3,
+   "text": "And you already knew how the night would go.",
+   "start": 6.991,
+   "end": 8.894
+  },
+  {
+   "i": 4,
+   "text": "People call it overthinking. It isn't.",
+   "start": 9.394,
+   "end": 11.829
+  },
+  {
+   "i": 5,
+   "text": "Kids raised around anger learn to spot it in a face faster.",
+   "start": 12.329,
+   "end": 15.646
+  },
+  {
+   "i": 6,
+   "text": "Your mind learned the patterns to stay safe.",
+   "start": 15.996,
+   "end": 18.196
+  },
+  {
+   "i": 7,
+   "text": "So it still scans every room, even the safe ones.",
+   "start": 18.496,
+   "end": 21.425
+  },
+  {
+   "i": 8,
+   "text": "But here's what nobody tells you.",
+   "start": 22.175,
+   "end": 23.872
+  },
+  {
+   "i": 9,
+   "text": "That alarm was never broken. It was protecting a child.",
+   "start": 24.622,
+   "end": 28.029
+  },
+  {
+   "i": 10,
+   "text": "You can thank it now, and let it rest.",
+   "start": 28.729,
+   "end": 30.903
+  },
+  {
+   "i": 11,
+   "text": "Send this to the one who reads every room.",
+   "start": 31.403,
+   "end": 33.62
+  }
+ ]
+}

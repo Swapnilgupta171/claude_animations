@@ -1,0 +1,38 @@
+{
+ "title": "The Empath Who Sees Right Through You",
+ "series": "intuition",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lead": 0.15,
+ "outro": 2.0,
+ "gap": 0.35,
+ "music": "felt",
+ "cover": "The Empath Who *Sees Through You",
+ "cover_t": 2.2,
+ "lines": [
+  { "text": "There's a rare kind of person: the empath who sees right through you.", "caps": "THERE'S A | RARE KIND | OF PERSON: | THE EMPATH WHO | *SEES RIGHT THROUGH YOU.", "gap": 0.55 },
+  { "text": "They see through the people closest to them, fast.", "caps": "THEY SEE THROUGH | THE PEOPLE | CLOSEST TO THEM, | *FAST.", "gap": 0.4 },
+  { "text": "The story that keeps changing. The kindness with a motive.", "caps": "THE STORY THAT | KEEPS *CHANGING. | THE KINDNESS | WITH A MOTIVE.", "gap": 0.5 },
+  { "text": "It breaks their heart, and they still say nothing.", "caps": "IT *BREAKS | THEIR HEART, | AND THEY STILL | SAY NOTHING.", "gap": 0.5 },
+  { "text": "Not because they're fooled.", "caps": "NOT BECAUSE | THEY'RE *FOOLED.", "gap": 0.3 },
+  { "text": "They're quietly watching how far someone will take the act.", "caps": "THEY'RE QUIETLY | WATCHING | HOW FAR SOMEONE | WILL TAKE THE *ACT.", "gap": 0.5 },
+  { "text": "Because losing that person scares them more than the lie.", "caps": "BECAUSE *LOSING | THAT PERSON | SCARES THEM MORE | THAN THE LIE.", "gap": 0.5 },
+  { "text": "And they're almost never wrong, which makes it lonely.", "caps": "AND THEY'RE | ALMOST NEVER WRONG, | WHICH MAKES IT | *LONELY.", "gap": 0.55 },
+  { "text": "So you play along, and you carry the truth by yourself.", "caps": "SO YOU | *PLAY ALONG, | AND YOU CARRY | THE TRUTH BY YOURSELF.", "gap": 0.6 },
+  { "text": "Your silence was never blindness.", "caps": "YOUR SILENCE | WAS NEVER | *BLINDNESS.", "gap": 0.4 },
+  { "text": "You just put their comfort above what you know.", "caps": "YOU JUST PUT | THEIR *COMFORT | ABOVE WHAT | YOU KNOW.", "gap": 0.55 },
+  { "text": "You can see someone clearly, and love them,", "caps": "YOU CAN SEE | SOMEONE *CLEARLY, | AND LOVE THEM," },
+  { "text": "and still stop pretending you don't see.", "caps": "AND STILL STOP | *PRETENDING | YOU DON'T SEE.", "gap": 0.55 },
+  { "text": "If this is you, welcome. You just found your people.", "caps": "IF THIS | IS YOU, | *WELCOME. | YOU JUST FOUND | YOUR PEOPLE." }
+ ],
+ "sources": [
+  "Lived experience: the channel owner's own account (seeing through people close to her, staying silent to see how far they take the act, not wanting to lose them), rewritten",
+  "Cognitive empathy (understanding what someone feels and why) is distinct from sharing or excusing it: https://psychologytoday.com/sg/blog/empathic-intervision/202209/the-big-idea-no-more-cognitive-and-affective-empathy",
+  "Emotional contagion: people read and catch emotions from tiny facial and body cues (Hatfield et al.): https://interpersona.psychopen.eu/article/view/162/pdf",
+  "Structure adapted from this channel's best reel, The Self-Sabotaging Empath (2026-11-12)"
+ ],
+ "post": {
+  "caption": "You saw it the first time. You stayed quiet because losing them felt worse than the lie. Your silence was never blindness. 🤍\n\nHave you ever watched someone keep an act going, knowing exactly what it was?",
+  "hashtags": ["feltsense", "empath", "intuition", "darkempath", "highlysensitiveperson"]
+ }
+}

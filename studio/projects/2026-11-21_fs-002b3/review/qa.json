@@ -1,0 +1,15 @@
+{
+ "duration": 34.574,
+ "problems": [
+  {
+   "shot": "S7",
+   "issue": "tag covers a face for 1.0 s around 20.8-20.8 s",
+   "fix": "give the symbol another \"at\" (an area like \"top\", \"left\", \"right\") or \"place\", or use another scene with more empty wall (stage)"
+  },
+  {
+   "shot": "S8",
+   "issue": "bubble covers a face for 0.5 s around 26.3-26.3 s",
+   "fix": "give the symbol another \"at\" (an area like \"top\", \"left\", \"right\") or \"place\", or use another scene with more empty wall (stage)"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "bible":   {"label": "A · Barlow Condensed 800 + DM Mono (BIBLE.md)", "head": "\"Barlow Condensed\", \"Arial Narrow\", sans-serif", "body": "\"DM Mono\", Consolas, monospace", "hw": 800},
+ "modern":  {"label": "B · Inter Tight 800 + Inter Tight", "head": "\"Inter Tight\", Arial, sans-serif", "body": "\"Inter Tight\", Arial, sans-serif", "hw": 800},
+ "news":    {"label": "C · Anton + Inter", "head": "Anton, Impact, sans-serif", "body": "Inter, Arial, sans-serif", "hw": 400},
+ "current": {"label": "v2 · Bodoni Moda + Inter Tight", "head": "\"Bodoni Moda\", Didot, Georgia, serif", "body": "\"Inter Tight\", Arial, sans-serif", "hw": 0}
+}

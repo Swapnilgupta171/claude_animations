@@ -1,0 +1,73 @@
+{
+ "duration": 40.129,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Lying to an overthinker is a game you've already lost.",
+   "start": 0.15,
+   "end": 3.111
+  },
+  {
+   "i": 1,
+   "text": "He texts, I was home all night.",
+   "start": 3.511,
+   "end": 5.136
+  },
+  {
+   "i": 2,
+   "text": "But three weeks ago, he mentioned that party. And she remembered.",
+   "start": 5.586,
+   "end": 9.01
+  },
+  {
+   "i": 3,
+   "text": "The exact words. The time he replied. The pause before he answered.",
+   "start": 9.51,
+   "end": 13.683
+  },
+  {
+   "i": 4,
+   "text": "His story changes a little every time. Hers never does.",
+   "start": 14.133,
+   "end": 17.518
+  },
+  {
+   "i": 5,
+   "text": "She's already played this conversation a hundred times in her head.",
+   "start": 18.018,
+   "end": 21.425
+  },
+  {
+   "i": 6,
+   "text": "So when he finally slips, she isn't surprised.",
+   "start": 21.925,
+   "end": 24.561
+  },
+  {
+   "i": 7,
+   "text": "She's just tired.",
+   "start": 24.961,
+   "end": 26.099
+  },
+  {
+   "i": 8,
+   "text": "Because remembering everything means you never get to forget.",
+   "start": 26.699,
+   "end": 30.095
+  },
+  {
+   "i": 9,
+   "text": "The right person never gives you a reason to check.",
+   "start": 30.645,
+   "end": 33.555
+  },
+  {
+   "i": 10,
+   "text": "You don't remember too much. You just care that much.",
+   "start": 34.155,
+   "end": 37.029
+  }
+ ]
+}

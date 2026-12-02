@@ -1,0 +1,48 @@
+{
+  "title": "Subject 7: The 1:10 Anomaly",
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.50,
+  "outro": 1.20,
+  "gap": 0.35,
+  "music": "tension",
+  "sources": [
+    "Digital Horror Style Guide v1.1 (R.E.D. Systems)",
+    "Fictional Incident Archive: Subject 7 Case Log 0x0110"
+  ],
+  "lines": [
+    {
+      "text": "The following footage was recovered from residential monitor seven.",
+      "caps": "Recovered *footage. | Monitor *seven."
+    },
+    {
+      "text": "At one ten in the morning, the living room lights failed.",
+      "caps": "At one *ten, | lights *failed."
+    },
+    {
+      "text": "Subject Seven moved into the hallway.",
+      "caps": "Subject *Seven | entered the *hallway."
+    },
+    {
+      "text": "The door at the end of the corridor had been locked from the inside.",
+      "caps": "The door was *locked | from *inside."
+    },
+    {
+      "text": "When he stepped inside the bedroom, something was wrong.",
+      "caps": "Inside the *bedroom, | something was *wrong."
+    },
+    {
+      "text": "His shadow was falling directly toward the light.",
+      "caps": "His *shadow fell | toward the *light."
+    },
+    {
+      "text": "The security feed cut three seconds later.",
+      "caps": "Feed cut three *seconds | *later."
+    },
+    {
+      "text": "Subject Seven was not in the room.",
+      "caps": "Subject Seven was *not | in the *room."
+    }
+  ]
+}
+

@@ -1,0 +1,91 @@
+// Soft Paper Cut captions: word-synced chunks on a cream felt tag pinned to the wall.
+// One highlight word per chunk, in the palette's deep accent, sitting on a small cut-paper underline.
+import { ctx, clamp, lerp, seg, eob, rnd, TAU } from './lib.js';
+import { T, lineWords } from './timing.js';
+import { P, sheet, closedSmooth } from './paper.js';
+
+export const CAPLOOK = { font: "700 70px 'Fraunces', serif", y: 1470, maxW: 960 };
+
+let caps = [];
+
+function autoChunks(text) {
+  const ws = text.toUpperCase().split(/\s+/).filter(Boolean), out = [];
+  for (let i = 0; i < ws.length;) {
+    const n = ws.length - i === 4 ? 2 : Math.min(3, ws.length - i);
+    out.push(ws.slice(i, i + n));
+    i += n;
+  }
+  return out.map((c) => {
+    const k = c.reduce((b, w, j) => (w.replace(/[^A-Z]/g, '').length > c[b].replace(/[^A-Z]/g, '').length ? j : b), 0);
+    return c.map((w, j) => (j === k ? '*' + w : w)).join(' ');
+  });
+}
+
+export function buildCaptions(script) {
+  caps = [];
+  script.lines.forEach((ln, i) => {
+    const chunks = (ln.caps ? ln.caps.split('|') : autoChunks(ln.text)).map((s) => s.trim()).filter(Boolean);
+    const ws = lineWords(i);
+    if (!ws.length) return;
+    const counts = chunks.map((c) => c.split(/\s+/).length), N = counts.reduce((a, b) => a + b, 0);
+    const nm = (w) => String(w).toLowerCase().replace(/[^a-z0-9']+/g, '');
+    let acc = 0, from = 0;
+    chunks.forEach((c, j) => {
+      const first = nm(c.split(/\s+/)[0]);
+      let idx = j === 0 ? 0 : ws.findIndex((w, k) => k > from && first && (nm(w.w) === first || (first.length > 2 && nm(w.w).startsWith(first))));
+      if (idx < 0) idx = Math.max(from + (j ? 1 : 0), Math.min(ws.length - 1, Math.round(acc * ws.length / N)));
+      acc += counts[j];
+      from = idx;
+      caps.push({
+        line: i,
+        s: ws[idx].s - 0.05,
+        words: c.split(/\s+/).map((w) => ({ txt: w.replace('*', ''), hi: w.startsWith('*') }))
+      });
+    });
+  });
+
+  caps.forEach((c, k) => {
+    const next = caps[k + 1], lineEnd = T.lines[c.line].end;
+    c.e = next ? (next.s - lineEnd > 0.7 && next.line !== c.line ? lineEnd + 0.35 : next.s) : T.dur;
+  });
+  return caps;
+}
+
+export const captionList = () => caps;
+
+/** Draw the caption active at t. capY overrides the band position for a shot (keep within y 1250-1550). */
+export function drawCaption(t, capY = null) {
+  const c = caps.find((c) => t >= c.s && t < c.e);
+  if (!c) return;
+  const lt = t - c.s;
+  const k = eob(seg(lt, 0, 0.26));
+  const sc = lerp(0.82, 1, k), rise = lerp(26, 0, k), rot = lerp(-0.035, (rnd(c.s * 10) - 0.5) * 0.02, k);
+  ctx.save();
+  ctx.translate(540, (capY ?? CAPLOOK.y) + rise); ctx.rotate(rot); ctx.scale(sc, sc);
+  ctx.font = CAPLOOK.font; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+  const sp = 22, ws = c.words.map((w) => ctx.measureText(w.txt).width);
+  const tw = ws.reduce((a, b) => a + b, 0) + sp * (c.words.length - 1);
+  const fit = Math.min(1, (CAPLOOK.maxW - 110) / tw); ctx.scale(fit, fit);
+  const hw = tw / 2 + 52, hh = 62;
+  // the tag: a soft-cornered felt card with a slightly wobbly hand-cut edge
+  const pts = [];
+  const N = 22;
+  for (let i = 0; i < N; i++) {
+    const u = i / N, side = Math.floor(u * 4), f = (u * 4) % 1, j = (rnd(i * 3.7 + c.s) - 0.5) * 4;
+    const P4 = [[-hw, -hh], [hw, -hh], [hw, hh], [-hw, hh]], a = P4[side], b = P4[(side + 1) % 4];
+    pts.push([lerp(a[0], b[0], f) + j, lerp(a[1], b[1], f) + j]);
+  }
+  sheet(closedSmooth(pts), P.card, { z: 0.85, seed: Math.round(c.s * 100), grain: 0.55, tex: 'paper' });
+  let x = -tw / 2;
+  c.words.forEach((w, i) => {
+    if (w.hi) {
+      const u = new Path2D(); const y0 = 30;
+      u.moveTo(x - 4, y0); u.lineTo(x + ws[i] + 4, y0 - 3); u.lineTo(x + ws[i] + 2, y0 + 9); u.lineTo(x - 2, y0 + 11); u.closePath();
+      sheet(u, P.blush, { z: 0.3, seed: 77 + i, rim: 0.6, grain: 0.4, shadowScale: 0.3 });
+    }
+    ctx.fillStyle = w.hi ? P.textHi : P.text;
+    ctx.fillText(w.txt, x, 4);
+    x += ws[i] + sp;
+  });
+  ctx.restore();
+}

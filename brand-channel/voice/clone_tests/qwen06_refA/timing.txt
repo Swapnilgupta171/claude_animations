@@ -1,0 +1,6 @@
+v1_01: 4.6 s audio in 86 s (18.4x real time)
+v1_02: 2.5 s audio in 50 s (20.0x real time)
+v2_02: 3.5 s audio in 77 s (21.8x real time)
+v5_01: 2.4 s audio in 56 s (23.3x real time)
+v5_12: 4.2 s audio in 41 s (9.9x real time)
+v7_04: 5.7 s audio in 48 s (8.4x real time)

@@ -1,0 +1,79 @@
+{
+ "duration": 44.038,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "It's 2 AM. Your chest is tight, and your thumb is on their name.",
+   "start": 0.15,
+   "end": 4.123
+  },
+  {
+   "i": 1,
+   "text": "But you won't call. Stay. By the end, you'll know why.",
+   "start": 4.673,
+   "end": 7.604
+  },
+  {
+   "i": 2,
+   "text": "They're asleep. They have work tomorrow.",
+   "start": 8.104,
+   "end": 9.974
+  },
+  {
+   "i": 3,
+   "text": "You type, hey, are you up? Then you delete it.",
+   "start": 10.374,
+   "end": 12.624
+  },
+  {
+   "i": 4,
+   "text": "Don't be dramatic. It'll pass.",
+   "start": 13.124,
+   "end": 14.779
+  },
+  {
+   "i": 5,
+   "text": "But when they called you at 2 AM, you picked up on the first ring.",
+   "start": 15.379,
+   "end": 18.678
+  },
+  {
+   "i": 6,
+   "text": "You stayed until they laughed again.",
+   "start": 19.078,
+   "end": 20.747
+  },
+  {
+   "i": 7,
+   "text": "So why is your pain the only one that feels like too much?",
+   "start": 21.547,
+   "end": 25.006
+  },
+  {
+   "i": 8,
+   "text": "Because once, your tears made home feel heavier.",
+   "start": 25.806,
+   "end": 28.568
+  },
+  {
+   "i": 9,
+   "text": "So you learned to hurt quietly, so nobody had to carry you.",
+   "start": 29.168,
+   "end": 32.461
+  },
+  {
+   "i": 10,
+   "text": "Breathe out slower than you breathe in. Then send it. Can I talk too?",
+   "start": 33.161,
+   "end": 37.355
+  },
+  {
+   "i": 11,
+   "text": "You were never a burden. You were just never asked.",
+   "start": 38.055,
+   "end": 40.938
+  }
+ ]
+}

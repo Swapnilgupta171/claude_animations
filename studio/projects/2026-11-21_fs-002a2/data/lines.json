@@ -1,0 +1,73 @@
+{
+ "duration": 35.394,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "He just had it hard. You say it for him every time.",
+   "start": 0.15,
+   "end": 2.958
+  },
+  {
+   "i": 1,
+   "text": "You know why he goes quiet.",
+   "start": 3.358,
+   "end": 4.752
+  },
+  {
+   "i": 2,
+   "text": "His childhood. His stress. His bad week.",
+   "start": 5.102,
+   "end": 7.681
+  },
+  {
+   "i": 3,
+   "text": "You explain him before he explains himself.",
+   "start": 8.131,
+   "end": 10.529
+  },
+  {
+   "i": 4,
+   "text": "Maybe as a child, reading moods kept you safe.",
+   "start": 11.029,
+   "end": 13.917
+  },
+  {
+   "i": 5,
+   "text": "Psychologists call this emotional parentification.",
+   "start": 14.267,
+   "end": 17.294
+  },
+  {
+   "i": 6,
+   "text": "So a cold person doesn't feel wrong. He feels like your job.",
+   "start": 17.794,
+   "end": 21.275
+  },
+  {
+   "i": 7,
+   "text": "Next time you explain him, ask one more thing.",
+   "start": 22.025,
+   "end": 24.714
+  },
+  {
+   "i": 8,
+   "text": "And how did it make me feel?",
+   "start": 25.114,
+   "end": 26.635
+  },
+  {
+   "i": 9,
+   "text": "Your understanding is not a promise to stay.",
+   "start": 27.335,
+   "end": 30.027
+  },
+  {
+   "i": 10,
+   "text": "Send this to someone who always explains him.",
+   "start": 30.527,
+   "end": 33.093
+  }
+ ]
+}

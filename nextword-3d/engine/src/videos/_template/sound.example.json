@@ -1,0 +1,46 @@
+{
+  "_about": "S28 sound design v2. Times in seconds of the voice clock (= video clock). 'perspective' says where the listener is (decides muffling / levels of the beds). 'intensity' mirrors intensity.ts. Library roots: L = D:/ytvideos/assets/sound-library (read-only, COPY files into nextword-3d/sfx), W = D:/cluade-animations/studio/sfx/wyzowl (read-only, copy).",
+  "duration": 42.57,
+  "voice": "source/S28/narration.wav",
+  "master_lufs": -14,
+  "intensity": [[0, 0.08], [1.9, 0.2], [7.5, 0.22], [14.0, 0.35], [17.4, 0.45], [18.4, 0.5], [22.4, 0.62], [26.7, 0.74], [27.95, 0.6], [29.3, 0.6], [32.0, 0.72], [34.2, 0.85], [34.98, 1.0], [35.5, 0.82], [37.6, 0.88], [42.6, 0.92]],
+  "perspective": [
+    [0.0, "dashcam"], [7.52, "exterior_front"], [11.0, "interior"], [12.7, "exterior_wide"], [18.3, "exterior_front"],
+    [20.8, "exterior_flank"], [23.2, "exterior_side"], [27.95, "exterior_flank"], [29.3, "dashcam"], [33.04, "interior"], [37.59, "dashcam"]
+  ],
+  "beds": {
+    "engine": {"what": "the pickup: low engine drone + tyre/road roar. SYNTH (no truck loop in the library): engine = filtered saw/noise around 38-55 Hz with 2nd/3rd harmonics, rpm follows mph; road roar = brown noise band-passed 80-400 Hz. Level follows perspective: interior -18 dB (low-passed 900 Hz), dashcam -20 dB (low-passed 1.5 kHz), exterior_* -16 dB with more road roar, exterior_wide -22 dB.",
+      "mph": [[0, 52], [4.42, 52], [5.02, 55], [34.22, 55], [35.38, 40], [36.0, 40], [37.59, 52]],
+      "decel": "34.22-35.4: engine pitch falls ~25 % (foot off the gas) and the drone thins"},
+    "wind": {"file": "L:sfx/27-wind-gust.mp3", "what": "loop/crossfade it as a steady forest wind; -30 dB dashcam/interior, -24 dB exterior; +3 dB with intensity"},
+    "music": {"file": "L:music/03-eerie-ending/atlasaudio-horror-ambience-512255.mp3", "what": "REPLACES the old trap bed (did not fit). Starts -32 dB, rises with intensity to -22 dB at 0.75. Ducks 6 dB under the voice. Hard OUT at 27.95 (false relief: silence + wind only), back in at 31.0 low, OUT again 34.75 (silence before the hit), back at 35.6 at -26 dB, fades out over 37.6-38.2 for the callback."},
+    "drone": {"what": "SYNTH sub drone 40-60 Hz + a slow rising sine (tension riser), level = intensity * (-34 -> -20 dB). Silent 27.95-31.0 and 34.75-34.98."}
+  },
+  "cues": [
+    {"t": 1.92, "file": "L:sfx/13-running-footsteps.mp3", "loop_until": 13.6, "gain_db": -20, "pan": 0.55, "what": "bare feet on gravel beside the truck, fast; muffled in dashcam (LP 1.5 kHz). Pitch up 8 % so it reads as sprinting."},
+    {"t": 13.6, "file": "L:sfx/13-running-footsteps.mp3", "loop_until": 27.8, "gain_db": -14, "pan": -0.4, "what": "exterior: closer and louder, +2 dB at 17.44 (doors) and 22.38 (closer). Stops dead at 27.8."},
+    {"t": 1.92, "file": "W:booms-and-bass/boom-hit-soft", "gain_db": -12, "what": "the figure appears"},
+    {"t": 8.0, "file": "L:sfx/31-breathing-close/mixkit-sleep-breathing-1914.mp3", "until": 11.0, "gain_db": -24, "what": "the brother asleep"},
+    {"t": 11.26, "synth": "beep 1.8 kHz 60 ms x1", "gain_db": -20, "what": "dash cam menu"},
+    {"t": 13.75, "file": "L:sfx/22-whoosh.mp3", "gain_db": -18, "what": "crane up"},
+    {"t": 14.0, "file": "W:booms-and-bass/boom-hit-medium", "gain_db": -12, "what": "RULE 1 stamp"},
+    {"t": 17.44, "file": "W:booms-and-bass/bass-rumble-short", "gain_db": -14, "what": "it reaches the doors"},
+    {"t": 18.36, "file": "W:booms-and-bass/boom-hit-medium", "gain_db": -12, "what": "RULE 2 stamp"},
+    {"t": 20.8, "file": "L:sfx/22-whoosh.mp3", "gain_db": -20, "what": "travel to the flank"},
+    {"t": 22.38, "file": "L:sfx/19-heartbeat.mp3", "until": 25.2, "gain_db": -18, "what": "closer"},
+    {"t": 23.4, "file": "W:booms-and-bass/boom-hit-medium", "gain_db": -12, "what": "RULE 3 stamp"},
+    {"t": 24.4, "file": "L:sfx/31-breathing-close/mixkit-strong-breathing-2232.mp3", "until": 25.6, "gain_db": -22, "what": "the brother stirs (one breath)"},
+    {"t": 26.74, "file": "L:sfx/32-door-handle-rattle/freesound-door-handle-rattle-406229.mp3", "gain_db": -12, "what": "it tries the passenger door handle"},
+    {"t": 27.95, "note": "FALSE RELIEF: only engine + wind until 31.0. No footsteps, no music, no drone."},
+    {"t": 32.04, "synth": "dash cam beep: 2.2 kHz 120 ms, clean, slightly louder than the menu beep", "gain_db": -12, "what": "the beep"},
+    {"t": 33.52, "file": "W:impacts", "pick": "impact-medium-hard", "gain_db": -8, "what": "a palm slaps the passenger glass (add a short glass knock: high-passed copy)"},
+    {"t": 33.9, "synth": "riser: noise + rising sine 200->900 Hz, 1.0 s, ends at 34.75", "gain_db": -16},
+    {"t": 34.75, "note": "SILENCE GAP 0.23 s: everything except the voice ducks -30 dB"},
+    {"t": 34.98, "jumpscare": ["W:booms-and-bass/boom-drop-strong", "W:cinematic/cinematic-metal-big", "L:sfx/04-tire-screech.mp3 (first 0.6 s, pitched UP 40 %, reversed tail = a scream-like screech)", "L:sfx/21-digital-glitch.mp3"], "gain_db": -3, "what": "THE jumpscare: loudest moment of the video (peaks just under 0 dBFS before the limiter)"},
+    {"t": 35.5, "file": "W:booms-and-bass/bass-rumble-medium", "gain_db": -16, "what": "the cut away: rumble tail"},
+    {"t": 36.06, "synth": "11 short blips 1.4 kHz, 80 ms apart", "gain_db": -20, "what": "locked clips counting to eleven"},
+    {"t": 37.59, "file": "L:sfx/21-digital-glitch.mp3", "gain_db": -16, "what": "tape rewind into the callback (pitch-down sweep)"},
+    {"t": 37.75, "file": "L:sfx/19-heartbeat.mp3", "until": 42.57, "gain_db": -16, "what": "heartbeat to the end, slowing"},
+    {"t": 39.5, "note": "only the voice, heartbeat, engine (-24 dB) and wind remain. End 0.3 s after the last word."}
+  ]
+}

@@ -1,0 +1,330 @@
+<title>Alo Script Anatomy</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: a study sheet. Each section = purpose card, then rows of "exact line" (left, like a script page) beside "why" (right, like margin notes). */
+:root{
+  --wall:#E4E7EA; --paper:#F7F8F9; --ink:#0F1F38; --ink2:#4A5567; --line:#C9CED4;
+  --orange:#FF5A1F; --orangeInk:#C2410C; --script:#FFFFFF; --tint:#FFF1EA;
+  --display:"Barlow Condensed","Arial Narrow",sans-serif; --body:Inter,system-ui,sans-serif; --mono:"DM Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--wall:#0B1628;--paper:#13223A;--ink:#E7ECF2;--ink2:#A3AFBF;--line:#2A3B57;--orange:#FF6A33;--orangeInk:#FF8A5C;--script:#182A45;--tint:#2A1E1A;color-scheme:dark}}
+:root[data-theme="dark"]{--wall:#0B1628;--paper:#13223A;--ink:#E7ECF2;--ink2:#A3AFBF;--line:#2A3B57;--orange:#FF6A33;--orangeInk:#FF8A5C;--script:#182A45;--tint:#2A1E1A;color-scheme:dark}
+body{background:var(--wall);color:var(--ink);font-family:var(--body);font-size:15.5px;line-height:1.6}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px;display:grid;gap:30px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:.01em}
+h1{font-size:clamp(34px,6vw,54px);line-height:1}
+h2{font-size:30px;font-weight:700}
+h3{font-size:21px;font-weight:600}
+p{margin:0;max-width:72ch}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:20px;display:grid;gap:14px;min-width:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:780px){.two{grid-template-columns:1fr}}
+ol,ul{margin:0;padding-left:1.2em;display:grid;gap:8px;max-width:72ch}
+code,.path{font-family:var(--mono);font-size:13px;overflow-wrap:anywhere}
+.path{display:block;background:var(--script);border:1px solid var(--line);border-radius:4px;padding:6px 10px;user-select:all}
+a{color:var(--orangeInk)}
+.mapwrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:12px;font-weight:500;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em}
+td.t{font-family:var(--mono);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sec{display:grid;gap:14px;scroll-margin-top:12px}
+.sec-h{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;border-bottom:3px solid var(--ink);padding-bottom:6px}
+.sec-h .eyebrow{font-size:12px}
+.job{background:var(--tint);border-left:4px solid var(--orange);padding:12px 16px;border-radius:4px;display:grid;gap:6px}
+.job b{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--orangeInk);font-weight:500}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--paper)}
+@media (max-width:780px){.row{grid-template-columns:1fr}}
+.line{background:var(--script);padding:14px 16px;font-size:16px;line-height:1.55;border-right:1px solid var(--line)}
+@media (max-width:780px){.line{border-right:0;border-bottom:1px solid var(--line)}}
+.line em{font-style:italic;color:var(--orangeInk)}
+.line .scr{display:block;font-family:var(--mono);font-size:11.5px;color:var(--ink2);margin-bottom:6px;letter-spacing:.02em}
+.why{padding:14px 16px;font-size:14.5px;color:var(--ink);display:grid;gap:6px;align-content:start}
+.why .tech{font-family:var(--mono);font-size:11.5px;color:var(--orangeInk);letter-spacing:.04em;text-transform:uppercase}
+.toc{display:flex;flex-wrap:wrap;gap:8px}
+.toc a{font-family:var(--mono);font-size:12.5px;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:4px 11px}
+.toc a:hover{border-color:var(--orange)}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.gloss div{background:var(--script);border:1px solid var(--line);border-radius:5px;padding:12px 14px;display:grid;gap:4px}
+.gloss b{font-family:var(--display);font-size:19px;font-weight:600}
+.gloss span{font-size:14px;color:var(--ink2)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-family:var(--display);font-size:19px;font-weight:600}
+.flow span{background:var(--script);border:1px solid var(--line);border-radius:4px;padding:3px 10px}
+.flow i{font-style:normal;color:var(--orange)}
+</style>
+
+<div class="wrap">
+<header style="display:grid;gap:10px">
+  <div class="eyebrow">Video 01 · script v1 study guide</div>
+  <h1>Alo Script Anatomy</h1>
+  <p>How the script is built, the exact lines in each part, and the reasoning behind every one. Read it next to the study pack, and you'll know why each sentence is where it is.</p>
+</header>
+
+<section class="two">
+  <div class="panel">
+    <h2>Where I need you</h2>
+    <ol>
+      <li><b>Rewrite the script in your own words.</b> The biggest job. Keep the structure and the facts, change anything that doesn't sound like you. This page is there so you can do that without breaking the logic.</li>
+      <li><b>Check 4 things on the live websites</b> (10 minutes):
+        <ul>
+          <li>the price of one Gymshark legging (US site)</li>
+          <li>the highest Alo handbag price</li>
+          <li>whether Alo's site still has an "As seen on Kendall and Kylie" section</li>
+          <li>the Lululemon Align 25" price (for the thumbnail)</li>
+        </ul></li>
+      <li><b>Decide how much real B-roll you want:</b> light (screen recordings and stock) or heavy (brand and creator clips, with some claim risk).</li>
+      <li><b>Your voice:</b> record clean samples for the clone, and we pick a tool with a commercial licence.</li>
+      <li><b>Look at the visuals at two checkpoints:</b> the first built minute, then the full draft.</li>
+      <li><b>Channel name and logo,</b> and the final upload from your account.</li>
+    </ol>
+    <p style="color:var(--ink2)">Everything else (research, drafts, storyboard, build, upload package) is my side.</p>
+  </div>
+  <div class="panel">
+    <h2>The files</h2>
+    <div style="display:grid;gap:6px">
+      <h3>Alo study pack (with the competitors section)</h3>
+      <span class="path">D:\cluade-animations\brand-channel\videos\01-alo\study\alo-study-pack.html</span>
+      <a href="https://claude.ai/artifact/S8jrT4TSF4DpP2vhtLsySk">Open the published page</a>
+      <p style="font-size:14px;color:var(--ink2)">Section 07 is the competition: positioning map, 9-brand table, 6 aesthetic tribes.</p>
+    </div>
+    <div style="display:grid;gap:6px">
+      <h3>Competitor video teardown</h3>
+      <span class="path">D:\cluade-animations\brand-channel\videos\01-alo\study\competitor-teardown.html</span>
+      <a href="https://claude.ai/artifact/CPbXuWzNJ1Tatw1vZjzkmg">Open the published page</a>
+    </div>
+    <div style="display:grid;gap:6px">
+      <h3>The script and its sources</h3>
+      <span class="path">D:\cluade-animations\brand-channel\videos\01-alo\03-script.md</span>
+      <span class="path">D:\cluade-animations\brand-channel\videos\01-alo\sources.md</span>
+      <span class="path">D:\cluade-animations\brand-channel\voice.md</span>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>Why this structure</h2>
+  <p>The whole video answers <b>one question</b>: "Why did Alo, and not the bigger brands, become the activewear people wear to be seen?" Every part either sharpens that question, answers a piece of it, or tests the answer.</p>
+  <div class="flow"><span>Question</span><i>→</i><span>Name the idea</span><i>→</i><span>Show it</span><i>→</i><span>Why it works</span><i>→</i><span>How they did it</span><i>→</i><span>Can it be copied?</span><i>→</i><span>Can it last?</span><i>→</i><span>Use it</span><i>→</i><span>Close</span></div>
+  <p>Three things decided this order:</p>
+  <ul>
+    <li><b>The channel's format</b> (BIBLE §5): hook, turn, mechanisms, Moat Test, use it, close. Every video uses the same skeleton, so viewers learn the ride and the Moat Test becomes our signature.</li>
+    <li><b>Retention rules from the yt-script skill:</b> the question inside 15 seconds, the promise said out loud by about 0:45, and a small payoff every 30–90 seconds, so there's always a reason to keep watching.</li>
+    <li><b>The competitor teardown:</b> Martiboard owns "price vs value" and receipts. Nobody had done a side-by-side of what each brand's world looks like. So Part 1, the moodboard comparison, is the part only we have.</li>
+  </ul>
+  <p>Every part begins with a line that <b>asks something</b> ("But wait…", "So how do you…", "So, could anyone copy this?", "But status has a weakness."). Those are re-hooks: a new small question exactly where a viewer might leave.</p>
+  <div class="mapwrap">
+  <table>
+    <thead><tr><th>Time</th><th>Part</th><th>Its job</th><th>Opens with</th></tr></thead>
+    <tbody>
+      <tr><td class="t">0:00</td><td><a href="#hook">Hook</a></td><td>Ask the question with a paradox</td><td>"Before you spend $128…"</td></tr>
+      <tr><td class="t">0:20</td><td><a href="#turn">The turn</a></td><td>Remove the obvious answer, name the idea, promise the payoff</td><td>"Here's the thing."</td></tr>
+      <tr><td class="t">1:12</td><td><a href="#p1">Part 1</a></td><td>Show the difference, brand by brand</td><td>"Let's start with the feeling."</td></tr>
+      <tr><td class="t">3:37</td><td><a href="#p2">Part 2</a></td><td>Answer the doubt with research</td><td>"But wait."</td></tr>
+      <tr><td class="t">5:12</td><td><a href="#p3">Part 3</a></td><td>The how: three engines</td><td>"So how do you make a pair of leggings mean…"</td></tr>
+      <tr><td class="t">8:15</td><td><a href="#moat">Moat Test</a></td><td>Pay off the promise: can it be copied?</td><td>"So, could anyone copy this?"</td></tr>
+      <tr><td class="t">9:24</td><td><a href="#tension">Tension</a></td><td>The honest counterpoint: can it last?</td><td>"But status has a weakness."</td></tr>
+      <tr><td class="t">10:29</td><td><a href="#use">Use it</a></td><td>Turn the story into lessons</td><td>"So what can a small brand… take from this?"</td></tr>
+      <tr><td class="t">11:24</td><td><a href="#close">Close</a></td><td>Land the thesis, ask, tease next video</td><td>"The leggings were never the product."</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p style="font-size:14px;color:var(--ink2)">Times are estimates at the narration speed. The lines below are shown without the pause marks (<code>/</code> and <code>//</code>) that are in <code>03-script.md</code> for the voice clone.</p>
+</section>
+
+<nav class="toc" aria-label="Jump to a part">
+  <a href="#hook">Hook</a><a href="#turn">Turn</a><a href="#p1">Part 1</a><a href="#p2">Part 2</a><a href="#p3">Part 3</a><a href="#moat">Moat Test</a><a href="#tension">Tension</a><a href="#use">Use it</a><a href="#close">Close</a><a href="#gloss">Techniques</a>
+</nav>
+
+<!-- HOOK -->
+<section class="sec" id="hook">
+  <div class="sec-h"><h2>Hook</h2><span class="eyebrow">0:00–0:20 · 4 lines</span></div>
+  <div class="job"><b>Job</b><p>Confirm the title in the first 15 seconds and plant a question the viewer can't answer yet. The question is built from a paradox: Alo is smaller <i>and</i> more expensive, but it's the one people want.</p></div>
+  <div class="rows">
+    <div class="row"><div class="line"><span class="scr">ON SCREEN · Alo leggings drop onto the shelf, $128 tag</span>"Before you spend a hundred and twenty-eight dollars on Alo leggings, know this."</div>
+      <div class="why"><span class="tech">Address + stakes + promise</span><p>"You" talks to one person. A real price makes it about their money, not just a brand. "Know this" promises information without giving it away. Of the 5 hooks, this scored highest (73, STRONG).</p></div></div>
+    <div class="row"><div class="line"><span class="scr">ON SCREEN · Lululemon and Gymshark arrive, receipt prints</span>"By one estimate, Lululemon sells about sixteen times more."</div>
+      <div class="why"><span class="tech">Paradox, half 1 · honesty</span><p>The first half of the puzzle: the bigger brand. "16 times" is easier to feel than "21% vs 1.3%". "By one estimate" and "about" are there because the number is an estimate (fact A1). We never state a guess as fact.</p></div></div>
+    <div class="row"><div class="line"><span class="scr">ON SCREEN · Gymshark tag flips to its price</span>"Gymshark costs half the price, or less."</div>
+      <div class="why"><span class="tech">Paradox, half 2 · title match</span><p>The cheaper brand. It also says the third name from the title inside 15 seconds, so whoever clicked because of Gymshark knows they're in the right video. "Or less" covers the price range.</p></div></div>
+    <div class="row"><div class="line"><span class="scr">ON SCREEN · push in on Alo, rivals dim</span>"So why is Alo the one you want to be <em>seen</em> in?"</div>
+      <div class="why"><span class="tech">The question · seed the thesis</span><p>This is the viewer question, said out loud. The stressed word <i>seen</i> secretly holds the whole answer (status means being seen), but nobody notices yet. The rest of the video pays it off.</p></div></div>
+  </div>
+</section>
+
+<!-- TURN -->
+<section class="sec" id="turn">
+  <div class="sec-h"><h2>The turn</h2><span class="eyebrow">0:20–1:12</span></div>
+  <div class="job"><b>Job</b><p>Kill the obvious answer (better leggings), give the answer's <i>name</i> early (status, positioning), then promise the parts we're holding back. Giving the label early feels fair. The real value is the <i>how</i> and the <i>can it be copied</i>, so those stay as open loops.</p></div>
+  <div class="rows">
+    <div class="row"><div class="line">"Here's the thing. Put the three pairs next to each other and they're almost the same. Stretchy. High-waisted. Black."</div>
+      <div class="why"><span class="tech">Remove the easy answer · rhythm</span><p>The viewer's first guess is "Alo's are just better". We take that away, so their curiosity has nowhere to go but forward. "Here's the thing" is a phrase from <code>voice.md</code>. The three one-word lines give the rhythm you asked for.</p></div></div>
+    <div class="row"><div class="line">"The leggings are almost the same. The feeling isn't."</div>
+      <div class="why"><span class="tech">The reframe</span><p>The whole video in nine words. Two matching halves are easy to remember. The close echoes this exact shape.</p></div></div>
+    <div class="row"><div class="line">"Every activewear brand is selling you a feeling. Something you get to believe about yourself when you put them on."</div>
+      <div class="why"><span class="tech">Make it a business idea</span><p>This lifts it from celebrity gossip to a rule that applies to every brand. That's the channel's promise: brands you know, taken apart to show a business idea.</p></div></div>
+    <div class="row"><div class="line">"And Alo picked the one feeling that none of the bigger brands went after. Status."</div>
+      <div class="why"><span class="tech">Early answer, held-back mechanism</span><p>A pause, then one word, delivered slower. Viewers who click a "why" title want a direction fast; hiding it for 8 minutes feels like bait.</p></div></div>
+    <div class="row"><div class="line"><span class="scr">ON SCREEN · Concept Card 001: Positioning</span>"There's a name for this. It's called positioning. Choosing the one idea you want to own in people's heads, and making sure nobody else owns it."</div>
+      <div class="why"><span class="tech">Concept Card (recurring device)</span><p>Every video teaches named ideas on the same kind of card. Viewers leave with a real term they can use. "There's a name for this" is another <code>voice.md</code> phrase.</p></div></div>
+    <div class="row"><div class="line">"By the end of this video, you'll know the one choice Alo made that Lululemon, Gymshark and Vuori didn't, and why the brands that copied its look still couldn't copy it."</div>
+      <div class="why"><span class="tech">The promise · two open loops</span><p>Said by about 0:45 so viewers know exactly what they'll get, which cuts early drop-off. It opens two loops. "The one choice" is paid off in Parts 1–3. "Why copies failed" is paid off in the Moat Test at 8:15, which pulls people deep into the video.</p></div></div>
+  </div>
+</section>
+
+<!-- PART 1 -->
+<section class="sec" id="p1">
+  <div class="sec-h"><h2>Part 1 · What each brand really sells</h2><span class="eyebrow">1:12–3:37 · Moodboard</span></div>
+  <div class="job"><b>Job</b><p>Show it instead of claiming it. This is the gap the teardown found: no one had put the brands' worlds side by side. Every brand follows the <b>same four steps</b>: where it started → what its world looks like → who its faces are → a one-word stamp. The repeated pattern lets viewers predict the next stamp, and each stamp is a small payoff about every 30 seconds.</p></div>
+  <div class="rows">
+    <div class="row"><div class="line">"Let's start with the feeling. Because each of these brands is selling something different, even when the product looks the same. The easiest way to see it is to look at what each brand puts around its clothes. The photos. The people. The words."</div>
+      <div class="why"><span class="tech">Give the viewer the lens</span><p>Before showing anything, we tell them what to look for (photos, people, words). Now they can follow, and even check it themselves on the brands' sites later.</p></div></div>
+    <div class="row"><div class="line"><b>Lululemon:</b> "Lululemon started in 1998, in Vancouver, around one idea: a better yoga pant. Better fabric. A better fit. Built to move. Even now, look at how it talks. Fabrics with their own names. Pants sold by what you'll do in them. Run. Train. Flow."</div>
+      <div class="why"><span class="tech">Origin → evidence you can check</span><p>The origin story (fact B1) explains why Lululemon sells performance. The "even now" lines are evidence anyone can see on its site today.</p></div></div>
+    <div class="row"><div class="line">"And its faces were never supermodels. Its ambassador program was built on local yoga teachers and run coaches. People you might actually meet. So the feeling Lululemon sells is simple. It works."</div>
+      <div class="why"><span class="tech">Plant a callback · stamp</span><p>"Who are its faces?" is planted here on purpose. We bring it back in Engine 1 for the big contrast. Then the stamp: IT WORKS.</p></div></div>
+    <div class="row"><div class="line"><b>Gymshark:</b> "Gymshark started in 2012, in England, with two young founders and a very clear idea of who it was for. Its first faces were lifting stars online, people the founders already looked up to. It grew through fitness events, gym-floor videos, and a fan base that trains hard and wants it to show. And it's big. Over six hundred million pounds in sales in one year. The feeling? I train."</div>
+      <div class="why"><span class="tech">Same four steps · respect the rival</span><p>The same pattern as Lululemon. The sales figure (B4) is there out of fairness. Gymshark fans are part of who we want clicking, so the rival brands are never treated as losers. Different feeling, not a worse brand.</p></div></div>
+    <div class="row"><div class="line"><b>Vuori and Skims:</b> "Then there's Vuori, from Southern California, which started with men's shorts and sells a relaxed, coastal weekend. And Skims, which sells shape. When it teamed up with Nike, the line was literally described as designed to sculpt. I'm relaxed. I look good."</div>
+      <div class="why"><span class="tech">Quick pair · cuttable</span><p>Faster on purpose: two brands in about 20 seconds, so the pattern continues without slowing. It shows that <i>every</i> brand picks a feeling. It's the first thing to cut if we need time.</p></div></div>
+    <div class="row"><div class="line"><b>Alo:</b> "And then there's Alo. Cream and beige matching sets. Sunlight. White studios. Celebrities leaving coffee shops. Alo barely talks about what the leggings <em>do</em>. It sells them as something you wear from the yoga class to the street. To lunch. To the airport. It shows you who wears them, and where they're going. The feeling? I've made it."</div>
+      <div class="why"><span class="tech">Sensory list · direct contrast</span><p>Short picture words paint the "Alo girl" look. "Barely talks about what they do" is set directly against Lululemon's "sold by what you'll do in them". "Studio to street" comes from fact B7.</p></div></div>
+    <div class="row"><div class="line">"Four brands. Four feelings. Look at the first three. It works. I train. I look good. They're all about <em>you</em>. Only Alo's is about other people looking at you."</div>
+      <div class="why"><span class="tech">The key insight (slower)</span><p>The most important line in the video. The other feelings are about yourself; Alo's is the only one that needs an audience. Status only exists when others see it. This pays off "seen" from the hook.</p></div></div>
+  </div>
+</section>
+
+<!-- PART 2 -->
+<section class="sec" id="p2">
+  <div class="sec-h"><h2>Part 2 · Why gym clothes can even mean status</h2><span class="eyebrow">3:37–5:12</span></div>
+  <div class="job"><b>Job</b><p>Say the doubt the viewer is having, then answer it with research. This is what makes us smarter than a gossip video. It ends by tying the research back to Alo.</p></div>
+  <div class="rows">
+    <div class="row"><div class="line">"But wait. Gym clothes are what you sweat in. For most of history, status meant the opposite. Suits. Heels. Logos. So how can leggings be a status symbol at all?"</div>
+      <div class="why"><span class="tech">Re-hook · voice the doubt</span><p>A new question at the start of the part, right where someone might drift off. Saying the objection before they do builds trust.</p></div></div>
+    <div class="row"><div class="line">"Researchers actually tested this. In a set of studies, they found that when someone breaks the dress code on purpose, like walking into a luxury boutique in gym clothes, people often read them as <em>more</em> important, not less. They called it the red sneakers effect."</div>
+      <div class="why"><span class="tech">Proof from research</span><p>A real study (fact C1, 2014), described simply. "Often" and "people read them as" keep it accurate: the study measured perception, not truth. We don't name the city because it isn't confirmed.</p></div></div>
+    <div class="row"><div class="line">"The logic goes like this. If you can ignore the rules, you must be someone the rules don't apply to."</div>
+      <div class="why"><span class="tech">One-line explanation (lighter)</span><p>The whole study in one sentence a 16-year-old would get. Said in a lighter tone, almost a wink.</p></div></div>
+    <div class="row"><div class="line">"A sociologist named Elizabeth Currid-Halkett noticed something similar. For a lot of today's wealthy, status isn't a logo anymore. It's habits. Yoga. Pilates. Organic food. Free time on a Tuesday morning. She called them the aspirational class. People who show who they are through how they spend their time."</div>
+      <div class="why"><span class="tech">Second source · concrete list</span><p>A second, separate source (C2) that points the same way. The list ends on "free time on a Tuesday morning", the most specific and slightly funny image.</p></div></div>
+    <div class="row"><div class="line">"But habits have a problem. They're invisible. Nobody on the street can see your morning routine. You can't wear your ten a.m. Pilates class. Unless someone sells you the outfit for it."</div>
+      <div class="why"><span class="tech">The twist · most quotable line</span><p>Joins the research to the product: Alo makes invisible status visible. "You can't wear your Pilates class" is built to be repeated. Short S2 comes from here.</p></div></div>
+    <div class="row"><div class="line">"That's the gap Alo walked into. It didn't invent this shift. It noticed it, and took that spot before anyone else did. Wearing Alo on a weekday quietly says, 'I have time for this.'"</div>
+      <div class="why"><span class="tech">Callback to positioning · fairness</span><p>"Took that spot" is positioning again (Concept Card 001). "Didn't invent" keeps it honest. The last line turns the whole part into one thing an outfit says.</p></div></div>
+  </div>
+</section>
+
+<!-- PART 3 -->
+<section class="sec" id="p3">
+  <div class="sec-h"><h2>Part 3 · The three engines</h2><span class="eyebrow">5:12–8:15</span></div>
+  <div class="job"><b>Job</b><p>The how: the main value of the video. Each engine has <b>one concrete story</b>, <b>one named idea</b> and, where it helps, <b>a contrast with a rival</b>. Saying "three" up front tells viewers how much is left.</p></div>
+  <div class="rows">
+    <div class="row"><div class="line">"So how do you make a pair of leggings mean 'I've made it'? You can't just say it in an ad. Nobody believes an ad that says 'this makes you rich'. Alo runs three engines instead."</div>
+      <div class="why"><span class="tech">Re-hook · state the problem</span><p>Explains <i>why</i> the engines are indirect: status can't be claimed, only shown. Now each engine reads as a clever answer to a real problem.</p></div></div>
+    <div class="row"><div class="line"><b>Engine 1:</b> "February 2025. Hailey Bieber is photographed walking into an Alo store in Manhattan, wearing a brand-new pair of limited-edition leggings. Three days later, a celebrity news site runs the photos, with a link to buy that exact pair. It doesn't look like an ad. It looks like real life. And that's the point."</div>
+      <div class="why"><span class="tech">Story before concept</span><p>A date and a sequence (fact D1) beat an abstract claim. The story makes the idea obvious before we name it. "And that's the point" is the moment it clicks. Short S4 comes from here.</p></div></div>
+    <div class="row"><div class="line">"Some of these stars are paid. Alo says Kendall and Kylie Jenner and Jisoo are. But according to the company, most of the others wear it because they want to."</div>
+      <div class="why"><span class="tech">Honesty · attribute claims</span><p>We admit paid deals before a viewer calls it out in the comments. "According to the company" makes it clear the unpaid part is Alo's claim, not ours (D2).</p></div></div>
+    <div class="row"><div class="line"><span class="scr">ON SCREEN · Concept Card 002: Earned media</span>"That's called earned media. Attention you don't pay for directly. Photos, press, people talking. And earned media is worth more than ads, because it doesn't feel like selling. Alo has said it out loud. It calls itself digital first, social first. The paparazzi photo <em>is</em> the marketing."</div>
+      <div class="why"><span class="tech">Name the idea · company's own words</span><p>The second concept, named right after the story that showed it. The "digital first, social first" quote (D9) means Alo itself confirms the idea.</p></div></div>
+    <div class="row"><div class="line">"Now notice who each brand puts next to its clothes. Lululemon: your local teacher. Gymshark: a lifter. Alo: someone famous. Theirs say, 'you could be fit.' Alo's says, 'you could be <em>them</em>.'"</div>
+      <div class="why"><span class="tech">Callback · contrast</span><p>Pays off the "faces" we planted in Part 1. Two short quotes put the difference in one breath: getting fit versus becoming someone.</p></div></div>
+    <div class="row"><div class="line"><b>Engine 2:</b> "In 2024, Alo opened a gym inside its headquarters in Beverly Hills. You can't buy a membership. There's no sign-up page. You have to be invited."</div>
+      <div class="why"><span class="tech">A secret = curiosity</span><p>Three short blocked doors: can't buy, no page, invite only. Something you can't have creates pull instantly (fact D4). Short S1 comes from here.</p></div></div>
+    <div class="row"><div class="line">"The people who get in are celebrities, athletes, creators. And they film it. Workouts, mirror selfies, the café. And every single video has the same thing in the background. Reportedly, instead of membership fees, Alo gets something worth more: their presence, and their posts."</div>
+      <div class="why"><span class="tech">Show the mechanism · hedge weak facts</span><p>From "a gym" to "a content machine". "Reportedly" is there because the only source for the posts-for-access deal is weak (D5).</p></div></div>
+    <div class="row"><div class="line"><span class="scr">ON SCREEN · Concept Card 003: Scarcity</span>"So the gym isn't really a gym. It's a set. And the rope works on everyone outside it too. That's called scarcity. The harder something is to get, the more people want it. You can't get into the gym. But you <em>can</em> buy the leggings. So that's what people do."</div>
+      <div class="why"><span class="tech">Reframe · close the loop to money</span><p>"It's a set" is the reframe line. Then the third concept. It ends at the purchase, because a business explanation should always end where the money moves.</p></div></div>
+    <div class="row"><div class="line"><b>Engine 3:</b> "Then there's everything around the clothes. Alo has around a hundred and seventy stores, and it calls them sanctuaries. Join its loyalty program and you get a wellness app with classes, free. There are events. And by one estimate, more than thirty thousand sponsored creator posts in a single year."</div>
+      <div class="why"><span class="tech">Stack the evidence</span><p>Four quick proofs that Alo is a whole world, not a clothing line (D6, D7, D8). "By one estimate" again, because 30,000 is an analytics estimate.</p></div></div>
+    <div class="row"><div class="line">"Put together, you're not really buying leggings. You're buying a ticket into that world, and the leggings are the part everyone else can see. The brand is not the product. The product is just how you carry the brand around."</div>
+      <div class="why"><span class="tech">Channel device: brand ≠ product</span><p>A recurring idea from the bible. "The part everyone else can see" ties back to "being seen" one more time.</p></div></div>
+  </div>
+</section>
+
+<!-- MOAT -->
+<section class="sec" id="moat">
+  <div class="sec-h"><h2>The Moat Test</h2><span class="eyebrow">8:15–9:24</span></div>
+  <div class="job"><b>Job</b><p>Pay off the second promise ("why the copies couldn't copy it"). Same three questions in every video, so viewers learn to answer along, and it becomes the channel's signature.</p></div>
+  <div class="rows">
+    <div class="row"><div class="line">"So, could anyone copy this? Every video on this channel, we ask the same three questions. We call it the Moat Test."</div>
+      <div class="why"><span class="tech">Re-hook · series identity</span><p>"Every video on this channel" tells a new viewer this is a series with a format, which is a quiet reason to subscribe without asking.</p></div></div>
+    <div class="row"><div class="line">"One. Can a rival copy the product? Yes. Set Active, a smaller brand in LA, makes monochrome matching sets in a very similar clean style. It's a real brand with a loyal community. So, yes."</div>
+      <div class="why"><span class="tech">Real example · fair to the rival</span><p>A real copy (E1) proves the product is copyable. We call it "a real brand" so it isn't mocked.</p></div></div>
+    <div class="row"><div class="line">"Two. Can it copy the price? Of course. Anyone can charge more. Charging more is the easy part."</div>
+      <div class="why"><span class="tech">Fast beat</span><p>The obvious one, kept quick so the third question lands harder.</p></div></div>
+    <div class="row"><div class="line">"Three. Can it copy the feeling? Not easily. To copy the feeling, you'd need the celebrities, the gym, the stores, and years of being seen in the right places. You can't buy that in one season."</div>
+      <div class="why"><span class="tech">The answer · callback list</span><p>The list repeats the three engines, so the whole video adds up here. "Years" is the real moat: time can't be bought.</p></div></div>
+    <div class="row"><div class="line">"And here's the warning. Outdoor Voices had a look people loved. Colour-blocked sets, a fun, friendly vibe. In 2024, it closed every one of its stores, and the brand was sold. A look is not a moat."</div>
+      <div class="why"><span class="tech">Counterexample · memorable line</span><p>A brand with a loved look that still failed (E2) proves the point from the other side. "A look is not a moat" is the line people remember.</p></div></div>
+  </div>
+</section>
+
+<!-- TENSION -->
+<section class="sec" id="tension">
+  <div class="sec-h"><h2>The tension · status wears out</h2><span class="eyebrow">9:24–10:29</span></div>
+  <div class="job"><b>Job</b><p>Keep it from becoming a fan video. Showing the weakness is honest, adds a late re-hook near the end, and leaves the viewer thinking.</p></div>
+  <div class="rows">
+    <div class="row"><div class="line">"But status has a weakness. It only works while not everyone has it. When everyone owns the status item, it stops being status."</div>
+      <div class="why"><span class="tech">Re-hook · the catch</span><p>Turns the story on itself, which re-grabs attention near the end.</p></div></div>
+    <div class="row"><div class="line">"Just look at Lululemon. In one big survey of wealthier teens, its share with teen girls fell from fifty percent to thirty-eight. Alo was at thirteen. At the end of 2025, Lululemon's CEO announced he was stepping down, as its sales in the Americas fell. Cool can move fast, even for the leader."</div>
+      <div class="why"><span class="tech">Proof with the leader</span><p>The example is the <i>biggest</i> brand (A5, F1). If the leader can lose its cool, anyone can. "Alo was at thirteen" keeps the numbers honest: Alo is rising, not winning.</p></div></div>
+    <div class="row"><div class="line">"So what's Alo doing about it? It's climbing. In 2025, it launched luxury handbags. Then it hired a former Dior and Miu Miu executive to run its business outside the US. Some analysts even think a stock market listing or a sale could be next."</div>
+      <div class="why"><span class="tech">Show the response</span><p>Concrete moves (F2, F3, F4). "Some analysts think" marks the IPO as a guess, not a plan.</p></div></div>
+    <div class="row"><div class="line">"Which leaves Alo with a strange problem. To stay a status symbol, it has to keep moving further away from the people buying it."</div>
+      <div class="why"><span class="tech">Closing paradox · bookend</span><p>The hook opened with a paradox; this part ends with one. The ending feels thoughtful, not like a sales pitch for Alo.</p></div></div>
+  </div>
+</section>
+
+<!-- USE IT -->
+<section class="sec" id="use">
+  <div class="sec-h"><h2>Use it</h2><span class="eyebrow">10:29–11:24</span></div>
+  <div class="job"><b>Job</b><p>Turn the story into something the viewer can use. That's the channel's promise, and it's what makes people save, share and come back. The three lessons map one-to-one onto the three concepts.</p></div>
+  <div class="rows">
+    <div class="row"><div class="line">"So what can a small brand, or a creator, or anyone selling anything, take from this? Three things."</div>
+      <div class="why"><span class="tech">Widen the audience</span><p>"Anyone selling anything" includes students, freelancers, creators. Everyone gets a reason to stay.</p></div></div>
+    <div class="row"><div class="line">"One. Pick your feeling on purpose. If your brand were one sentence a customer says to themselves, what would it be? Lululemon is 'it works'. Gymshark is 'I train'. Alo is 'I've made it'. Write yours down. If you can't, your customers can't either."</div>
+      <div class="why"><span class="tech">Lesson = Positioning</span><p>Reuses the stamps, so the lesson needs no new explaining. It ends with a small challenge to the viewer.</p></div></div>
+    <div class="row"><div class="line">"Two. Choose who's seen with you. People judge a brand by who uses it. The right twenty people beat two thousand random ones."</div>
+      <div class="why"><span class="tech">Lesson = Earned media</span><p>Shrinks the celebrity strategy to a size a small brand can copy. The 20 vs 2,000 numbers make it concrete.</p></div></div>
+    <div class="row"><div class="line">"Three. Build one place people want to get into. A list. A group chat. An early drop. An event. It doesn't need to be a gym in Beverly Hills. It just needs a door that not everyone walks through."</div>
+      <div class="why"><span class="tech">Lesson = Scarcity</span><p>Four cheap versions of the velvet rope. "A door that not everyone walks through" is the gym idea in everyday words.</p></div></div>
+  </div>
+</section>
+
+<!-- CLOSE -->
+<section class="sec" id="close">
+  <div class="sec-h"><h2>Close</h2><span class="eyebrow">11:24–11:42</span></div>
+  <div class="job"><b>Job</b><p>Land the thesis in one line, ask for one easy comment, and open a loop for the next video. No "subscribe" ask; <code>voice.md</code> rules it out.</p></div>
+  <div class="rows">
+    <div class="row"><div class="line">"The leggings were never the product. The feeling was."</div>
+      <div class="why"><span class="tech">Bookend</span><p>The same shape as the turn's "The leggings are almost the same. The feeling isn't." The video ends where it began, now proven.</p></div></div>
+    <div class="row"><div class="line">"So tell me, in one word: what feeling does <em>your</em> favourite brand sell you?"</div>
+      <div class="why"><span class="tech">Low-effort comment ask</span><p>One word is easy to type, so more people comment, which helps the video. It also makes the viewer apply the idea one last time.</p></div></div>
+    <div class="row"><div class="line">"Next time: the bag you can't buy, even if you have the money."</div>
+      <div class="why"><span class="tech">Open loop to the next video</span><p>The Hermès Birkin video, without naming it. A riddle that pays off next week.</p></div></div>
+  </div>
+</section>
+
+<section class="panel" id="gloss">
+  <h2>The techniques, in one place</h2>
+  <div class="gloss">
+    <div><b>Paradox hook</b><span>Two facts that shouldn't fit together (smaller and pricier, yet more wanted). The viewer has to stay to resolve it.</span></div>
+    <div><b>Promise</b><span>Say out loud, by about 0:45, exactly what the viewer will know by the end.</span></div>
+    <div><b>Open loop</b><span>A question raised now and answered later. Ours: "the one choice" and "why copies failed".</span></div>
+    <div><b>Re-hook</b><span>Start each part with a question line, right where viewers usually leave.</span></div>
+    <div><b>Same-pattern blocks</b><span>Each brand gets the same four steps, so viewers predict and enjoy the stamp.</span></div>
+    <div><b>Story, then name</b><span>Tell the concrete story first (Hailey's photo), then name the idea (earned media).</span></div>
+    <div><b>Callback</b><span>Plant something early (each brand's "faces") and use it again later for a bigger payoff.</span></div>
+    <div><b>Bookend</b><span>The ending mirrors the opening ("the feeling isn't" → "the feeling was").</span></div>
+    <div><b>Concept Card</b><span>A named business idea on a card. Three per video, same look every time.</span></div>
+    <div><b>Moat Test</b><span>The same three questions every video. Our signature.</span></div>
+    <div><b>Honest hedges</b><span>"By one estimate", "reportedly", "according to the company": the strength of the words matches the strength of the source.</span></div>
+    <div><b>Rhythm lines</b><span>One-word sentences and pauses ("Stretchy. High-waisted. Black."), and the key lines said slower.</span></div>
+  </div>
+  <p style="color:var(--ink2)">When you rewrite: change any words you like, but keep each part's job, its opening question, and the hedges on the facts.</p>
+</section>
+</div>

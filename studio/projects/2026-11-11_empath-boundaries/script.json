@@ -1,0 +1,100 @@
+{
+  "title": "Why Empath Boundaries Aren't Walls",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.45,
+  "outro": 1.8,
+  "gap": 0.35,
+  "music": "felt",
+  "palette": "dusk",
+  "lines": [
+    {
+      "text": "Why does setting a boundary feel like turning someone away?",
+      "caps": "WHY DOES | SETTING A *BOUNDARY | FEEL LIKE | TURNING SOMEONE AWAY?"
+    },
+    {
+      "text": "Because as an empath, you rarely just listen.",
+      "caps": "BECAUSE AS | AN EMPATH, | YOU RARELY | JUST *LISTEN.",
+      "gap": 0.45
+    },
+    {
+      "text": "You notice the smallest shift across the table,",
+      "caps": "YOU NOTICE | THE SMALLEST *SHIFT | ACROSS | THE TABLE,"
+    },
+    {
+      "text": "and soak up their storm before they ask.",
+      "caps": "AND SOAK UP | THEIR *STORM | BEFORE | THEY ASK.",
+      "gap": 0.45
+    },
+    {
+      "text": "You say yes when you're already running empty,",
+      "caps": "YOU SAY *YES | WHEN YOU'RE | ALREADY | RUNNING EMPTY,"
+    },
+    {
+      "text": "and carry everyone's weather all the way home.",
+      "caps": "AND CARRY | EVERYONE'S *WEATHER | ALL THE WAY | HOME.",
+      "gap": 0.5
+    },
+    {
+      "text": "Soon your own light fades,",
+      "caps": "SOON YOUR | OWN LIGHT | *FADES,"
+    },
+    {
+      "text": "drained by feelings that were never yours.",
+      "caps": "*DRAINED | BY FEELINGS | THAT WERE | NEVER YOURS.",
+      "gap": 0.55
+    },
+    {
+      "text": "Psychologists think absorbing distress wears you out,",
+      "caps": "PSYCHOLOGISTS THINK | ABSORBING *DISTRESS | WEARS YOU | OUT,"
+    },
+    {
+      "text": "while caring from steady ground lets you stay.",
+      "caps": "WHILE CARING | FROM *STEADY GROUND | LETS YOU | STAY.",
+      "gap": 0.55
+    },
+    {
+      "text": "That's what gentle boundaries are for.",
+      "caps": "THAT'S WHAT | GENTLE *BOUNDARIES | ARE FOR.",
+      "gap": 0.4
+    },
+    {
+      "text": "Not walls that shut people out.",
+      "caps": "NOT *WALLS | THAT SHUT | PEOPLE OUT.",
+      "gap": 0.4
+    },
+    {
+      "text": "They let you ask if a mood is yours,",
+      "caps": "THEY LET YOU | ASK IF | A *MOOD | IS YOURS,"
+    },
+    {
+      "text": "say no gently, and take time to rest.",
+      "caps": "SAY *NO | GENTLY, | AND TAKE TIME | TO REST.",
+      "gap": 0.5
+    },
+    {
+      "text": "Because healthy boundaries never turn anyone away.",
+      "caps": "BECAUSE | HEALTHY *BOUNDARIES | NEVER TURN | ANYONE AWAY."
+    },
+    {
+      "text": "They keep your light steady enough to share.",
+      "caps": "THEY KEEP | YOUR LIGHT | *STEADY ENOUGH | TO SHARE."
+    }
+  ],
+  "sources": [
+    "Hatfield E, Cacioppo JT, Rapson RL. Emotional Contagion (1994); review https://interpersona.psychopen.eu/article/view/162/pdf — people automatically mimic and catch others' emotions from tiny facial and bodily cues",
+    "Klimecki O, Singer T. Empathic distress fatigue rather than compassion fatigue? (OUP 2012) https://www.unige.ch/fapse/e3lab/files/6415/4072/9805/Klimecki_2015_BC.pdf — taking on others' distress drains and leads to withdrawal, while compassion supports helping",
+    "Aron EN, Aron A (1997), sensory processing sensitivity / DOES model https://www.simplypsychology.org/highly-sensitive-persons-traits.html — sensitive people process deeply, overstimulate faster, and need quiet recovery time"
+  ],
+  "post": {
+    "caption": "Boundaries aren't walls that shut people out. They're how an empath stays steady enough to care.",
+    "hashtags": [
+      "empath",
+      "boundaries",
+      "highlysensitiveperson",
+      "emotionalcontagion",
+      "compassion",
+      "selfcare"
+    ]
+  }
+}

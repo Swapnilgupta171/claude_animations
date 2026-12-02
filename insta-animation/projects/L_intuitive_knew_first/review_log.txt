@@ -1,0 +1,9 @@
+✔ check (40 s)
+✔ cues (9 s)
+✔ mix (14 s)
+QA: 2 problem(s)
+  - S3: bubble covers a face for 2.0 s around 18.3-19.8 s  → give the symbol another "at" (an area like "top", "left", "right") or "place", or use another scene with more empty wall (stage)
+  - S4: bubble covers a face for 0.5 s around 22.3-22.3 s  → give the symbol another "at" (an area like "top", "left", "right") or "place", or use another scene with more empty wall (stage)
+✔ qa (577 s)
+⚠ QA found problems (above, and in review/qa.json). Fix scenes.json and run --from check. Continuing to the contact sheet.
+✔ sheet (38 s)

@@ -1,0 +1,37 @@
+{
+ "duration": 12.034,
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Okay so the easy take is right there.",
+   "start": 0.3,
+   "end": 2.474
+  },
+  {
+   "i": 1,
+   "text": "Skims got greedy.",
+   "start": 2.774,
+   "end": 3.992
+  },
+  {
+   "i": 2,
+   "text": "Slapped a logo on cheap stuff and charged way too much.",
+   "start": 4.242,
+   "end": 7.74
+  },
+  {
+   "i": 3,
+   "text": "Overpriced basics always flop.",
+   "start": 8.04,
+   "end": 10.054
+  },
+  {
+   "i": 4,
+   "text": "Case closed.",
+   "start": 10.304,
+   "end": 11.234
+  }
+ ]
+}

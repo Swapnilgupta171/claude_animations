@@ -1,0 +1,64 @@
+
+▶ lint2: C:\Users\Lenovo\AppData\Local\Python\pythoncore-3.14-64\python.exe D:\cluade-animations\studio\skills\soft-papercut-engine\tools\lint.py D:\cluade-animations\studio\projects\2026-11-21_fs-002c2
+warning: script has 88 words; 95-125 fits a 38-48 s short best
+  warning: scene recipe is close to "2026-11-14_soft-and-strong": 5 of 10 scenes repeat in the same order. For a fresh look, change at least 3 shots to scenes this video does not use yet (details, split, wide, lineup, memory)
+  warning: scene recipe is close to "2026-11-15_cold-empath": 5 of 10 scenes repeat in the same order. For a fresh look, change at least 3 shots to scenes this video does not use yet (details, split, wide, lineup, memory)
+  warning: scene recipe is close to "2026-11-21_fs-002c1": 9 of 10 scenes repeat in the same order. For a fresh look, change at least 3 shots to scenes this video does not use yet (details, split, wide, lineup, memory)
+LINT OK
+✔ lint2 (0 s)
+
+▶ check: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c2 check
+    8.39–10.00  SO MANY TIMES.
+   10.00–10.67  AND YOU EXPLAINED
+   10.67–11.97  YOUR FEELINGS CALMLY,
+   11.97–13.59  *AGAIN AND AGAIN.
+   13.59–14.27  HERE'S WHY HE
+   14.27–14.85  NEVER HAD TO
+   14.85–15.67  *LEARN YOU.
+   15.67–16.53  YOU UNDERSTOOD ENOUGH
+   16.53–17.19  FOR *BOTH OF
+   17.19–18.11  YOU.
+   18.11–19.09  RESEARCHERS CALL IT
+   19.09–20.83  THE *DEMAND-WITHDRAW PATTERN.
+   20.83–21.25  THE MORE ONE
+   21.25–21.93  ASKS,
+   21.93–22.37  THE MORE THE
+   22.37–24.05  OTHER PULLS *BACK.
+   24.05–25.57  SO STOP EXPLAINING.
+   25.57–26.53  SAY ONE SENTENCE,
+   26.53–27.11  AND LET IT
+   27.11–28.22  *STAND.
+   28.22–28.97  IT'S NOT TOO
+   28.97–29.29  *LATE.
+   29.29–30.83  CHOOSING YOURSELF ISN'T
+   30.83–34.20  LEAVING ANYONE.
+CHECK OK
+✔ check (27 s)
+
+▶ cues: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c2 cues
+data/cues.json: 32 cues, 34.20 s
+✔ cues (7 s)
+
+▶ mix: C:\Users\Lenovo\.faceless-shorts\venv\Scripts\python.exe D:\cluade-animations\studio\skills\soft-papercut-engine\tools\mix.py D:\cluade-animations\studio\projects\2026-11-21_fs-002c2
+cues: 32 -> 18 after thinning � samples: Wyzowl SFX Kit (CC0)
+data/mix.wav: 34.20 s � voice: yes � music: felt � 18 cues
+✔ mix (6 s)
+
+▶ qa: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c2 qa
+file:///D:/cluade-animations/studio/skills/soft-papercut-engine/tools/capture.mjs:71
+  ws.onclose = () => { for (const p of pend.values()) p.rej(new Error('Chrome connection closed')); pend.clear(); };
+                                                            ^
+
+Error: Chrome connection closed
+    at ws.onclose (file:///D:/cluade-animations/studio/skills/soft-papercut-engine/tools/capture.mjs:71:61)
+    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:843:20)
+    at WebSocket.dispatchEvent (node:internal/event_target:776:26)
+    at fireEvent (node:internal/deps/undici/undici:14387:14)
+    at #onSocketClose (node:internal/deps/undici/undici:15738:9)
+    at Socket.onSocketClose (node:internal/deps/undici/undici:15432:72)
+    at Socket.emit (node:events:521:24)
+    at TCP.<anonymous> (node:net:351:12)
+
+Node.js v24.18.0
+
+✖ qa FAILED. Fix what the message says, then: python tools/make.py <project> --from qa

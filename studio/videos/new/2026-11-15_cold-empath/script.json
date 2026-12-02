@@ -1,0 +1,35 @@
+{
+ "title": "The Cold Empath",
+ "series": "boundaries",
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lead": 0.15,
+ "outro": 2.0,
+ "gap": 0.35,
+ "music": "felt",
+ "cover": "The *Cold Empath",
+ "cover_t": 2.2,
+ "lines": [
+  { "text": "There's a kind of person people call heartless: the cold empath.", "caps": "THERE'S A KIND | OF PERSON | PEOPLE CALL *HEARTLESS: | THE COLD EMPATH.", "gap": 0.55 },
+  { "text": "They still feel everything. They just stopped showing it.", "caps": "THEY STILL FEEL | *EVERYTHING. | THEY JUST STOPPED | SHOWING IT.", "gap": 0.4 },
+  { "text": "They see what you feel, and keep their face still.", "caps": "THEY SEE | WHAT YOU FEEL, | AND KEEP THEIR | FACE *STILL.", "gap": 0.5 },
+  { "text": "Don't react. Don't explain. Don't let them in.", "caps": "DON'T *REACT. | DON'T EXPLAIN. | DON'T LET THEM IN.", "gap": 0.55 },
+  { "text": "They're not cold because they feel nothing.", "caps": "THEY'RE NOT COLD | BECAUSE THEY | FEEL *NOTHING.", "gap": 0.3 },
+  { "text": "They're cold because caring always hurt.", "caps": "THEY'RE COLD | BECAUSE CARING | ALWAYS *HURT.", "gap": 0.55 },
+  { "text": "And the coldness works. That's what makes it dangerous.", "caps": "AND THE COLDNESS | *WORKS. | THAT'S WHAT MAKES IT | DANGEROUS.", "gap": 0.55 },
+  { "text": "So you keep the wall up, even with the gentle ones.", "caps": "SO YOU KEEP | THE *WALL UP, | EVEN WITH | THE GENTLE ONES.", "gap": 0.5 },
+  { "text": "You didn't go quiet to hurt anyone. It just felt safe.", "caps": "YOU DIDN'T GO QUIET | TO HURT ANYONE. | IT JUST FELT | *SAFE.", "gap": 0.6 },
+  { "text": "Your coldness was never emptiness. It's armour that stayed on too long.", "caps": "YOUR COLDNESS | WAS NEVER *EMPTINESS. | IT'S ARMOUR | THAT STAYED ON | TOO LONG.", "gap": 0.55 },
+  { "text": "You can keep the armour for the ones who hurt you,", "caps": "YOU CAN KEEP | THE *ARMOUR | FOR THE ONES | WHO HURT YOU," },
+  { "text": "and let the safe ones see you feel.", "caps": "AND LET | THE SAFE ONES | SEE YOU *FEEL.", "gap": 0.55 },
+  { "text": "If this is you, welcome. You just found your people.", "caps": "IF THIS | IS YOU, | *WELCOME. | YOU JUST FOUND | YOUR PEOPLE." }
+ ],
+ "sources": [
+  "Lived experience: the channel owner's own account (became cold not from feeling nothing but because caring always hurt; still reads what others feel; stopped showing emotion because it felt safe), rewritten",
+  "Structure adapted from this channel's best reel, The Self-Sabotaging Empath (2026-11-12)"
+ ],
+ "post": {
+  "caption": "You didn't stop feeling. You stopped showing it, because showing it always cost you. Your coldness was never emptiness. 🤍\n\nWho taught you that feeling out loud wasn't safe?",
+  "hashtags": ["feltsense", "empath", "coldempath", "boundaries", "highlysensitiveperson"]
+ }
+}

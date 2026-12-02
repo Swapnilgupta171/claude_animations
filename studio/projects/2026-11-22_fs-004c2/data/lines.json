@@ -1,0 +1,67 @@
+{
+ "duration": 35.302,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You said no to yourself before your boss could.",
+   "start": 0.15,
+   "end": 2.361
+  },
+  {
+   "i": 1,
+   "text": "Your manager looks stressed, so you don't ask.",
+   "start": 2.761,
+   "end": 5.126
+  },
+  {
+   "i": 2,
+   "text": "Not for the raise. Not for the project. Not for help.",
+   "start": 5.426,
+   "end": 8.58
+  },
+  {
+   "i": 3,
+   "text": "Every message gets softer before you send it.",
+   "start": 9.03,
+   "end": 11.552
+  },
+  {
+   "i": 4,
+   "text": "Sorry to bother you. Just checking in.",
+   "start": 11.852,
+   "end": 14.065
+  },
+  {
+   "i": 5,
+   "text": "You read the room so well, you say no for them.",
+   "start": 14.515,
+   "end": 16.962
+  },
+  {
+   "i": 6,
+   "text": "Therapists call it the fawn response. Keep everyone calm, stay safe.",
+   "start": 17.362,
+   "end": 21.779
+  },
+  {
+   "i": 7,
+   "text": "Tomorrow, send one email without sorry or just.",
+   "start": 22.579,
+   "end": 25.74
+  },
+  {
+   "i": 8,
+   "text": "Then ask for one thing. Let them say no themselves.",
+   "start": 26.14,
+   "end": 29.242
+  },
+  {
+   "i": 9,
+   "text": "Reading the room is a gift. Don't let it make you small.",
+   "start": 29.692,
+   "end": 33.002
+  }
+ ]
+}

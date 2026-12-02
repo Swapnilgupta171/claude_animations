@@ -1,0 +1,105 @@
+{
+  "title": "Why Nobody Asks About You",
+  "series": "two_hearts",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 2.0,
+  "gap": 0.35,
+  "music": "felt",
+  "hook_card": "EASY TO TALK TO. | *NOBODY ASKS.",
+  "hook_card_t": 2.2,
+  "cover": "Easy to Talk To. *Nobody Asks.",
+  "cover_t": 2.0,
+  "lines": [
+    {
+      "text": "Being easy to talk to is why nobody asks about you.",
+      "caps": "BEING EASY | TO TALK TO | IS WHY | *NOBODY ASKS | ABOUT YOU.",
+      "speed": 1.02,
+      "gap": 0.35,
+      "vol": 1.0
+    },
+    {
+      "text": "Her breakup. You stayed on the phone for two hours.",
+      "caps": "HER BREAKUP. | YOU STAYED ON | THE PHONE | FOR TWO *HOURS.",
+      "speed": 0.95,
+      "gap": 0.35,
+      "vol": 1.0
+    },
+    {
+      "text": "Your bad day? One sad emoji. Then back to her story.",
+      "caps": "YOUR BAD DAY? | ONE SAD *EMOJI. | THEN BACK TO | HER STORY.",
+      "speed": 0.95,
+      "gap": 0.5,
+      "vol": 1.0
+    },
+    {
+      "text": "People who only take don't find you by chance.",
+      "caps": "PEOPLE WHO | ONLY *TAKE | DON'T FIND YOU | BY CHANCE.",
+      "speed": 0.95,
+      "gap": 0.3,
+      "vol": 1.0
+    },
+    {
+      "text": "You listen well, and you never ask for anything back.",
+      "caps": "YOU LISTEN WELL, | AND YOU *NEVER | ASK FOR | ANYTHING BACK.",
+      "speed": 0.93,
+      "gap": 0.4,
+      "vol": 1.0
+    },
+    {
+      "text": "Studies show that giving more than you get slowly hurts.",
+      "caps": "STUDIES SHOW THAT | GIVING MORE | THAN YOU GET | SLOWLY *HURTS.",
+      "speed": 0.93,
+      "gap": 0.45,
+      "vol": 1.0
+    },
+    {
+      "text": "So I'm fine becomes your answer to everything.",
+      "caps": "SO \"I'M *FINE\" | BECOMES YOUR | ANSWER TO | EVERYTHING.",
+      "speed": 0.9,
+      "gap": 0.75,
+      "vol": 0.9
+    },
+    {
+      "text": "Tonight, when someone asks how you are, tell the truth.",
+      "caps": "TONIGHT, | WHEN SOMEONE ASKS | HOW YOU ARE, | TELL THE *TRUTH.",
+      "speed": 0.88,
+      "gap": 0.7,
+      "vol": 1.0
+    },
+    {
+      "text": "The ones who stay for your truth are your people.",
+      "caps": "THE ONES WHO | *STAY FOR | YOUR TRUTH | ARE YOUR PEOPLE.",
+      "speed": 0.86,
+      "gap": 0.5,
+      "vol": 0.95
+    },
+    {
+      "text": "Send this to the friend who always listens.",
+      "caps": "SEND THIS TO | THE FRIEND WHO | ALWAYS *LISTENS.",
+      "speed": 0.92,
+      "gap": 0.3,
+      "vol": 1.0
+    }
+  ],
+  "sources": [
+    "Equity theory: Walster, E., Berscheid, E. & Walster, G. W. (1973). New directions in equity research. JPSP 25(2), 151-176; Hatfield and colleagues: people who give more than they receive in a relationship report more distress and resentment than people in balanced ones (line 5).",
+    "Lived experience: reel-lab/pages/felt-sense/persona.md ('the one everyone calls... nobody asks her back', 'the friend who only calls when she's sad', inner sentence 'I'm fine').",
+    "'Therapist friend' is internet language, not a clinical term."
+  ],
+  "post": {
+    "caption": "You hold everyone's hardest nights. You are allowed to need someone too.\n\nType 🤍 if you're the friend everyone calls.",
+    "hashtags": [
+      "feltsense",
+      "empath",
+      "therapistfriend",
+      "friendship",
+      "emotionalboundaries"
+    ]
+  },
+  "reel_lab": {
+    "variant": "FS-002B3",
+    "hook_type": "contra"
+  }
+}

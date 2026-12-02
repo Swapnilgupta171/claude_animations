@@ -1,0 +1,7 @@
+file 'D:/cluade-animations/insta-animation/projects/C_world/renders/parts/part00.mp4'
+file 'D:/cluade-animations/insta-animation/projects/C_world/renders/parts/part01.mp4'
+file 'D:/cluade-animations/insta-animation/projects/C_world/renders/parts/part02.mp4'
+file 'D:/cluade-animations/insta-animation/projects/C_world/renders/parts/part03.mp4'
+file 'D:/cluade-animations/insta-animation/projects/C_world/renders/parts/part04.mp4'
+file 'D:/cluade-animations/insta-animation/projects/C_world/renders/parts/part05.mp4'
+file 'D:/cluade-animations/insta-animation/projects/C_world/renders/parts/part06.mp4'

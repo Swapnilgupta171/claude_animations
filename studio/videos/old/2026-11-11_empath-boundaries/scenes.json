@@ -1,0 +1,288 @@
+{
+  "palette": "dusk",
+  "warm_turn": {
+    "from_line": 10,
+    "to": "red",
+    "over_lines": 3
+  },
+  "shots": [
+    {
+      "lines": [0, 1],
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "boundary",
+          "do": "light_on"
+        },
+        {
+          "on": "away",
+          "do": "tear",
+          "who": "other"
+        },
+        {
+          "on": "listen",
+          "do": "thread_draw"
+        }
+      ],
+      "camera": "pull_out"
+    },
+    {
+      "lines": [2, 3],
+      "scene": "details",
+      "cast": {
+        "other": {
+          "preset": "woman",
+          "mood": "sad"
+        }
+      },
+      "options": {
+        "items": ["grip_cup", "cloud"]
+      },
+      "beats": [
+        {
+          "on": "shift",
+          "do": "open"
+        },
+        {
+          "on": "storm",
+          "do": "open2"
+        },
+        {
+          "on": "storm",
+          "do": "cloud_heavy",
+          "who": "other",
+          "sound": false
+        }
+      ],
+      "transition": "iris",
+      "camera": "hold"
+    },
+    {
+      "lines": [4],
+      "scene": "circle",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 1
+          }
+        },
+        "f1": {
+          "preset": "woman",
+          "mood": "sad"
+        },
+        "f2": {
+          "preset": "boy",
+          "mood": "sad",
+          "muted": 0.15
+        },
+        "f3": {
+          "preset": "man",
+          "mood": "sad"
+        },
+        "f4": {
+          "preset": "elder",
+          "mood": "sad",
+          "muted": 0.1
+        }
+      },
+      "beats": [
+        {
+          "on": "yes",
+          "do": "thread_draw"
+        },
+        {
+          "on": "empty",
+          "do": "light_dim"
+        }
+      ],
+      "camera": "push_in"
+    },
+    {
+      "lines": [5, 6, 7],
+      "scene": "room",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 0.8
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "weather",
+          "do": "clouds_stack"
+        },
+        {
+          "on": "fades",
+          "do": "light_dim"
+        },
+        {
+          "on": "drained",
+          "do": "sad",
+          "sound": false
+        }
+      ],
+      "camera": "push_in"
+    },
+    {
+      "lines": [8, 9],
+      "scene": "inner_window",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "sad",
+          "start": {
+            "cloud": 0
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "absorbing",
+          "do": "transfer"
+        },
+        {
+          "on": "distress",
+          "do": "thread_tangle",
+          "sound": false
+        },
+        {
+          "on": "steady",
+          "do": "thread_calm"
+        },
+        {
+          "on": "stay",
+          "do": "light_on",
+          "sound": false
+        }
+      ],
+      "transition": "iris",
+      "camera": "hold"
+    },
+    {
+      "lines": [10, 11],
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 0.9
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "boundaries",
+          "do": "halo"
+        },
+        {
+          "on": "walls",
+          "do": "wall"
+        },
+        {
+          "on": "out",
+          "do": "light_bright",
+          "sound": false
+        }
+      ],
+      "camera": "pull_out"
+    },
+    {
+      "lines": [12],
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "halo": 1,
+            "stack": 3,
+            "light": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "mood",
+          "do": "clouds_away"
+        },
+        {
+          "on": "yours",
+          "do": "look_up",
+          "sound": false
+        }
+      ],
+      "transition": "soft",
+      "camera": "hold"
+    },
+    {
+      "lines": [13],
+      "scene": "room",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "halo": 1,
+            "light": 1.1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "no",
+          "do": "phone_down"
+        },
+        {
+          "on": "rest",
+          "do": "eyes_close"
+        }
+      ],
+      "camera": "pull_out"
+    },
+    {
+      "lines": [14, 15],
+      "scene": "cafe",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "halo": 1,
+            "light": 1.2
+          }
+        },
+        "other": {
+          "preset": "woman",
+          "mood": "sad"
+        }
+      },
+      "start": {
+        "thread": 1
+      },
+      "beats": [
+        {
+          "on": "boundaries",
+          "do": "ease_all"
+        },
+        {
+          "on": "steady",
+          "do": "light_bright",
+          "sound": false
+        },
+        {
+          "on": "share",
+          "do": "smile"
+        }
+      ],
+      "camera": "settle"
+    }
+  ]
+}

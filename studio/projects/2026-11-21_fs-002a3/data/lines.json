@@ -1,0 +1,73 @@
+{
+ "duration": 35.012,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Cold people find you because you understand.",
+   "start": 0.15,
+   "end": 2.577
+  },
+  {
+   "i": 1,
+   "text": "You know why he goes quiet.",
+   "start": 2.977,
+   "end": 4.371
+  },
+  {
+   "i": 2,
+   "text": "His childhood. His stress. His bad week.",
+   "start": 4.721,
+   "end": 7.3
+  },
+  {
+   "i": 3,
+   "text": "You explain him before he explains himself.",
+   "start": 7.75,
+   "end": 10.147
+  },
+  {
+   "i": 4,
+   "text": "Maybe as a child, reading moods kept you safe.",
+   "start": 10.647,
+   "end": 13.536
+  },
+  {
+   "i": 5,
+   "text": "Psychologists call this emotional parentification.",
+   "start": 13.886,
+   "end": 16.913
+  },
+  {
+   "i": 6,
+   "text": "So a cold person doesn't feel wrong. He feels like your job.",
+   "start": 17.413,
+   "end": 20.894
+  },
+  {
+   "i": 7,
+   "text": "Next time you explain him, ask one more thing.",
+   "start": 21.644,
+   "end": 24.332
+  },
+  {
+   "i": 8,
+   "text": "And how did it make me feel?",
+   "start": 24.732,
+   "end": 26.254
+  },
+  {
+   "i": 9,
+   "text": "Your understanding is not a promise to stay.",
+   "start": 26.954,
+   "end": 29.646
+  },
+  {
+   "i": 10,
+   "text": "Send this to someone who always explains him.",
+   "start": 30.146,
+   "end": 32.712
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "note": "First fill: the known history of prd.md section 7. Times are ISO 8601 with an offset.",
+  "entries": [
+    { "item": "fs:2026-11-12_self-sabotaging-empath", "platform": "instagram", "status": "posted",
+      "at": "2026-11-13T17:30:00+05:30", "posted_at": "2026-11-13T17:30:00+05:30", "confirmed": true },
+    { "item": "fs:2026-11-13_november-theory", "platform": "instagram", "status": "posted",
+      "at": "2026-11-13T23:30:00+05:30", "posted_at": "2026-11-13T23:30:00+05:30", "confirmed": true },
+    { "item": "fs:2026-11-13_social-hangover-v2", "platform": "instagram", "status": "posted",
+      "at": "2026-11-14T09:00:00+05:30", "posted_at": "2026-11-14T09:00:00+05:30", "confirmed": true },
+    { "item": "fs:2026-11-14_stop-explaining-the-hurt", "platform": "instagram", "status": "posted",
+      "at": "2026-11-14T18:00:00+05:30", "posted_at": "2026-11-14T18:00:00+05:30", "confirmed": true },
+    { "item": "fs:2026-11-14_called-crazy-once", "platform": "instagram", "status": "scheduled",
+      "at": "2026-11-15T18:00:00+05:30", "confirmed": true },
+    { "item": "nw:S01-skinwalker-sister", "platform": "youtube", "status": "scheduled", "time_et": "17:00", "confirmed": false },
+    { "item": "nw:S02-skinwalker-7-things", "platform": "youtube", "status": "scheduled", "time_et": "17:00", "confirmed": false },
+    { "item": "nw:S03-clash-villager", "platform": "youtube", "status": "scheduled", "time_et": "17:00", "confirmed": false },
+    { "item": "nw:S04-gta6-npc-day", "platform": "youtube", "status": "scheduled", "time_et": "17:00", "confirmed": false },
+    { "item": "nw:S05-backrooms-day", "platform": "youtube", "status": "scheduled", "time_et": "17:00", "confirmed": false }
+  ]
+}

@@ -1,0 +1,143 @@
+/* Design tokens (direction.md section 3). "Two moods, one desk": a warm ink desk, an ember accent for the
+   challenge, mint for posted, and two channel identities (Felt Sense peach/pink, Next Word blood red on black).
+   Dark is the default; light follows the system unless the owner picks one (html[data-theme]). */
+:root {
+  color-scheme: dark;
+  /* surfaces: warm charcoal, never blue-grey */
+  --bg: #121012;
+  --sunken: #0c0a0c;
+  --surface: #1b181b;
+  --raised: #262125;
+  --hover: #2f2a2e;
+  --line: #352e33;
+  --line-strong: #4a4146;
+  --text: #f7f0eb;
+  --muted: #b9aca8;
+  --faint: #847875;
+
+  /* the app accent: ember (the streak fire) */
+  --accent: #ff7a45;
+  --accent-2: #ffb547;
+  --accent-soft: rgba(255, 122, 69, .14);
+  --on-accent: #1d0b03;
+
+  /* status: one hue each, always paired with a word and an emoji */
+  --st-making: #8f8487;
+  --st-ready: #3fd0cc;
+  --st-planned: #f7c548;
+  --st-scheduled: #62adff;
+  --st-posted: #3ddc97;
+  --st-skipped: #5d5459;
+  --danger: #ff5a5f;
+  --on-status: #120d0f;
+
+  /* channels */
+  --fs: #ff8fb1;          /* Felt Sense pink */
+  --fs-2: #ffb38a;        /* Felt Sense peach */
+  --fs-soft: rgba(255, 143, 177, .14);
+  --fs-ink: #4a1f33;
+  --nw: #e5383b;          /* Next Word red */
+  --nw-2: #8b0d12;
+  --nw-soft: rgba(229, 56, 59, .15);
+  --nw-black: #0a0607;
+
+  --r-xl: 20px;
+  --r-card: 14px;
+  --r-md: 10px;
+  --r-chip: 8px;
+  --r-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .35);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, .38);
+  --shadow: 0 24px 60px rgba(0, 0, 0, .55);
+
+  --font: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --font-num: "Bahnschrift", "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", ui-monospace, Consolas, monospace;
+
+  /* motion (ui-ux-pro-max motion.csv: hover subtle 150-200ms power1.out; card hover 200-300ms power2.out;
+     stagger list 250-350ms, 30ms each; page transition subtle 200-300ms; standard stagger back.out(1.4)) */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --ease-soft: cubic-bezier(.25, .46, .45, .94);
+  --ease-back: cubic-bezier(.34, 1.4, .64, 1);
+  --t-fast: 160ms;
+  --t-mid: 240ms;
+  --t-slow: 420ms;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #fbf6f1;
+  --sunken: #f3ebe4;
+  --surface: #ffffff;
+  --raised: #f6efe9;
+  --hover: #efe6df;
+  --line: #e8ddd4;
+  --line-strong: #d5c7bc;
+  --text: #1f1719;
+  --muted: #6a5d5a;
+  --faint: #978a86;
+  --accent: #c2410c;
+  --accent-2: #b86e00;
+  --accent-soft: rgba(194, 65, 12, .10);
+  --on-accent: #ffffff;
+  --st-making: #786d70;
+  --st-ready: #0a7773;
+  --st-planned: #8a5a00;
+  --st-scheduled: #1d6ad0;
+  --st-posted: #0b7a4d;
+  --st-skipped: #a69a9d;
+  --danger: #d42b3a;
+  --on-status: #ffffff;
+  --fs: #d23f76;
+  --fs-2: #e9784a;
+  --fs-soft: rgba(210, 63, 118, .09);
+  --nw: #c1121f;
+  --nw-2: #6a040f;
+  --nw-soft: rgba(193, 18, 31, .08);
+  --shadow-sm: 0 1px 2px rgba(60, 35, 25, .08);
+  --shadow-md: 0 10px 26px rgba(60, 35, 25, .10);
+  --shadow: 0 24px 60px rgba(60, 35, 25, .18);
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    color-scheme: light;
+    --bg: #fbf6f1;
+    --sunken: #f3ebe4;
+    --surface: #ffffff;
+    --raised: #f6efe9;
+    --hover: #efe6df;
+    --line: #e8ddd4;
+    --line-strong: #d5c7bc;
+    --text: #1f1719;
+    --muted: #6a5d5a;
+    --faint: #978a86;
+    --accent: #c2410c;
+    --accent-2: #b86e00;
+    --accent-soft: rgba(194, 65, 12, .10);
+    --on-accent: #ffffff;
+    --st-making: #786d70;
+    --st-ready: #0a7773;
+    --st-planned: #8a5a00;
+    --st-scheduled: #1d6ad0;
+    --st-posted: #0b7a4d;
+    --st-skipped: #a69a9d;
+    --danger: #d42b3a;
+    --on-status: #ffffff;
+    --fs: #d23f76;
+    --fs-2: #e9784a;
+    --fs-soft: rgba(210, 63, 118, .09);
+    --nw: #c1121f;
+    --nw-2: #6a040f;
+    --nw-soft: rgba(193, 18, 31, .08);
+    --shadow-sm: 0 1px 2px rgba(60, 35, 25, .08);
+    --shadow-md: 0 10px 26px rgba(60, 35, 25, .10);
+    --shadow: 0 24px 60px rgba(60, 35, 25, .18);
+  }
+}
+
+/* The channel filter sets a mood: the accent takes the channel's colour. */
+:root[data-mood="felt-sense"] { --accent: var(--fs); --accent-2: var(--fs-2); --accent-soft: var(--fs-soft); }
+:root[data-mood="next-word"] { --accent: var(--nw); --accent-2: #ff6b5e; --accent-soft: var(--nw-soft); --on-accent: #fff; }

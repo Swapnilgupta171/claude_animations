@@ -1,0 +1,329 @@
+{
+  "kit": 3,
+  "palette": "dusk",
+  "warm_turn": {
+    "from_line": 8,
+    "to": "red",
+    "over_lines": 3
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "bench",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "left",
+          "do": "exit_left",
+          "key": true
+        },
+        {
+          "on": "intuition",
+          "do": "look_up",
+          "who": "other"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "intuition",
+          "label": "gut feeling",
+          "at": "top"
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "text",
+          "do": "open"
+        },
+        {
+          "on": "reply",
+          "do": "open2"
+        },
+        {
+          "on": "face",
+          "do": "sad",
+          "who": "other",
+          "key": true
+        }
+      ],
+      "options": {
+        "items": [
+          "phone_up",
+          "clock"
+        ]
+      }
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "cost",
+      "scene": "room",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "sure",
+          "do": "look_down"
+        },
+        {
+          "on": "leaving",
+          "do": "sad",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "leaving",
+          "label": "they're leaving"
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "lineup",
+      "chapter": "the gift",
+      "options": {
+        "set": "library"
+      },
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "intuition",
+          "do": "glow",
+          "key": true
+        },
+        {
+          "on": "people",
+          "do": "signals"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "dots",
+          "on": "right"
+        }
+      ]
+    },
+    {
+      "lines": [
+        4,
+        5
+      ],
+      "role": "fact",
+      "scene": "pinboard",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "hurt",
+          "do": "pin"
+        },
+        {
+          "on": "early",
+          "do": "thread_tangle",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "clock",
+          "on": "alarm",
+          "to": 2
+        },
+        {
+          "show": "tag",
+          "on": "sensitivity",
+          "label": "rejection sensitivity",
+          "at": "top"
+        }
+      ],
+      "chapter": "what's really happening",
+      "move": "rest",
+      "options": {
+        "cards": [
+          "crack",
+          "clock"
+        ]
+      }
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "wide",
+      "chapter": "what's really happening",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "frost": true
+      },
+      "beats": [
+        {
+          "on": "unclear",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "no",
+          "label": "no"
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "leave",
+          "do": "door_close",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "ring",
+          "on": "safety"
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "split",
+      "cast": {
+        "me": "girl",
+        "other": "bob"
+      },
+      "beats": [
+        {
+          "on": "difference",
+          "do": "divider"
+        },
+        {
+          "on": "calm",
+          "do": "calm",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "clock",
+          "on": "hurry",
+          "at": "top",
+          "to": 3
+        }
+      ],
+      "chapter": "how to tell"
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "bench",
+      "chapter": "how to tell",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "ask",
+          "do": "lean_in",
+          "key": true
+        },
+        {
+          "on": "question",
+          "do": "thread_calm"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "card",
+          "on": "question",
+          "label": "ask one question"
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "gift",
+          "do": "light_bright",
+          "key": true
+        },
+        {
+          "on": "calm",
+          "do": "smile"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "gift",
+          "label": "calm knowing"
+        }
+      ]
+    }
+  ]
+}

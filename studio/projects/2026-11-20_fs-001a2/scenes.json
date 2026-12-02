@@ -1,0 +1,304 @@
+{
+  "kit": 3,
+  "palette": "rose",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "scene": "lens",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "sad"
+        }
+      },
+      "options": {
+        "inside": "cloud"
+      },
+      "beats": [
+        {
+          "on": "shift",
+          "do": "lens_in",
+          "key": true
+        },
+        {
+          "on": "had",
+          "do": "sad",
+          "who": "me"
+        }
+      ],
+      "lines": [
+        0
+      ],
+      "role": "hook"
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "doorway",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "mood": "sad"
+        },
+        "other": {
+          "preset": "man",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "closed",
+          "do": "door_close",
+          "key": true
+        },
+        {
+          "on": "hard",
+          "do": "look_down",
+          "who": "me"
+        }
+      ]
+    },
+    {
+      "lines": [
+        2,
+        3
+      ],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": {
+          "preset": "man",
+          "mood": "sad"
+        }
+      },
+      "options": {
+        "items": [
+          "mug",
+          "clock"
+        ]
+      },
+      "beats": [
+        {
+          "on": "dinner",
+          "do": "open"
+        },
+        {
+          "on": "night",
+          "do": "open2",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "cost",
+      "scene": "stage",
+      "cast": {
+        "me": "girl"
+      },
+      "chapter": "what it really is",
+      "beats": [
+        {
+          "on": "isn't",
+          "do": "look_up",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "overthinking",
+          "label": "overthinking",
+          "at": "top"
+        },
+        {
+          "show": "tag",
+          "on": "isn't",
+          "label": "overthinking",
+          "at": "top",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "memory",
+      "chapter": "what it really is",
+      "cast": {
+        "me": "child",
+        "other": {
+          "preset": "bearded",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "anger",
+          "do": "cloud_in",
+          "who": "other"
+        },
+        {
+          "on": "faster",
+          "do": "light_on",
+          "who": "me",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "pinboard",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "cards": [
+          "face",
+          "cloud",
+          "clock",
+          "house"
+        ]
+      },
+      "beats": [
+        {
+          "on": "mind",
+          "do": "pin"
+        },
+        {
+          "on": "patterns",
+          "do": "pin2"
+        },
+        {
+          "on": "safe",
+          "do": "connect",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "circle",
+      "cast": {
+        "me": "girl",
+        "f1": {
+          "preset": "woman",
+          "mood": "happy"
+        },
+        "f2": {
+          "preset": "man",
+          "mood": "happy"
+        },
+        "f3": {
+          "preset": "bob",
+          "mood": "happy"
+        }
+      },
+      "beats": [
+        {
+          "on": "scans",
+          "do": "thread_draw",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "battery",
+          "on": "room",
+          "to": 0.25
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "chapter": "what nobody tells you",
+      "beats": [
+        {
+          "on": "tells",
+          "do": "look_up",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "umbrella",
+      "chapter": "what nobody tells you",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "child",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "protecting",
+          "do": "shelter_other",
+          "key": true
+        },
+        {
+          "on": "child",
+          "do": "calm",
+          "who": "other"
+        }
+      ]
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "role": "warm",
+      "scene": "room",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "thank",
+          "do": "smile"
+        },
+        {
+          "on": "rest",
+          "do": "eyes_close",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "battery",
+          "on": "rest",
+          "to": 1
+        }
+      ]
+    }
+  ]
+}

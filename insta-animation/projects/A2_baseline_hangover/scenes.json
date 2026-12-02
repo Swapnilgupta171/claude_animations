@@ -1,0 +1,438 @@
+{
+ "kit": 3,
+ "palette": "olive",
+ "warm_turn": {
+  "from_line": 8,
+  "to": "red",
+  "over_lines": 3
+ },
+ "shots": [
+  {
+   "lines": [
+    0
+   ],
+   "role": "hook",
+   "scene": "mirror",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "aches",
+     "do": "fog",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "battery",
+     "on": "body",
+     "to": 0.9
+    },
+    {
+     "show": "battery",
+     "on": "aches",
+     "to": 0.1
+    }
+   ]
+  },
+  {
+   "lines": [
+    1
+   ],
+   "role": "feel",
+   "scene": "circle",
+   "cast": {
+    "me": "girl",
+    "f1": {
+     "preset": "woman",
+     "mood": "happy"
+    },
+    "f2": {
+     "preset": "man",
+     "mood": "happy"
+    },
+    "f3": {
+     "preset": "bob",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "laughed",
+     "do": "pop_in",
+     "who": "f1"
+    },
+    {
+     "on": "listened",
+     "do": "thread_draw"
+    },
+    {
+     "on": "loved",
+     "do": "smile",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    2
+   ],
+   "role": "cost",
+   "scene": "room",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "home",
+     "do": "clouds_stack"
+    },
+    {
+     "on": "silent",
+     "do": "phone_down",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "hourglass",
+     "on": "days"
+    }
+   ]
+  },
+  {
+   "lines": [
+    3
+   ],
+   "role": "cost",
+   "scene": "stage",
+   "chapter": "what they see",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad"
+    }
+   },
+   "options": {
+    "crowd": 3,
+    "crowd_side": "right"
+   },
+   "beats": [
+    {
+     "on": "lazy",
+     "do": "look_down"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "care",
+     "label": "didn't care"
+    },
+    {
+     "show": "tag",
+     "on": "lazy",
+     "label": "lazy"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4
+   ],
+   "role": "cost",
+   "scene": "portrait",
+   "chapter": "what they see",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "sad",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "sees",
+     "do": "cover"
+    },
+    {
+     "on": "all",
+     "do": "tear",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "battery",
+     "on": "took",
+     "to": 0.05
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "role": "fact",
+   "scene": "inner_window",
+   "chapter": "what's really happening",
+   "cast": {
+    "me": "girl",
+    "other": "woman"
+   },
+   "beats": [
+    {
+     "on": "psychologists",
+     "do": "open"
+    },
+    {
+     "on": "face",
+     "do": "bubbles",
+     "key": true
+    },
+    {
+     "on": "voice",
+     "do": "transfer"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "dots",
+     "on": "mind",
+     "at": "top"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7
+   ],
+   "role": "fact",
+   "scene": "details",
+   "chapter": "what's really happening",
+   "cast": {
+    "other": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "options": {
+    "items": [
+     "heart",
+     "clock"
+    ]
+   },
+   "beats": [
+    {
+     "on": "mood",
+     "do": "open"
+    },
+    {
+     "on": "later",
+     "do": "open2",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    8
+   ],
+   "role": "help",
+   "scene": "room",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "stack": 3
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "quiet",
+     "do": "eyes_close"
+    },
+    {
+     "on": "finishing",
+     "do": "clouds_away",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "battery",
+     "on": "quiet",
+     "to": 0.2
+    },
+    {
+     "show": "battery",
+     "on": "finishing",
+     "to": 0.8
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "role": "help",
+   "scene": "stage",
+   "chapter": "what helps",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "tea",
+     "do": "smile"
+    }
+   ],
+   "symbols": [
+    {
+     "show": "card",
+     "on": "warm",
+     "label": "warm light"
+    },
+    {
+     "show": "card",
+     "on": "tea",
+     "label": "slow tea"
+    },
+    {
+     "show": "card",
+     "on": "nobody",
+     "label": "nobody to read"
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "role": "help",
+   "scene": "bench",
+   "chapter": "what helps",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "start": {
+    "thread": 1
+   },
+   "beats": [
+    {
+     "on": "fun",
+     "do": "thread_calm"
+    },
+    {
+     "on": "day",
+     "do": "smile",
+     "who": "other",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "bubble",
+     "on": "fun",
+     "label": "I had fun"
+    },
+    {
+     "show": "bubble",
+     "on": "need",
+     "label": "I need a day"
+    }
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "role": "warm",
+   "scene": "circle",
+   "cast": {
+    "me": "girl",
+    "f1": {
+     "preset": "woman",
+     "mood": "calm"
+    },
+    "f2": {
+     "preset": "man",
+     "mood": "calm"
+    },
+    "f3": {
+     "preset": "bob",
+     "mood": "calm"
+    }
+   },
+   "start": {
+    "thread": 1
+   },
+   "beats": [
+    {
+     "on": "sees",
+     "do": "thread_calm"
+    },
+    {
+     "on": "wait",
+     "do": "halo",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "role": "warm",
+   "scene": "room",
+   "cast": {
+    "me": "girl"
+   },
+   "beats": [
+    {
+     "on": "regret",
+     "do": "light_on"
+    },
+    {
+     "on": "there",
+     "do": "smile",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "battery",
+     "on": "ache",
+     "to": 0.4
+    },
+    {
+     "show": "battery",
+     "on": "proof",
+     "to": 1
+    },
+    {
+     "show": "flower",
+     "on": "really"
+    }
+   ]
+  }
+ ]
+}

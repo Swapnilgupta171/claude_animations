@@ -1,0 +1,23 @@
+{
+ "_doc": "docs/pipeline.md#statusjson",
+ "id": "S03-three",
+ "kind": "short",
+ "stage": "build",
+ "batch": "fixture",
+ "gates": {
+  "batch": {
+   "date": null,
+   "evidence": "fixture"
+  }
+ },
+ "upload": {
+  "date": null,
+  "time_et": null,
+  "slot": "B",
+  "by": "user"
+ },
+ "points_to": null,
+ "blocked_by": null,
+ "next": "the user checks",
+ "updated": "2026-11-14"
+}

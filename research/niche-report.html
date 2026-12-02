@@ -1,0 +1,587 @@
+<title>Channel Niche Research</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~720px) with figures allowed to run wider (~960px); a research notebook told round by round. */
+:root {
+  --bg: #f4f6f8; --surface: #ffffff; --ink: #16202b; --muted: #5b6876; --line: #dbe1e7; --soft: #eaeef2;
+  --accent: #0e7c7b; --accent-ink: #0a5c5b;
+  --c1: #0e7c7b; --c2: #c27a12; --c3: #4656c9; --c4: #b8416a; --c5: #7a8796;
+  --good: #2f8a4c; --warn: #a96d10; --bad: #b9382b;
+  --good-bg: #e5f3ea; --warn-bg: #f8eedc; --bad-bg: #f7e3e0;
+  --f-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1419; --surface: #161d24; --ink: #e6ebf0; --muted: #96a3b0; --line: #29343e; --soft: #1d2630;
+  --accent: #3cc0bd; --accent-ink: #7fdad7;
+  --c1: #3cc0bd; --c2: #e7a845; --c3: #8a96f0; --c4: #e77a9a; --c5: #8d99a6;
+  --good: #5cc27e; --warn: #e0a83c; --bad: #ec6f5f;
+  --good-bg: #16301f; --warn-bg: #33270f; --bad-bg: #3a1c18;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1419; --surface: #161d24; --ink: #e6ebf0; --muted: #96a3b0; --line: #29343e; --soft: #1d2630;
+  --accent: #3cc0bd; --accent-ink: #7fdad7;
+  --c1: #3cc0bd; --c2: #e7a845; --c3: #8a96f0; --c4: #e77a9a; --c5: #8d99a6;
+  --good: #5cc27e; --warn: #e0a83c; --bad: #ec6f5f;
+  --good-bg: #16301f; --warn-bg: #33270f; --bad-bg: #3a1c18;
+  color-scheme: dark }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 16px; line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 4rem; }
+.wrap { max-width: 960px; margin: 0 auto; }
+.col { max-width: 720px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; line-height: 1.15; margin: 0; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.45rem, 3vw, 1.9rem); font-weight: 700; }
+h3 { font-size: 1.1rem; font-weight: 700; }
+p { margin: 0; }
+a { color: var(--accent-ink); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.eyebrow { font-family: var(--f-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); }
+.muted { color: var(--muted); }
+.mono { font-family: var(--f-mono); font-variant-numeric: tabular-nums; }
+.stack { display: flex; flex-direction: column; gap: 1rem; }
+
+header.top { padding-block: 3rem 2rem; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 1rem; }
+.meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font-family: var(--f-mono); font-size: 0.8rem; color: var(--muted); }
+
+.verdict { margin-top: 2rem; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1.5rem; display: grid; gap: 1.25rem; }
+.verdict h2 { font-size: 1.35rem; }
+.verdict .big { font-family: var(--f-display); font-size: clamp(1.25rem, 3vw, 1.6rem); font-weight: 700; color: var(--accent-ink); line-height: 1.25; }
+.picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.75rem; }
+.pick { border: 1px solid var(--line); border-radius: 8px; padding: 0.75rem 0.9rem; background: var(--bg); min-width: 0; }
+.pick b { font-family: var(--f-display); display: block; }
+.pick span { font-size: 0.85rem; color: var(--muted); }
+
+nav.toc { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+nav.toc a { font-size: 0.85rem; text-decoration: none; padding: 0.3rem 0.65rem; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); background: var(--surface); }
+nav.toc a:hover { border-color: var(--accent); }
+
+section { padding-block: 3rem 0; display: flex; flex-direction: column; gap: 1.1rem; }
+section > .head { display: flex; flex-direction: column; gap: 0.4rem; border-top: 2px solid var(--ink); padding-top: 1rem; }
+
+.callout { border-left: 3px solid var(--accent); padding: 0.75rem 1rem; background: var(--surface); border-radius: 0 8px 8px 0; }
+.callout.user { border-left-color: var(--c2); }
+.callout .label { font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); display: block; margin-bottom: 0.25rem; }
+
+ul.clean { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 0.35rem; }
+
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+th, td { text-align: left; padding: 0.55rem 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-family: var(--f-mono); font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); font-weight: 500; background: var(--soft); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td.num { font-family: var(--f-mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.pill { display: inline-block; font-family: var(--f-mono); font-size: 0.72rem; padding: 0.1rem 0.5rem; border-radius: 999px; white-space: nowrap; font-weight: 500; }
+.pill.g { background: var(--good-bg); color: var(--good); }
+.pill.a { background: var(--warn-bg); color: var(--warn); }
+.pill.r { background: var(--bad-bg); color: var(--bad); }
+
+figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1rem 0.75rem; display: flex; flex-direction: column; gap: 0.5rem; min-width: 0; }
+figure h3 { font-size: 1rem; }
+figcaption { font-size: 0.8rem; color: var(--muted); }
+.chart { width: 100%; overflow-x: auto; }
+.chart svg { display: block; width: 100%; height: auto; min-width: 320px; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; font-size: 0.8rem; color: var(--muted); }
+.legend i { display: inline-block; width: 12px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 0.35rem; }
+
+svg text { fill: var(--muted); font-family: var(--f-mono); font-size: 11px; }
+svg .lbl { fill: var(--ink); font-family: var(--f-body); font-size: 12px; }
+svg .val { fill: var(--ink); font-size: 11px; }
+svg .gridl { stroke: var(--line); stroke-width: 1; }
+svg .axis { stroke: var(--muted); stroke-width: 1; }
+
+.steps { display: grid; gap: 0.5rem; counter-reset: s; }
+.step { display: grid; grid-template-columns: 2.2rem 1fr; gap: 0.75rem; align-items: start; }
+.step .n { font-family: var(--f-mono); font-size: 0.8rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 1px solid var(--line); display: grid; place-items: center; background: var(--surface); color: var(--accent-ink); }
+.step div { min-width: 0; }
+.step b { font-family: var(--f-display); }
+
+.rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.75rem; }
+.rule { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0.9rem 1rem; display: flex; flex-direction: column; gap: 0.3rem; min-width: 0; }
+.rule b { font-family: var(--f-display); }
+.rule span { font-size: 0.9rem; color: var(--muted); }
+
+.sources { font-size: 0.85rem; columns: 2 280px; column-gap: 2rem; padding-left: 1.1rem; margin: 0; }
+.sources li { margin-bottom: 0.3rem; break-inside: avoid; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: 0.8rem; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+html { scroll-behavior: smooth; }
+</style>
+
+<div class="wrap">
+
+<header class="top">
+  <span class="eyebrow">Research notebook · new faceless YouTube channel</span>
+  <h1>Channel Niche Research</h1>
+  <p class="col muted">How we went from "I can't improve Next Word because it's not my subject" to a channel idea backed by data: what we looked at, the logic behind every decision, and what the numbers said.</p>
+  <div class="meta"><span>Compiled 29 Nov 2026</span><span>7 research rounds</span><span>Sources: Google Trends · YouTube (search + Data API, US) · vidIQ · survey reports</span></div>
+</header>
+
+<div class="verdict">
+  <h2>Where we landed</h2>
+  <p class="big">Business and marketing concepts, explained through the brands Gen Z and chronically online people already know.</p>
+  <p class="col">One video = one named concept (Veblen goods, positioning, mascots, scarcity, blue ocean…) told through one hero brand. The title sells the brand; the concept is the payoff. The category where tiny channels are breaking out right now is <b>aesthetic and lifestyle brands</b>, which matches your interest in why brands look expensive and why others can't copy them.</p>
+  <div class="picks">
+    <div class="pick"><b>rhode</b><span>~450k US searches/mo · "it girl" founder brand</span></div>
+    <div class="pick"><b>Alo Yoga</b><span>low competition · 2.5k-sub channel hit 248k</span></div>
+    <div class="pick"><b>Hermès Birkin</b><span>Veblen goods · 200-sub channel hit 145k</span></div>
+    <div class="pick"><b>Erewhon</b><span>searches +32% · no fresh video since 2025</span></div>
+    <div class="pick"><b>Glossier</b><span>searches +34% · nothing new since Jan 2025</span></div>
+  </div>
+  <p class="muted" style="font-size:0.85rem">Nothing is final yet. These are the strongest candidates for pilot videos.</p>
+</div>
+
+<nav class="toc" aria-label="Sections">
+  <a href="#start">Starting point</a><a href="#method">Method</a><a href="#r1">1 · Trends</a><a href="#r2">2 · Competitors</a><a href="#r3">3 · 15 ideas</a><a href="#r4">4 · Concept vs brand</a><a href="#r5">5 · 10 titles</a><a href="#r6">6 · Gen Z brands</a><a href="#r7">7 · US re-check</a><a href="#rules">Rules learned</a><a href="#limits">Limits</a><a href="#next">Next</a><a href="#sources">Sources</a>
+</nav>
+
+<!-- START -->
+<section id="start">
+  <div class="head"><span class="eyebrow">Context</span><h2>The starting point</h2></div>
+  <div class="col stack">
+    <p>Next Word averages around 600 views per video, which is decent, but the topic isn't yours, so you can't tell what makes one video better than another. The goal for the new channel: a subject you can think about, learn and grow in, that people are watching now and that can be monetized.</p>
+  </div>
+  <div class="grid2">
+    <figure>
+      <h3>Your interests (in order)</h3>
+      <ul class="clean">
+        <li><b>Business:</b> marketing (AI, online, offline; personal and business branding; funnels), then distribution, company structure, sales. Knowledge: beginner to upper beginner.</li>
+        <li><b>Money flows:</b> black money, shell companies. <span class="pill r">Removed by you</span></li>
+        <li><b>Applied AI:</b> how tech solves real business problems, like using Claude Code to make videos in your own style.</li>
+      </ul>
+    </figure>
+    <figure>
+      <h3>Decisions you made along the way</h3>
+      <ul class="clean">
+        <li>English only, global audience</li>
+        <li>Long-form first; Shorts around each topic and to test interest</li>
+        <li>Faceless, with an AI clone of your own voice</li>
+        <li>No manual editing: Claude and Antigravity (Gemini) build the videos</li>
+        <li>Not interested in "consumer trick" topics (gyms, supermarkets)</li>
+        <li>Wants concepts explained through brand examples</li>
+        <li>Focus on brands Gen Z and chronically online people know</li>
+      </ul>
+    </figure>
+  </div>
+</section>
+
+<!-- METHOD -->
+<section id="method">
+  <div class="head"><span class="eyebrow">Logic</span><h2>How every niche was judged</h2></div>
+  <p class="col">Before searching anything, we agreed on the factors and their weights. A niche first had to pass four gates (doable faceless with your tools, ad-friendly, at least 100 video ideas, inside your interests), then it was scored 1–5 on each factor. Fit was weighted as high as demand on purpose, because lack of fit is what held Next Word back.</p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Factor</th><th>Weight</th><th>What we measured</th></tr></thead>
+      <tbody>
+        <tr><td>Demand and trend direction</td><td class="num">20%</td><td>Google Trends (5-year and 12-month), YouTube autocomplete, view counts of recent videos</td></tr>
+        <tr><td>Competition gap</td><td class="num">20%</td><td><b>Outlier ratio</b>: are small channels getting views many times their subscriber count? If yes, YouTube is still giving the niche to newcomers.</td></tr>
+        <tr><td>Fit (interest + learning)</td><td class="num">20%</td><td>Your ranking of interests, and whether each video teaches you a skill you want</td></tr>
+        <tr><td>Monetization</td><td class="num">15%</td><td>RPM ranges by niche, affiliate and sponsor potential</td></tr>
+        <tr><td>Production feasibility</td><td class="num">15%</td><td>Can your engines and AI tools make it without a face? Policy risk for AI content.</td></tr>
+        <tr><td>Durability and risk</td><td class="num">10%</td><td>Evergreen vs news-driven; legal risk (e.g. defamation)</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <figure>
+    <h3>The research path</h3>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><div><b>Broad trends.</b> Google Trends, RPM data, YouTube policy and voice rules. Shortlist of sub-niches.</div></div>
+      <div class="step"><span class="n">2</span><div><b>Competitor scan.</b> 40 English channels measured. Found new animated business channels breaking out. Proposed 3 pillars.</div></div>
+      <div class="step"><span class="n">3</span><div><b>15-idea test.</b> 5 ideas per pillar, checked on YouTube, autocomplete and Trends. You redirected: concepts, not consumer tricks.</div></div>
+      <div class="step"><span class="n">4</span><div><b>Concept vs brand.</b> Do people search the concept or the brand? Found the "title = brand, payoff = concept" rule.</div></div>
+      <div class="step"><span class="n">5</span><div><b>10 concept-first titles.</b> Found that famous-brand "Why No One Can Copy X" videos are already flooded.</div></div>
+      <div class="step"><span class="n">6</span><div><b>Gen Z brands.</b> Survey data (Piper Sandler, YouGov, Morning Consult) checked against YouTube.</div></div>
+      <div class="step"><span class="n">7</span><div><b>Tool upgrades and US re-check.</b> YouTube Data API (US results) and vidIQ (real volumes). Final brand tiers.</div></div>
+    </div>
+  </figure>
+</section>
+
+<!-- R1 -->
+<section id="r1">
+  <div class="head"><span class="eyebrow">Round 1</span><h2>Broad trends, money and rules</h2></div>
+  <p class="col">Google Trends values are relative: 100 is the peak search interest for any term within one comparison, so values can only be compared inside the same chart. Both charts use YouTube search, worldwide, averaged per year (2026 runs to late November).</p>
+  <div class="grid2">
+    <figure>
+      <h3>AI building terms vs digital marketing</h3>
+      <div class="chart" id="trendAI"></div>
+      <div class="legend" id="trendAI-l"></div>
+      <figcaption>Claude Code went from zero to the top term in 2026. n8n peaked in 2025 and is fading. Digital marketing has fallen since 2023.</figcaption>
+    </figure>
+    <figure>
+      <h3>Marketing terms</h3>
+      <div class="chart" id="trendMkt"></div>
+      <div class="legend" id="trendMkt-l"></div>
+      <figcaption>Generic "digital marketing" is down 47% from its 2023 peak. Branding grew and is holding. Separately, "personal brand" grew about 4.6× since 2021.</figcaption>
+    </figure>
+  </div>
+  <div class="grid2">
+    <figure>
+      <h3>RPM ranges by niche (third-party estimates)</h3>
+      <div class="chart" id="rpm"></div>
+      <figcaption>Revenue per 1,000 views, US-heavy audiences, from several 2026 creator-data sites that disagree widely. Indian audiences pay roughly 5–15× less, which is why the channel is English and global.</figcaption>
+    </figure>
+    <figure>
+      <h3>Rules that shape the format</h3>
+      <ul class="clean">
+        <li><b>Your cloned voice is allowed without a label.</b> YouTube's own help page lists "cloning one's own voice to create voice overs or dubs" under content creators don't have to disclose.</li>
+        <li><b>The demonetization risk is mass production, not AI.</b> Since July 2025 the "inauthentic content" policy targets templated, repetitive videos. Original research and your own visual style keep you safe.</li>
+        <li><b>Voice tool licenses matter.</b> XTTS-v2 and F5-TTS model weights are non-commercial. Chatterbox (MIT), Qwen3-TTS (Apache-2.0) or paid ElevenLabs are usable on a monetized channel.</li>
+        <li><b>Time per long video:</b> about 3 hours of your own time (research ~1–1.5 h, script check, voice check, render review), plus a one-time build of a long-form pipeline, since your engines make 35-second Shorts.</li>
+      </ul>
+    </figure>
+  </div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Sub-niche (round 1 scoring)</th><th>Score / 5</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>AI × business stories and case studies</td><td class="num">4.45</td><td>Strong demand, outliers, high fit</td></tr>
+        <tr><td>Brand and marketing breakdowns</td><td class="num">4.25</td><td>Works; English space needed checking</td></tr>
+        <tr><td>Business psychology</td><td class="num">4.25</td><td>Strong curiosity demand</td></tr>
+        <tr><td>Build-with-AI in public</td><td class="num">3.65</td><td>Huge trend, but crowded and tutorials go stale</td></tr>
+        <tr><td>AI tool tutorials</td><td class="num">3.20</td><td>Crowded, face-led</td></tr>
+        <tr><td>Personal branding, generic marketing advice</td><td class="num">2.85</td><td>Owned by on-camera experts; needs authority</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- R2 -->
+<section id="r2">
+  <div class="head"><span class="eyebrow">Round 2</span><h2>English competitors: who is breaking through</h2></div>
+  <p class="col">We measured 40 English-leaning channels (subscribers, median views of recent videos, channel age). The key signal is the outlier ratio: one video's views divided by the channel's subscribers. The chart below collects every strong outlier found across all rounds.</p>
+  <figure>
+    <h3>Views ÷ subscribers for small channels' breakout videos</h3>
+    <div class="chart" id="outliers"></div>
+    <figcaption>Log scale. Each bar is one video. Ratios above 100× mean YouTube pushed the video far beyond the channel's own audience. Measured Nov 2026; Business Atlas and By Kayleigh from the US API scan in round 7.</figcaption>
+  </figure>
+  <div class="col stack">
+    <p>Brand-new animated channels about business and money were exploding: <b>Paper Billions</b> (about 3 weeks old, 10 videos, 179k median) and <b>Mogulnomics</b> (12 days old) among them. Paper Billions also uses a paper-cut look close to your Soft Paper Cut style, which proves the look works but means you need your own identity.</p>
+    <p>From this round came three pillars: how companies make money from you, company stories (won or died), and how things reach you (distribution).</p>
+  </div>
+</section>
+
+<!-- R3 -->
+<section id="r3">
+  <div class="head"><span class="eyebrow">Round 3</span><h2>The 15-idea experiment</h2></div>
+  <p class="col">Five ideas per pillar, each checked four ways: YouTube top results and this year's videos, YouTube autocomplete, Google autocomplete, and Google Trends.</p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Pillar</th><th>Strong</th><th>Needs an angle</th><th>Weak</th></tr></thead>
+      <tbody>
+        <tr><td>How companies make money from you</td><td>Gym cancellations</td><td>Popcorn (Short), airlines, supermarkets, buy-now-pay-later</td><td></td></tr>
+        <tr><td>Company stories</td><td>Anthropic, Duolingo</td><td>Nvidia, Builder.ai</td><td>Blockbuster</td></tr>
+        <tr><td>How things reach you</td><td>Amazon one-day delivery, why bananas are cheap</td><td>Coca-Cola distribution</td><td>iPhone supply chain, 10-minute delivery</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="col stack">
+    <p><b>What it taught:</b> the best titles copy what people type ("why do gyms make it so hard to cancel", "why are bananas so cheap"). A gap means demand without a good video. Classic stories like Blockbuster are used up.</p>
+    <div class="callout user"><span class="label">Your direction</span>"I don't want to study why your gym wants you to quit. I want to study business concepts and explain them with examples, like Duolingo's owl as mascot marketing, or Red Bull's branding being different from its product."</div>
+  </div>
+</section>
+
+<!-- R4 -->
+<section id="r4">
+  <div class="head"><span class="eyebrow">Round 4</span><h2>Do people search the concept or the brand?</h2></div>
+  <p class="col">For each concept we compared the median views of the top 10 YouTube results for the concept keyword against the brand keyword.</p>
+  <figure>
+    <h3>Median views of top-10 results: concept keyword vs brand keyword</h3>
+    <div class="chart" id="concept"></div>
+    <div class="legend"><span><i style="background:var(--c5)"></i>Concept keyword</span><span><i style="background:var(--c1)"></i>Brand keyword</span></div>
+    <figcaption>Log scale. Collected from an Indian connection (round 4, before the US tools). Blue ocean is the exception in raw views, but its autocomplete is "audiobook / summary / book" (students), and no concept video this year passed 100k, against 5 for "anthropic vs openai".</figcaption>
+  </figure>
+  <div class="col stack">
+    <p><b>Result:</b> people don't search "emotional branding", they search "Red Bull marketing". So the title leads with the brand and a curiosity gap, and the concept is what the viewer learns.</p>
+    <p>The same round found the hottest title format: <b>"Why No One Can Copy X"</b>. NickAutoStuff (436 subs) got 619k on Mazda, Tradeoff Layer (15.4k subs) got 2.2M on ASML.</p>
+  </div>
+</section>
+
+<!-- R5 -->
+<section id="r5">
+  <div class="head"><span class="eyebrow">Round 5</span><h2>Ten concept-first titles</h2></div>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Title idea</th><th>Concept</th><th>Verdict</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Why No One Can Copy Hermès</td><td>Veblen goods, scarcity</td><td><span class="pill g">strong</span></td><td>"why are birkin bags so expensive" autocompletes; few recent business videos</td></tr>
+        <tr><td>Why Every Brand Has an Unhinged Mascot</td><td>Brand characters</td><td><span class="pill g">strong</span></td><td>Almost no business video on it; mascot videos elsewhere hit 219k–676k</td></tr>
+        <tr><td>Anthropic vs OpenAI</td><td>Blue vs red ocean</td><td><span class="pill g">strong</span></td><td>Hot (5 of 20 this year over 100k), but all news, no strategy angle</td></tr>
+        <tr><td>Why Apple Products Look Expensive</td><td>Premium design signalling</td><td><span class="pill a">angle</span></td><td>Exact autocomplete match, but a near-identical 592k video exists</td></tr>
+        <tr><td>How Liquid Death Sold Water Like Beer</td><td>Category creation</td><td><span class="pill a">angle</span></td><td>The current question is "what happened to Liquid Death"</td></tr>
+        <tr><td>Why Rolex Makes It Hard to Buy</td><td>Artificial scarcity</td><td><span class="pill a">angle</span></td><td>Half as Interesting covered it 2 months ago (1.8M)</td></tr>
+        <tr><td>Why Red Bull Sells Adrenaline</td><td>Brand ≠ product</td><td><span class="pill r">weak</span></td><td>Done: 1.3M and 1.8M videos, plus a 0-view copy</td></tr>
+        <tr><td>Why No One Can Copy Costco</td><td>Membership moat</td><td><span class="pill r">weak</span></td><td>3 copycat videos in 2 months, all at 0 views</td></tr>
+        <tr><td>Why Coca-Cola Still Advertises</td><td>Mental availability</td><td><span class="pill r">weak</span></td><td>No search support; better as a Short</td></tr>
+        <tr><td>Why No One Can Copy IKEA</td><td>Cost leadership</td><td><span class="pill r">weak</span></td><td>Wendover did it 3 months ago (1M) plus 3 zero-view clones</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="col"><b>What it taught:</b> the "Why No One Can Copy X" template is already being spammed on famous consumer brands. Avoid any brand that Wendover, Half as Interesting or MagnatesMedia covered in the last 12 months. Keep a strong concept but move it to a less-covered brand.</p>
+</section>
+
+<!-- R6 -->
+<section id="r6">
+  <div class="head"><span class="eyebrow">Round 6</span><h2>Brands Gen Z and chronically online people know</h2></div>
+  <div class="grid2">
+    <figure>
+      <h3>What the surveys say</h3>
+      <ul class="clean">
+        <li><b>Piper Sandler, fall 2026</b> (~9,000 US teens): Nike still #1 but slipping; Birkenstock the biggest gainer among girls; rhode rising; Sephora leads beauty retail; TikTok the favourite app.</li>
+        <li><b>YouGov 2026</b> (Gen Z consideration): Pandora (+85%) and Snapple led Q3. In Q2, Claude rose from 14% to 28%, partly through a "no ads" positioning.</li>
+        <li><b>Morning Consult 2026</b>: brands Gen Z trusts more than everyone else: TikTok, Crocs, CapCut, Fenty, Jarritos.</li>
+        <li><b>Trade press</b>: Labubu, Jellycat, Owala, Skims, rhode; Duolingo as the "unhinged brand" example.</li>
+      </ul>
+    </figure>
+    <figure>
+      <h3>The proof that this format works</h3>
+      <ul class="clean">
+        <li><b>The Philosophy Of Marketing</b> (116k subs, median 104k): "[Brand] Fooled The World And Got What They Deserved". Panera 3.3M, Crumbl 3.0M, Patrón 2.7M. Closest direct competitor.</li>
+        <li><b>Fortune &amp; Fall</b> (7k subs, 1 month old): Labubu 2.3M.</li>
+        <li><b>Nico Rojas</b> (16.9k subs): "How Owala Outsmarted Stanley" 1.7M.</li>
+        <li>Caution: these are hit-driven. Fortune &amp; Fall's median is about 1k and Nico's about 2k. Picking the right brand at the right time matters most.</li>
+      </ul>
+    </figure>
+  </div>
+</section>
+
+<!-- R7 -->
+<section id="r7">
+  <div class="head"><span class="eyebrow">Round 7</span><h2>Better tools, then a US re-check of 30 brands</h2></div>
+  <div class="col stack">
+    <p>The browser connects from India, so YouTube results leaned Indian even when asked for US results. We added two free tools: the <b>YouTube Data API</b> (US region, about 100 searches a day) and the <b>vidIQ connector</b> (search volumes and competition scores; 140 credits a month, 5 per lookup). The first API test immediately found a 5.4M Business Insider Birkin video that the Indian results never showed.</p>
+    <p>For each of 30 brands, the API pulled business and marketing videos (4 minutes or longer, US results, all-time and past 12 months) with view and subscriber counts. vidIQ then gave US search volumes for the 9 most promising.</p>
+  </div>
+  <figure>
+    <h3>Estimated monthly YouTube searches (vidIQ, US-weighted)</h3>
+    <div class="chart" id="volume"></div>
+    <figcaption>Volume counts every search for the brand (hauls, reviews), not just business interest. Competition is vidIQ's 0–100 score, lower is easier. Bar colour = tier below.</figcaption>
+  </figure>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th>Tier</th><th>Brands</th><th>Evidence (US, last 12 months)</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill g">Open gap</span></td><td><b>rhode, Alo Yoga, Hermès Birkin, Erewhon, Glossier</b></td><td>rhode: 3 business videos over 100k, By Kayleigh (44k subs) 203k. Alo: Martiboard (2.5k subs) 248k two weeks ago. Hermès: Business Atlas (~200 subs) 145k. Erewhon and Glossier: search growing 30%+, no strong video since early 2025.</td></tr>
+        <tr><td><span class="pill a">Big demand, weaker angle</span></td><td>Duolingo, Sephora, Lululemon</td><td>Duolingo 1.4M searches/mo but no business video over 85k this year. Sephora searches are mostly hauls. Lululemon covered in February (611k).</td></tr>
+        <tr><td><span class="pill a">Angle needed</span></td><td>Crocs, Dubai chocolate, Liquid Death, Celsius</td><td>Big videos exist but are 1–4 years old; interest fading or unclear.</td></tr>
+        <tr><td><span class="pill r">Just covered</span></td><td>Crumbl, Owala/Stanley, Labubu, Trader Joe's, Chick-fil-A, Prime</td><td>Each had a 0.35M–3M video in 2026.</td></tr>
+        <tr><td><span class="pill r">Popular, but nobody watches their business story</span></td><td>Snapple, Birkenstock, Skims, Pandora, Jellycat, Feastables, Jarritos, Fenty, CeraVe, Sol de Janeiro</td><td>Snapple's best business video ever: 2k. Birkenstock's: 27k. Survey popularity did not turn into YouTube interest.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- RULES -->
+<section id="rules">
+  <div class="head"><span class="eyebrow">Playbook</span><h2>Rules learned from the data</h2></div>
+  <div class="rules">
+    <div class="rule"><b>Title = brand, payoff = concept</b><span>Concept keywords get student-level search. Brand names carry the audience.</span></div>
+    <div class="rule"><b>Copy what people type</b><span>Build titles from autocomplete phrasing, then add the hook.</span></div>
+    <div class="rule"><b>A gap is demand without a good video</b><span>Look for growing searches where the last strong video is a year or more old.</span></div>
+    <div class="rule"><b>Avoid what the giants did this year</b><span>Wendover, Half as Interesting, MagnatesMedia, Business Insider, Philosophy Of Marketing.</span></div>
+    <div class="rule"><b>Templates get spammed</b><span>"Why No One Can Copy X" on famous brands is flooded with zero-view clones. Use the idea, not the template.</span></div>
+    <div class="rule"><b>Popular ≠ watched</b><span>Always check YouTube before trusting a survey ranking.</span></div>
+    <div class="rule"><b>Your look is your moat</b><span>Low-effort slideshow channels get under 500 views. Story quality and a distinctive style decide who wins.</span></div>
+    <div class="rule"><b>Hits, not averages</b><span>Small channels in this space live on one breakout video. Timing the brand matters most.</span></div>
+  </div>
+</section>
+
+<!-- LIMITS -->
+<section id="limits">
+  <div class="head"><span class="eyebrow">Caveats</span><h2>Limits of this research</h2></div>
+  <ul class="clean col">
+    <li>Rounds 1–6 YouTube data came from an Indian connection; only round 7 used US results through the API.</li>
+    <li>Google Trends is relative and can't measure long question phrases. vidIQ volumes include all searches for a brand.</li>
+    <li>All view and subscriber counts are snapshots from Nov 2026, not growth rates.</li>
+    <li>Samples were 10–25 videos per query. Other channels' click-through and retention are private.</li>
+    <li>RPM figures are third-party estimates that disagree widely.</li>
+    <li>Paywalled reports (YPulse, the full Piper Sandler report) were read through summaries only.</li>
+    <li>Claude is made by Anthropic; the Anthropic topic should be judged on its numbers alone.</li>
+  </ul>
+</section>
+
+<!-- NEXT -->
+<section id="next">
+  <div class="head"><span class="eyebrow">Open decisions</span><h2>What we still need to decide</h2></div>
+  <ul class="clean col">
+    <li>Pick the first 3 pilot topics from the open-gap brands.</li>
+    <li>Channel name and visual identity, distinct from Paper Billions and The Philosophy Of Marketing.</li>
+    <li>Build the long-form pipeline (8–15 minute videos) on top of your current engines.</li>
+    <li>Choose the voice-clone tool with a commercial-safe license.</li>
+    <li>A Shorts plan for testing concepts before committing to long videos.</li>
+  </ul>
+</section>
+
+<section id="sources">
+  <div class="head"><span class="eyebrow">References</span><h2>Sources</h2></div>
+  <ol class="sources">
+    <li><a href="https://support.google.com/youtube/answer/14328491?hl=en" target="_blank" rel="noopener">YouTube Help: Disclosing use of GenAI content</a></li>
+    <li><a href="https://air.io/en/monetization/youtube-monetization-policy-changes-2026-a-complete-dated-timeline" target="_blank" rel="noopener">AIR: YouTube monetization policy timeline</a></li>
+    <li><a href="https://blipix.pro/blog/youtube-inauthentic-content-policy-faceless-ai-channels" target="_blank" rel="noopener">Blipix: inauthentic content policy</a></li>
+    <li><a href="https://air.io/en/air-data-findings/which-youtube-niche-makes-the-most-money-in-2026-ranked-by-real-rpm-and-cpm" target="_blank" rel="noopener">AIR Media-Tech: RPM by niche</a></li>
+    <li><a href="https://outlierkit.com/resources/youtube-niches-guide/" target="_blank" rel="noopener">OutlierKit: niches by CPM</a></li>
+    <li><a href="https://www.overseeros.com/blog/youtube-rpm-by-niche" target="_blank" rel="noopener">Overseeros: RPM by niche</a></li>
+    <li><a href="https://www.assemblyai.com/blog/free-open-source-text-to-speech" target="_blank" rel="noopener">AssemblyAI: open-source TTS licenses</a></li>
+    <li><a href="https://www.resemble.ai/learn/models/chatterbox" target="_blank" rel="noopener">Resemble AI: Chatterbox</a></li>
+    <li><a href="https://localaimaster.com/blog/xtts-coqui-commercial-license" target="_blank" rel="noopener">LocalAIMaster: XTTS license</a></li>
+    <li><a href="https://www.pipersandler.com/teens" target="_blank" rel="noopener">Piper Sandler: Taking Stock With Teens</a></li>
+    <li><a href="https://wwd.com/footwear-news/shoe-industry-news/teen-spending-footwear-piper-sandler-athletic-brands-1239351760/" target="_blank" rel="noopener">WWD: teen footwear (Birkenstock)</a></li>
+    <li><a href="https://wwd.com/beauty-industry-news/beauty-features/piper-sandler-survey-beauty-findings-1239351894/" target="_blank" rel="noopener">WWD: teen beauty (rhode)</a></li>
+    <li><a href="https://yougov.com/en-us/articles/55235-brands-rising-among-gen-z-in-the-us-in-2026" target="_blank" rel="noopener">YouGov: Brands Rising Among Gen Z 2026</a></li>
+    <li><a href="https://morningconsult.com/articles/gen-z-brand-trust-2026" target="_blank" rel="noopener">Morning Consult: Gen Z brand trust 2026</a></li>
+    <li><a href="https://www.ypulse.com/article/2026/01/27/gen-zs-15-hottest-brands-from-takis-to-tiktok/" target="_blank" rel="noopener">YPulse: Gen Z's 15 hottest brands</a></li>
+    <li><a href="https://www.contentgrip.com/brands-thriving-with-gen-z/" target="_blank" rel="noopener">ContentGrip: Gen Z brands 2026</a></li>
+    <li><a href="https://trends.google.com/trends/" target="_blank" rel="noopener">Google Trends</a> (YouTube search and web search)</li>
+    <li>YouTube search, autocomplete and YouTube Data API v3 (US region), pulled 29 Nov 2026</li>
+    <li>vidIQ keyword research (US), pulled 29 Nov 2026</li>
+  </ol>
+</section>
+
+<footer>Prepared with Claude from research done in one working session. Figures are snapshots and estimates; check current numbers before committing to a topic.</footer>
+</div>
+
+<script>
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  function el(tag, attrs, text) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+  function svg(w, h, label) { return el('svg', { viewBox: `0 0 ${w} ${h}`, role: 'img', 'aria-label': label }); }
+  const fmtK = v => v >= 1e6 ? (v / 1e6).toFixed(v >= 1e7 ? 0 : 1).replace(/\.0$/, '') + 'M' : v >= 1e3 ? Math.round(v / 1e3) + 'k' : String(Math.round(v));
+
+  // Line chart (years on x, relative interest on y)
+  function lineChart(id, years, series, label) {
+    const host = document.getElementById(id); if (!host) return;
+    const W = 460, H = 240, L = 34, R = 14, T = 12, B = 28;
+    const max = Math.max(...series.flatMap(s => s.v));
+    const top = Math.ceil(max / 20) * 20;
+    const s = svg(W, H, label);
+    const x = i => L + i * (W - L - R) / (years.length - 1);
+    const y = v => T + (H - T - B) * (1 - v / top);
+    for (let t = 0; t <= top; t += 20) { s.append(el('line', { x1: L, x2: W - R, y1: y(t), y2: y(t), class: 'gridl' })); s.append(el('text', { x: L - 6, y: y(t) + 4, 'text-anchor': 'end' }, t)); }
+    years.forEach((yr, i) => s.append(el('text', { x: x(i), y: H - 8, 'text-anchor': 'middle' }, yr)));
+    series.forEach(se => {
+      const d = se.v.map((v, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1)).join(' ');
+      s.append(el('path', { d, fill: 'none', stroke: `var(${se.c})`, 'stroke-width': 2.4, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
+      const li = se.v.length - 1;
+      s.append(el('circle', { cx: x(li), cy: y(se.v[li]), r: 3.5, fill: `var(${se.c})` }));
+    });
+    host.append(s);
+    const lg = document.getElementById(id + '-l');
+    if (lg) lg.innerHTML = series.map(se => `<span><i style="background:var(${se.c})"></i>${se.n}</span>`).join('');
+  }
+
+  lineChart('trendAI', ['2021', '22', '23', '24', '25', '26'], [
+    { n: 'Claude Code', c: '--c1', v: [0, 0, 0, 0, 4.4, 52.8] },
+    { n: 'n8n', c: '--c2', v: [0, 0, 0.1, 1.7, 38.5, 21] },
+    { n: 'AI automation', c: '--c3', v: [0, 0, 1.9, 3.8, 9.8, 12.5] },
+    { n: 'AI agents', c: '--c4', v: [0, 0, 0.1, 1.6, 8.4, 11.5] },
+    { n: 'digital marketing', c: '--c5', v: [23.6, 27.2, 50.3, 46.8, 36.3, 26.7] }
+  ], 'YouTube search interest 2021 to 2026 for Claude Code, n8n, AI automation, AI agents and digital marketing');
+
+  lineChart('trendMkt', ['2021', '22', '23', '24', '25', '26'], [
+    { n: 'digital marketing', c: '--c5', v: [38, 43.2, 80.1, 74.5, 57.6, 42.3] },
+    { n: 'branding', c: '--c1', v: [7.4, 8.9, 12.2, 15.8, 14.9, 13.8] },
+    { n: 'business model', c: '--c3', v: [6.4, 7.6, 9, 9, 7.6, 7.8] },
+    { n: 'marketing strategy', c: '--c2', v: [2, 3, 5.8, 5.2, 4.2, 3.3] }
+  ], 'YouTube search interest 2021 to 2026 for marketing terms');
+
+  // Horizontal bars, log or linear
+  function hbars(id, rows, opt) {
+    const host = document.getElementById(id); if (!host) return;
+    const W = 720, rowH = opt.rowH || 30, L = opt.L || 250, R = 64, T = 8, B = 26;
+    const H = T + B + rows.length * rowH;
+    const s = svg(W, H, opt.label);
+    const lo = opt.min, hi = opt.max;
+    const sc = opt.log ? v => L + (W - L - R) * (Math.log10(Math.max(v, lo)) - Math.log10(lo)) / (Math.log10(hi) - Math.log10(lo))
+                       : v => L + (W - L - R) * (v - lo) / (hi - lo);
+    opt.ticks.forEach(t => { s.append(el('line', { x1: sc(t), x2: sc(t), y1: T, y2: H - B, class: 'gridl' })); s.append(el('text', { x: sc(t), y: H - 8, 'text-anchor': 'middle' }, opt.tf ? opt.tf(t) : t)); });
+    rows.forEach((r, i) => {
+      const yc = T + i * rowH + rowH / 2;
+      s.append(el('text', { x: L - 10, y: yc - (r.sub ? 2 : -4), 'text-anchor': 'end', class: 'lbl' }, r.label));
+      if (r.sub) s.append(el('text', { x: L - 10, y: yc + 11, 'text-anchor': 'end' }, r.sub));
+      if (r.range) {
+        s.append(el('rect', { x: sc(r.range[0]), y: yc - 7, width: Math.max(2, sc(r.range[1]) - sc(r.range[0])), height: 14, rx: 3, fill: `var(${r.c || '--c1'})`, opacity: 0.85 }));
+        s.append(el('text', { x: sc(r.range[1]) + 6, y: yc + 4, class: 'val' }, r.txt));
+      } else {
+        const x1 = sc(opt.log ? lo : 0);
+        s.append(el('rect', { x: x1, y: yc - 8, width: Math.max(2, sc(r.value) - x1), height: 16, rx: 3, fill: `var(${r.c || '--c1'})` }));
+        s.append(el('text', { x: sc(r.value) + 6, y: yc + 4, class: 'val' }, r.txt || fmtK(r.value)));
+      }
+    });
+    host.append(s);
+  }
+
+  hbars('rpm', [
+    { label: 'Finance & investing', range: [9, 42], txt: '$9–42', c: '--c3' },
+    { label: 'Digital marketing & SEO', range: [8, 26], txt: '$8–26', c: '--c1' },
+    { label: 'Business & marketing', range: [7.5, 19], txt: '$7.5–19', c: '--c1' },
+    { label: 'AI tools', range: [7, 17], txt: '$7–17', c: '--c2' },
+    { label: 'Education', range: [4, 12], txt: '$4–12', c: '--c5' }
+  ], { min: 0, max: 45, ticks: [0, 10, 20, 30, 40], tf: t => '$' + t, L: 190, rowH: 32, label: 'RPM ranges by niche in US dollars' });
+
+  hbars('outliers', [
+    { label: 'Why Nobody Can Copy This From Mazda', sub: 'NickAutoStuff · 436 subs · 619k views', value: 1420 },
+    { label: 'Why Hermès Refused to Sell You a Birkin', sub: 'Business Atlas · ~240 subs · 145k', value: 599 },
+    { label: 'How Credit Card Companies Make Money', sub: 'Mogulnomics · 606 subs · 357k', value: 589 },
+    { label: 'WTF Happened to Labubu?', sub: 'Fortune & Fall · 7.1k subs · 2.3M', value: 326 },
+    { label: 'Konka had Genius Marketing…', sub: 'Margins & Madness · 4.5k subs · 668k', value: 150 },
+    { label: 'Why No One Can Copy ASML?', sub: 'Tradeoff Layer · 15.4k subs · 2.2M', value: 143 },
+    { label: 'How a Chinese Spy Got Inside Nvidia', sub: 'Paper Billions · 28.5k subs · 3.3M', value: 116 },
+    { label: 'How Owala Outsmarted Stanley', sub: 'Nico Rojas · 16.9k subs · 1.75M', value: 103 },
+    { label: 'The Rise of the Alo Girl', sub: 'Martiboard · 2.5k subs · 248k', value: 100 },
+    { label: "Why Can't Anyone Copy Apple's M-Series?", sub: 'CyberPulse · 4.3k subs · 234k', value: 55 },
+    { label: 'How Crumbl Cookies Fooled The World', sub: 'Philosophy Of Marketing · 116k · 3.0M', value: 26 },
+    { label: 'The Rise and Fall of Perplexity', sub: 'Garvit Goyal · 24.2k subs · 550k', value: 23 },
+    { label: 'The Rhode Blueprint (IT girl brand)', sub: 'By Kayleigh · 44.1k subs · 203k', value: 4.6 }
+  ].map(r => ({ ...r, txt: (r.value >= 10 ? Math.round(r.value) : r.value) + '×', c: r.value >= 100 ? '--c1' : '--c3' })),
+  { log: true, min: 1, max: 2000, ticks: [1, 10, 100, 1000], tf: t => t + '×', L: 300, rowH: 38, label: 'Views divided by subscribers for breakout videos' });
+
+  // Grouped concept vs brand (log)
+  (function () {
+    const host = document.getElementById('concept'); if (!host) return;
+    const rows = [
+      ['Sell a feeling → Red Bull', 'emotional branding', 15e3, 'red bull marketing', 379e3],
+      ['Brand moat → Apple', 'brand moat', 3e3, 'why apple is so successful', 455e3],
+      ['Anti-marketing → Patagonia', 'reverse psychology marketing', 55e3, 'patagonia marketing', 492e3],
+      ['Positioning → Liquid Death', 'brand positioning', 44e3, 'liquid death marketing', 300e3],
+      ['Scarcity → Supreme', 'scarcity marketing', 3e3, 'supreme marketing', 32e3],
+      ['Veblen goods → Hermès', 'veblen goods', 18e3, 'why are hermes bags so expensive', 12e3],
+      ['Decoy pricing → Starbucks', 'decoy effect', 17e3, 'starbucks pricing', 500],
+      ['Blue ocean → Anthropic vs OpenAI', 'blue ocean strategy', 104e3, 'anthropic vs openai', 87e3]
+    ];
+    const W = 720, L = 230, R = 60, T = 8, B = 26, rowH = 44, H = T + B + rows.length * rowH, lo = 100, hi = 1e6;
+    const sc = v => L + (W - L - R) * (Math.log10(Math.max(v, lo)) - 2) / 4;
+    const s = svg(W, H, 'Median views of top 10 results for concept keywords versus brand keywords');
+    [100, 1e3, 1e4, 1e5, 1e6].forEach(t => { s.append(el('line', { x1: sc(t), x2: sc(t), y1: T, y2: H - B, class: 'gridl' })); s.append(el('text', { x: sc(t), y: H - 8, 'text-anchor': 'middle' }, fmtK(t))); });
+    rows.forEach((r, i) => {
+      const y0 = T + i * rowH;
+      s.append(el('text', { x: L - 10, y: y0 + 18, 'text-anchor': 'end', class: 'lbl' }, r[0]));
+      s.append(el('text', { x: L - 10, y: y0 + 32, 'text-anchor': 'end' }, ''));
+      [[r[1], r[2], '--c5', 6], [r[3], r[4], '--c1', 22]].forEach(([k, v, c, dy]) => {
+        s.append(el('rect', { x: sc(lo), y: y0 + dy, width: Math.max(2, sc(v) - sc(lo)), height: 13, rx: 3, fill: `var(${c})` }));
+        const t = el('text', { x: sc(v) + 6, y: y0 + dy + 10, class: 'val' }, fmtK(v));
+        const tt = el('title', {}, k); t.append(tt); s.append(t);
+      });
+    });
+    host.append(s);
+  })();
+
+  hbars('volume', [
+    { label: 'duolingo', sub: 'competition 71', value: 1424737, c: '--c2' },
+    { label: 'rhode', sub: 'competition 61', value: 450433, c: '--c1' },
+    { label: 'sephora', sub: 'competition 72', value: 407644, c: '--c2' },
+    { label: 'lululemon', sub: 'competition 57', value: 256592, c: '--c2' },
+    { label: 'erewhon', sub: 'competition 61 · +32% growth', value: 91600, c: '--c1' },
+    { label: 'jellycat', sub: 'competition 68 · weak business interest', value: 80581, c: '--c5' },
+    { label: 'hermes birkin', sub: 'competition 45', value: 44432, c: '--c1' },
+    { label: 'glossier', sub: 'competition 61 · +34% growth', value: 42134, c: '--c1' },
+    { label: 'alo yoga', sub: 'competition 44', value: 30905, c: '--c1' }
+  ], { log: true, min: 10000, max: 2000000, ticks: [1e4, 1e5, 1e6], tf: fmtK, L: 250, rowH: 36, label: 'Estimated monthly YouTube searches by brand' });
+})();
+</script>

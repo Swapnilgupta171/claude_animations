@@ -1,0 +1,28 @@
+{
+  "title": "Empathy Without Boundaries Isn't Love",
+  "voice": "af_heart", "speed": 0.95, "lead": 0.45, "outro": 1.8, "gap": 0.35, "music": "felt",
+  "lines": [
+    { "text": "One of the truest signs of emotional intelligence is discernment.", "caps": "ONE OF | THE TRUEST SIGNS | OF EMOTIONAL INTELLIGENCE | IS *DISCERNMENT.", "gap": 0.5 },
+    { "text": "You can see exactly why someone treats you the way they do.", "caps": "YOU CAN SEE | EXACTLY *WHY | SOMEONE TREATS YOU | THE WAY THEY DO." },
+    { "text": "Their patterns, their pain, their past.", "caps": "THEIR *PATTERNS, | THEIR PAIN, | THEIR PAST.", "gap": 0.45 },
+    { "text": "You connect every dot and see the bigger picture.", "caps": "YOU CONNECT | EVERY *DOT | AND SEE | THE BIGGER PICTURE.", "gap": 0.45 },
+    { "text": "But you never let your empathy override your self-respect.", "caps": "BUT YOU NEVER | LET YOUR EMPATHY | OVERRIDE YOUR | *SELF-RESPECT.", "gap": 0.5 },
+    { "text": "Understanding why someone hurts you,", "caps": "*UNDERSTANDING | WHY SOMEONE | HURTS YOU," },
+    { "text": "doesn't mean you have to keep tolerating it.", "caps": "DOESN'T MEAN | YOU HAVE TO | KEEP *TOLERATING IT.", "gap": 0.5 },
+    { "text": "Real emotional intelligence never excuses hurtful behavior.", "caps": "REAL EMOTIONAL | INTELLIGENCE | NEVER *EXCUSES | HURTFUL BEHAVIOR.", "gap": 0.45 },
+    { "text": "It lets you see someone's whole complexity,", "caps": "IT LETS YOU | SEE SOMEONE'S | WHOLE *COMPLEXITY," },
+    { "text": "and still sort out what's yours to hold,", "caps": "AND STILL | SORT OUT | WHAT'S *YOURS | TO HOLD," },
+    { "text": "from what's theirs to heal.", "caps": "FROM WHAT'S | *THEIRS | TO HEAL.", "gap": 0.5 },
+    { "text": "Because empathy without boundaries isn't love.", "caps": "BECAUSE EMPATHY | WITHOUT *BOUNDARIES | ISN'T LOVE.", "gap": 0.4 },
+    { "text": "It's quietly abandoning yourself.", "caps": "IT'S QUIETLY | *ABANDONING | YOURSELF.", "gap": 0.55 },
+    { "text": "So keep your heart open, and your self-respect close.", "caps": "SO KEEP | YOUR HEART *OPEN, | AND YOUR SELF-RESPECT | CLOSE.", "gap": 0.45 },
+    { "text": "That's what discernment really looks like.", "caps": "THAT'S WHAT | *DISCERNMENT | REALLY LOOKS LIKE." }
+  ],
+  "cover": "Empathy Needs *Discernment", "cover_t": 1.6,
+  "sources": [
+    "Cognitive vs affective empathy (understanding why someone feels something without having to share or carry it): https://psychologytoday.com/sg/blog/empathic-intervision/202209/the-big-idea-no-more-cognitive-and-affective-empathy",
+    "Klimecki O, Singer T. Empathic distress fatigue rather than compassion fatigue? https://www.unige.ch/fapse/e3lab/files/6415/4072/9805/Klimecki_2015_BC.pdf (taking on someone's distress drains you; caring from a steady place lets you help)",
+    "Adapted from a creator's spoken reel on discernment and emotional intelligence (user-supplied transcript, rewritten)"
+  ],
+  "post": { "caption": "You can understand exactly why someone hurts you, and still choose yourself. That's discernment.", "hashtags": ["empath", "emotionalintelligence", "discernment", "boundaries", "selfrespect", "highlysensitiveperson"] }
+}

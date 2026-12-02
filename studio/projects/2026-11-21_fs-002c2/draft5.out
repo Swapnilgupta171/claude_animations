@@ -1,0 +1,78 @@
+
+▶ check: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c2 check
+    8.39–10.00  SO MANY TIMES.
+   10.00–10.67  AND YOU EXPLAINED
+   10.67–11.97  YOUR FEELINGS CALMLY,
+   11.97–13.59  *AGAIN AND AGAIN.
+   13.59–14.27  HERE'S WHY HE
+   14.27–14.85  NEVER HAD TO
+   14.85–15.67  *LEARN YOU.
+   15.67–16.53  YOU UNDERSTOOD ENOUGH
+   16.53–17.19  FOR *BOTH OF
+   17.19–18.11  YOU.
+   18.11–19.09  RESEARCHERS CALL IT
+   19.09–20.83  THE *DEMAND-WITHDRAW PATTERN.
+   20.83–21.25  THE MORE ONE
+   21.25–21.93  ASKS,
+   21.93–22.37  THE MORE THE
+   22.37–24.05  OTHER PULLS *BACK.
+   24.05–25.57  SO STOP EXPLAINING.
+   25.57–26.53  SAY ONE SENTENCE,
+   26.53–27.11  AND LET IT
+   27.11–28.22  *STAND.
+   28.22–28.97  IT'S NOT TOO
+   28.97–29.29  *LATE.
+   29.29–30.83  CHOOSING YOURSELF ISN'T
+   30.83–34.20  LEAVING ANYONE.
+CHECK OK
+✔ check (19 s)
+
+▶ cues: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c2 cues
+data/cues.json: 33 cues, 34.20 s
+✔ cues (7 s)
+
+▶ mix: C:\Users\Lenovo\.faceless-shorts\venv\Scripts\python.exe D:\cluade-animations\studio\skills\soft-papercut-engine\tools\mix.py D:\cluade-animations\studio\projects\2026-11-21_fs-002c2
+cues: 33 -> 18 after thinning � samples: Wyzowl SFX Kit (CC0)
+data/mix.wav: 34.20 s � voice: yes � music: felt � 18 cues
+warning: Failed to set cwd to temp dir
+✔ mix (7 s)
+
+▶ qa: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c2 qa
+motion (mean change, shots of 3 s+): S2 9.4% · S3 16% · S4 44.5% · S8 34.2% · S9 26.4% · S10 12%
+face cover (worst per shot): S1 0% · S2 0% · S3 0% · S4 0% · S5 0% · S6 0% · S7 0% · S8 0% · S9 0% · S10 0%
+QA: 2 problem(s)
+  - S1: clock covers a face for 3.0 s around 0.3-2.8 s  → give the symbol another "at" (an area like "top", "left", "right") or "place", or use another scene with more empty wall (stage)
+  - S1: card covers a face for 1.5 s around 1.3-2.3 s  → give the symbol another "at" (an area like "top", "left", "right") or "place", or use another scene with more empty wall (stage)
+✔ qa (109 s)
+
+⚠ QA found problems (above, and in review/qa.json). Fix scenes.json and run --from check. Continuing to the contact sheet.
+
+▶ sheet: node D:\cluade-animations\studio\skills\soft-papercut-engine\tools\capture.mjs D:\cluade-animations\studio\projects\2026-11-21_fs-002c2 sheet review/all.jpg 1 10
+Capturing sheet frames: 12
+Capturing sheet frames: 13
+Capturing sheet frames: 14
+Capturing sheet frames: 15
+Capturing sheet frames: 16
+Capturing sheet frames: 17
+Capturing sheet frames: 18
+Capturing sheet frames: 19
+Capturing sheet frames: 20
+Capturing sheet frames: 21
+Capturing sheet frames: 22
+Capturing sheet frames: 23
+Capturing sheet frames: 24
+Capturing sheet frames: 25
+Capturing sheet frames: 26
+Capturing sheet frames: 27
+Capturing sheet frames: 28
+Capturing sheet frames: 29
+Capturing sheet frames: 30
+Capturing sheet frames: 31
+Capturing sheet frames: 32
+Capturing sheet frames: 33
+Capturing sheet frames: 34
+Tiling 34 frames into D:\cluade-animations\studio\projects\2026-11-21_fs-002c2\review\all.jpg...
+D:\cluade-animations\studio\projects\2026-11-21_fs-002c2\review\all.jpg (34 frames, every 1 s)
+✔ sheet (17 s)
+
+DONE (draft: look at review/all.jpg and review/qa.json, then run --from render)

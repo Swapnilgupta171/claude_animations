@@ -1,0 +1,69 @@
+{
+  "kit": 3,
+  "palette": "dusk",
+  "warm_turn": { "from_line": 8, "to": "red", "over_lines": 3 },
+  "shots": [
+    { "lines": [0], "role": "hook", "scene": "wide",
+      "cast": { "me": { "preset": "girl", "mood": "calm" } },
+      "options": { "leaves": 8 },
+      "beats": [ { "on": "staying", "do": "wind", "key": true } ],
+      "symbols": [ { "show": "tag", "at": "top", "on": "november", "label": "november" } ] },
+
+    { "lines": [1], "role": "feel", "scene": "circle",
+      "cast": { "me": { "preset": "girl", "mood": "calm" }, "f1": "woman", "f2": "bob", "f3": "man" },
+      "beats": [ { "on": "people", "do": "exit_left", "who": "f1", "key": true }, { "on": "too", "do": "exit_right", "who": "f3" }, { "on": "quietly", "do": "sad" } ] },
+
+    { "lines": [2], "role": "feel", "scene": "portrait",
+      "cast": { "me": { "preset": "girl", "start": { "light": 0.6 } } },
+      "options": { "night": true, "leaves": 3 },
+      "beats": [ { "on": "felt", "do": "thread_in", "key": true }, { "on": "word", "do": "look_down" } ],
+      "symbols": [ { "show": "dots", "on": "before" } ] },
+
+    { "lines": [3], "role": "cost", "scene": "stage", "chapter": "what nobody sees",
+      "cast": { "me": { "preset": "girl", "mood": "sad" } },
+      "options": { "crowd": 3, "crowd_side": "right" },
+      "beats": [ { "on": "including", "do": "look_down", "key": true } ],
+      "symbols": [ { "show": "hourglass", "on": "slower" } ] },
+
+    { "lines": [4], "role": "cost", "scene": "cafe", "chapter": "what nobody sees",
+      "cast": { "me": { "preset": "girl", "mood": "sad" } },
+      "options": { "leaves": 3 },
+      "beats": [ { "on": "counting", "do": "cloud_in", "key": true }, { "on": "chairs", "do": "slump" } ] },
+
+    { "lines": [5], "role": "cost", "scene": "room", "chapter": "what nobody sees",
+      "cast": { "me": { "preset": "girl", "mood": "sad" } },
+      "beats": [ { "on": "smile", "do": "forced_smile", "key": true } ],
+      "symbols": [ { "show": "bubble", "on": "anyway", "label": "I'm fine" }, { "show": "bubble", "on": "worry", "cross": true } ] },
+
+    { "lines": [6], "role": "fact", "scene": "details", "chapter": "what's really happening",
+      "cast": { "other": { "preset": "girl", "mood": "calm" } },
+      "options": { "items": ["clock", "light"] },
+      "beats": [ { "on": "year", "do": "open" }, { "on": "stock", "do": "open2", "key": true } ] },
+
+    { "lines": [7], "role": "fact", "scene": "road", "chapter": "what's really happening",
+      "cast": { "me": "girl" },
+      "beats": [ { "on": "fresh", "do": "sunrise", "key": true }, { "on": "turning", "do": "clear" }, { "on": "begin", "do": "walk" } ] },
+
+    { "lines": [8], "role": "help", "scene": "stage", "chapter": "what helps",
+      "cast": { "me": { "preset": "girl", "mood": "calm" } },
+      "beats": [ { "on": "gentle", "do": "eyes_close", "key": true } ],
+      "symbols": [ { "show": "ring", "on": "gentle" } ] },
+
+    { "lines": [9], "role": "help", "scene": "bench", "chapter": "what helps",
+      "cast": { "me": "girl", "other": { "preset": "woman", "mood": "calm" } },
+      "start": { "thread": 1 },
+      "beats": [ { "on": "hold", "do": "lean_in", "who": "other", "key": true }, { "on": "stayed", "do": "smile" } ],
+      "symbols": [ { "show": "thread", "on": "what's" }, { "show": "thread", "on": "leave", "cut": true } ] },
+
+    { "lines": [10, 11], "role": "warm", "scene": "mirror",
+      "cast": { "me": "girl" },
+      "start": { "fog": 1 },
+      "beats": [ { "on": "never", "do": "unfog" }, { "on": "became", "do": "reflect_glow", "key": true }, { "on": "became", "do": "smile" } ] },
+
+    { "lines": [12], "role": "warm", "scene": "wide",
+      "cast": { "me": "girl" },
+      "options": { "leaves": 1 },
+      "beats": [ { "on": "glowing", "do": "smile", "key": true } ],
+      "symbols": [ { "show": "tag", "at": "top", "on": "soft", "label": "november" }, { "show": "tag", "at": "top", "on": "here", "label": "still here" }, { "show": "flower", "on": "glowing" } ] }
+  ]
+}

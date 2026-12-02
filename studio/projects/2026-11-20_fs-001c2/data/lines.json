@@ -1,0 +1,79 @@
+{
+ "duration": 36.406,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You notice when anyone goes quiet. Who notices when you do?",
+   "start": 0.15,
+   "end": 3.313
+  },
+  {
+   "i": 1,
+   "text": "You catch the tiny pause before I'm fine.",
+   "start": 3.663,
+   "end": 5.848
+  },
+  {
+   "i": 2,
+   "text": "The laugh that came a second too late.",
+   "start": 6.098,
+   "end": 7.86
+  },
+  {
+   "i": 3,
+   "text": "The text that's shorter than yesterday.",
+   "start": 8.11,
+   "end": 9.894
+  },
+  {
+   "i": 4,
+   "text": "And you check on every one of them.",
+   "start": 10.244,
+   "end": 11.855
+  },
+  {
+   "i": 5,
+   "text": "But when your voice goes flat, the room keeps talking.",
+   "start": 12.355,
+   "end": 15.123
+  },
+  {
+   "i": 6,
+   "text": "Research shows a two-second silent clip is enough to read someone.",
+   "start": 15.623,
+   "end": 19.463
+  },
+  {
+   "i": 7,
+   "text": "You do that all day. Most people never learned to.",
+   "start": 19.763,
+   "end": 22.426
+  },
+  {
+   "i": 8,
+   "text": "But here's what nobody tells you.",
+   "start": 23.176,
+   "end": 24.873
+  },
+  {
+   "i": 9,
+   "text": "You're allowed to say it first. I'm not fine today.",
+   "start": 25.623,
+   "end": 28.507
+  },
+  {
+   "i": 10,
+   "text": "The right people will learn your patterns too.",
+   "start": 29.107,
+   "end": 31.292
+  },
+  {
+   "i": 11,
+   "text": "Send this to the one who always notices.",
+   "start": 31.792,
+   "end": 34.106
+  }
+ ]
+}

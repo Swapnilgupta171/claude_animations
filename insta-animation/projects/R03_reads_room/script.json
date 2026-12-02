@@ -1,0 +1,112 @@
+{
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 2.8,
+  "gap": 0.35,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "hook_card_t": 1.25,
+  "cover_t": 2.0,
+  "title": "What an Empath Notices the Second She Walks In",
+  "series": "why_you",
+  "script_method": "open_loop",
+  "hook_card": "YOU KNOW HOW | TONIGHT *ENDS",
+  "cover": "You Saw It | *First",
+  "reveal": 9,
+  "lines": [
+    {
+      "text": "You walk into a room, and something feels off.",
+      "caps": "YOU WALK | INTO A ROOM, | AND SOMETHING | FEELS *OFF.",
+      "speed": 0.95,
+      "gap": 0.5
+    },
+    {
+      "text": "Is it the lighting? The food? The people?",
+      "caps": "\"IS IT THE LIGHTING? | THE FOOD? | THE *PEOPLE?\"",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "Then you see him. Laughing the loudest. Making every joke.",
+      "caps": "THEN YOU SEE *HIM. | LAUGHING THE LOUDEST. | MAKING EVERY JOKE.",
+      "speed": 0.95,
+      "gap": 0.45
+    },
+    {
+      "text": "And you already know how tonight ends.",
+      "caps": "AND YOU ALREADY KNOW | HOW TONIGHT *ENDS.",
+      "speed": 0.9,
+      "gap": 0.7
+    },
+    {
+      "text": "Everyone thinks he's the life of the party. But his eyes don't laugh.",
+      "caps": "EVERYONE THINKS | HE'S THE LIFE | OF THE PARTY. | BUT HIS EYES | DON'T *LAUGH.",
+      "speed": 0.97,
+      "gap": 0.45
+    },
+    {
+      "text": "Across the table, she says she's fine, holding her cup like it's holding her.",
+      "caps": "ACROSS THE TABLE, | SHE SAYS SHE'S \"*FINE,\" | HOLDING HER CUP | LIKE IT'S HOLDING HER.",
+      "speed": 0.93,
+      "gap": 0.45
+    },
+    {
+      "text": "Two drinks later, his joke turns sharp. Aimed at her.",
+      "caps": "TWO DRINKS LATER, | HIS JOKE TURNS *SHARP. | AIMED AT HER.",
+      "speed": 1.0,
+      "gap": 0.5
+    },
+    {
+      "text": "The whole room goes quiet. Except you. You saw it an hour ago.",
+      "caps": "THE WHOLE ROOM | GOES QUIET. | EXCEPT YOU. | YOU SAW IT | AN *HOUR AGO.",
+      "speed": 0.92,
+      "gap": 0.8
+    },
+    {
+      "text": "So how did you know, when nobody else did?",
+      "caps": "SO HOW | DID *YOU KNOW, | WHEN NOBODY | ELSE DID?",
+      "speed": 0.9,
+      "gap": 0.8
+    },
+    {
+      "text": "Because you don't listen to what people say. You read what a room feels.",
+      "caps": "BECAUSE YOU DON'T LISTEN | TO WHAT PEOPLE *SAY. | YOU READ | WHAT A ROOM *FEELS.",
+      "speed": 0.9,
+      "gap": 0.55
+    },
+    {
+      "text": "That's why no performance ever works on you.",
+      "caps": "THAT'S WHY | NO *PERFORMANCE | EVER WORKS ON YOU.",
+      "speed": 0.9,
+      "gap": 0.65
+    },
+    {
+      "text": "You're not too sensitive. You're the only one paying attention.",
+      "caps": "YOU'RE NOT TOO *SENSITIVE. | YOU'RE THE *ONLY ONE | PAYING ATTENTION.",
+      "speed": 0.85,
+      "gap": 0.3,
+      "vol": 0.9
+    }
+  ],
+  "sources": [
+    "Felt Sense lived-experience framing; owner direction 2026-11-29 (viewer state first). Slow breathing with a longer exhale calms the body. No clinical claims."
+  ],
+  "post": {
+    "caption": "You felt it the second you walked in. You're not too sensitive, you're the only one paying attention.\n\nTag the friend who always knows first.",
+    "hashtags": [
+      "feltsense",
+      "empath",
+      "highlysensitive",
+      "selfworth",
+      "overthinking"
+    ]
+  },
+  "reel_lab": {
+    "variant": "recreate-30",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "share"
+  }
+}

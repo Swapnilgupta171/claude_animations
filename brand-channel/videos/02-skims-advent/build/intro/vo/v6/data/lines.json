@@ -1,0 +1,37 @@
+{
+ "duration": 11.676,
+ "voice": "am_michael",
+ "speed": 1.03,
+ "lines": [
+  {
+   "i": 0,
+   "text": "So hear me out.",
+   "start": 0.1,
+   "end": 1.138
+  },
+  {
+   "i": 1,
+   "text": "A big brand charging way too much for something simple?",
+   "start": 1.438,
+   "end": 4.569
+  },
+  {
+   "i": 2,
+   "text": "That's not the problem.",
+   "start": 4.919,
+   "end": 6.118
+  },
+  {
+   "i": 3,
+   "text": "Brands do that all the time, and it eats.",
+   "start": 6.418,
+   "end": 8.489
+  },
+  {
+   "i": 4,
+   "text": "Something else went wrong for Skims.",
+   "start": 8.889,
+   "end": 10.876
+  }
+ ]
+}
