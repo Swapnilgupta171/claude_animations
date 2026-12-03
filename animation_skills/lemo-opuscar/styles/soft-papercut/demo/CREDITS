@@ -1,0 +1,10 @@
+Soft Paper Cut demo — Rosy in the Cold
+
+Code: everything on screen is drawn procedurally in demo/src (Canvas2D). No images, no AI imagery.
+Engine pieces adapted from the faceless-shorts skill (capture.mjs, mix.py, lib.js, timing.js).
+Voice: Kokoro-82M (Apache-2.0) via kokoro-onnx, voice af_heart, speed 0.94; word timing by Whisper small.en (MIT).
+Music and sound effects: synthesised in demo/tools/mix.py (felt piano + music box score, rustle, chime, swish, whoosh, tap, snip, heartbeat).
+Fonts (SIL Open Font License 1.1):
+  Fraunces — https://github.com/undercasetype/Fraunces
+  Instrument Serif — https://github.com/Instrument/instrument-serif
+Style reference: user-supplied mood images (felt paper-cut portrait and style sheet), used for grammar only; nothing copied.

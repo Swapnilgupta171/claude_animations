@@ -1,0 +1,22 @@
+The Wanderer's Moon · 月下行者 — Moonlit Papercut Diorama 月光纸雕微缩景观 (Lemo-Opuscar demo)
+LemoLab × Claude Opus 5.5
+
+Story, visual design, score, and animation are generated entirely in code within this directory.
+Every layer, mountain ridge, cloud bank, archway, and silhouette wanderer is rendered via Canvas2D with physical drop shadows, stepped 12 fps stop-motion, and procedural paper grain. No AI-generated video or external pre-rendered clips are used.
+
+Narration
+- Kokoro TTS (model Kokoro-82M v1.0, voice bm_george), Apache License 2.0
+  https://github.com/thewh1teagle/kokoro-onnx
+
+Music & Sound Design
+- Procedural audio synthesis and acoustic sample layering (mix.py)
+- Piano: Salamander Grand Piano V3 by Alexander Holm, licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+- Foley & Atmospheres: procedural paper rustle, card tap, wind whisper, and resonant glass bell chime.
+
+Fonts (SIL Open Font License 1.1)
+- Cormorant Garamond — Christian Thalmann (Catharsis Fonts)
+- Noto Serif SC — Adobe / Google (SIL OFL 1.1)
+- Fraunces — Undercase Type (SIL OFL 1.1)
+
+ON SCREEN
+Credited on the end card: Piano: "Salamander Grand Piano V3", Alexander Holm, CC BY 3.0.

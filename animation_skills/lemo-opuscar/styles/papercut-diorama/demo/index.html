@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Future Sense - Paper-Cut Lantern</title>
+  <style>
+    @font-face { font-family: 'Inter'; font-weight: 900; src: url('fonts/Inter-Black.otf'); }
+    @font-face { font-family: 'Caladea'; font-weight: 700; src: url('fonts/Caladea-Bold.ttf'); }
+    @font-face { font-family: 'Fraunces'; font-weight: 700; src: url('fonts/Fraunces.ttf'); }
+    @font-face { font-family: 'Instrument Serif'; font-weight: 400; src: url('fonts/InstrumentSerif.ttf'); }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #030408;
+      height: 100%;
+      overflow: hidden;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    canvas {
+      display: block;
+      height: 100vh;
+      width: auto;
+      box-shadow: 0 0 60px rgba(255, 184, 98, 0.15);
+    }
+    body.capture canvas {
+      height: auto;
+    }
+    #play {
+      position: fixed;
+      font: 700 28px 'Fraunces', serif;
+      letter-spacing: 2px;
+      padding: 18px 42px;
+      border: 2px solid #FFB862;
+      border-radius: 40px;
+      color: #07090E;
+      background: #FFB862;
+      box-shadow: 0 0 30px rgba(255, 184, 98, 0.6);
+      cursor: pointer;
+      z-index: 100;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="cv" width="1080" height="1920"></canvas>
+  <button id="play" hidden>▶ PLAY FUTURE SENSE</button>
+  <script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
+

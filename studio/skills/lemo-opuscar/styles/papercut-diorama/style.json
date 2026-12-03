@@ -1,0 +1,18 @@
+{
+ "slug": "papercut-diorama",
+ "num": "78",
+ "en": "Moonlit Papercut Diorama",
+ "cn": "月光纸雕微缩景观",
+ "category_en": "Materials & 3D",
+ "category_cn": "材质与 3D",
+ "film": "The Wanderer's Moon",
+ "line": "A lone wanderer traverses layered paper mountain passes, moonlit cloud banks, and castle ruins under a starry cobalt sky.",
+ "line_cn": "孤单旅人手提纸灯，穿过层层叠叠的纸雕山隘、月色云海与静谧废墟，仰望繁星夜空。",
+ "uses": [
+  "Atmospheric storytelling",
+  "Folk tales and fantasy",
+  "Nighttime and nature visuals"
+ ],
+ "frame_sec": 12.0,
+ "dur": 42.0
+}
