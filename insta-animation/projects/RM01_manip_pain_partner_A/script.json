@@ -1,0 +1,136 @@
+{
+  "title": "You End Up Saying Sorry for What They Did",
+  "voice": "af_nicole",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 1.6,
+  "gap": 0.25,
+  "series": "boundaries",
+  "music": "file:pixabay/sad-piano-1.mp3",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "reveal": 9,
+  "hook_card": "YOU END UP | SAYING *SORRY",
+  "hook_card_t": 1.25,
+  "cover": "Their Tears Weigh *Nothing",
+  "cover_t": 2.0,
+  "script_method": "classic",
+  "lines": [
+    {
+      "text": "You bring up what they did.",
+      "caps": "YOU BRING UP | WHAT THEY *DID.",
+      "speed": 1.2,
+      "gap": 0.15
+    },
+    {
+      "text": "Ten minutes later, you're the one saying sorry.",
+      "caps": "TEN MINUTES LATER, | YOU'RE THE ONE | SAYING *SORRY.",
+      "speed": 1.2,
+      "gap": 0.35
+    },
+    {
+      "text": "You finally say it: You hurt me.",
+      "caps": "YOU FINALLY SAY IT: | \"YOU *HURT ME.\"",
+      "gap": 0.25,
+      "speed": 1.2
+    },
+    {
+      "text": "And suddenly he's the one in tears.",
+      "caps": "AND SUDDENLY | HE'S THE ONE | IN *TEARS.",
+      "gap": 0.15,
+      "speed": 1.2
+    },
+    {
+      "text": "After everything I do for you?",
+      "caps": "\"AFTER *EVERYTHING | I DO FOR YOU?\"",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "His hurt only shows up when he's caught,",
+      "caps": "HIS HURT | ONLY SHOWS UP | WHEN HE'S *CAUGHT,",
+      "gap": 0.15,
+      "speed": 1.2
+    },
+    {
+      "text": "and it's gone the second you apologize.",
+      "caps": "AND IT'S GONE | THE SECOND | YOU *APOLOGIZE.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "Somehow, his mistake became your guilt.",
+      "caps": "SOMEHOW, | HIS MISTAKE | BECAME YOUR *GUILT.",
+      "speed": 1.2,
+      "gap": 0.25
+    },
+    {
+      "text": "And what he did? No one mentions it again.",
+      "caps": "AND WHAT HE DID? | NO ONE | MENTIONS IT *AGAIN.",
+      "speed": 1.2,
+      "gap": 0.55
+    },
+    {
+      "text": "But you feel everything. Even what's missing.",
+      "caps": "BUT YOU FEEL | EVERYTHING. | EVEN WHAT'S *MISSING.",
+      "speed": 1.06,
+      "gap": 0.5
+    },
+    {
+      "text": "Real pain is heavy. You've carried it.",
+      "caps": "REAL PAIN | IS *HEAVY. | YOU'VE CARRIED IT.",
+      "speed": 1.04,
+      "gap": 0.3
+    },
+    {
+      "text": "Theirs is loud, but it weighs nothing.",
+      "caps": "THEIRS IS LOUD, | BUT IT WEIGHS | *NOTHING.",
+      "speed": 1.04,
+      "gap": 0.45
+    },
+    {
+      "text": "So you stop picking up the guilt they hand you.",
+      "caps": "SO YOU STOP | PICKING UP | THE *GUILT | THEY HAND YOU.",
+      "speed": 1.04,
+      "gap": 0.35
+    },
+    {
+      "text": "You can stay kind, and never buy the act again.",
+      "caps": "YOU CAN STAY *KIND, | AND NEVER | BUY THE ACT AGAIN.",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "You were never too sensitive. You were right.",
+      "caps": "YOU WERE NEVER | TOO SENSITIVE. | YOU WERE *RIGHT.",
+      "speed": 0.94,
+      "gap": 0.55,
+      "vol": 0.95
+    },
+    {
+      "text": "What's the worst thing they've ever said to you? Tell us below.",
+      "caps": "WHAT'S THE *WORST THING | THEY'VE EVER | SAID TO YOU? | TELL US BELOW.",
+      "speed": 1.1
+    }
+  ],
+  "sources": [
+    "Re-make of the owner's top reel 'Why an Empath Wins Against a Manipulator' (RM_december/SCRIPTS.md, Manipulator H1 + M1 + Type A). Lived experience framing; no clinical claims."
+  ],
+  "post": {
+    "caption": "His tears only show up when he's caught. Yours are real, and that's exactly how you can tell the difference.\n\nWhat's the worst thing they've ever said to you? Tell us below.",
+    "hashtags": [
+      "empath",
+      "emotionalmanipulation",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "RM_december manip H1-pain M1-partner A",
+    "hook_type": "pain",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "comment"
+  },
+  "music_norm": "rms",
+  "sfx_soft": true
+}

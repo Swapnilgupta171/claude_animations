@@ -1,0 +1,13 @@
+lang=en dur=69s
+[  0.0] People who always feel left out in friend groups, even though they get along with everyone,
+[  5.0] often experience the floater friend effect. Being everyone's friend and no one's favorite,
+[ 10.8] it shows up and constantly asking, wait guys, what happened? Trailing behind them, in hallways,
+[ 17.1] feeling like you're always catching up to something you were never fully part of.
+[ 21.9] It is laughing at inside jokes you are not part of, showing up with warmth and presence,
+[ 27.1] but leaving with the sense that no one really saw you. It shows up and drifting between group chats
+[ 33.8] but never having one person to call when things fall apart. People who fall into this role often
+[ 40.5] have high social fluency. They adapt, they read the room, they keep the peace. The shift does
+[ 47.0] not start with becoming louder, it starts with noticing who remembers without reminders,
+[ 52.6] who reaches out without being asked, and who hold space without needing a reason. Time and
+[ 58.7] presence are limited. They should never be spent where your absence goes unnoticed.
+[ 64.5] Choose the people who choose you back.

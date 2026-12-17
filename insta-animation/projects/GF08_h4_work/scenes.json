@@ -1,0 +1,208 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "amber",
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "role": "hook",
+   "scene": "home",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "cry",
+     "do": "notify"
+    },
+    {
+     "on": "broken",
+     "do": "msgs"
+    },
+    {
+     "on": "work",
+     "do": "sent",
+     "key": true
+    }
+   ],
+   "options": {
+    "mode": "call",
+    "chat": {
+     "time": "11:52",
+     "from": "PM · Priya · Work",
+     "in": [
+      "wow. didn't expect that from you",
+      "everyone thinks you were harsh"
+     ],
+     "out": [
+      "",
+      ""
+     ],
+     "typed": "ok."
+    }
+   },
+   "path": [
+    {
+     "at": "phone",
+     "size": "close"
+    },
+    {
+     "on": "work",
+     "at": "me",
+     "size": "mid",
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3,
+    4
+   ],
+   "role": "feel",
+   "scene": "office",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "tired"
+    },
+    "other": {
+     "preset": "bob",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "crying",
+     "do": "look_down",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "desk",
+     "size": "mid"
+    },
+    {
+     "on": "crying",
+     "at": "door",
+     "size": "mid",
+     "dur": 3.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "role": "fact",
+   "scene": "doorway",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "tired"
+    },
+    "other": {
+     "preset": "bob",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "feelings",
+     "do": "sob",
+     "who": "other"
+    },
+    {
+     "on": "vanish",
+     "do": "sob_off",
+     "who": "other",
+     "key": true
+    },
+    {
+     "on": "difficult",
+     "do": "look_down"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10,
+    11
+   ],
+   "role": "cost",
+   "scene": "mirror",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "nothing",
+     "do": "light_dim",
+     "key": true
+    },
+    {
+     "on": "watch",
+     "do": "fog"
+    }
+   ]
+  },
+  {
+   "lines": [
+    12,
+    13,
+    14
+   ],
+   "role": "warm",
+   "scene": "monster",
+   "options": {
+    "kind": "mask"
+   },
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "hurts",
+     "do": "mask_on"
+    },
+    {
+     "on": "monster",
+     "do": "mask_crack",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "body",
+     "size": "mid"
+    },
+    {
+     "on": "monster",
+     "at": "face",
+     "size": "close",
+     "dur": 3.5
+    }
+   ]
+  }
+ ]
+}

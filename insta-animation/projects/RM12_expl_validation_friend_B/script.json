@@ -1,0 +1,90 @@
+{
+  "title": "The Explaining Loop: validation hook, friend, Type B",
+  "voice": "af_nicole",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 2.4,
+  "gap": 0.25,
+  "series": "boundaries",
+  "music": "file:pixabay/sad-piano-story-past.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Segoe Print",
+  "reveal": 8,
+  "hook_card": "THEY'RE NOT | *LISTENING",
+  "hook_card_t": 1.25,
+  "script_method": "classic",
+  "finish": {
+    "look": "validation"
+  },
+  "sources": [
+    "RM_december/SCRIPTS.md: expl hook validation + middle friend + Type B."
+  ],
+  "post": {
+    "caption": "If she says #3, it was never a joke. 👇\n\n4 lines that keep you explaining to a friend:\n\n1. \"It was just a joke.\": a joke that hurts you every time isn't a joke.\n2. \"You're too sensitive.\": your reaction becomes the problem.\n3. \"Everyone else found it funny.\": the group becomes her proof.\n4. \"Okay, I'm sorry you're upset.\": sorry for your feelings, not her words.\n\nA real friend changes after the first explanation.\n\nWhich one has a friend said to you? Tell us below.",
+    "hashtags": [
+      "empath",
+      "boundaries",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "RM_december expl validation friend B",
+    "hook_type": "validation",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "read caption + comment"
+  },
+  "lines": [
+    {
+      "text": "You're not bad at explaining.",
+      "gap": 0.2,
+      "speed": 1.2
+    },
+    {
+      "text": "They're choosing not to hear.",
+      "gap": 0.4,
+      "speed": 1.2
+    },
+    {
+      "text": "Your friend makes the same joke about you in the group chat.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "You text her privately. Calm. Careful. Kind.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "It was just a joke. You're too sensitive.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "So you explain why it hurt, then explain your explanation.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "Three paragraphs later, you're apologizing for bringing it up.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "And the joke? She'll make it again.",
+      "gap": 0.55,
+      "speed": 1.2
+    },
+    {
+      "text": "There are 4 lines they use to keep you explaining. Have you heard them?",
+      "caps": "THERE ARE *4 LINES | THEY USE TO KEEP | YOU EXPLAINING. | HAVE YOU *HEARD THEM?",
+      "speed": 1.06
+    }
+  ],
+  "format": "short",
+  "banner": "READ THE CAPTION",
+  "cards_at": 8
+}

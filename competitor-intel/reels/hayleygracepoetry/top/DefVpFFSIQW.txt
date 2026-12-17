@@ -1,0 +1,15 @@
+lang=en dur=54s
+[  0.0] I don't want to be medicated for the rest of my life, but the bathroom floor was so cold,
+[  4.7] and I really do love the trees and the flowers and my friends.
+[  8.3] I love being able to take my dog for a walk and not having sticky sleeves.
+[ 12.9] I love going to coffee shops with people I love and seeing live music and barbecues in the summer.
+[ 18.8] I don't want to live in a world that constantly makes me feel like I'm drowning,
+[ 22.6] that I'm in danger, or a danger to myself.
+[ 25.7] I don't want to be medicated for the rest of my life,
+[ 28.0] but I love waking up excited for the day, not wishing I hadn't opened my eyes.
+[ 33.2] I love warm cookies and good food and drives by myself.
+[ 37.0] I want a life where my heart can beat without believing it's running from something.
+[ 41.0] I want to believe life is moving with me, not coming for me.
+[ 44.5] And if this is how I get there, if this is how I stay long enough to love the trees
+[ 48.6] and flowers and my friends, then this is not weakness.
+[ 52.0] This is me choosing to keep going.

@@ -1,0 +1,7 @@
+{"kit": 3, "direction": "world", "palette": "ink", "shots": [
+ {"lines": [0], "role": "fact", "scene": "monster", "options": {"kind": "shadow"}, "cast": {"me": {"preset": "woman", "mood": "tired"}},
+  "beats": [{"on": "cold", "do": "crack"}, {"on": "monster", "do": "shadow_grow", "key": true}],
+  "path": [{"at": "her", "size": "mid"}, {"on": "monster", "at": "shadow", "size": "wide", "dur": 3.0}]},
+ {"lines": [1], "role": "fact", "scene": "monster", "options": {"kind": "mask"}, "cast": {"me": {"preset": "woman", "mood": "tired"}},
+  "beats": [{"on": "hurts", "do": "mask_on", "key": true}, {"on": "undo", "do": "mask_crack"}],
+  "path": [{"at": "body", "size": "mid"}, {"on": "undo", "at": "face", "size": "close", "dur": 3.0}]}]}

@@ -1,0 +1,8 @@
+lang=en dur=31s
+[  0.0] I think growing up with an angry father means you spend your whole life looking for someone
+[  4.1] that's gentle. The kind of gentle that doesn't slam doors or make you feel like you're constantly
+[  9.1] walking on eggshells. When I was little and all of my friends were learning division, I was learning
+[ 14.2] how to study the tone of my father's voice when I got off the bus from school. I could tell
+[ 19.0] before his shoes were off whether I'd be defending myself at night or my little sister.
+[ 24.2] I used to believe it never affected me, but growing up in a house on fire makes you
+[ 28.9] think the whole world around you is burning too.

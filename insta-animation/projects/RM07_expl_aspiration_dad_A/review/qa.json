@@ -1,0 +1,25 @@
+{
+ "duration": 55.722,
+ "problems": [
+  {
+   "shot": "S4",
+   "issue": "the caption sits on a face for 2.0 s around 9.8-11.3 s",
+   "fix": "raise the framing (smaller size) or set capY"
+  },
+  {
+   "shot": "S5",
+   "issue": "bubble covers a face for 2.0 s around 13.3-14.8 s",
+   "fix": "give the symbol another \"at\" (an area like \"top\", \"left\", \"right\") or \"place\", or use another scene with more empty wall (stage)"
+  },
+  {
+   "shot": "S10",
+   "issue": "the caption sits on a face for 3.0 s around 30.8-33.3 s",
+   "fix": "raise the framing (smaller size) or set capY"
+  },
+  {
+   "shot": "S12",
+   "issue": "a face is cut by the frame edge for 1.5 s around 40.3-41.3 s",
+   "fix": "frame the person fully (size mid/close on them) or keep them fully out of frame"
+  }
+ ]
+}

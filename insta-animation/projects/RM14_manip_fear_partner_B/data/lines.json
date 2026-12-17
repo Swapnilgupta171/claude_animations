@@ -1,0 +1,67 @@
+{
+ "duration": 25.511,
+ "voice": "bf_isabella",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Watch what happens the moment you catch them.",
+   "start": 0.15,
+   "end": 2.263
+  },
+  {
+   "i": 1,
+   "text": "The tears are the trap.",
+   "start": 2.463,
+   "end": 3.732
+  },
+  {
+   "i": 2,
+   "text": "You finally say it: You hurt me.",
+   "start": 4.132,
+   "end": 5.908
+  },
+  {
+   "i": 3,
+   "text": "And suddenly he's the one in tears.",
+   "start": 6.158,
+   "end": 8.055
+  },
+  {
+   "i": 4,
+   "text": "After everything I do for you?",
+   "start": 8.205,
+   "end": 9.839
+  },
+  {
+   "i": 5,
+   "text": "His hurt only shows up when he's caught,",
+   "start": 10.139,
+   "end": 11.979
+  },
+  {
+   "i": 6,
+   "text": "and it's gone the second you apologize.",
+   "start": 12.339,
+   "end": 14.165
+  },
+  {
+   "i": 7,
+   "text": "Somehow, his mistake became your guilt.",
+   "start": 14.465,
+   "end": 16.722
+  },
+  {
+   "i": 8,
+   "text": "And what he did? No one mentions it again.",
+   "start": 16.972,
+   "end": 19.244
+  },
+  {
+   "i": 9,
+   "text": "They use the same 4 moves every time. Do you know them?",
+   "start": 19.794,
+   "end": 22.861
+  }
+ ]
+}

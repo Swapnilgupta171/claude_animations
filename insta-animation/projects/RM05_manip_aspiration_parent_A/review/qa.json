@@ -1,0 +1,20 @@
+{
+ "duration": 41.482,
+ "problems": [
+  {
+   "shot": "S1",
+   "issue": "a face is cut by the frame edge for 1.5 s around 0.8-1.8 s",
+   "fix": "frame the person fully (size mid/close on them) or keep them fully out of frame"
+  },
+  {
+   "shot": "S3",
+   "issue": "the caption sits on a face for 1.0 s around 5.3-5.8 s",
+   "fix": "raise the framing (smaller size) or set capY"
+  },
+  {
+   "shot": "S9",
+   "issue": "a face is cut by the frame edge for 1.0 s around 25.8-26.8 s",
+   "fix": "frame the person fully (size mid/close on them) or keep them fully out of frame"
+  }
+ ]
+}

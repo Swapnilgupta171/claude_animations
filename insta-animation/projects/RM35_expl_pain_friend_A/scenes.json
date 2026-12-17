@@ -1,0 +1,480 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "ink",
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "home",
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "2:14",
+          "from": "AM · Girls Group",
+          "in": [
+            "lol she's so dramatic",
+            "classic her haha"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "i've explained this so many times"
+        }
+      },
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "explained",
+          "do": "notify"
+        },
+        {
+          "on": "calmly",
+          "do": "msgs"
+        },
+        {
+          "on": "times",
+          "do": "type_delete",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "calmly",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "hook",
+      "scene": "room",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "nothing",
+          "do": "cloud_in"
+        },
+        {
+          "on": "changed",
+          "do": "slump",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "home",
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "9:41",
+          "from": "PM · Girls Group",
+          "in": [
+            "lol she's so dramatic",
+            "classic her haha"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "that wasn't funny"
+        }
+      },
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "friend",
+          "do": "notify"
+        },
+        {
+          "on": "joke",
+          "do": "msgs",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "joke",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "text",
+          "do": "look_down"
+        },
+        {
+          "on": "kind",
+          "do": "forced_smile",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "joke",
+          "do": "laugh",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "sensitive",
+          "do": "sad"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "at": "me",
+          "on": "sensitive",
+          "label": "TOO SENSITIVE"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "stage",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "explanation",
+          "do": "weary",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "explain",
+          "label": "IT HURT BECAUSE..."
+        },
+        {
+          "show": "bubble",
+          "on": "explanation",
+          "label": "WHAT I MEANT..."
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "room",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "paragraphs",
+          "do": "cloud_in"
+        },
+        {
+          "on": "apologizing",
+          "do": "slump",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "stage",
+      "options": {
+        "crowd": 3,
+        "crowd_side": "around"
+      },
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "joke",
+          "do": "applause"
+        },
+        {
+          "on": "again",
+          "do": "laugh",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "fact",
+      "scene": "lens",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "calm"
+        }
+      },
+      "options": {
+        "inside": "heart"
+      },
+      "beats": [
+        {
+          "on": "already",
+          "do": "lens_in",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "fact",
+      "scene": "pinboard",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "cards": [
+          "face",
+          "cloud",
+          "crack",
+          "clock"
+        ],
+        "who": "woman"
+      },
+      "beats": [
+        {
+          "on": "people",
+          "do": "pin"
+        },
+        {
+          "on": "care",
+          "do": "pin2"
+        },
+        {
+          "on": "case",
+          "do": "pin3"
+        },
+        {
+          "on": "file",
+          "do": "connect",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "fact",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "stay",
+          "do": "door_try",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "real",
+          "do": "reflect_glow",
+          "key": true
+        },
+        {
+          "on": "sorry",
+          "do": "straighten"
+        }
+      ]
+    },
+    {
+      "lines": [
+        12
+      ],
+      "role": "help",
+      "scene": "home",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "close",
+          "do": "phone_flip",
+          "key": true
+        },
+        {
+          "on": "lesson",
+          "do": "lamp_on"
+        }
+      ],
+      "path": [
+        {
+          "at": "phone",
+          "size": "detail"
+        },
+        {
+          "on": "keep",
+          "at": "me",
+          "size": "mid",
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "lines": [
+        13
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "never",
+          "do": "eyes_close"
+        },
+        {
+          "on": "kindness",
+          "do": "light_bright",
+          "key": true
+        },
+        {
+          "on": "longer",
+          "do": "halo"
+        }
+      ]
+    },
+    {
+      "lines": [
+        14
+      ],
+      "role": "warm",
+      "scene": "stage",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 1,
+            "halo": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "say",
+          "do": "smile",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "top",
+          "on": "tell",
+          "label": "tell us below"
+        }
+      ]
+    }
+  ],
+  "warm_turn": {
+    "from_line": 11,
+    "to": "amber",
+    "over_lines": 2
+  }
+}

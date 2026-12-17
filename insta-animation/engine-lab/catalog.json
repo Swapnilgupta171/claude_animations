@@ -924,25 +924,36 @@
     "clight",
     "cloud",
     "crack",
+    "dawn",
     "days",
     "dishes",
     "down",
+    "drift",
     "dy",
     "ease",
     "eyes",
+    "flip",
+    "fold",
     "front",
     "fwd",
     "grow",
     "halo",
     "help",
+    "hold",
     "kettle",
     "lamp",
     "laugh",
     "lean",
     "lift",
     "light",
+    "lit",
+    "mask",
+    "mcrack",
+    "mdrop",
     "mist",
+    "mon",
     "msg",
+    "oglow",
     "old",
     "pic",
     "pin",
@@ -951,10 +962,12 @@
     "ping",
     "rain",
     "reply",
+    "reread",
     "rw",
     "sad",
     "search",
     "sent",
+    "set",
     "shut",
     "slide",
     "smile",
@@ -1053,6 +1066,44 @@
     "tear"
    ],
    "palette": "plum"
+  },
+  "stream": {
+   "desc": "WORLD (lab): a night stream. HER BANK on the left: ME sits at its right end with a paper boat (or the open note) in her lap; old paper boats lie beached in the reeds along her shore (left). Open water to the right, and the FAR BANK with one small house whose window can light up. Dawn turns sky and water gold. Use with \"direction\": \"world\" and a \"path\".",
+   "slots": {
+    "me": "sits on the bank (facing right, toward the water)"
+   },
+   "options": {},
+   "scene_beats": [
+    "boat_fold",
+    "boat_open",
+    "reread",
+    "tear_hey",
+    "window_lit",
+    "boat_flip",
+    "boat_unflip",
+    "boat_set",
+    "boat_hold",
+    "dawn",
+    "old_glow"
+   ],
+   "palette": null
+  },
+  "monster": {
+   "desc": "End picture for \"I have become the monster they said I was\". options.kind \"shadow\": ME small in front of a wall, a low lamp; shadow_grow makes her shadow rise tall and dark, its edge tears into jagged paper spikes and two pale eyes open, the light turns cold. options.kind \"mask\": ME close; mask_on lifts a calm paper mask (closed eyes, flat mouth) up over her face; mask_crack splits it from the edges, dark showing through; mask_off lets it fall away (the face underneath). Cast any preset in ME (e.g. a fake friend with options.face \"smile\" and scene start {mask:1}). Slow beats; hold at the end. No warm turn.",
+   "slots": {
+    "me": "the one who went cold (left-centre, facing right)"
+   },
+   "options": {
+    "kind": "\"shadow\" (default) or \"mask\"",
+    "face": "mask face: \"calm\" (closed eyes, flat mouth; default) or \"smile\" (a fake painted smile)"
+   },
+   "scene_beats": [
+    "shadow_grow",
+    "mask_on",
+    "mask_crack",
+    "mask_off"
+   ],
+   "palette": null
   }
  },
  "actor_beats": {
@@ -1102,6 +1153,21 @@
   "come_close": "walks right up to the person they face and leans in, head to head (closing the distance, holding them)"
  },
  "scene_beats": {
+  "mask_on": "monster (mask): she slowly lifts a calm paper mask over her face",
+  "mask_crack": "monster (mask): the mask cracks in from the edges, dark through the cracks",
+  "mask_off": "monster (mask): the mask falls away out of frame, the real face underneath",
+  "shadow_grow": "monster: her shadow rises tall and dark, its edge tears into jagged spikes, the lamp turns cold",
+  "boat_fold": "stream: the open note is folded into a paper boat",
+  "boat_open": "stream: the boat is unfolded back into the note (her words show)",
+  "reread": "stream: her thumb runs along the note again and again; the paper creases",
+  "tear_hey": "stream: she tears off the \"hey,\" corner; it falls on the water and drifts away",
+  "window_lit": "stream: a window lights up warm across the water (he is online)",
+  "boat_flip": "stream: she turns the boat face down in her lap",
+  "boat_unflip": "stream: she turns the boat back up",
+  "boat_set": "stream: she sets the boat down on the bank beside her, not on the water",
+  "boat_hold": "stream: she lifts the boat and holds it to her chest",
+  "dawn": "stream: dawn rises behind the far bank; sky and water turn gold, the mist thins",
+  "old_glow": "stream: warm light finds the oldest beached boat",
   "notify": "home: a notification lands on the phone (with its sound)",
   "battery_drain": "home: the phone battery drains to 2 % (the hook)",
   "show_photo": "home: the phone shows last night photo",
@@ -1325,6 +1391,29 @@
    "child",
    "jar",
    "kitchen"
+  ],
+  "stream": [
+   "boat",
+   "note",
+   "window",
+   "house",
+   "farbank",
+   "water",
+   "drift",
+   "oldboats",
+   "oldest",
+   "ground",
+   "bank",
+   "wide",
+   "peace"
+  ],
+  "monster": [
+   "shadow",
+   "wall",
+   "her",
+   "face",
+   "mask",
+   "body"
   ]
  },
  "symbols": {
@@ -1785,6 +1874,52 @@
   "rose"
  ],
  "beat_keys": {
+  "mask_on": [
+   "mask"
+  ],
+  "mask_crack": [
+   "mcrack"
+  ],
+  "mask_off": [
+   "mdrop"
+  ],
+  "shadow_grow": [
+   "mon"
+  ],
+  "boat_fold": [
+   "fold"
+  ],
+  "boat_open": [
+   "fold"
+  ],
+  "reread": [
+   "reread"
+  ],
+  "tear_hey": [
+   "tear",
+   "drift"
+  ],
+  "window_lit": [
+   "lit"
+  ],
+  "boat_flip": [
+   "flip"
+  ],
+  "boat_unflip": [
+   "flip"
+  ],
+  "boat_set": [
+   "set"
+  ],
+  "boat_hold": [
+   "hold"
+  ],
+  "dawn": [
+   "dawn"
+  ],
+  "old_glow": [
+   "oglow"
+  ],
   "weary": [
    "eyes",
    "smile",

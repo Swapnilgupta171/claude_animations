@@ -1,7 +1,7 @@
 // Soft Paper Cut: player. Canvas lifecycle, fonts, shot timeline, soft transitions, capture API (window.OP).
 import { QA, CAM, W, H, setCtx, ctx, clamp, eo, eio, lerp, rnd, TAU, clearDrawnProps, getDrawnProps, markProp } from './core/lib.js';
 import { T, loadTiming } from './core/timing.js';
-import { buildCaptions, drawCaption, captionList, setChapters, drawChapter, setHookCard, drawHookCard, textItemsAt } from './core/captions.js';
+import { buildCaptions, drawCaption, captionList, setChapters, drawChapter, setHookCard, drawHookCard, textItemsAt, setCaptionFont, setTypeB, cardsInfo, drawBanner, drawCards } from './core/captions.js';
 import { initPaper, setPalette, P, shadowRGBA, smoothTo } from './core/paper.js';
 import { leaf } from './core/kit.js';
 import { buildFromSpec } from './spec.js';
@@ -147,9 +147,11 @@ function draw(t) {
 
   const fade = clamp((T.dur - t) / 0.7);   // no fade-in: frame 0 is a full picture (viewers decide in the first second)
   if (fade < 1) { ctx.fillStyle = P.wallDeep; ctx.globalAlpha = 1 - fade; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+  drawCards(t);        // Type B ending (2026-12-06): 4 face-down numbered cards
   drawChapter(t);
   drawHookCard(t);
   drawCaption(t, sh.capY);
+  drawBanner(t);       // Type B: "READ THE CAPTION" banner, whole reel
 }
 
 (async () => {
@@ -161,9 +163,13 @@ function draw(t) {
     setPalette(q.get('palette') || script.palette || 'red');
     initPaper();
     await loadTiming();
+    setCaptionFont(script);
+    if (script.caption_font) await Promise.allSettled([document.fonts.load(`700 80px '${script.caption_font}'`)]);
     buildCaptions(script);
     setHookCard(script);
+    setTypeB(script);
     const { shots, cues, chapters } = buildFromSpec(scenes, script);
+    if (cardsInfo()) for (let k = 0; k < 4; k++) cues.push({ t: cardsInfo().s + 0.2 + k * 0.22, type: 'rustle', gain: 0.4 });
     setChapters(scenes.chapter_tags ? chapters : []);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     shots.sort((a, b) => a.at - b.at);

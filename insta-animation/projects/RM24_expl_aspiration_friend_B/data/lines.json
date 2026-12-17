@@ -1,0 +1,61 @@
+{
+ "duration": 35.717,
+ "voice": "af_nicole",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The day you stop explaining",
+   "start": 0.15,
+   "end": 1.58
+  },
+  {
+   "i": 1,
+   "text": "is the day they lose their hold on you.",
+   "start": 2.42,
+   "end": 4.862
+  },
+  {
+   "i": 2,
+   "text": "Your friend makes the same joke about you in the group chat.",
+   "start": 5.262,
+   "end": 9.213
+  },
+  {
+   "i": 3,
+   "text": "You text her privately. Calm. Careful. Kind.",
+   "start": 9.513,
+   "end": 12.971
+  },
+  {
+   "i": 4,
+   "text": "It was just a joke. You're too sensitive.",
+   "start": 13.271,
+   "end": 16.265
+  },
+  {
+   "i": 5,
+   "text": "So you explain why it hurt, then explain your explanation.",
+   "start": 16.565,
+   "end": 20.589
+  },
+  {
+   "i": 6,
+   "text": "Three paragraphs later, you're apologizing for bringing it up.",
+   "start": 20.889,
+   "end": 24.971
+  },
+  {
+   "i": 7,
+   "text": "And the joke? She'll make it again.",
+   "start": 25.271,
+   "end": 27.373
+  },
+  {
+   "i": 8,
+   "text": "There are 4 lines they use to keep you explaining. Have you heard them?",
+   "start": 27.923,
+   "end": 33.067
+  }
+ ]
+}

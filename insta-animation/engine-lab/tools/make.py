@@ -46,6 +46,7 @@ def main():
     draft = '--draft' in args
     todo = STEPS[STEPS.index(start):]
     if draft: todo = [s for s in todo if s not in ('render', 'publish')]
+    if '--prep' in args: todo = [s for s in todo if s in STEPS[:STEPS.index('qa')]]   # 2026-12-06 batch: everything up to the mix, no qa/sheet/render
     node = ['node', ENGINE / 'tools' / 'capture.mjs', P]
     S = json.loads((P / 'script.json').read_text(encoding='utf-8'))
     for step in todo:

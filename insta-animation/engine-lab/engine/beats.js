@@ -5,6 +5,22 @@
 // To add a beat: add it here (+ a line in CUE_FOR), and make sure some template reads its value. Then: node tools/catalog.mjs
 
 export const EFFECTS = {
+  mask_on:       { scope: 'scene', set: [['mask', 1, 2.6, 'io']], lead: 0.4, doc: 'monster (mask): she slowly lifts a calm paper mask over her face' },
+  mask_crack:    { scope: 'scene', set: [['mcrack', 1, 2.0, 'io']], lead: 0.2, doc: 'monster (mask): the mask cracks in from the edges, dark through the cracks' },
+  mask_off:      { scope: 'scene', set: [['mdrop', 1, 1.6, 'io']], lead: 0.2, doc: 'monster (mask): the mask falls away out of frame, the real face underneath' },
+  shadow_grow:   { scope: 'scene', set: [['mon', 1, 2.8, 'io']], lead: 0.3, doc: 'monster: her shadow rises tall and dark, its edge tears into jagged spikes, the lamp turns cold' },
+  // ── WORLD stream (lab, 2026-12-11, O_never_texts_first) ──
+  boat_fold:     { scope: 'scene', set: [['fold', 1, 1.6, 'io']], lead: 0.2, doc: 'stream: the open note is folded into a paper boat' },
+  boat_open:     { scope: 'scene', set: [['fold', 0, 0.9, 'io']], lead: 0.2, doc: 'stream: the boat is unfolded back into the note (her words show)' },
+  reread:        { scope: 'scene', set: [['reread', 4, 2.4, 'lin']], lead: 0.1, doc: 'stream: her thumb runs along the note again and again; the paper creases' },
+  tear_hey:      { scope: 'scene', set: [['tear', 1, 0.4], ['drift', 1, 5.0, 'lin']], lead: 0.1, doc: 'stream: she tears off the "hey," corner; it falls on the water and drifts away' },
+  window_lit:    { scope: 'scene', set: [['lit', 1, 1.4]], lead: 0.1, doc: 'stream: a window lights up warm across the water (he is online)' },
+  boat_flip:     { scope: 'scene', set: [['flip', 1, 0.6, 'io']], lead: 0.05, doc: 'stream: she turns the boat face down in her lap' },
+  boat_unflip:   { scope: 'scene', set: [['flip', 0, 0.6, 'io']], lead: 0.05, doc: 'stream: she turns the boat back up' },
+  boat_set:      { scope: 'scene', set: [['set', 1, 1.6, 'io']], lead: 0.2, doc: 'stream: she sets the boat down on the bank beside her, not on the water' },
+  boat_hold:     { scope: 'scene', set: [['hold', 1, 1.8, 'io']], lead: 0.2, doc: 'stream: she lifts the boat and holds it to her chest' },
+  dawn:          { scope: 'scene', set: [['dawn', 1, 5.0, 'io']], lead: 0.2, doc: 'stream: dawn rises behind the far bank; sky and water turn gold, the mist thins' },
+  old_glow:      { scope: 'scene', set: [['oglow', 1, 1.6]], lead: 0.2, doc: 'stream: warm light finds the oldest beached boat' },
   // ── WORLD home (lab) ──
   weary:         { scope: 'actor', set: [['eyes', 0, 0.3], ['smile', 0, 0.4], ['blink', 0.16, 0.4], ['sad', 1, 0.7]], doc: 'eyes open but heavy, a tired, slightly sad face' },
   notify:        { scope: 'scene', set: [['ping', 1, 0.35, 'bounce']], lead: 0.0, doc: 'home: a notification lands on the phone (with its sound)' },
@@ -143,6 +159,8 @@ export const EFFECTS = {
 
 /** Default sound for each beat (`"sound": false` on a beat mutes it). */
 export const CUE_FOR = {
+  shadow_grow: ['heartbeat', 0.4], mask_on: ['rustle', 0.3], mask_crack: ['snip', 0.4], mask_off: ['swish', 0.4],
+  boat_fold: ['rustle', 0.35], boat_open: ['rustle', 0.3], reread: ['rustle', 0.2], tear_hey: ['snip', 0.4], window_lit: ['chime', 0.3], boat_flip: ['tap', 0.3], boat_unflip: ['tap', 0.25], boat_set: ['rustle', 0.3], boat_hold: ['chime', 0.35], dawn: ['chime', 0.4], old_glow: ['chime', 0.35],
   open_smile: ['chime', 0.3], help_reply: ['tap', 0.3], type_delete: ['tap', 0.3], door_shut: ['thud', 0.35], stone_add: ['tap', 0.3], stones_lift: ['chime', 0.4], crack: ['snip', 0.45],
   notify: ['notify', 0.6],
   battery_drain: ['heartbeat', 0.5], charge_full: ['chime', 0.45],

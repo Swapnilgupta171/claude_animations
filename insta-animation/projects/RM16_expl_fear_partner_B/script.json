@@ -1,0 +1,90 @@
+{
+  "title": "The Explaining Loop: fear hook, partner, Type B",
+  "voice": "af_nicole",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 2.4,
+  "gap": 0.25,
+  "series": "boundaries",
+  "music": "file:pixabay/ambient-melancholic.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Constantia",
+  "reveal": 8,
+  "hook_card": "YOU'RE *TEACHING | THEM",
+  "hook_card_t": 1.25,
+  "script_method": "classic",
+  "finish": {
+    "look": "fear"
+  },
+  "sources": [
+    "RM_december/SCRIPTS.md: expl hook fear + middle partner + Type B."
+  ],
+  "post": {
+    "caption": "If he's said #2, read this twice. 👇\n\n4 lines that keep you explaining, and keep him the same:\n\n1. \"Can we not do this right now?\": there's never a right time.\n2. \"You're overthinking it.\": your feelings get treated like a mistake in thinking.\n3. \"I already said sorry.\": the apology ends the talk, not the behavior.\n4. \"Why are you bringing up old stuff?\": it's old because it never got fixed.\n\nYou don't need a better explanation. You need someone willing to hear the first one.\n\nWhich one have you heard this week? Tell us below.",
+    "hashtags": [
+      "empath",
+      "boundaries",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "RM_december expl fear partner B",
+    "hook_type": "fear",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "read caption + comment"
+  },
+  "lines": [
+    {
+      "text": "Every time you explain your hurt,",
+      "gap": 0.1,
+      "speed": 1.2
+    },
+    {
+      "text": "you teach them something.",
+      "gap": 0.4,
+      "speed": 1.2
+    },
+    {
+      "text": "It's 2 AM, and you're typing the message again.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "Softer this time. No blame. Just how it felt.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "You delete, You hurt me, and write, I felt a little hurt.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "You add, Sorry if this sounds dramatic.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "He reads it. Can we not do this right now?",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "And tomorrow, you'll try again.",
+      "gap": 0.55,
+      "speed": 1.2
+    },
+    {
+      "text": "There are 4 lines they use to keep you explaining. Have you heard them?",
+      "caps": "THERE ARE *4 LINES | THEY USE TO KEEP | YOU EXPLAINING. | HAVE YOU *HEARD THEM?",
+      "speed": 1.06
+    }
+  ],
+  "format": "short",
+  "banner": "READ THE CAPTION",
+  "cards_at": 8
+}

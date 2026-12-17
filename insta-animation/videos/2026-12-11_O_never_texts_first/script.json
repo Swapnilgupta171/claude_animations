@@ -1,0 +1,108 @@
+{
+  "title": "Why She Never Texts First",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.45,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "series": "intuition",
+  "reveal": 9,
+  "hook_card": "WHY SHE WON'T | HIT *SEND",
+  "hook_card_t": 1.3,
+  "cover": "She Never Texts | *First",
+  "cover_t": 2.0,
+  "lines": [
+    {
+      "text": "You want to text him first.",
+      "caps": "YOU WANT TO | TEXT HIM *FIRST.",
+      "speed": 1.0,
+      "gap": 0.35
+    },
+    {
+      "text": "The problem is, you need to know he'd do it too.",
+      "caps": "THE PROBLEM IS, | YOU NEED TO KNOW | HE'D DO IT *TOO.",
+      "speed": 1.0,
+      "gap": 0.5
+    },
+    {
+      "text": "It isn't pride. It's something you've never said out loud.",
+      "caps": "IT ISN'T *PRIDE. | IT'S SOMETHING | YOU'VE NEVER | SAID OUT LOUD.",
+      "speed": 0.97,
+      "gap": 0.6
+    },
+    {
+      "text": "So you type it. Hey, how was your day?",
+      "caps": "SO YOU *TYPE IT. | \"HEY, HOW WAS | YOUR DAY?\"",
+      "speed": 1.0,
+      "gap": 0.4
+    },
+    {
+      "text": "You read it four times. You delete the hey.",
+      "caps": "YOU READ IT | FOUR TIMES. | YOU *DELETE | THE \"HEY.\"",
+      "speed": 1.02,
+      "gap": 0.5
+    },
+    {
+      "text": "You check when he was last online. Two minutes ago.",
+      "caps": "YOU CHECK WHEN | HE WAS LAST *ONLINE. | TWO MINUTES AGO.",
+      "speed": 1.0,
+      "gap": 0.6
+    },
+    {
+      "text": "Face down. Then back up.",
+      "caps": "FACE *DOWN. | THEN BACK UP.",
+      "speed": 0.95,
+      "gap": 0.6
+    },
+    {
+      "text": "If he wanted to talk, he'd have said something by now.",
+      "caps": "\"IF HE *WANTED | TO TALK, | HE'D HAVE SAID | SOMETHING BY NOW.\"",
+      "speed": 0.95,
+      "gap": 0.8
+    },
+    {
+      "text": "So why can't you just send it?",
+      "caps": "SO WHY CAN'T YOU | JUST *SEND IT?",
+      "speed": 0.9,
+      "gap": 0.8
+    },
+    {
+      "text": "Because you've texted first before. And never knew if he wanted you, or was just replying.",
+      "caps": "BECAUSE YOU'VE | TEXTED FIRST *BEFORE. | AND NEVER KNEW | IF HE WANTED YOU, | OR WAS JUST REPLYING.",
+      "speed": 0.9,
+      "gap": 0.6
+    },
+    {
+      "text": "So now you wait. Not to win. Just to see if he'd miss you.",
+      "caps": "SO NOW YOU WAIT. | NOT TO WIN. | JUST TO SEE | IF HE'D *MISS YOU.",
+      "speed": 0.9,
+      "gap": 0.7
+    },
+    {
+      "text": "That's not a game. That's a heart that wants to be chosen.",
+      "caps": "THAT'S NOT A GAME. | THAT'S A HEART | THAT WANTS | TO BE *CHOSEN.",
+      "speed": 0.88,
+      "gap": 0.9
+    },
+    {
+      "text": "Not just answered.",
+      "caps": "NOT JUST *ANSWERED.",
+      "speed": 0.85,
+      "gap": 0.5
+    }
+  ],
+  "sources": [
+    "Lived experience: remake of the idea in instagram.com/reel/DeRSl3zs2jj (Anuj yd), retold in our own words from her side"
+  ],
+  "post": {
+    "caption": "She's not playing games. She just wants to be chosen, not just answered. 🤍",
+    "hashtags": [
+      "overthinker",
+      "textingfirst",
+      "feltsense"
+    ]
+  }
+}

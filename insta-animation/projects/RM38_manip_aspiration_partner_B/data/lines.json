@@ -1,0 +1,67 @@
+{
+ "duration": 26.034,
+ "voice": "af_bella",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "A manipulator can fool almost anyone.",
+   "start": 0.15,
+   "end": 2.299
+  },
+  {
+   "i": 1,
+   "text": "Except the one who feels everything.",
+   "start": 2.499,
+   "end": 4.204
+  },
+  {
+   "i": 2,
+   "text": "You finally say it: You hurt me.",
+   "start": 4.604,
+   "end": 6.394
+  },
+  {
+   "i": 3,
+   "text": "And suddenly he's the one in tears.",
+   "start": 6.644,
+   "end": 8.546
+  },
+  {
+   "i": 4,
+   "text": "After everything I do for you?",
+   "start": 8.696,
+   "end": 10.185
+  },
+  {
+   "i": 5,
+   "text": "His hurt only shows up when he's caught,",
+   "start": 10.485,
+   "end": 12.305
+  },
+  {
+   "i": 6,
+   "text": "and it's gone the second you apologize.",
+   "start": 12.695,
+   "end": 14.687
+  },
+  {
+   "i": 7,
+   "text": "Somehow, his mistake became your guilt.",
+   "start": 14.987,
+   "end": 17.205
+  },
+  {
+   "i": 8,
+   "text": "And what he did? No one mentions it again.",
+   "start": 17.455,
+   "end": 19.621
+  },
+  {
+   "i": 9,
+   "text": "They use the same 4 moves every time. Do you know them?",
+   "start": 20.171,
+   "end": 23.384
+  }
+ ]
+}

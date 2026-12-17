@@ -1,0 +1,97 @@
+{
+ "duration": 55.319,
+ "voice": "af_nicole",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You've explained it calmly. Five times.",
+   "start": 0.15,
+   "end": 3.122
+  },
+  {
+   "i": 1,
+   "text": "And nothing changed.",
+   "start": 3.322,
+   "end": 4.459
+  },
+  {
+   "i": 2,
+   "text": "You sit him down and explain how it felt growing up.",
+   "start": 4.859,
+   "end": 8.583
+  },
+  {
+   "i": 3,
+   "text": "You've practiced it in your head for years.",
+   "start": 8.883,
+   "end": 11.201
+  },
+  {
+   "i": 4,
+   "text": "He says, We did our best. You had everything.",
+   "start": 11.501,
+   "end": 14.606
+  },
+  {
+   "i": 5,
+   "text": "So you explain it again, smaller this time,",
+   "start": 14.906,
+   "end": 17.796
+  },
+  {
+   "i": 6,
+   "text": "until your pain sounds like a complaint.",
+   "start": 18.806,
+   "end": 21.054
+  },
+  {
+   "i": 7,
+   "text": "And you leave feeling like the ungrateful one.",
+   "start": 21.354,
+   "end": 23.987
+  },
+  {
+   "i": 8,
+   "text": "Here's the hard part. They already understand.",
+   "start": 24.537,
+   "end": 27.982
+  },
+  {
+   "i": 9,
+   "text": "People who care don't need a case file to stop hurting you.",
+   "start": 28.482,
+   "end": 32.978
+  },
+  {
+   "i": 10,
+   "text": "Every explanation just teaches them you'll stay.",
+   "start": 33.278,
+   "end": 36.246
+  },
+  {
+   "i": 11,
+   "text": "Your hurt is real, even if they never say sorry.",
+   "start": 36.696,
+   "end": 40.862
+  },
+  {
+   "i": 12,
+   "text": "Close the chat. Keep the lesson.",
+   "start": 41.212,
+   "end": 43.766
+  },
+  {
+   "i": 13,
+   "text": "You were never meant to earn kindness by hurting longer.",
+   "start": 44.216,
+   "end": 48.51
+  },
+  {
+   "i": 14,
+   "text": "What did they say when you finally explained? Tell us below.",
+   "start": 49.06,
+   "end": 53.469
+  }
+ ]
+}

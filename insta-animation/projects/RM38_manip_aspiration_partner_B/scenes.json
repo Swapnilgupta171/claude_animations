@@ -1,0 +1,245 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "dusk",
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "circle",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "mood": "calm"
+        },
+        "f1": "woman",
+        "f3": "man",
+        "f4": "girl"
+      },
+      "beats": [
+        {
+          "on": "fool",
+          "do": "smile",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "manipulator",
+          "label": "SUCH A GOOD HUSBAND"
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "hook",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "except",
+          "do": "straighten"
+        },
+        {
+          "on": "feels",
+          "do": "light_on",
+          "key": true
+        },
+        {
+          "on": "everything",
+          "do": "light_bright"
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "finally",
+          "do": "step_in"
+        },
+        {
+          "on": "hurt",
+          "do": "sad",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "tears",
+          "do": "sob",
+          "who": "other",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "other",
+          "size": "mid"
+        },
+        {
+          "on": "tears",
+          "at": "other",
+          "size": "close",
+          "dur": 0.6,
+          "ease": "snap"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "fact",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "caught",
+          "do": "sob",
+          "who": "other"
+        },
+        {
+          "on": "second",
+          "do": "look_down"
+        },
+        {
+          "on": "apologize",
+          "do": "sob_off",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "mistake",
+          "do": "sad"
+        },
+        {
+          "on": "guilt",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "guilt",
+          "label": "YOUR FAULT"
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "cost",
+      "scene": "room",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "did",
+          "do": "cloud_in"
+        },
+        {
+          "on": "again",
+          "do": "clouds_stack",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "cost",
+      "scene": "scales",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "start": {
+            "sob": 1,
+            "sad": 1
+          }
+        }
+      },
+      "options": {
+        "left": "crack",
+        "right": "tear"
+      },
+      "beats": [
+        {
+          "on": "moves",
+          "do": "weigh_mine",
+          "key": true
+        },
+        {
+          "on": "know",
+          "do": "tears_land"
+        }
+      ],
+      "path": [
+        {
+          "at": "beam",
+          "size": "wide"
+        }
+      ]
+    }
+  ]
+}

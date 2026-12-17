@@ -1,0 +1,456 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "dusk",
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "home",
+      "options": {
+        "morning": true
+      },
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "stop",
+          "do": "phone_flip",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "phone",
+          "size": "detail"
+        },
+        {
+          "on": "explaining",
+          "at": "me",
+          "size": "mid",
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "hook",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "day",
+          "do": "straighten"
+        },
+        {
+          "on": "lose",
+          "do": "light_on"
+        },
+        {
+          "on": "hold",
+          "do": "light_bright",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "home",
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "2:03",
+          "from": "AM · Him",
+          "in": [
+            "k",
+            "can we talk later"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "i just want you to understand how it felt"
+        }
+      },
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "typing",
+          "do": "msgs"
+        },
+        {
+          "on": "again",
+          "do": "type_delete",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "phone",
+          "size": "detail"
+        },
+        {
+          "on": "again",
+          "at": "me",
+          "size": "mid",
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "portrait",
+      "options": {
+        "night": true
+      },
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "softer",
+          "do": "look_down"
+        },
+        {
+          "on": "felt",
+          "do": "eyes_close",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "delete",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "delete",
+          "label": "YOU HURT ME"
+        },
+        {
+          "show": "bubble",
+          "on": "write",
+          "label": "I FELT A LITTLE HURT"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "cost",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "sorry",
+          "do": "forced_smile"
+        },
+        {
+          "on": "dramatic",
+          "do": "fog",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "dramatic",
+          "label": "DRAMATIC"
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "reads",
+          "do": "look_up"
+        },
+        {
+          "on": "now",
+          "do": "turn_away",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "wide",
+      "options": {
+        "frost": true
+      },
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "tomorrow",
+          "do": "look_down"
+        },
+        {
+          "on": "again",
+          "do": "slump",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "fact",
+      "scene": "lens",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "options": {
+        "inside": "heart"
+      },
+      "beats": [
+        {
+          "on": "already",
+          "do": "lens_in",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "fact",
+      "scene": "pinboard",
+      "cast": {
+        "me": "woman"
+      },
+      "options": {
+        "cards": [
+          "face",
+          "cloud",
+          "crack",
+          "clock"
+        ],
+        "who": "man"
+      },
+      "beats": [
+        {
+          "on": "people",
+          "do": "pin"
+        },
+        {
+          "on": "care",
+          "do": "pin2"
+        },
+        {
+          "on": "case",
+          "do": "pin3"
+        },
+        {
+          "on": "file",
+          "do": "connect",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "fact",
+      "scene": "doorway",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "stay",
+          "do": "door_try",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "real",
+          "do": "reflect_glow",
+          "key": true
+        },
+        {
+          "on": "sorry",
+          "do": "straighten"
+        }
+      ]
+    },
+    {
+      "lines": [
+        12
+      ],
+      "role": "help",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "close",
+          "do": "phone_flip",
+          "key": true
+        },
+        {
+          "on": "lesson",
+          "do": "lamp_on"
+        }
+      ],
+      "path": [
+        {
+          "at": "phone",
+          "size": "detail"
+        },
+        {
+          "on": "keep",
+          "at": "me",
+          "size": "mid",
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "lines": [
+        13
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "start": {
+            "light": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "never",
+          "do": "eyes_close"
+        },
+        {
+          "on": "kindness",
+          "do": "light_bright",
+          "key": true
+        },
+        {
+          "on": "longer",
+          "do": "halo"
+        }
+      ]
+    },
+    {
+      "lines": [
+        14
+      ],
+      "role": "warm",
+      "scene": "stage",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "start": {
+            "light": 1,
+            "halo": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "say",
+          "do": "smile",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "top",
+          "on": "tell",
+          "label": "tell us below"
+        }
+      ]
+    }
+  ],
+  "warm_turn": {
+    "from_line": 11,
+    "to": "amber",
+    "over_lines": 2
+  }
+}

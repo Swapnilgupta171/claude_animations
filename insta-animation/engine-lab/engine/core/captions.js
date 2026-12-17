@@ -4,7 +4,16 @@ import { ctx, clamp, lerp, seg, eob, rnd, TAU } from './lib.js';
 import { T, lineWords } from './timing.js';
 import { P, sheet, closedSmooth, circlePath } from './paper.js';
 
-export const CAPLOOK = { font: "700 70px 'Fraunces', serif", y: 1470, maxW: 960 };
+export const CAPLOOK = { font: "700 70px 'Fraunces', serif", y: 1470, maxW: 960, family: 'Fraunces' };
+
+// 2026-12-06 (owner: change the font every 5 reels so Instagram does not see repeats): script.json "caption_font" = any font
+// family the render PC has (Fraunces is bundled; Windows fonts work by name). Used by the caption, hook card, banner and cards.
+// Tested rotation: Fraunces, Georgia, Segoe Print, Constantia, Bookman Old Style, Candara.
+export function setCaptionFont(script) {
+  const fam = script.caption_font || 'Fraunces', size = +(script.caption_size || 70);
+  CAPLOOK.family = fam; CAPLOOK.font = `700 ${size}px '${fam}', serif`;
+}
+const F = (px) => `700 ${px}px '${CAPLOOK.family}', serif`;
 
 let caps = [];
 
@@ -134,9 +143,9 @@ export function setHookCard(script) {
 }
 export function drawHookCard(t) {
   if (!hook || t >= hook.until) return;
-  const out = seg(t, hook.until - 0.35, hook.until), y = 330 - out * out * 520;
+  const out = seg(t, hook.until - 0.35, hook.until), y = (banner ? 450 : 330) - out * out * 520;
   ctx.save();
-  ctx.font = "700 100px 'Fraunces', serif"; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+  ctx.font = F(100); ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
   const rows = hook.lines.map((l) => l.split(/\s+/).map((w) => ({ txt: w.replace('*', ''), hi: w.startsWith('*') })));
   const sp = 30, lh = 118;
   const widths = rows.map((r) => r.reduce((a, w) => a + ctx.measureText(w.txt).width, 0) + sp * (r.length - 1));
@@ -158,6 +167,61 @@ export function drawHookCard(t) {
       ctx.fillStyle = w.hi ? P.textHi : P.text; ctx.fillText(w.txt, x, yy);
       x += ww + sp;
     });
+  });
+  ctx.restore();
+}
+
+// ── Type B (2026-12-06, owner): "READ THE CAPTION ↓" banner at the top for the whole reel, and an ending of 4 numbered
+// face-down cards (the 4 tactics are in the caption; the reel never shows them). script.json:
+//   "banner": "READ THE CAPTION"   (drawn with a bouncing down arrow, below Instagram's top bar)
+//   "cards_at": 9                  (line index: the cards are dealt as that line starts and stay to the end)
+let banner = null, cards = null;
+export function setTypeB(script) {
+  banner = script.banner ? String(script.banner) : null;
+  const ci = script.cards_at;
+  cards = ci != null && T.lines[ci] ? { s: Math.max(0, T.lines[ci].start - 0.25) } : null;
+}
+export const cardsInfo = () => cards;
+export function drawBanner(t) {
+  if (!banner) return;
+  ctx.save();
+  ctx.font = F(60); ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
+  const tw = Math.min(ctx.measureText(banner).width, 700), aw = 44, gap = 24, w = tw + aw + gap + 100, h = 118;
+  const pulse = 1 + 0.018 * Math.sin(t * 3.1);
+  ctx.translate(540, 232); ctx.rotate(-0.012 + Math.sin(t * 0.8) * 0.003); ctx.scale(pulse, pulse);
+  const p = new Path2D(); p.roundRect(-w / 2, -h / 2, w, h, 52);
+  sheet(p, P.blood, { z: 0.9, seed: 7001, grain: 0.45, rim: 0.6 });
+  ctx.fillStyle = P.card; ctx.fillText(banner, -w / 2 + 50, 4, 700);
+  // the arrow: a small cut-paper down arrow that bounces toward the caption
+  const ax = -w / 2 + 48 + tw + gap + aw / 2, ay = 4 + Math.abs(Math.sin(t * 3.4)) * 9;
+  const a = new Path2D();
+  a.moveTo(ax - 8, ay - 24); a.lineTo(ax + 8, ay - 24); a.lineTo(ax + 8, ay); a.lineTo(ax + 20, ay); a.lineTo(ax, ay + 24); a.lineTo(ax - 20, ay); a.lineTo(ax - 8, ay); a.closePath();
+  sheet(a, P.card, { z: 0.95, seed: 7002, rim: 0.4, shadowScale: 0.3 });
+  ctx.restore();
+}
+export function drawCards(t) {
+  if (!cards || t < cards.s) return;
+  const lt = t - cards.s;
+  ctx.save();
+  ctx.globalAlpha = 0.62 * eob(seg(lt, 0, 0.6)); ctx.fillStyle = P.wallDeep; ctx.fillRect(0, 0, 1080, 1920); ctx.globalAlpha = 1;
+  const cw = 330, chh = 440, pos = [[305, 680], [775, 680], [305, 1160], [775, 1160]];
+  pos.forEach(([x, y], k) => {
+    const d = eob(seg(lt, 0.15 + k * 0.22, 0.75 + k * 0.22));
+    if (d <= 0) return;
+    // the tease: one card at a time lifts a little, as if it is about to turn
+    const tease = Math.max(0, Math.sin((lt - 1.6 - k * 0.9) * (Math.PI / 1.8))) * (lt > 1.6 ? 1 : 0);
+    const rot = (rnd(k * 9.1) - 0.5) * 0.09 + (1 - d) * (k % 2 ? 0.5 : -0.5) + Math.sin(t * 0.9 + k) * 0.006;
+    ctx.save();
+    ctx.translate(lerp(540, x, d), lerp(2300, y, d) - tease * 26 + Math.sin(t * 1.2 + k * 1.7) * 4);
+    ctx.rotate(rot); ctx.scale(1 + tease * 0.03, 1 + tease * 0.03);
+    const c = new Path2D(); c.roundRect(-cw / 2, -chh / 2, cw, chh, 26);
+    sheet(c, P.blood, { z: 0.9 + tease * 0.05, seed: 7100 + k, grain: 0.55, tex: 'felt', rim: 0.6 });
+    const inner = new Path2D(); inner.roundRect(-cw / 2 + 22, -chh / 2 + 22, cw - 44, chh - 44, 16);
+    ctx.save(); ctx.strokeStyle = P.card; ctx.globalAlpha = 0.55; ctx.lineWidth = 5; ctx.setLineDash([16, 12]); ctx.stroke(inner); ctx.restore();
+    sheet(circlePath(0, 0, 92), P.card, { z: 0.93, seed: 7110 + k, grain: 0.5, tex: 'paper', shadowScale: 0.4 });
+    ctx.font = F(120); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = P.blood;
+    ctx.fillText(String(k + 1), 0, 8);
+    ctx.restore();
   });
   ctx.restore();
 }

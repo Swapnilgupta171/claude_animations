@@ -1,0 +1,9 @@
+lang=en dur=30s
+[  0.0] According to psychology, people who often talk to themselves, build fake scenarios,
+[  5.0] and have full conversations in their heads often assume it's normal.
+[  8.9] But in reality, it's a form of self-regulation,
+[ 12.4] a way to process emotions when there is no one who truly understands them.
+[ 16.8] The mind becomes both the speaker and the listener,
+[ 19.9] creating a safe space to say what can't be said out loud,
+[ 23.3] to rehearse words that may never be spoken,
+[ 25.9] and to feel heard, even in complete solitude.

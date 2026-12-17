@@ -1,0 +1,97 @@
+{
+ "duration": 42.868,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Why the softest daughter turns cold.",
+   "start": 0.15,
+   "end": 1.951
+  },
+  {
+   "i": 1,
+   "text": "It starts with one sentence.",
+   "start": 2.251,
+   "end": 3.765
+  },
+  {
+   "i": 2,
+   "text": "You bring up something from your childhood.",
+   "start": 4.365,
+   "end": 6.1
+  },
+  {
+   "i": 3,
+   "text": "Her eyes fill before you finish.",
+   "start": 6.45,
+   "end": 8.083
+  },
+  {
+   "i": 4,
+   "text": "So I was a bad mother?",
+   "start": 8.433,
+   "end": 9.752
+  },
+  {
+   "i": 5,
+   "text": "Now you're comforting her, for what she did to you.",
+   "start": 10.102,
+   "end": 12.454
+  },
+  {
+   "i": 6,
+   "text": "Her pain only appears when you're the one hurting,",
+   "start": 12.804,
+   "end": 15.274
+  },
+  {
+   "i": 7,
+   "text": "and it disappears the moment you say, That's not what I meant.",
+   "start": 15.704,
+   "end": 18.87
+  },
+  {
+   "i": 8,
+   "text": "So you swallow it. Again.",
+   "start": 19.22,
+   "end": 20.722
+  },
+  {
+   "i": 9,
+   "text": "So what happens after the hundredth time?",
+   "start": 21.422,
+   "end": 23.661
+  },
+  {
+   "i": 10,
+   "text": "One day, she cries, and you feel nothing.",
+   "start": 24.261,
+   "end": 26.669
+  },
+  {
+   "i": 11,
+   "text": "You used to feel everything. Now you just watch.",
+   "start": 27.269,
+   "end": 30.112
+  },
+  {
+   "i": 12,
+   "text": "Yes, it hurts me.",
+   "start": 31.012,
+   "end": 32.454
+  },
+  {
+   "i": 13,
+   "text": "I've become the cold one. The monster they always said I was.",
+   "start": 33.154,
+   "end": 37.235
+  },
+  {
+   "i": 14,
+   "text": "And nothing can undo it.",
+   "start": 38.035,
+   "end": 39.868
+  }
+ ]
+}

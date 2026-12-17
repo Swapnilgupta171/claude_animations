@@ -1,0 +1,118 @@
+{
+  "title": "The Explaining Loop: pain hook, partner, Type A",
+  "voice": "af_nicole",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 1.6,
+  "gap": 0.25,
+  "series": "boundaries",
+  "music": "file:pixabay/sad-piano-rain.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Fraunces",
+  "reveal": 8,
+  "hook_card": "FIVE TIMES. | NOTHING *CHANGED",
+  "hook_card_t": 1.25,
+  "script_method": "classic",
+  "finish": {
+    "look": "pain",
+    "calm_from": 11
+  },
+  "sources": [
+    "RM_december/SCRIPTS.md: expl hook pain + middle partner + Type A."
+  ],
+  "post": {
+    "caption": "If you've explained it five times, he already understands. Your hurt doesn't need a better paragraph.\n\nWhat did they say when you finally explained? Tell us below.",
+    "hashtags": [
+      "empath",
+      "boundaries",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "RM_december expl pain partner A",
+    "hook_type": "pain",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "comment"
+  },
+  "lines": [
+    {
+      "text": "You've explained it calmly. Five times.",
+      "gap": 0.2,
+      "speed": 1.2
+    },
+    {
+      "text": "And nothing changed.",
+      "gap": 0.4,
+      "speed": 1.2
+    },
+    {
+      "text": "It's 2 AM, and you're typing the message again.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "Softer this time. No blame. Just how it felt.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "You delete, You hurt me, and write, I felt a little hurt.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "You add, Sorry if this sounds dramatic.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "He reads it. Can we not do this right now?",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "And tomorrow, you'll try again.",
+      "gap": 0.55,
+      "speed": 1.2
+    },
+    {
+      "text": "Here's the hard part. They already understand.",
+      "gap": 0.5,
+      "speed": 1.06
+    },
+    {
+      "text": "People who care don't need a case file to stop hurting you.",
+      "gap": 0.3,
+      "speed": 1.04
+    },
+    {
+      "text": "Every explanation just teaches them you'll stay.",
+      "gap": 0.45,
+      "speed": 1.04
+    },
+    {
+      "text": "Your hurt is real, even if they never say sorry.",
+      "gap": 0.35,
+      "speed": 1.04
+    },
+    {
+      "text": "Close the chat. Keep the lesson.",
+      "gap": 0.45,
+      "speed": 1.0
+    },
+    {
+      "text": "You were never meant to earn kindness by hurting longer.",
+      "gap": 0.55,
+      "vol": 0.95,
+      "speed": 0.94
+    },
+    {
+      "text": "What did they say when you finally explained? Tell us below.",
+      "speed": 1.1
+    }
+  ]
+}

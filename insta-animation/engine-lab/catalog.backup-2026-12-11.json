@@ -1,0 +1,2190 @@
+{
+ "scenes": {
+  "portrait": {
+   "desc": "Close portrait of ONE person (the signature frame): window, lamp, branches at the edges. Faces right by default; cast \"facing\": -1 turns them left. Shows inner light, patch, halo, clouds above the head, threads in/out, a wall that comes and goes.",
+   "slots": {
+    "me": "the person in close-up"
+   },
+   "options": {
+    "night": "window shows night (default false)",
+    "leaves": "falling leaves 0-6 (default 0)"
+   },
+   "scene_beats": [
+    "thread_in",
+    "thread_out",
+    "wall"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "cover",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "halo",
+    "heal",
+    "inThread",
+    "laugh",
+    "lean",
+    "light",
+    "out",
+    "rain",
+    "sad",
+    "scar",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "wall",
+    "wind"
+   ]
+  },
+  "cafe": {
+   "desc": "Café with two tables: ME at the left table facing right, OTHER at the right table facing left. A cloud can hang over the other; a thread can join them. Great hook and warm ending.",
+   "slots": {
+    "me": "left person (the one who notices)",
+    "other": "right person (the one who feels something)"
+   },
+   "options": {
+    "leaves": "falling leaves 0-6"
+   },
+   "scene_beats": [
+    "thread_draw",
+    "thread_tangle",
+    "thread_calm",
+    "phone_down",
+    "ease_all"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "laugh",
+    "lean",
+    "light",
+    "phone",
+    "rain",
+    "sad",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tangle",
+    "tear",
+    "thread",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "circle": {
+   "desc": "ME in the middle of a café, up to four people around (f1 left, f2 back-left, f3 right, f4 front-right), each with a cloud. Threads can run from all of them into my chest. For \"everyone tells me…\", friendships, crowds.",
+   "slots": {
+    "me": "centre person",
+    "f1": "left friend",
+    "f2": "back-left, smaller",
+    "f3": "right friend",
+    "f4": "front-right"
+   },
+   "options": {
+    "alone": "lab: ME drawn faded, alone among them (default false)"
+   },
+   "scene_beats": [
+    "thread_draw",
+    "thread_tangle",
+    "thread_calm",
+    "ease_all"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "halo",
+    "in",
+    "laugh",
+    "lean",
+    "light",
+    "rain",
+    "sad",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tangle",
+    "tear",
+    "thread",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "room": {
+   "desc": "ME at home at night by the window, lamp, plant; a small table with mug and phone in front. For carrying feelings home, rest, being alone, saying no.",
+   "slots": {
+    "me": "the person at home"
+   },
+   "options": {
+    "table": "show the table with mug and phone (default true)"
+   },
+   "scene_beats": [
+    "phone_down"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "heal",
+    "laugh",
+    "lean",
+    "light",
+    "phone",
+    "rain",
+    "sad",
+    "scar",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "inner_window": {
+   "desc": "A big round window into the inner world: ME (left) and OTHER (right) small inside, joined by a thread. For explaining research or what happens inside: contagion (transfer), overwhelm (tangle), say vs feel (bubbles, equal, hearts).",
+   "slots": {
+    "me": "left figure",
+    "other": "right figure"
+   },
+   "options": {},
+   "scene_beats": [
+    "open",
+    "thread_tangle",
+    "thread_calm",
+    "transfer",
+    "bubbles",
+    "equal",
+    "hearts"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "bubbles",
+    "clight",
+    "cloud",
+    "ease",
+    "equal",
+    "eyes",
+    "hearts",
+    "laugh",
+    "light",
+    "open",
+    "rain",
+    "sad",
+    "smile",
+    "sob",
+    "stack",
+    "tangle",
+    "tear",
+    "tilt",
+    "transfer",
+    "wind"
+   ]
+  },
+  "details": {
+   "desc": "OTHER in close-up (facing left) with up to two round detail windows that open on words, showing small clues. options.items = two of: grip_cup, phone_down, phone_up, mug, heart, light, cloud, clock.",
+   "slots": {
+    "other": "the person whose clues we notice"
+   },
+   "options": {
+    "items": "list of up to 2 items for the windows, e.g. [\"grip_cup\",\"phone_down\"]. Also plate_cold (a full thali; beat cool kills the steam) and bandage (a hand with a bandaged finger; beat tuck hides it)"
+   },
+   "scene_beats": [
+    "open",
+    "open2",
+    "cool",
+    "tuck"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "laugh",
+    "lean",
+    "open",
+    "open2",
+    "rain",
+    "sad",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "split": {
+   "desc": "The frame split in two: ME close on the left half, OTHER close on the right half. For comparisons (\"same gift, different rules\"), two reactions to one moment. A divider can drop between them.",
+   "slots": {
+    "me": "left half (faces right)",
+    "other": "right half (faces left)"
+   },
+   "options": {},
+   "scene_beats": [
+    "divider"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "cover",
+    "divider",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "laugh",
+    "lean",
+    "light",
+    "rain",
+    "sad",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "lineup": {
+   "desc": "Rows of people (default: four women on top, four men below); the \"lit\" ones glow from inside and tiny sparks drift to them. For statistics (\"one in five\", \"as often in men as in women\"). options.set \"library\" = one row of five at a library table, me in the middle.",
+   "slots": {
+    "me": "only for set \"library\": the lit person in the middle"
+   },
+   "options": {
+    "set": "\"wall\" (two rows, default) or \"library\"",
+    "rows": "two lists of presets",
+    "lit": "index of the lit person in each row, e.g. [2,1]"
+   },
+   "scene_beats": [
+    "glow",
+    "signals"
+   ],
+   "palette": null,
+   "reads": [
+    "blink",
+    "blush",
+    "ease",
+    "eyes",
+    "glow",
+    "laugh",
+    "sad",
+    "signals",
+    "smile",
+    "sob",
+    "tear",
+    "tilt",
+    "wind"
+   ]
+  },
+  "memory": {
+   "desc": "A childhood memory in a classroom (palette defaults to plum): ME is the child (use preset \"boy\" or \"child\") on the left, OTHER is a grown-up on the right. For \"as kids we were told…\". Threads can run from the child to the grown-up.",
+   "slots": {
+    "me": "the child (boy or child)",
+    "other": "the grown-up (bearded, woman, elder…)"
+   },
+   "options": {},
+   "scene_beats": [
+    "thread_draw"
+   ],
+   "palette": "plum",
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "cover",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "laugh",
+    "lean",
+    "light",
+    "rain",
+    "sad",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "thread",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "wide": {
+   "desc": "Outdoor landscape: a paper sun/moon, birds, rolling felt hills; ME small among them. For time passing, a walk, calm openings and endings.",
+   "slots": {
+    "me": "the person among the hills"
+   },
+   "options": {
+    "frost": "cold: drifting frost stars (default false)",
+    "leaves": "falling leaves 0-8"
+   },
+   "scene_beats": [],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "laugh",
+    "lean",
+    "rain",
+    "sad",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "stage": {
+   "desc": "A bare stage: ONE person on a plain felt wall with lots of empty space above and beside them, made for symbols, tags and list cards. Optional OTHER on the right and a quiet faded crowd far behind (a group, everyone else). Use it between richer scenes so the picture breathes.",
+   "slots": {
+    "me": "the person (centre; left when OTHER is there)",
+    "other": "a second person on the right (optional)"
+   },
+   "options": {
+    "crowd": "small faded people far behind, 0-5 (default 0)",
+    "crowd_side": "\"around\", \"left\" or \"right\": where the crowd stands (default \"around\")",
+    "spot": "a soft pool of light behind ME (default true)",
+    "me_x": "x of ME (default 540, or 360 with OTHER); e.g. 860 with crowd_side left leaves an empty floor between"
+   },
+   "scene_beats": [
+    "thread_out",
+    "applause"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clap",
+    "clight",
+    "cloud",
+    "cover",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "heal",
+    "laugh",
+    "lean",
+    "light",
+    "out",
+    "rain",
+    "sad",
+    "scar",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "pinboard": {
+   "desc": "A felt pinboard with up to four pinned cards (a face, a cloud, a child, a cracked heart…) and red threads joining them, ME in front looking up at it. For \"you see their patterns, their pain, their past\", \"connect the dots\", \"a whole profile on why…\". Cards pop in on pin…pin4; connect draws the threads; thread_tangle knots them.",
+   "slots": {
+    "me": "the one reading the board (bottom-left, facing right)"
+   },
+   "options": {
+    "cards": "list of up to 4 icons, default [\"face\",\"cloud\",\"child\",\"crack\"]. Icons: face, child, cloud, crack, heart, house, clock, light, stone, alone",
+    "who": "preset drawn on the \"face\" card (default \"man\")"
+   },
+   "scene_beats": [
+    "pin",
+    "pin2",
+    "pin3",
+    "pin4",
+    "connect",
+    "thread_tangle",
+    "thread_calm"
+   ],
+   "palette": null,
+   "reads": [
+    "blink",
+    "blush",
+    "connect",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "laugh",
+    "lean",
+    "light",
+    "pin",
+    "pin2",
+    "pin3",
+    "pin4",
+    "sad",
+    "slide",
+    "smile",
+    "sob",
+    "tangle",
+    "tear",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "mirror": {
+   "desc": "ME in front of a tall oval mirror, the reflection looking back. For self-respect, self-abandonment, \"if this is you\". fog = the reflection fades behind a mist (losing yourself); unfog brings it back; reflect_glow lights the mirror (meeting yourself). The reflection copies my face and light.",
+   "slots": {
+    "me": "the person at the mirror (left, facing right)"
+   },
+   "options": {},
+   "scene_beats": [
+    "fog",
+    "unfog",
+    "reflect_glow"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "dy",
+    "ease",
+    "eyes",
+    "fog",
+    "fwd",
+    "glow",
+    "grow",
+    "halo",
+    "heal",
+    "laugh",
+    "lean",
+    "light",
+    "rain",
+    "sad",
+    "scar",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "umbrella": {
+   "desc": "A rainy street at dusk: ME (left) and OTHER (right) under one storm cloud. I hold a felt umbrella: shelter_other = it covers them and the rain falls on me (defending them over myself); shelter_me = I keep myself dry; shelter_both = it widens over both. ease_all thins the rain. Starts over the other.",
+   "slots": {
+    "me": "left, holding the umbrella",
+    "other": "right"
+   },
+   "options": {},
+   "scene_beats": [
+    "shelter_other",
+    "shelter_me",
+    "shelter_both",
+    "ease_all"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "laugh",
+    "lean",
+    "light",
+    "rain",
+    "sad",
+    "shelter",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "doorway": {
+   "desc": "ME inside by the wall; an open door on the right with OTHER standing in the doorway (a storm outside, a cloud over them). door_close swings the door gently shut (a boundary, \"they don't get access\"); door_try swings it half shut and back open (a boundary that never holds); door_open opens it.",
+   "slots": {
+    "me": "inside (left, facing right)",
+    "other": "in the doorway (facing left)"
+   },
+   "options": {
+    "open": "starting door: 0 open (default) … 1 shut"
+   },
+   "scene_beats": [
+    "door_close",
+    "door_open",
+    "door_try"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "door",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "halo",
+    "heal",
+    "laugh",
+    "lean",
+    "light",
+    "rain",
+    "sad",
+    "scar",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "scales": {
+   "desc": "A big felt balance scale: what is mine (left pan) against what is theirs (right pan). weigh_theirs tips their side down (their pain outranks mine), weigh_mine tips mine down, level evens it out. Optional ME bottom-left and OTHER bottom-right watching. options.left / options.right pick the icons.",
+   "slots": {
+    "me": "optional, small bottom-left",
+    "other": "optional, small bottom-right"
+   },
+   "options": {
+    "left": "icon on my pan (default \"heart\")",
+    "right": "icon on their pan (default \"cloud\")"
+   },
+   "scene_beats": [
+    "weigh_theirs",
+    "weigh_mine",
+    "level",
+    "tears_land"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "drops",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "laugh",
+    "lean",
+    "light",
+    "rain",
+    "sad",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "tip",
+    "turn",
+    "wind"
+   ]
+  },
+  "peel": {
+   "desc": "What hides behind behaviour. One person in close-up (only \"other\") or a row of two-three (other, other2, other3), each with a felt patch on the chest; peel, peel2, peel3 flip the patches open to show a small round window with what is underneath (a crying child, a lonely figure, a cracked heart…). For \"the wound behind the sarcasm\", \"the fear behind the distance\".",
+   "slots": {
+    "other": "first (or only) person",
+    "other2": "second in the row",
+    "other3": "third in the row"
+   },
+   "options": {
+    "inside": "icons under the patches, default [\"child\",\"alone\",\"crack\"]. Icons: face, child, cloud, crack, heart, house, clock, light, stone, alone"
+   },
+   "scene_beats": [
+    "peel",
+    "peel2",
+    "peel3"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "laugh",
+    "lean",
+    "peel",
+    "peel2",
+    "peel3",
+    "rain",
+    "sad",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "shadow": {
+   "desc": "A lamp throws a circle of warm light on the wall. OTHER (an adult, right, facing left) stands in front of it, and on the wall behind is their shadow. shadow_child turns the grown-up shadow into the shadow of a small child (the child you see behind the adult). shadow_hold: ME (bottom-left, optional) and her shadow appears beside the child shadow and bends down to it (care, holding the child, or saying goodbye to it). shadow_adult turns it back. For 'you see the child inside them', 'you can't unsee who they were'.",
+   "slots": {
+    "other": "the adult in front of the wall (right, facing left)",
+    "me": "optional: the one who sees (bottom-left, facing right)"
+   },
+   "options": {
+    "glow": "strength of the lamp circle 0.5-1.2 (default 1)"
+   },
+   "scene_beats": [
+    "shadow_child",
+    "shadow_adult",
+    "shadow_hold"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "hold",
+    "laugh",
+    "lean",
+    "light",
+    "rain",
+    "sad",
+    "shade",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "unfold": {
+   "desc": "A paper doll: OTHER (an adult, centre) is cut from paper. unfold splits them down the middle and the two halves swing open like little doors, and inside, in a warm hollow the shape of their body, stands a small child (the child they still are). child_smile: the child looks up and smiles, a small light in its chest. fold closes the doll again. ME (bottom-left, optional) watches. For 'behind the anger is a kid', 'you see who they were before the world hurt them'.",
+   "slots": {
+    "other": "the adult paper doll (centre, facing left)",
+    "me": "optional: the one who sees (bottom-left)"
+   },
+   "options": {
+    "mood": "the child before child_smile: \"sad\" (default) or \"calm\""
+   },
+   "scene_beats": [
+    "unfold",
+    "fold",
+    "child_smile"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "csmile",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "laugh",
+    "lean",
+    "light",
+    "rain",
+    "sad",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "unfold",
+    "wind"
+   ]
+  },
+  "lens": {
+   "desc": "ME (bottom-left) lifts a big felt magnifying glass to OTHER (right). Inside the lens you see what is under their surface: a crying child, a cloud, a cracked heart (options.inside). lens_in raises the lens (\"you see WHY\"), lens_out lowers it. For cognitive empathy, \"you can't unsee their pain\".",
+   "slots": {
+    "me": "the one holding the lens (bottom-left)",
+    "other": "the person being understood (right, facing left)"
+   },
+   "options": {
+    "inside": "icon seen through the lens: child (default), cloud, crack, alone, heart"
+   },
+   "scene_beats": [
+    "lens_in",
+    "lens_out"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "laugh",
+    "lean",
+    "lens",
+    "light",
+    "rain",
+    "sad",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tear",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "bench": {
+   "desc": "An evening park bench under a street lamp: ME on the left end, OTHER on the right end, a gap between them, the moon low over the hills. A thread can join them; clouds over either. For distance, quiet hurt, sitting with someone you understand. ease_all warms it.",
+   "slots": {
+    "me": "left end (facing right)",
+    "other": "right end (facing left)"
+   },
+   "options": {
+    "leaves": "falling leaves 0-6"
+   },
+   "scene_beats": [
+    "thread_draw",
+    "thread_tangle",
+    "thread_calm",
+    "ease_all"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "blink",
+    "blush",
+    "clight",
+    "cloud",
+    "dy",
+    "ease",
+    "eyes",
+    "fwd",
+    "grow",
+    "heal",
+    "laugh",
+    "lean",
+    "light",
+    "rain",
+    "sad",
+    "scar",
+    "slide",
+    "smile",
+    "sob",
+    "stack",
+    "tangle",
+    "tear",
+    "thread",
+    "tilt",
+    "turn",
+    "wind"
+   ]
+  },
+  "road": {
+   "desc": "A winding path into the hills at dawn, mist over the fields. walk takes ME up the path into the distance (walking away, moving on); sunrise lifts the sun; clear burns the mist off (clarity). Optional OTHER stands small at the bottom-left, left behind. A calm, open ending.",
+   "slots": {
+    "me": "the walker",
+    "other": "optional: left behind at the bottom-left"
+   },
+   "options": {
+    "mist": "starting mist 0-1 (default 0.6)",
+    "sun": "starting sun height 0-1 (default 0.3)"
+   },
+   "scene_beats": [
+    "walk",
+    "sunrise",
+    "clear"
+   ],
+   "palette": null,
+   "reads": [
+    "away",
+    "bat",
+    "blink",
+    "blush",
+    "charge",
+    "clight",
+    "cloud",
+    "crack",
+    "days",
+    "dishes",
+    "down",
+    "dy",
+    "ease",
+    "eyes",
+    "front",
+    "fwd",
+    "grow",
+    "halo",
+    "help",
+    "kettle",
+    "lamp",
+    "laugh",
+    "lean",
+    "lift",
+    "light",
+    "mist",
+    "msg",
+    "old",
+    "pic",
+    "pin",
+    "pin2",
+    "pin3",
+    "ping",
+    "rain",
+    "reply",
+    "rw",
+    "sad",
+    "search",
+    "sent",
+    "shut",
+    "slide",
+    "smile",
+    "sob",
+    "soft",
+    "sorry",
+    "stack",
+    "stones",
+    "sun",
+    "t1",
+    "t2",
+    "tc",
+    "tear",
+    "tilt",
+    "turn",
+    "undo",
+    "up",
+    "walk",
+    "wind"
+   ]
+  },
+  "office": {
+   "desc": "WORLD (lab): one open office the camera travels through, left to right: a pinboard wall (cards pin up), ME at her desk with a laptop whose email you can read, and OTHER (the manager) behind a glass wall. Use with \"direction\": \"world\" and a \"path\".",
+   "slots": {
+    "me": "at her desk (facing right)",
+    "other": "the manager behind the glass (facing left)"
+   },
+   "options": {
+    "cards": "pinboard icons (3)",
+    "email": "\"draft\" (default) or \"clear\"",
+    "morning": "daylight in the window (default false)"
+   },
+   "scene_beats": [
+    "pin",
+    "pin2",
+    "pin3",
+    "rewrite",
+    "add_sorry",
+    "soften",
+    "type_sorry",
+    "type_check",
+    "type_clear",
+    "sent",
+    "walk_door"
+   ],
+   "palette": null
+  },
+  "home": {
+   "desc": "WORLD (lab): one home the camera travels through. Entry (front door that opens on the night rain) · living room (ME on the sofa under a big window whose sky can pass several days, a floor lamp, a phone you can read on the side table) · kitchen (kettle, tea, dishes piling in the sink). Use with \"direction\": \"world\" and a \"path\".",
+   "slots": {
+    "me": "on the sofa (facing right)"
+   },
+   "options": {
+    "morning": "daylight (default false)",
+    "mode": "\"night\" (photo, messages, search on the phone) or \"reply\"",
+    "blanket": "blanket over her lap (default false)",
+    "dark": "2 AM: room dark, the phone is the only light",
+    "jar": "a jar of held-back tears on the side table (stones, stones_lift)",
+    "chat": "mode call/ask: {time, from, in:[2 texts], out:[2 texts], typed} overrides the 2 AM chat texts"
+   },
+   "scene_beats": [
+    "notify",
+    "battery_drain",
+    "show_photo",
+    "charge_full",
+    "help_reply",
+    "type_delete",
+    "scroll_back",
+    "stone_add",
+    "stones_lift",
+    "front_door",
+    "days_pass",
+    "msgs",
+    "search",
+    "dishes_pile",
+    "lamp_on",
+    "kettle_on",
+    "phone_flip",
+    "phone_back",
+    "type_clear",
+    "sent",
+    "reply"
+   ],
+   "palette": null
+  },
+  "kidhome": {
+   "desc": "MEMORY (lab): ME is the child (preset child) in her dark bedroom at a half-open door. Beyond it the warm kitchen: OTHER (a tired grown-up) at the table, head in hands. A jar on her shelf fills with stones (stone_add); door_shut closes the door.",
+   "slots": {
+    "me": "the child at the door (left, facing right)",
+    "other": "the tired grown-up in the kitchen"
+   },
+   "options": {},
+   "scene_beats": [
+    "door_shut",
+    "stone_add",
+    "tear"
+   ],
+   "palette": "plum"
+  }
+ },
+ "actor_beats": {
+  "weary": "eyes open but heavy, a tired, slightly sad face",
+  "open_smile": "a soft smile with the eyes open",
+  "crack": "a paper crack runs down her (breaks you down)",
+  "sad": "brows lift at the front, eyes lower",
+  "calm": "the sadness leaves the face",
+  "tear": "a tear slides down the cheek (once)",
+  "laugh": "laughs out loud: mouth open, eyes shut, head back (the loudest laugh at the table)",
+  "sob": "performed tears switch ON like a tap: a steady stream until sob_off (crocodile tears, the act)",
+  "sob_off": "the performed tears stop dead and the face goes calm at once (the act gives itself away)",
+  "smile": "eyes close into a real smile",
+  "forced_smile": "eyes close into a smile while the brows stay sad",
+  "eyes_close": "eyes close (rest, listening inward)",
+  "eyes_open": "eyes open again",
+  "look_down": "eyelids half down: a pause, a hidden feeling",
+  "look_up": "head lifts a little: hope",
+  "blush": "the cheeks warm",
+  "wind": "a gust: hair and scarf stream, leaves blow (rises and settles)",
+  "pop_in": "the person appears (starts hidden)",
+  "lean_in": "leans toward the person they face (listening, caring, drawn in)",
+  "lean_away": "leans back, away from the person they face (too much, pulling back)",
+  "step_back": "takes a step back into the room (distance, a boundary)",
+  "step_in": "steps forward, closer to us (courage, showing up)",
+  "slump": "the shoulders drop and the body sinks (tired, heavy, drained)",
+  "straighten": "stands tall again, back where they started (recovered, steady)",
+  "turn_away": "turns to face the other way, like a paper card flipping (hurt, ignored, leaving it behind)",
+  "turn_back": "turns back to face the way they started (returning, forgiving)",
+  "enter_left": "walks in from the left edge (starts off-screen)",
+  "enter_right": "walks in from the right edge (starts off-screen)",
+  "exit_left": "walks out to the left (leaving, letting go)",
+  "exit_right": "walks out to the right (leaving, letting go)",
+  "light_on": "the inner light in the chest glows",
+  "light_bright": "the inner light grows strong",
+  "light_dim": "the inner light fades (drained, empty)",
+  "cover": "a felt patch slides over the inner light (hiding a feeling)",
+  "uncover": "the patch slides off (showing the feeling)",
+  "halo": "a soft boundary ring grows behind them",
+  "cloud_in": "a mood cloud forms above the head",
+  "cloud_heavy": "the cloud darkens and rains",
+  "clouds_stack": "three clouds pile up above (carrying everyone's storms)",
+  "cloud_ease": "the cloud turns pale and light (the feeling eased)",
+  "clouds_away": "the clouds drift off and away (putting it down; not mine)",
+  "scar": "a stitched felt scar draws across the heart (a hurt you carry)",
+  "scar_heal": "the scar's stitches turn golden and warm (mended, not erased)",
+  "come_close": "walks right up to the person they face and leans in, head to head (closing the distance, holding them)"
+ },
+ "scene_beats": {
+  "notify": "home: a notification lands on the phone (with its sound)",
+  "battery_drain": "home: the phone battery drains to 2 % (the hook)",
+  "show_photo": "home: the phone shows last night photo",
+  "charge_full": "home: the phone battery charges full (the callback)",
+  "front_door": "home: the front door opens on the rain and closes again",
+  "days_pass": "home: the window passes two days and nights",
+  "msgs": "home: worried messages arrive on the phone",
+  "search": "home: the phone searches and finds \"Overstimulation\"",
+  "dishes_pile": "home: dishes pile up in the sink",
+  "lamp_on": "home: the floor lamp glows warm",
+  "kettle_on": "home: the kettle steams",
+  "phone_flip": "home: the phone goes face down",
+  "phone_back": "home: the phone comes face up again",
+  "reply": "home: a kind reply arrives",
+  "help_reply": "home 2 AM: she answers I'm here / tell me everything",
+  "type_delete": "home 2 AM: she types her own pain, then deletes it",
+  "door_shut": "kidhome: the child closes her door",
+  "stone_add": "a jar fills with stones (held-back tears)",
+  "stones_lift": "the stones float out of the jar and fade",
+  "rewrite": "office: the email is typed and deleted again, four times",
+  "add_sorry": "office: \"Sorry!\" is added to the email",
+  "soften": "office: the email fades and shrinks (softer)",
+  "type_sorry": "office: \"Sorry to bother you,\" is typed",
+  "type_check": "office: \"just checking in :)\" is typed",
+  "type_clear": "office: a clear email is typed",
+  "sent": "office: the email is sent",
+  "walk_door": "office: she gets up and walks to the manager glass door",
+  "scroll_back": "home chat: the phone scrolls back to an old message (options.chat.old {when, text}): she remembers",
+  "tears_land": "scales: tears rain onto their pan, bounce off and the pan does not move (it weighs nothing)",
+  "thread_draw": "a felt thread draws from me to the others (feeling them)",
+  "thread_tangle": "the thread knots into loops (overwhelm)",
+  "thread_calm": "the knots smooth out",
+  "thread_out": "threads reach out of the frame to everyone (caretaking)",
+  "thread_in": "a thread arrives from off-screen into my chest (listening)",
+  "transfer": "the other's cloud travels along the thread to me (contagion)",
+  "open": "the first round window opens",
+  "open2": "the second round window opens",
+  "phone_down": "the phone turns face down (saying no)",
+  "wall": "a dark wall slides in and back out (\"not walls\")",
+  "divider": "a felt divider drops between two halves (\"different rules\")",
+  "bubbles": "speech bubbles appear: hers big, his small (what people say)",
+  "equal": "the bubbles become the same size",
+  "hearts": "felt hearts appear and beat (what the body feels)",
+  "glow": "the highlighted people in a lineup light up",
+  "signals": "tiny sparks drift from the others to the lit person",
+  "ease_all": "everyone's clouds ease and faces soften (the warm ending)",
+  "pin": "pinboard: the first card is pinned up",
+  "pin2": "pinboard: the second card",
+  "pin3": "pinboard: the third card",
+  "pin4": "pinboard: the fourth card",
+  "connect": "pinboard: red threads join the cards (connecting the dots)",
+  "fog": "mirror: the reflection fades behind a mist (abandoning yourself)",
+  "unfog": "mirror: the mist clears, the reflection comes back",
+  "reflect_glow": "mirror: the glass lights up warmly (meeting yourself with respect)",
+  "shelter_other": "umbrella: moves over the other person (rain falls on me)",
+  "shelter_me": "umbrella: moves over me (I keep myself dry)",
+  "shelter_both": "umbrella: widens over both of us",
+  "door_close": "doorway: the door swings gently shut (a boundary)",
+  "door_open": "doorway: the door swings open",
+  "door_try": "doorway: the door swings half shut, then back open (a boundary that never holds)",
+  "weigh_theirs": "scales: their side sinks (their pain outranks mine)",
+  "weigh_mine": "scales: my side sinks",
+  "level": "scales: the beam evens out (what's mine, what's theirs)",
+  "peel": "peel: the first chest patch folds open to show what is underneath",
+  "peel2": "peel: the second patch",
+  "peel3": "peel: the third patch",
+  "shadow_child": "shadow: the grown-up shadow on the wall becomes a small child",
+  "shadow_adult": "shadow: the shadow becomes the grown-up again",
+  "shadow_hold": "shadow: her shadow appears beside the child shadow and bends to it",
+  "unfold": "unfold: the adult paper doll opens down the middle; a small child stands inside",
+  "fold": "unfold: the doll closes again",
+  "child_smile": "unfold: the child inside looks up and smiles, a small light in its chest",
+  "lens_in": "lens: the magnifier rises over the other person (seeing why)",
+  "lens_out": "lens: the magnifier lowers",
+  "walk": "road: I walk up the path into the distance (walking away, moving on)",
+  "sunrise": "road: the sun rises over the hills",
+  "clear": "road: the mist drifts off the fields (clarity)",
+  "cool": "details plate_cold: the steam over the full plate thins and dies (her food went cold, she never ate)",
+  "tuck": "details bandage: the bandaged hand slips down out of sight (hiding the burn)",
+  "applause": "stage: the far crowd claps (small paper sparks pop over their hands)"
+ },
+ "scene_points": {
+  "portrait": [
+   "window",
+   "lamp"
+  ],
+  "cafe": [
+   "thread",
+   "phone",
+   "window"
+  ],
+  "circle": [
+   "window",
+   "heart",
+   "table"
+  ],
+  "room": [
+   "phone",
+   "window",
+   "lamp"
+  ],
+  "inner_window": [
+   "window",
+   "bubbles",
+   "thread",
+   "hearts"
+  ],
+  "details": [
+   "clue",
+   "clue2",
+   "window",
+   "lamp"
+  ],
+  "split": [
+   "divider"
+  ],
+  "lineup": [
+   "top_row",
+   "bottom_row",
+   "lit",
+   "lit2"
+  ],
+  "memory": [
+   "board",
+   "clock"
+  ],
+  "wide": [
+   "sun",
+   "birds",
+   "hills"
+  ],
+  "stage": [
+   "top",
+   "left",
+   "right",
+   "crowd"
+  ],
+  "pinboard": [
+   "board",
+   "card",
+   "card2",
+   "card3",
+   "card4"
+  ],
+  "mirror": [
+   "mirror",
+   "reflection",
+   "table"
+  ],
+  "umbrella": [
+   "umbrella",
+   "storm",
+   "puddle"
+  ],
+  "doorway": [
+   "door",
+   "storm",
+   "picture"
+  ],
+  "scales": [
+   "beam",
+   "mine",
+   "theirs"
+  ],
+  "peel": [
+   "patch",
+   "patch2",
+   "patch3"
+  ],
+  "shadow": [
+   "wall",
+   "child",
+   "lamp"
+  ],
+  "unfold": [
+   "child",
+   "doll"
+  ],
+  "lens": [
+   "lens",
+   "window"
+  ],
+  "bench": [
+   "moon",
+   "lamp",
+   "gap"
+  ],
+  "road": [
+   "sun",
+   "path",
+   "distance"
+  ],
+  "office": [
+   "screen",
+   "board",
+   "card",
+   "card2",
+   "card3",
+   "door",
+   "window",
+   "office",
+   "desk",
+   "room"
+  ],
+  "home": [
+   "jar",
+   "phone",
+   "door",
+   "window",
+   "sofa",
+   "couch",
+   "hook",
+   "lamp",
+   "kitchen",
+   "tea",
+   "sink",
+   "room"
+  ],
+  "kidhome": [
+   "door",
+   "child",
+   "jar",
+   "kitchen"
+  ]
+ },
+ "symbols": {
+  "battery": {
+   "doc": "a felt battery beside the head. \"to\": charge 0-1 (default 0.2; red when low, gold when full). Update \"to\" and it drains or refills bar by bar (drained, exhausted, recharging, your energy)",
+   "place": "above",
+   "updates": [
+    "to",
+    "gone"
+   ]
+  },
+  "ring": {
+   "doc": "a gold stitched ring draws itself around the person, then glows (protecting your energy, a kind boundary, your own space)",
+   "place": "around",
+   "updates": [
+    "gone"
+   ]
+  },
+  "jar": {
+   "doc": "a glass jar lowers over the person (behind glass, detached, cut off from everyone). \"gone\" lifts it off",
+   "place": "around",
+   "updates": [
+    "gone"
+   ]
+  },
+  "tag": {
+   "doc": "a paper tag pinned on the person with \"label\" (what people call them: TOO SENSITIVE, THE STRONG ONE). \"cross\": true stitches a red X over it, \"gone\": true tears it off, a new \"label\" flips it over. At \"top\" (or another area) it is a big hanging sign",
+   "place": "chest",
+   "updates": [
+    "label",
+    "cross",
+    "gone"
+   ]
+  },
+  "bubble": {
+   "doc": "a speech bubble with \"label\" (I'M FINE, IT'S NOTHING). \"cross\" / \"gone\" / a new \"label\" work like the tag",
+   "place": "speech",
+   "updates": [
+    "label",
+    "cross",
+    "gone"
+   ]
+  },
+  "heart": {
+   "doc": "a felt heart that beats. \"to\": 0 cracks it in two (hurt, heartbreak); then \"mend\": true pulls it back together with gold stitches (healing)",
+   "place": "above",
+   "updates": [
+    "to",
+    "mend",
+    "gone"
+   ]
+  },
+  "flower": {
+   "doc": "a seed drops and grows into a flower over about 2.5 s (healing, growth, survival, a new start)",
+   "place": "low",
+   "updates": [
+    "gone"
+   ]
+  },
+  "hourglass": {
+   "doc": "an hourglass; its sand runs while the shot plays (time, waiting, years going by)",
+   "place": "above",
+   "updates": [
+    "gone"
+   ]
+  },
+  "clock": {
+   "doc": "a clock whose hands race (\"to\": speed, default 1; an update \"to\": 0 stops it) (pressure, deadlines, time slipping)",
+   "place": "above",
+   "updates": [
+    "to",
+    "gone"
+   ]
+  },
+  "dots": {
+   "doc": "dots appear and join up one line at a time, then glow gold (noticing, connecting the dots, you just know)",
+   "place": "above",
+   "updates": [
+    "gone"
+   ]
+  },
+  "spotlight": {
+   "doc": "a beam of light from above falls on the person and everything else dims (being seen, finally noticed, all eyes on you)",
+   "place": "around",
+   "updates": [
+    "gone"
+   ]
+  },
+  "card": {
+   "doc": "a list card with \"label\". Several cards in one shot stack into a list, one per word (what helps, the signs). To change a card, repeat it with the SAME label plus \"tick\": true (a gold check) or \"cross\": true (struck through)",
+   "place": "list",
+   "updates": [
+    "tick",
+    "cross",
+    "gone"
+   ]
+  },
+  "thread": {
+   "doc": "a thread from the person's chest out of the frame (a tie to someone, a group, a habit). \"cut\": true brings scissors that snip it, and it falls (cutting someone off, letting go)",
+   "place": "chest",
+   "updates": [
+    "cut",
+    "gone"
+   ]
+  }
+ },
+ "symbol_areas": [
+  "top",
+  "left",
+  "right",
+  "center",
+  "low"
+ ],
+ "symbol_places": [
+  "above",
+  "aboveFront",
+  "aboveBack",
+  "front",
+  "back",
+  "speech",
+  "chest",
+  "around",
+  "low",
+  "lowBack",
+  "list",
+  "listLeft",
+  "listRight"
+ ],
+ "area_scenes": [
+  "inner_window",
+  "details",
+  "lineup",
+  "pinboard",
+  "scales",
+  "split",
+  "peel",
+  "lens",
+  "road",
+  "wide",
+  "umbrella",
+  "shadow",
+  "unfold"
+ ],
+ "moves": {
+  "lean": "the camera slowly leans closer (attention, intimacy)",
+  "withdraw": "the camera slowly backs away and the subject sinks a little (loneliness, distance, cost)",
+  "arrive": "starts beside the subject, travels to them and settles (entering a place, meeting someone)",
+  "follow": "holds on \"from\", then travels to \"at\" on the key word (cause to effect: their feeling to my chest)",
+  "punch": "a quick step closer on the key word, then holds (the sting, the fact)",
+  "sink": "the camera sinks from above the subject down to the heart (weight, heaviness)",
+  "lift": "the camera rises from the heart up past the face (relief, hope)",
+  "drift": "a slow sideways slide past the subject, layers sliding at different speeds (time passing, observing)",
+  "rest": "almost still, only breathing (reading windows, a quiet landing)",
+  "open": "starts close and opens out to the whole scene, then rests (always the last shot)",
+  "reveal": "starts on a very close detail and pulls back to show the scene (hooks)",
+  "tilt": "a tilted frame that rights itself (unease, inner conflict)",
+  "snap": "opens on an extreme close-up (the eye), then snaps back with a small overshoot on the key word (scroll-stopping hooks)",
+  "swing": "the angle changes: the frame tilts and travels across, as if the camera walks around them (feelings shifting, a second look)",
+  "watch": "the camera goes to whatever changes: it travels to each beat's person or to the whole scene just before the word (needs 2+ beats on different things; the director uses it by itself when it fits)"
+ },
+ "roles": {
+  "hook": "the opening question or statement the viewer recognises",
+  "feel": "what it feels like from the inside",
+  "cost": "the hidden cost, the pain",
+  "fact": "the psychology fact or reframe",
+  "help": "what helps, the turn",
+  "warm": "the warm ending"
+ },
+ "role_moves": {
+  "hook": [
+   "reveal",
+   "arrive",
+   "drift",
+   "sink"
+  ],
+  "feel": [
+   "lean",
+   "drift",
+   "follow",
+   "sink"
+  ],
+  "cost": [
+   "withdraw",
+   "sink",
+   "tilt",
+   "punch"
+  ],
+  "fact": [
+   "punch",
+   "rest",
+   "follow",
+   "lean"
+  ],
+  "help": [
+   "lift",
+   "arrive",
+   "follow",
+   "lean"
+  ],
+  "warm": [
+   "lift",
+   "lean",
+   "rest",
+   "drift"
+  ]
+ },
+ "series": {
+  "why_you": {
+   "name": "Why You…",
+   "tag": "WHY YOU",
+   "doc": "everyday empath experiences explained",
+   "cool": [
+    "rose",
+    "dusk"
+   ],
+   "warm": [
+    "amber",
+    "red"
+   ],
+   "opens": [
+    "circle",
+    "cafe",
+    "lens",
+    "pinboard",
+    "bench",
+    "room"
+   ],
+   "motif": {
+    "scenes": [
+     "circle",
+     "pinboard",
+     "lens",
+     "peel"
+    ],
+    "beats": [
+     "thread_draw",
+     "thread_in",
+     "clouds_stack",
+     "transfer"
+    ]
+   },
+   "moves": [
+    "arrive",
+    "follow",
+    "lean"
+   ]
+  },
+  "boundaries": {
+   "name": "Gentle Boundaries",
+   "tag": "BOUNDARIES",
+   "doc": "saying no, discernment, self-respect",
+   "cool": [
+    "teal",
+    "ink"
+   ],
+   "warm": [
+    "amber",
+    "rose"
+   ],
+   "opens": [
+    "doorway",
+    "umbrella",
+    "scales",
+    "mirror",
+    "lineup",
+    "portrait"
+   ],
+   "motif": {
+    "scenes": [
+     "doorway",
+     "scales",
+     "mirror",
+     "umbrella"
+    ],
+    "beats": [
+     "halo",
+     "door_close",
+     "level",
+     "wall",
+     "phone_down"
+    ]
+   },
+   "moves": [
+    "punch",
+    "withdraw",
+    "tilt"
+   ]
+  },
+  "two_hearts": {
+   "name": "Two Hearts",
+   "tag": "TWO HEARTS",
+   "doc": "comparisons: men and women, then and now, them and you",
+   "cool": [
+    "plum"
+   ],
+   "warm": [
+    "red"
+   ],
+   "opens": [
+    "split",
+    "lineup",
+    "bench",
+    "cafe",
+    "memory"
+   ],
+   "motif": {
+    "scenes": [
+     "split",
+     "lineup",
+     "inner_window"
+    ],
+    "beats": [
+     "divider",
+     "equal",
+     "hearts",
+     "bubbles"
+    ]
+   },
+   "moves": [
+    "drift",
+    "follow",
+    "rest"
+   ]
+  },
+  "intuition": {
+   "name": "You Just Know",
+   "tag": "INTUITION",
+   "doc": "moments of intuition, reading people",
+   "cool": [
+    "dusk"
+   ],
+   "warm": [
+    "red"
+   ],
+   "opens": [
+    "cafe",
+    "details",
+    "bench",
+    "wide",
+    "portrait"
+   ],
+   "motif": {
+    "scenes": [
+     "details",
+     "inner_window",
+     "lens"
+    ],
+    "beats": [
+     "thread_in",
+     "light_on",
+     "light_bright",
+     "open"
+    ]
+   },
+   "moves": [
+    "reveal",
+    "follow",
+    "lean"
+   ]
+  },
+  "body_knows": {
+   "name": "Body Knows",
+   "tag": "BODY KNOWS",
+   "doc": "the body side of feeling: blushing, chills, gut",
+   "cool": [
+    "olive",
+    "amber"
+   ],
+   "warm": [
+    "red"
+   ],
+   "opens": [
+    "wide",
+    "portrait",
+    "room",
+    "mirror",
+    "road"
+   ],
+   "motif": {
+    "scenes": [
+     "inner_window",
+     "wide",
+     "details"
+    ],
+    "beats": [
+     "blush",
+     "hearts",
+     "wind",
+     "scar"
+    ]
+   },
+   "moves": [
+    "sink",
+    "lift",
+    "reveal"
+   ]
+  }
+ },
+ "sheet_from": [
+  "left",
+  "right",
+  "top",
+  "bottom"
+ ],
+ "cameras": [
+  "hold",
+  "push_in",
+  "pull_out",
+  "drift_left",
+  "drift_right",
+  "drift_up",
+  "drift_down",
+  "close",
+  "settle",
+  "eye_open",
+  "crane_down",
+  "crane_up",
+  "dutch",
+  "pan_across",
+  "snap_in"
+ ],
+ "transitions": [
+  "cut",
+  "leaves",
+  "iris",
+  "soft",
+  "sheet",
+  "whip",
+  "through",
+  "travel",
+  "dissolve"
+ ],
+ "presets": [
+  "girl",
+  "woman",
+  "bob",
+  "man",
+  "boy",
+  "bearded",
+  "child",
+  "elder",
+  "figure"
+ ],
+ "moods": [
+  "sad",
+  "happy",
+  "calm",
+  "tired"
+ ],
+ "palettes": [
+  "red",
+  "plum",
+  "olive",
+  "dusk",
+  "teal",
+  "amber",
+  "ink",
+  "rose"
+ ],
+ "beat_keys": {
+  "weary": [
+   "eyes",
+   "smile",
+   "blink",
+   "sad"
+  ],
+  "notify": [
+   "ping"
+  ],
+  "battery_drain": [
+   "bat"
+  ],
+  "show_photo": [
+   "pic"
+  ],
+  "charge_full": [
+   "charge"
+  ],
+  "front_door": [
+   "front"
+  ],
+  "days_pass": [
+   "days"
+  ],
+  "msgs": [
+   "msg"
+  ],
+  "search": [
+   "search"
+  ],
+  "dishes_pile": [
+   "dishes"
+  ],
+  "lamp_on": [
+   "lamp"
+  ],
+  "kettle_on": [
+   "kettle"
+  ],
+  "phone_flip": [
+   "down"
+  ],
+  "phone_back": [
+   "up"
+  ],
+  "reply": [
+   "reply"
+  ],
+  "open_smile": [
+   "eyes",
+   "smile",
+   "sad",
+   "blink"
+  ],
+  "help_reply": [
+   "help"
+  ],
+  "type_delete": [
+   "undo"
+  ],
+  "door_shut": [
+   "shut"
+  ],
+  "stone_add": [
+   "stones"
+  ],
+  "stones_lift": [
+   "lift"
+  ],
+  "crack": [
+   "crack"
+  ],
+  "rewrite": [
+   "rw"
+  ],
+  "add_sorry": [
+   "sorry"
+  ],
+  "soften": [
+   "soft"
+  ],
+  "type_sorry": [
+   "t1"
+  ],
+  "type_check": [
+   "t2"
+  ],
+  "type_clear": [
+   "tc"
+  ],
+  "sent": [
+   "sent"
+  ],
+  "walk_door": [
+   "walk"
+  ],
+  "sad": [
+   "sad"
+  ],
+  "calm": [
+   "sad"
+  ],
+  "tear": [
+   "tear"
+  ],
+  "laugh": [
+   "laugh",
+   "smile",
+   "eyes",
+   "tilt"
+  ],
+  "scroll_back": [
+   "old"
+  ],
+  "sob": [
+   "sob",
+   "sad"
+  ],
+  "sob_off": [
+   "sob",
+   "sad"
+  ],
+  "tears_land": [
+   "drops"
+  ],
+  "smile": [
+   "eyes",
+   "smile",
+   "sad"
+  ],
+  "forced_smile": [
+   "eyes",
+   "smile"
+  ],
+  "eyes_close": [
+   "eyes"
+  ],
+  "eyes_open": [
+   "eyes",
+   "smile"
+  ],
+  "look_down": [
+   "blink"
+  ],
+  "look_up": [
+   "tilt",
+   "blink"
+  ],
+  "blush": [
+   "blush"
+  ],
+  "wind": [
+   "wind"
+  ],
+  "pop_in": [
+   "in"
+  ],
+  "lean_in": [
+   "fwd",
+   "lean"
+  ],
+  "lean_away": [
+   "fwd",
+   "lean"
+  ],
+  "step_back": [
+   "grow",
+   "dy"
+  ],
+  "step_in": [
+   "grow",
+   "dy"
+  ],
+  "slump": [
+   "dy",
+   "lean",
+   "grow"
+  ],
+  "straighten": [
+   "fwd",
+   "lean",
+   "dy",
+   "grow"
+  ],
+  "turn_away": [
+   "turn"
+  ],
+  "turn_back": [
+   "turn"
+  ],
+  "enter_left": [
+   "slide"
+  ],
+  "enter_right": [
+   "slide"
+  ],
+  "exit_left": [
+   "slide"
+  ],
+  "exit_right": [
+   "slide"
+  ],
+  "light_on": [
+   "light"
+  ],
+  "light_bright": [
+   "light"
+  ],
+  "light_dim": [
+   "light"
+  ],
+  "cover": [
+   "cover"
+  ],
+  "uncover": [
+   "cover"
+  ],
+  "halo": [
+   "halo"
+  ],
+  "cloud_in": [
+   "cloud"
+  ],
+  "cloud_heavy": [
+   "cloud",
+   "rain"
+  ],
+  "clouds_stack": [
+   "stack"
+  ],
+  "cloud_ease": [
+   "cloud",
+   "rain",
+   "clight"
+  ],
+  "clouds_away": [
+   "away"
+  ],
+  "thread_draw": [
+   "thread"
+  ],
+  "thread_tangle": [
+   "tangle"
+  ],
+  "thread_calm": [
+   "tangle"
+  ],
+  "thread_out": [
+   "out"
+  ],
+  "thread_in": [
+   "inThread"
+  ],
+  "transfer": [
+   "transfer"
+  ],
+  "open": [
+   "open"
+  ],
+  "open2": [
+   "open2"
+  ],
+  "phone_down": [
+   "phone"
+  ],
+  "wall": [
+   "wall"
+  ],
+  "divider": [
+   "divider"
+  ],
+  "bubbles": [
+   "bubbles"
+  ],
+  "equal": [
+   "equal"
+  ],
+  "hearts": [
+   "hearts"
+  ],
+  "glow": [
+   "glow"
+  ],
+  "signals": [
+   "signals"
+  ],
+  "ease_all": [
+   "ease"
+  ],
+  "scar": [
+   "scar"
+  ],
+  "scar_heal": [
+   "heal"
+  ],
+  "pin": [
+   "pin"
+  ],
+  "pin2": [
+   "pin2"
+  ],
+  "pin3": [
+   "pin3"
+  ],
+  "pin4": [
+   "pin4"
+  ],
+  "connect": [
+   "connect"
+  ],
+  "fog": [
+   "fog"
+  ],
+  "unfog": [
+   "fog"
+  ],
+  "reflect_glow": [
+   "glow"
+  ],
+  "shelter_other": [
+   "shelter"
+  ],
+  "shelter_me": [
+   "shelter"
+  ],
+  "shelter_both": [
+   "shelter"
+  ],
+  "door_close": [
+   "door"
+  ],
+  "door_open": [
+   "door"
+  ],
+  "door_try": [
+   "door"
+  ],
+  "weigh_theirs": [
+   "tip"
+  ],
+  "weigh_mine": [
+   "tip"
+  ],
+  "level": [
+   "tip"
+  ],
+  "peel": [
+   "peel"
+  ],
+  "peel2": [
+   "peel2"
+  ],
+  "peel3": [
+   "peel3"
+  ],
+  "shadow_child": [
+   "shade"
+  ],
+  "shadow_adult": [
+   "shade"
+  ],
+  "shadow_hold": [
+   "hold"
+  ],
+  "unfold": [
+   "unfold"
+  ],
+  "fold": [
+   "unfold"
+  ],
+  "child_smile": [
+   "csmile"
+  ],
+  "lens_in": [
+   "lens"
+  ],
+  "lens_out": [
+   "lens"
+  ],
+  "walk": [
+   "walk"
+  ],
+  "sunrise": [
+   "sun"
+  ],
+  "clear": [
+   "mist"
+  ],
+  "cool": [
+   "cool"
+  ],
+  "tuck": [
+   "tuck"
+  ],
+  "applause": [
+   "clap"
+  ],
+  "come_close": [
+   "fwd",
+   "lean"
+  ]
+ }
+}

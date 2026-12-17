@@ -1,0 +1,10 @@
+lang=en dur=62s
+[  0.0] People who spend long periods at home and slowly lose the desire to go outside often think they're
+[  6.4] just resting, but psychologically they may be experiencing mental rumination. Their motivation
+[ 12.5] disappears, their mind gets stuck in the past, worries about the future, and exhausts itself
+[ 18.8] in the present. These are the people who open their phone, read messages, then close it without
+[ 25.2] replying because even basic communication feels exhausting. Sometimes even brushing their teeth
+[ 32.6] feels overwhelming. They plan to be productive, but end up watching hours disappear under a blanket.
+[ 39.4] This isn't always laziness. Sometimes it's emotional exhaustion that makes normal life
+[ 46.3] feel distant. Recovery doesn't always start with motivation. Sometimes it begins with one
+[ 53.4] small step. Small daily actions can slowly rebuild the energy and desire to reconnect with the world.

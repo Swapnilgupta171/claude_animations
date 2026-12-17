@@ -1,0 +1,123 @@
+{
+  "title": "The Guilt Flip: fear hook, work, Type A",
+  "voice": "bf_isabella",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 1.6,
+  "gap": 0.25,
+  "series": "boundaries",
+  "music": "file:pixabay/tense-dread.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Segoe Print",
+  "reveal": 9,
+  "hook_card": "THE TEARS ARE | THE *TRAP",
+  "hook_card_t": 1.25,
+  "script_method": "classic",
+  "finish": {
+    "look": "fear",
+    "calm_from": 12
+  },
+  "sources": [
+    "RM_december/SCRIPTS.md: manip hook fear + middle work + Type A."
+  ],
+  "post": {
+    "caption": "Her tears showed up right when she was caught. Calm, kind, and clear is not harsh.\n\nWhat's the worst thing they've ever said to you? Tell us below.",
+    "hashtags": [
+      "empath",
+      "emotionalmanipulation",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "RM_december manip fear work A",
+    "hook_type": "fear",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "comment"
+  },
+  "lines": [
+    {
+      "text": "Watch what happens the moment you catch them.",
+      "gap": 0.2,
+      "speed": 1.05
+    },
+    {
+      "text": "The tears are the trap.",
+      "gap": 0.4,
+      "speed": 1.05
+    },
+    {
+      "text": "You tell a coworker she took credit for your work.",
+      "gap": 0.25,
+      "speed": 1.05
+    },
+    {
+      "text": "By lunch, she's crying in the restroom,",
+      "gap": 0.1,
+      "speed": 1.05
+    },
+    {
+      "text": "and everyone's looking at you.",
+      "gap": 0.3,
+      "speed": 1.05
+    },
+    {
+      "text": "I didn't think you'd be so harsh.",
+      "gap": 0.3,
+      "speed": 1.05
+    },
+    {
+      "text": "Her feelings only show up when she's at fault,",
+      "gap": 0.15,
+      "speed": 1.05
+    },
+    {
+      "text": "and they vanish the moment you apologize.",
+      "gap": 0.3,
+      "speed": 1.05
+    },
+    {
+      "text": "Now you're the difficult one.",
+      "gap": 0.55,
+      "speed": 1.05
+    },
+    {
+      "text": "But you feel everything. Even what's missing.",
+      "gap": 0.5,
+      "speed": 1.0
+    },
+    {
+      "text": "Real pain is heavy. You've carried it.",
+      "gap": 0.3,
+      "speed": 1.0
+    },
+    {
+      "text": "Theirs is loud, but it weighs nothing.",
+      "gap": 0.45,
+      "speed": 1.0
+    },
+    {
+      "text": "So you stop picking up the guilt they hand you.",
+      "gap": 0.35,
+      "speed": 1.0
+    },
+    {
+      "text": "You can stay kind, and never buy the act again.",
+      "gap": 0.45,
+      "speed": 0.98
+    },
+    {
+      "text": "You were never too sensitive. You were right.",
+      "gap": 0.55,
+      "vol": 0.95,
+      "speed": 0.95
+    },
+    {
+      "text": "What's the worst thing they've ever said to you? Tell us below.",
+      "speed": 1.05
+    }
+  ]
+}

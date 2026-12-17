@@ -1,0 +1,67 @@
+{
+ "duration": 32.158,
+ "voice": "af_nicole",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You bring up what they did.",
+   "start": 0.15,
+   "end": 1.631
+  },
+  {
+   "i": 1,
+   "text": "Ten minutes later, you're the one saying sorry.",
+   "start": 1.781,
+   "end": 4.807
+  },
+  {
+   "i": 2,
+   "text": "You bring up something from your childhood.",
+   "start": 5.157,
+   "end": 7.235
+  },
+  {
+   "i": 3,
+   "text": "Her eyes fill before you finish.",
+   "start": 7.485,
+   "end": 9.522
+  },
+  {
+   "i": 4,
+   "text": "So I was a bad mother?",
+   "start": 9.672,
+   "end": 11.125
+  },
+  {
+   "i": 5,
+   "text": "Now you're comforting her, for what she did to you.",
+   "start": 11.425,
+   "end": 14.322
+  },
+  {
+   "i": 6,
+   "text": "Her pain only appears when you're the one hurting,",
+   "start": 14.622,
+   "end": 17.322
+  },
+  {
+   "i": 7,
+   "text": "and it disappears the moment you say, That's not what I meant.",
+   "start": 18.382,
+   "end": 22.236
+  },
+  {
+   "i": 8,
+   "text": "So you swallow it. Again.",
+   "start": 22.536,
+   "end": 24.425
+  },
+  {
+   "i": 9,
+   "text": "They use the same 4 moves every time. Do you know them?",
+   "start": 24.975,
+   "end": 29.508
+  }
+ ]
+}

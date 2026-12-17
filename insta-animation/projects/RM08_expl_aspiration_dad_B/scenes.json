@@ -1,0 +1,244 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "dusk",
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "home",
+      "options": {
+        "morning": true
+      },
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "stop",
+          "do": "phone_flip",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "phone",
+          "size": "detail"
+        },
+        {
+          "on": "explaining",
+          "at": "me",
+          "size": "mid",
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "hook",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "day",
+          "do": "straighten"
+        },
+        {
+          "on": "lose",
+          "do": "light_on"
+        },
+        {
+          "on": "hold",
+          "do": "light_bright",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "explain",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "memory",
+      "cast": {
+        "me": "child",
+        "other": {
+          "preset": "bearded",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "years",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "everything",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "best",
+          "label": "WE DID OUR BEST"
+        },
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "everything",
+          "label": "YOU HAD EVERYTHING"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "scales",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "options": {
+        "left": "heart",
+        "right": "cloud"
+      },
+      "beats": [
+        {
+          "on": "smaller",
+          "do": "weigh_theirs",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "beam",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "pain",
+          "do": "sad",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "complaint",
+          "label": "COMPLAINING"
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "stage",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "leave",
+          "do": "turn_away",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "ungrateful",
+          "label": "UNGRATEFUL"
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "cost",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "explaining",
+          "do": "door_try",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

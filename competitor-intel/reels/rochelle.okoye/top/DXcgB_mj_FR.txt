@@ -1,0 +1,8 @@
+lang=fr dur=15s
+[  0.0] Qu'est-ce qu'elle m'a l'accompagné ? Pas vrai ?
+[  2.0] Où est ton papa ?
+[  4.0] Dis-moi où est ton papa ?
+[  6.0] Son même devoir lui parler
+[  9.0] Il sait ce qu'il ne va pas
+[ 11.0] Assacre papa
+[ 13.0] Dis-moi où est ton papa

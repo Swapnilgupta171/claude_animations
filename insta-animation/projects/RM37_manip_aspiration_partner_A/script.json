@@ -1,0 +1,123 @@
+{
+  "title": "The Guilt Flip: aspiration hook, partner, Type A",
+  "voice": "af_bella",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 1.6,
+  "gap": 0.25,
+  "series": "boundaries",
+  "music": "file:pixabay/hopeful-warm.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Georgia",
+  "reveal": 9,
+  "hook_card": "THEY FOOL | *EVERYONE",
+  "hook_card_t": 1.25,
+  "script_method": "classic",
+  "finish": {
+    "look": "aspiration",
+    "calm_from": 12
+  },
+  "sources": [
+    "RM_december/SCRIPTS.md: manip hook aspiration + middle partner + Type A."
+  ],
+  "post": {
+    "caption": "His tears only show up when he's caught. Yours are real, and that's how you tell the difference.\n\nWhat's the worst thing they've ever said to you? Tell us below.",
+    "hashtags": [
+      "empath",
+      "emotionalmanipulation",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "RM_december manip aspiration partner A",
+    "hook_type": "aspiration",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "comment"
+  },
+  "lines": [
+    {
+      "text": "A manipulator can fool almost anyone.",
+      "gap": 0.2,
+      "speed": 1.05
+    },
+    {
+      "text": "Except the one who feels everything.",
+      "gap": 0.4,
+      "speed": 1.05
+    },
+    {
+      "text": "You finally say it: You hurt me.",
+      "gap": 0.25,
+      "speed": 1.05
+    },
+    {
+      "text": "And suddenly he's the one in tears.",
+      "gap": 0.15,
+      "speed": 1.05
+    },
+    {
+      "text": "After everything I do for you?",
+      "gap": 0.3,
+      "speed": 1.05
+    },
+    {
+      "text": "His hurt only shows up when he's caught,",
+      "gap": 0.15,
+      "speed": 1.05
+    },
+    {
+      "text": "and it's gone the second you apologize.",
+      "gap": 0.3,
+      "speed": 1.05
+    },
+    {
+      "text": "Somehow, his mistake became your guilt.",
+      "gap": 0.25,
+      "speed": 1.05
+    },
+    {
+      "text": "And what he did? No one mentions it again.",
+      "gap": 0.55,
+      "speed": 1.05
+    },
+    {
+      "text": "But you feel everything. Even what's missing.",
+      "gap": 0.5,
+      "speed": 1.0
+    },
+    {
+      "text": "Real pain is heavy. You've carried it.",
+      "gap": 0.3,
+      "speed": 1.0
+    },
+    {
+      "text": "Theirs is loud, but it weighs nothing.",
+      "gap": 0.45,
+      "speed": 1.0
+    },
+    {
+      "text": "So you stop picking up the guilt they hand you.",
+      "gap": 0.35,
+      "speed": 1.0
+    },
+    {
+      "text": "You can stay kind, and never buy the act again.",
+      "gap": 0.45,
+      "speed": 0.98
+    },
+    {
+      "text": "You were never too sensitive. You were right.",
+      "gap": 0.55,
+      "vol": 0.95,
+      "speed": 0.95
+    },
+    {
+      "text": "What's the worst thing they've ever said to you? Tell us below.",
+      "speed": 1.05
+    }
+  ]
+}

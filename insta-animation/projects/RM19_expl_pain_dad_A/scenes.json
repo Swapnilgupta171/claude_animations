@@ -1,0 +1,449 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "ink",
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "home",
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "2:14",
+          "from": "AM · Dad",
+          "in": [
+            "we did our best",
+            "why bring this up now"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "i've explained this so many times"
+        }
+      },
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "explained",
+          "do": "notify"
+        },
+        {
+          "on": "calmly",
+          "do": "msgs"
+        },
+        {
+          "on": "times",
+          "do": "type_delete",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "calmly",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "hook",
+      "scene": "room",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "nothing",
+          "do": "cloud_in"
+        },
+        {
+          "on": "changed",
+          "do": "slump",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "explain",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "memory",
+      "cast": {
+        "me": "child",
+        "other": {
+          "preset": "bearded",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "years",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "everything",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "best",
+          "label": "WE DID OUR BEST"
+        },
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "everything",
+          "label": "YOU HAD EVERYTHING"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "scales",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "options": {
+        "left": "heart",
+        "right": "cloud"
+      },
+      "beats": [
+        {
+          "on": "smaller",
+          "do": "weigh_theirs",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "beam",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "pain",
+          "do": "sad",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "complaint",
+          "label": "COMPLAINING"
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "stage",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "leave",
+          "do": "turn_away",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "ungrateful",
+          "label": "UNGRATEFUL"
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "fact",
+      "scene": "lens",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "options": {
+        "inside": "heart"
+      },
+      "beats": [
+        {
+          "on": "already",
+          "do": "lens_in",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "fact",
+      "scene": "pinboard",
+      "cast": {
+        "me": "girl"
+      },
+      "options": {
+        "cards": [
+          "face",
+          "cloud",
+          "crack",
+          "clock"
+        ],
+        "who": "bearded"
+      },
+      "beats": [
+        {
+          "on": "people",
+          "do": "pin"
+        },
+        {
+          "on": "care",
+          "do": "pin2"
+        },
+        {
+          "on": "case",
+          "do": "pin3"
+        },
+        {
+          "on": "file",
+          "do": "connect",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "fact",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "stay",
+          "do": "door_try",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "real",
+          "do": "reflect_glow",
+          "key": true
+        },
+        {
+          "on": "sorry",
+          "do": "straighten"
+        }
+      ]
+    },
+    {
+      "lines": [
+        12
+      ],
+      "role": "help",
+      "scene": "home",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "close",
+          "do": "phone_flip",
+          "key": true
+        },
+        {
+          "on": "lesson",
+          "do": "lamp_on"
+        }
+      ],
+      "path": [
+        {
+          "at": "phone",
+          "size": "detail"
+        },
+        {
+          "on": "keep",
+          "at": "me",
+          "size": "mid",
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "lines": [
+        13
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "never",
+          "do": "eyes_close"
+        },
+        {
+          "on": "kindness",
+          "do": "light_bright",
+          "key": true
+        },
+        {
+          "on": "longer",
+          "do": "halo"
+        }
+      ]
+    },
+    {
+      "lines": [
+        14
+      ],
+      "role": "warm",
+      "scene": "stage",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 1,
+            "halo": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "say",
+          "do": "smile",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "top",
+          "on": "tell",
+          "label": "tell us below"
+        }
+      ]
+    }
+  ],
+  "warm_turn": {
+    "from_line": 11,
+    "to": "amber",
+    "over_lines": 2
+  }
+}

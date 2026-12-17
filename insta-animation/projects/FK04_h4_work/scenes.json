@@ -1,0 +1,185 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "olive",
+ "warm_turn": {
+  "from_line": 11,
+  "to": "amber",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "role": "hook",
+   "scene": "peel",
+   "options": {
+    "inside": [
+     "stone"
+    ]
+   },
+   "cast": {
+    "other": {
+     "preset": "man",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "hate",
+     "do": "forced_smile",
+     "who": "other"
+    },
+    {
+     "on": "hide",
+     "do": "peel",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "role": "feel",
+   "scene": "office",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 0.4
+     }
+    },
+    "other": {
+     "preset": "man",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "sweet",
+     "do": "forced_smile",
+     "who": "other",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "desk",
+     "size": "mid"
+    },
+    {
+     "on": "nicest",
+     "at": "door",
+     "size": "mid",
+     "dur": 3.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5,
+    6
+   ],
+   "role": "fact",
+   "scene": "lens",
+   "options": {
+    "inside": "crack"
+   },
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 0.4
+     }
+    },
+    "other": {
+     "preset": "man",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "drop",
+     "do": "forced_smile",
+     "who": "other"
+    },
+    {
+     "on": "knows",
+     "do": "lens_in",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "role": "cost",
+   "scene": "split",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 0.4
+     }
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "eye",
+     "do": "turn_away",
+     "who": "other"
+    },
+    {
+     "on": "everything",
+     "do": "light_on",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    11,
+    12,
+    13
+   ],
+   "role": "warm",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 0.6
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "knows",
+     "do": "smile"
+    },
+    {
+     "on": "power",
+     "do": "light_bright",
+     "key": true
+    },
+    {
+     "on": "power",
+     "do": "halo"
+    }
+   ]
+  }
+ ]
+}

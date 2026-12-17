@@ -1,0 +1,7 @@
+# Bottom of funnel: what the bio link sells (checked 2026-12-17)
+
+- **@psykeeu**: bio link → YouTube channel (@psykeeu). Highlights: "Start Here👇🏻", "Growth 📊". Bio CTA: "Follow if you've ever felt misunderstood". No product seen. Funnel ends at follow + YouTube (ad revenue / long-form).
+- **@quinlanwalther**: Linktree → email (brand deals), TikTok, YouTube, "To Be Honest" podcast (Spotify + YouTube). Bio: "watch episodes here ↓". No product. Monetises reach: podcast + sponsorships. Highlights CHATS, LIFE.
+- **@hayleygracepoetry**: bio "MY BOOK the morning after OUT NOW" → booktap.to → Amazon book page. Single product: her poetry book. No highlights.
+- **@drewbthecreator**: drewbrown.co/go → free "7 Day Overthinking Reset" PDF (lead magnet, email), "Ask Drew a question" (answered anonymously on his podcast), "Say It Anyway" podcast, 2 self-paced courses ("Heal Your Attachment"; "Are We Okay?" for overthinking/reassurance seeking), 1:1 coaching ("Work With Me"), Venmo coffee. Highlights: "Overthinking", "Book a Call". The most complete funnel of the five.
+- **@rochelle.okoye**: Kit (ConvertKit) landing page → email sign-up, "START HERE" free Attachment Style Quiz + Love Language Quiz (lead magnets), paid guides ($59 Reclaim Your Power, $29 Narcissist Red Flag Guide, $29 Attachment Workbook), book "With Every Damn Brick" ($19.99), TEDx talk, keynote bookings. Courses + podcast "coming soon". Highlights: PRESS, BOOK, PODCASTS, TEDx TALKS.

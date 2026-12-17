@@ -1,0 +1,61 @@
+{
+ "duration": 32.734,
+ "voice": "af_nicole",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The day you stop explaining",
+   "start": 0.15,
+   "end": 1.58
+  },
+  {
+   "i": 1,
+   "text": "is the day they lose their hold on you.",
+   "start": 2.42,
+   "end": 4.862
+  },
+  {
+   "i": 2,
+   "text": "You sit him down and explain how it felt growing up.",
+   "start": 5.262,
+   "end": 8.986
+  },
+  {
+   "i": 3,
+   "text": "You've practiced it in your head for years.",
+   "start": 9.286,
+   "end": 11.604
+  },
+  {
+   "i": 4,
+   "text": "He says, We did our best. You had everything.",
+   "start": 11.904,
+   "end": 15.009
+  },
+  {
+   "i": 5,
+   "text": "So you explain it again, smaller this time,",
+   "start": 15.309,
+   "end": 18.199
+  },
+  {
+   "i": 6,
+   "text": "until your pain sounds like a complaint.",
+   "start": 19.209,
+   "end": 21.457
+  },
+  {
+   "i": 7,
+   "text": "And you leave feeling like the ungrateful one.",
+   "start": 21.757,
+   "end": 24.39
+  },
+  {
+   "i": 8,
+   "text": "There are 4 lines they use to keep you explaining. Have you heard them?",
+   "start": 24.94,
+   "end": 30.084
+  }
+ ]
+}

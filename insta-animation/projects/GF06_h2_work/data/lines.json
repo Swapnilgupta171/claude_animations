@@ -1,0 +1,97 @@
+{
+ "duration": 42.681,
+ "voice": "af_bella",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Why the softest girl at work turns cold.",
+   "start": 0.15,
+   "end": 2.383
+  },
+  {
+   "i": 1,
+   "text": "It starts with one sentence.",
+   "start": 2.683,
+   "end": 4.122
+  },
+  {
+   "i": 2,
+   "text": "You tell a coworker she took credit for your work.",
+   "start": 4.722,
+   "end": 7.255
+  },
+  {
+   "i": 3,
+   "text": "By lunch, she's crying in the restroom,",
+   "start": 7.605,
+   "end": 10.065
+  },
+  {
+   "i": 4,
+   "text": "and everyone's looking at you.",
+   "start": 10.145,
+   "end": 11.565
+  },
+  {
+   "i": 5,
+   "text": "I didn't think you'd be so harsh.",
+   "start": 11.915,
+   "end": 13.453
+  },
+  {
+   "i": 6,
+   "text": "Her feelings only show up when she's at fault,",
+   "start": 13.803,
+   "end": 16.263
+  },
+  {
+   "i": 7,
+   "text": "and they vanish the moment you apologize.",
+   "start": 16.693,
+   "end": 19.043
+  },
+  {
+   "i": 8,
+   "text": "Now you're the difficult one.",
+   "start": 19.393,
+   "end": 20.805
+  },
+  {
+   "i": 9,
+   "text": "So what happens after the hundredth time?",
+   "start": 21.505,
+   "end": 23.677
+  },
+  {
+   "i": 10,
+   "text": "One day, she cries, and you feel nothing.",
+   "start": 24.277,
+   "end": 26.517
+  },
+  {
+   "i": 11,
+   "text": "You used to feel everything. Now you just watch.",
+   "start": 27.117,
+   "end": 30.017
+  },
+  {
+   "i": 12,
+   "text": "Yes, it hurts me.",
+   "start": 30.917,
+   "end": 32.284
+  },
+  {
+   "i": 13,
+   "text": "I've become the cold one. The monster they always said I was.",
+   "start": 32.984,
+   "end": 37.158
+  },
+  {
+   "i": 14,
+   "text": "And nothing can undo it.",
+   "start": 37.958,
+   "end": 39.681
+  }
+ ]
+}

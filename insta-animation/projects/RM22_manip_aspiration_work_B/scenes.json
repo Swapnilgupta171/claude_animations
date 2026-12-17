@@ -1,0 +1,253 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "dusk",
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "circle",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "mood": "calm"
+        },
+        "f1": "woman",
+        "f3": "man",
+        "f4": "girl"
+      },
+      "beats": [
+        {
+          "on": "fool",
+          "do": "smile",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "manipulator",
+          "label": "SO SWEET"
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "hook",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "except",
+          "do": "straighten"
+        },
+        {
+          "on": "feels",
+          "do": "light_on",
+          "key": true
+        },
+        {
+          "on": "everything",
+          "do": "light_bright"
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "office",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "bob",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "coworker",
+          "do": "walk_door",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "desk",
+          "size": "mid"
+        },
+        {
+          "on": "credit",
+          "at": "door",
+          "size": "mid",
+          "dur": 1.0
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "options": {
+        "crowd": 4,
+        "crowd_side": "around"
+      },
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "bob",
+          "start": {
+            "sad": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "crying",
+          "do": "sob",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "looking",
+          "do": "look_down"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "bob",
+          "start": {
+            "sob": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "harsh",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "at": "me",
+          "on": "harsh",
+          "label": "TOO HARSH"
+        }
+      ]
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "role": "fact",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "bob",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "feelings",
+          "do": "sob",
+          "who": "other"
+        },
+        {
+          "on": "fault",
+          "do": "look_down"
+        },
+        {
+          "on": "vanish",
+          "do": "sob_off",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "difficult",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "difficult",
+          "label": "THE DIFFICULT ONE"
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "cost",
+      "scene": "scales",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "bob",
+          "start": {
+            "sob": 1,
+            "sad": 1
+          }
+        }
+      },
+      "options": {
+        "left": "crack",
+        "right": "tear"
+      },
+      "beats": [
+        {
+          "on": "moves",
+          "do": "weigh_mine",
+          "key": true
+        },
+        {
+          "on": "know",
+          "do": "tears_land"
+        }
+      ],
+      "path": [
+        {
+          "at": "beam",
+          "size": "wide"
+        }
+      ]
+    }
+  ]
+}

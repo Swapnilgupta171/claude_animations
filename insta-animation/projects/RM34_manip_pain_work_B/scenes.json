@@ -1,0 +1,262 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "ink",
+  "shots": [
+    {
+      "lines": [
+        0,
+        1
+      ],
+      "role": "hook",
+      "scene": "home",
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "11:52",
+          "from": "PM · Priya · Work",
+          "in": [
+            "wow. didn't expect that from you",
+            "everyone thinks you were harsh"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "i'm sorry. it's my fault"
+        }
+      },
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "bring",
+          "do": "notify"
+        },
+        {
+          "on": "did",
+          "do": "msgs"
+        },
+        {
+          "on": "sorry",
+          "do": "sent",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "did",
+          "at": "phone",
+          "size": "detail",
+          "after": 0.1,
+          "dur": 0.9
+        },
+        {
+          "on": "sorry",
+          "at": "me",
+          "size": "mid",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "office",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "bob",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "coworker",
+          "do": "walk_door",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "desk",
+          "size": "mid"
+        },
+        {
+          "on": "credit",
+          "at": "door",
+          "size": "mid",
+          "dur": 1.0
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "options": {
+        "crowd": 4,
+        "crowd_side": "around"
+      },
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "bob",
+          "start": {
+            "sad": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "crying",
+          "do": "sob",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "looking",
+          "do": "look_down"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "bob",
+          "start": {
+            "sob": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "harsh",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "at": "me",
+          "on": "harsh",
+          "label": "TOO HARSH"
+        }
+      ]
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "role": "fact",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "bob",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "feelings",
+          "do": "sob",
+          "who": "other"
+        },
+        {
+          "on": "fault",
+          "do": "look_down"
+        },
+        {
+          "on": "vanish",
+          "do": "sob_off",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "difficult",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "difficult",
+          "label": "THE DIFFICULT ONE"
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "cost",
+      "scene": "scales",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "bob",
+          "start": {
+            "sob": 1,
+            "sad": 1
+          }
+        }
+      },
+      "options": {
+        "left": "crack",
+        "right": "tear"
+      },
+      "beats": [
+        {
+          "on": "moves",
+          "do": "weigh_mine",
+          "key": true
+        },
+        {
+          "on": "know",
+          "do": "tears_land"
+        }
+      ],
+      "path": [
+        {
+          "at": "beam",
+          "size": "wide"
+        }
+      ]
+    }
+  ]
+}

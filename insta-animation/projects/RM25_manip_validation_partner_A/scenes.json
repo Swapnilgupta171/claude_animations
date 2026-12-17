@@ -1,0 +1,481 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "teal",
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "overthinking",
+          "do": "look_up"
+        },
+        {
+          "on": "it",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "not",
+          "label": "OVERTHINKING"
+        },
+        {
+          "show": "tag",
+          "on": "it",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "hook",
+      "scene": "split",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "calm"
+        },
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "tears",
+          "do": "sob",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "time",
+          "do": "look_down"
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "finally",
+          "do": "step_in"
+        },
+        {
+          "on": "hurt",
+          "do": "sad",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "tears",
+          "do": "sob",
+          "who": "other",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "other",
+          "size": "mid"
+        },
+        {
+          "on": "tears",
+          "at": "other",
+          "size": "close",
+          "dur": 0.6,
+          "ease": "snap"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "fact",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "caught",
+          "do": "sob",
+          "who": "other"
+        },
+        {
+          "on": "second",
+          "do": "look_down"
+        },
+        {
+          "on": "apologize",
+          "do": "sob_off",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "mistake",
+          "do": "sad"
+        },
+        {
+          "on": "guilt",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "guilt",
+          "label": "YOUR FAULT"
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "cost",
+      "scene": "room",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "did",
+          "do": "cloud_in"
+        },
+        {
+          "on": "again",
+          "do": "clouds_stack",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "fact",
+      "scene": "stage",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "start": {
+            "sob": 1,
+            "sad": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "everything",
+          "do": "light_on",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "at": "other",
+          "on": "everything",
+          "label": "HIS HURT"
+        },
+        {
+          "show": "tag",
+          "at": "other",
+          "on": "missing",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "role": "fact",
+      "scene": "scales",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "start": {
+            "sob": 1,
+            "sad": 1
+          }
+        }
+      },
+      "options": {
+        "left": "crack",
+        "right": "tear"
+      },
+      "beats": [
+        {
+          "on": "heavy",
+          "do": "weigh_mine",
+          "key": true
+        },
+        {
+          "on": "loud",
+          "do": "tears_land"
+        },
+        {
+          "on": "nothing",
+          "do": "light_on"
+        }
+      ],
+      "path": [
+        {
+          "at": "beam",
+          "size": "wide"
+        },
+        {
+          "on": "loud",
+          "at": "theirs",
+          "size": "mid",
+          "dur": 0.8
+        },
+        {
+          "on": "nothing",
+          "at": "beam",
+          "size": "wide",
+          "dur": 1.0
+        }
+      ]
+    },
+    {
+      "lines": [
+        12
+      ],
+      "role": "help",
+      "scene": "doorway",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "start": {
+            "light": 1
+          }
+        },
+        "other": {
+          "preset": "man",
+          "start": {
+            "sob": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "stop",
+          "do": "straighten"
+        },
+        {
+          "on": "hand",
+          "do": "door_close",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "picking",
+          "label": "YOUR FAULT"
+        },
+        {
+          "show": "tag",
+          "on": "hand",
+          "gone": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        13
+      ],
+      "role": "warm",
+      "scene": "bench",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "kind",
+          "do": "open_smile",
+          "key": true
+        },
+        {
+          "on": "act",
+          "do": "sob",
+          "who": "other"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "buy",
+          "label": "after everything I do?"
+        },
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "act",
+          "cross": true
+        }
+      ],
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "act",
+          "at": "gap",
+          "size": "wide",
+          "dur": 1.0
+        }
+      ]
+    },
+    {
+      "lines": [
+        14
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "start": {
+            "light": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "never",
+          "do": "eyes_close"
+        },
+        {
+          "on": "right",
+          "do": "light_bright",
+          "key": true
+        },
+        {
+          "on": "right",
+          "do": "halo"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "sensitive",
+          "label": "TOO SENSITIVE"
+        },
+        {
+          "show": "tag",
+          "on": "right",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        15
+      ],
+      "role": "warm",
+      "scene": "stage",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "start": {
+            "light": 1,
+            "halo": 1
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "worst",
+          "do": "smile",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "top",
+          "on": "tell",
+          "label": "tell us below"
+        }
+      ]
+    }
+  ],
+  "warm_turn": {
+    "from_line": 12,
+    "to": "amber",
+    "over_lines": 2
+  }
+}

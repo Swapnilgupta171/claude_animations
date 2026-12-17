@@ -1,0 +1,340 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "teal",
+ "warm_turn": {
+  "from_line": 11,
+  "to": "amber",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "role": "hook",
+   "scene": "stream",
+   "cast": {
+    "me": {
+     "preset": "girl"
+    }
+   },
+   "start": {
+    "fold": 0
+   },
+   "beats": [
+    {
+     "on": "text",
+     "do": "boat_fold",
+     "key": true
+    },
+    {
+     "on": "never",
+     "do": "look_up"
+    }
+   ],
+   "path": [
+    {
+     "at": "boat",
+     "size": "close"
+    },
+    {
+     "on": "pride",
+     "at": "me",
+     "size": "close",
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "role": "feel",
+   "scene": "stream",
+   "cast": {
+    "me": {
+     "preset": "girl"
+    }
+   },
+   "start": {
+    "fold": 1
+   },
+   "beats": [
+    {
+     "on": "type",
+     "do": "boat_open"
+    },
+    {
+     "on": "four",
+     "do": "reread"
+    },
+    {
+     "on": "delete",
+     "do": "tear_hey",
+     "key": true
+    },
+    {
+     "on": "two",
+     "do": "window_lit"
+    }
+   ],
+   "path": [
+    {
+     "at": "note",
+     "size": "close"
+    },
+    {
+     "on": "two",
+     "at": "window",
+     "size": "close",
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "lines": [
+    6,
+    7,
+    8
+   ],
+   "role": "cost",
+   "scene": "stream",
+   "cast": {
+    "me": {
+     "preset": "girl"
+    }
+   },
+   "start": {
+    "fold": 1,
+    "tear": 1,
+    "drift": 1,
+    "lit": 1
+   },
+   "beats": [
+    {
+     "on": "down",
+     "do": "boat_flip",
+     "key": true
+    },
+    {
+     "on": "up",
+     "do": "boat_unflip"
+    },
+    {
+     "on": "wanted",
+     "do": "look_down"
+    }
+   ],
+   "path": [
+    {
+     "at": "window",
+     "size": "close"
+    },
+    {
+     "on": "face",
+     "at": "boat",
+     "size": "close",
+     "dur": 1.0
+    },
+    {
+     "on": "wanted",
+     "at": "wide",
+     "size": "wide",
+     "dur": 2.6
+    },
+    {
+     "on": "why",
+     "at": "bank",
+     "size": "mid",
+     "dur": 2.6
+    }
+   ]
+  },
+  {
+   "lines": [
+    9
+   ],
+   "role": "fact",
+   "scene": "stream",
+   "cast": {
+    "me": {
+     "preset": "girl"
+    }
+   },
+   "start": {
+    "fold": 1,
+    "tear": 1,
+    "drift": 1,
+    "lit": 1
+   },
+   "beats": [
+    {
+     "on": "before",
+     "do": "old_glow",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "bank",
+     "size": "mid"
+    },
+    {
+     "on": "because",
+     "at": "oldboats",
+     "size": "mid",
+     "dur": 1.8
+    },
+    {
+     "on": "before",
+     "at": "oldest",
+     "size": "close",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "lines": [
+    10
+   ],
+   "role": "help",
+   "scene": "stream",
+   "cast": {
+    "me": {
+     "preset": "girl"
+    }
+   },
+   "start": {
+    "fold": 1,
+    "tear": 1,
+    "drift": 1,
+    "lit": 1,
+    "oglow": 1
+   },
+   "beats": [
+    {
+     "on": "wait",
+     "do": "boat_set",
+     "key": true
+    },
+    {
+     "on": "miss",
+     "do": "look_up"
+    }
+   ],
+   "path": [
+    {
+     "at": "oldest",
+     "size": "close"
+    },
+    {
+     "on": "wait",
+     "at": "me",
+     "size": "mid",
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "lines": [
+    11
+   ],
+   "role": "warm",
+   "scene": "stream",
+   "cast": {
+    "me": {
+     "preset": "girl"
+    }
+   },
+   "start": {
+    "fold": 1,
+    "tear": 1,
+    "drift": 1,
+    "lit": 1,
+    "set": 1
+   },
+   "beats": [
+    {
+     "on": "game",
+     "do": "dawn",
+     "key": true
+    },
+    {
+     "on": "that's",
+     "nth": 2,
+     "do": "boat_hold"
+    },
+    {
+     "on": "heart",
+     "do": "light_on"
+    },
+    {
+     "on": "chosen",
+     "do": "open_smile"
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    },
+    {
+     "on": "heart",
+     "at": "me",
+     "size": "close",
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    12
+   ],
+   "role": "warm",
+   "scene": "stream",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 1,
+      "smile": 0.7
+     }
+    }
+   },
+   "start": {
+    "fold": 1,
+    "tear": 1,
+    "drift": 1,
+    "lit": 1,
+    "set": 1,
+    "hold": 1,
+    "dawn": 1
+   },
+   "beats": [
+    {
+     "on": "answered",
+     "do": "cloud_ease",
+     "sound": false
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "close"
+    },
+    {
+     "on": "answered",
+     "at": "peace",
+     "size": "mid",
+     "dur": 4.0,
+     "ease": "settle"
+    }
+   ]
+  }
+ ]
+}

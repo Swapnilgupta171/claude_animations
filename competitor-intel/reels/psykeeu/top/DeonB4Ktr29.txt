@@ -1,0 +1,12 @@
+lang=en dur=69s
+[  0.0] Why can a man break a bone and keep walking, but a small cold makes him act like he's on his
+[  5.8] deathbed? It sounds like a joke, but there's a biological reason behind it. When a man suffers
+[ 11.3] a serious injury, his body releases adrenaline and endorphins, natural chemicals that can
+[ 17.4] temporarily reduce pain. That's why some soldiers have continued fighting despite
+[ 22.6] severe injuries. Their brain prioritizes survival over pain, but here's the twist.
+[ 28.8] Testosterone may also influence how the immune system responds to infections,
+[ 34.5] while estrogen can strengthen certain immune responses. This may help explain why men and women
+[ 42.3] sometimes experience illnesses differently. Some research suggests men can develop more
+[ 49.5] severe symptoms from certain viral infections, so when a man says he's dying from a cold,
+[ 55.9] he might not be exaggerating as much as you think. The truth is, pain from an injury and
+[ 62.6] sickness from an infection trigger very different responses in the body.

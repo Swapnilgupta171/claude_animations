@@ -1,0 +1,765 @@
+{
+ "name": "Earshot pack",
+ "licence": "Earshot renders: MIT tool, sounds usable commercially without credit (project's claim)",
+ "sounds": [
+  {
+   "id": "es-swish-1",
+   "name": "swish 1 (paper/card, seed 1)",
+   "category": "swish",
+   "file": "sounds/es-swish-1.wav",
+   "earshot": {
+    "sound": "paper/card",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.424,
+   "channels": 2,
+   "sync": {
+    "at": 0.15,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-swish-2",
+   "name": "swish 2 (swipe/cloth, seed 1)",
+   "category": "swish",
+   "file": "sounds/es-swish-2.wav",
+   "earshot": {
+    "sound": "swipe/cloth",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.727,
+   "channels": 2,
+   "sync": {
+    "at": 0.149,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-swish-3",
+   "name": "swish 3 (paper/page, seed 1)",
+   "category": "swish",
+   "file": "sounds/es-swish-3.wav",
+   "earshot": {
+    "sound": "paper/page",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.5,
+   "channels": 2,
+   "sync": {
+    "at": 0.19,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-whoosh-1",
+   "name": "whoosh 1 (whoosh/soft, seed 1)",
+   "category": "whoosh",
+   "file": "sounds/es-whoosh-1.wav",
+   "earshot": {
+    "sound": "whoosh/soft",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.375,
+   "channels": 2,
+   "sync": {
+    "at": 0.26,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-whoosh-2",
+   "name": "whoosh 2 (whoosh/sweep, seed 1)",
+   "category": "whoosh",
+   "file": "sounds/es-whoosh-2.wav",
+   "earshot": {
+    "sound": "whoosh/sweep",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.417,
+   "channels": 2,
+   "sync": {
+    "at": 0.314,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-whoosh-3",
+   "name": "whoosh 3 (swoosh/in, seed 1)",
+   "category": "whoosh",
+   "file": "sounds/es-whoosh-3.wav",
+   "earshot": {
+    "sound": "swoosh/in",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.416,
+   "channels": 2,
+   "sync": {
+    "at": 0.145,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-tap-1",
+   "name": "tap 1 (tap/fingertip, seed 1)",
+   "category": "tap",
+   "file": "sounds/es-tap-1.wav",
+   "earshot": {
+    "sound": "tap/fingertip",
+    "seed": 1,
+    "args": [
+     "--events",
+     "1"
+    ]
+   },
+   "duration": 0.428,
+   "channels": 2,
+   "sync": {
+    "at": 0.014,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-tap-2",
+   "name": "tap 2 (knock/soft, seed 1)",
+   "category": "tap",
+   "file": "sounds/es-tap-2.wav",
+   "earshot": {
+    "sound": "knock/soft",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.274,
+   "channels": 2,
+   "sync": {
+    "at": 0.006,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-tap-3",
+   "name": "tap 3 (tap/soft, seed 1)",
+   "category": "tap",
+   "file": "sounds/es-tap-3.wav",
+   "earshot": {
+    "sound": "tap/soft",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.13,
+   "channels": 2,
+   "sync": {
+    "at": 0.006,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-rustle-1",
+   "name": "rustle 1 (cloth/rustle, seed 1)",
+   "category": "rustle",
+   "file": "sounds/es-rustle-1.wav",
+   "earshot": {
+    "sound": "cloth/rustle",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.698,
+   "channels": 2,
+   "sync": {
+    "at": 0.213,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-rustle-2",
+   "name": "rustle 2 (paper/page, seed 2)",
+   "category": "rustle",
+   "file": "sounds/es-rustle-2.wav",
+   "earshot": {
+    "sound": "paper/page",
+    "seed": 2,
+    "args": []
+   },
+   "duration": 0.525,
+   "channels": 2,
+   "sync": {
+    "at": 0.287,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-rustle-3",
+   "name": "rustle 3 (swipe/glide, seed 1)",
+   "category": "rustle",
+   "file": "sounds/es-rustle-3.wav",
+   "earshot": {
+    "sound": "swipe/glide",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.674,
+   "channels": 2,
+   "sync": {
+    "at": 0.186,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-thud-1",
+   "name": "thud 1 (thump/soft, seed 1)",
+   "category": "thud",
+   "file": "sounds/es-thud-1.wav",
+   "earshot": {
+    "sound": "thump/soft",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.086,
+   "channels": 2,
+   "sync": {
+    "at": 0.016,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-thud-2",
+   "name": "thud 2 (hurt/thud, seed 1)",
+   "category": "thud",
+   "file": "sounds/es-thud-2.wav",
+   "earshot": {
+    "sound": "hurt/thud",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.405,
+   "channels": 2,
+   "sync": {
+    "at": 0.012,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-thud-3",
+   "name": "thud 3 (book/close, seed 1)",
+   "category": "thud",
+   "file": "sounds/es-thud-3.wav",
+   "earshot": {
+    "sound": "book/close",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.4,
+   "channels": 2,
+   "sync": {
+    "at": 0.127,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-snip-1",
+   "name": "snip 1 (scissors/cut, seed 1)",
+   "category": "snip",
+   "file": "sounds/es-snip-1.wav",
+   "earshot": {
+    "sound": "scissors/cut",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 1.359,
+   "channels": 2,
+   "sync": {
+    "at": 0.004,
+    "meets": "onset",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-snip-2",
+   "name": "snip 2 (scissors/cut, seed 2)",
+   "category": "snip",
+   "file": "sounds/es-snip-2.wav",
+   "earshot": {
+    "sound": "scissors/cut",
+    "seed": 2,
+    "args": []
+   },
+   "duration": 1.391,
+   "channels": 2,
+   "sync": {
+    "at": 0.0,
+    "meets": "onset",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-snip-3",
+   "name": "snip 3 (scissors/cut, seed 3)",
+   "category": "snip",
+   "file": "sounds/es-snip-3.wav",
+   "earshot": {
+    "sound": "scissors/cut",
+    "seed": 3,
+    "args": []
+   },
+   "duration": 1.334,
+   "channels": 2,
+   "sync": {
+    "at": 0.017,
+    "meets": "onset",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-snap-1",
+   "name": "snap 1 (snap/finger, seed 1)",
+   "category": "snap",
+   "file": "sounds/es-snap-1.wav",
+   "earshot": {
+    "sound": "snap/finger",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.164,
+   "channels": 2,
+   "sync": {
+    "at": 0.016,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-snap-2",
+   "name": "snap 2 (knock/snap, seed 1)",
+   "category": "snap",
+   "file": "sounds/es-snap-2.wav",
+   "earshot": {
+    "sound": "knock/snap",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.131,
+   "channels": 2,
+   "sync": {
+    "at": 0.041,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-snap-3",
+   "name": "snap 3 (paper/card, seed 2)",
+   "category": "snap",
+   "file": "sounds/es-snap-3.wav",
+   "earshot": {
+    "sound": "paper/card",
+    "seed": 2,
+    "args": []
+   },
+   "duration": 0.394,
+   "channels": 2,
+   "sync": {
+    "at": 0.138,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-woodblock-1",
+   "name": "woodblock 1 (knock/desk, seed 1)",
+   "category": "woodblock",
+   "file": "sounds/es-woodblock-1.wav",
+   "earshot": {
+    "sound": "knock/desk",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.237,
+   "channels": 2,
+   "sync": {
+    "at": 0.026,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-woodblock-2",
+   "name": "woodblock 2 (tock/wood, seed 1)",
+   "category": "woodblock",
+   "file": "sounds/es-woodblock-2.wav",
+   "earshot": {
+    "sound": "tock/wood",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.212,
+   "channels": 2,
+   "sync": {
+    "at": 0.001,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-woodblock-3",
+   "name": "woodblock 3 (knock/soft, seed 2)",
+   "category": "woodblock",
+   "file": "sounds/es-woodblock-3.wav",
+   "earshot": {
+    "sound": "knock/soft",
+    "seed": 2,
+    "args": []
+   },
+   "duration": 0.261,
+   "channels": 2,
+   "sync": {
+    "at": 0.002,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-gong-1",
+   "name": "gong 1 (gong/hit, seed 1)",
+   "category": "gong",
+   "file": "sounds/es-gong-1.wav",
+   "earshot": {
+    "sound": "gong/hit",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 7.009,
+   "channels": 2,
+   "sync": {
+    "at": 0.3,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-gong-2",
+   "name": "gong 2 (gong/hit, seed 2)",
+   "category": "gong",
+   "file": "sounds/es-gong-2.wav",
+   "earshot": {
+    "sound": "gong/hit",
+    "seed": 2,
+    "args": []
+   },
+   "duration": 6.999,
+   "channels": 2,
+   "sync": {
+    "at": 0.336,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-gong-3",
+   "name": "gong 3 (gong/hit, seed 3)",
+   "category": "gong",
+   "file": "sounds/es-gong-3.wav",
+   "earshot": {
+    "sound": "gong/hit",
+    "seed": 3,
+    "args": []
+   },
+   "duration": 6.994,
+   "channels": 2,
+   "sync": {
+    "at": 0.366,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-heartbeat-1",
+   "name": "heartbeat 1 (heart/beat, seed 1)",
+   "category": "heartbeat",
+   "file": "sounds/es-heartbeat-1.wav",
+   "earshot": {
+    "sound": "heart/beat",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.8,
+   "channels": 2,
+   "sync": {
+    "at": 0.0,
+    "meets": "onset",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-heartbeat-2",
+   "name": "heartbeat 2 (heart/beat, seed 2)",
+   "category": "heartbeat",
+   "file": "sounds/es-heartbeat-2.wav",
+   "earshot": {
+    "sound": "heart/beat",
+    "seed": 2,
+    "args": []
+   },
+   "duration": 0.8,
+   "channels": 2,
+   "sync": {
+    "at": 0.0,
+    "meets": "onset",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-heartbeat-3",
+   "name": "heartbeat 3 (heart/beat, seed 3)",
+   "category": "heartbeat",
+   "file": "sounds/es-heartbeat-3.wav",
+   "earshot": {
+    "sound": "heart/beat",
+    "seed": 3,
+    "args": []
+   },
+   "duration": 0.8,
+   "channels": 2,
+   "sync": {
+    "at": 0.0,
+    "meets": "onset",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-softriser-1",
+   "name": "softriser 1 (rise/breath, seed 1)",
+   "category": "softriser",
+   "file": "sounds/es-softriser-1.wav",
+   "earshot": {
+    "sound": "rise/breath",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 1.5,
+   "channels": 2,
+   "sync": {
+    "at": 1.454,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-softriser-2",
+   "name": "softriser 2 (riser/tone, seed 1)",
+   "category": "softriser",
+   "file": "sounds/es-softriser-2.wav",
+   "earshot": {
+    "sound": "riser/tone",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 3.55,
+   "channels": 2,
+   "sync": {
+    "at": 2.238,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-softriser-3",
+   "name": "softriser 3 (rise/reverse, seed 1)",
+   "category": "softriser",
+   "file": "sounds/es-softriser-3.wav",
+   "earshot": {
+    "sound": "rise/reverse",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 1.489,
+   "channels": 2,
+   "sync": {
+    "at": 1.47,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-riser-1",
+   "name": "riser 1 (riser/air, seed 1)",
+   "category": "riser",
+   "file": "sounds/es-riser-1.wav",
+   "earshot": {
+    "sound": "riser/air",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 2.4,
+   "channels": 2,
+   "sync": {
+    "at": 2.393,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-riser-2",
+   "name": "riser 2 (riser/build, seed 1)",
+   "category": "riser",
+   "file": "sounds/es-riser-2.wav",
+   "earshot": {
+    "sound": "riser/build",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 1.699,
+   "channels": 2,
+   "sync": {
+    "at": 1.155,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-riser-3",
+   "name": "riser 3 (rise/tension, seed 1)",
+   "category": "riser",
+   "file": "sounds/es-riser-3.wav",
+   "earshot": {
+    "sound": "rise/tension",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 4.014,
+   "channels": 2,
+   "sync": {
+    "at": 2.874,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-subdrop-1",
+   "name": "subdrop 1 (sub_drop/long, seed 1)",
+   "category": "subdrop",
+   "file": "sounds/es-subdrop-1.wav",
+   "earshot": {
+    "sound": "sub_drop/long",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 2.061,
+   "channels": 2,
+   "sync": {
+    "at": 0.205,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-subdrop-2",
+   "name": "subdrop 2 (sub_drop/pro, seed 1)",
+   "category": "subdrop",
+   "file": "sounds/es-subdrop-2.wav",
+   "earshot": {
+    "sound": "sub_drop/pro",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 1.92,
+   "channels": 2,
+   "sync": {
+    "at": 0.415,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-subdrop-3",
+   "name": "subdrop 3 (fall/sub, seed 1)",
+   "category": "subdrop",
+   "file": "sounds/es-subdrop-3.wav",
+   "earshot": {
+    "sound": "fall/sub",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 1.65,
+   "channels": 2,
+   "sync": {
+    "at": 0.079,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-glitch-1",
+   "name": "glitch 1 (glitch/short, seed 1)",
+   "category": "glitch",
+   "file": "sounds/es-glitch-1.wav",
+   "earshot": {
+    "sound": "glitch/short",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.312,
+   "channels": 2,
+   "sync": {
+    "at": 0.023,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-glitch-2",
+   "name": "glitch 2 (glitch/hit, seed 1)",
+   "category": "glitch",
+   "file": "sounds/es-glitch-2.wav",
+   "earshot": {
+    "sound": "glitch/hit",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.34,
+   "channels": 2,
+   "sync": {
+    "at": 0.186,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  },
+  {
+   "id": "es-glitch-3",
+   "name": "glitch 3 (glitch/data, seed 1)",
+   "category": "glitch",
+   "file": "sounds/es-glitch-3.wav",
+   "earshot": {
+    "sound": "glitch/data",
+    "seed": 1,
+    "args": []
+   },
+   "duration": 0.49,
+   "channels": 2,
+   "sync": {
+    "at": 0.336,
+    "meets": "peak",
+    "how": "Earshot-reported onset/peak time"
+   }
+  }
+ ]
+}

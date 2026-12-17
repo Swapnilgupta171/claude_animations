@@ -68,8 +68,9 @@ Source: `D:\cluade-animations\research\motion-fundamentals\FUNDAMENTALS.md` (nin
 - **Hook card:** `"hook_card": "YOU'RE NOT | STAYING FOR *THEM"` in script.json puts the claim on a big paper card from frame 0 for `hook_card_t` seconds (default 2.2). Use it on every reel: 3-5 words, the claim, never a filler like "THERE'S A".
 - **Per-shot caption height:** `"capY": 1560` on a shot moves the caption band (1250-1560) off a low face.
 - **Voice per line:** each line may carry `"speed"` (0.85-1.1) and `"vol"` (0.3-1.0); slow and soft on tender lines, pauses 0.6-0.8 s before the re-hook and the payoff (SCRIPT-PLAYBOOK §9).
-- **Sound:** real CC0 samples (studio/sfx/wyzowl) replace the synthesized foley, the bell is now a soft piano note, and cues are thinned to about one per second. If a beat's sound is wrong for the moment, add `"sound": false` to that beat.
+- **Sound:** the Earshot pack (sfx/earshot: code-rendered sounds, free for commercial use, 3 variants per cue, real heartbeat) is the default since 2026-12-04; `"sfx": "wyzowl"` in script.json uses the old CC0 kit, `"sfx": "synth"` the synthesized set. The bell is a soft piano note, and cues are thinned to about one per second. If a beat's sound is wrong for the moment, add `"sound": false` to that beat.
 - **Music (2026-11-22, owner feedback: "music too quiet, use sad/emotional music"):** `"music": "sad"` is a minor-key felt piano + soft strings bed; `"music": "file:<track.mp3>"` plays a downloaded track from `studio/music/` (looped, faded; optional `"music_start"` seconds). `"music_db"` sets the bed level under the voice (default -23; Felt Sense now uses **-17**) and `"music_duck"` how far it dips under the voice (default 0.65; Felt Sense uses **0.45**). The `*_voice-only.mp4` cut always drops the music.
+- **Retention arc (2026-12-05, default on):** with `"reveal"` set, the mixer lifts the music toward the reveal, cuts it to silence for `"reveal_drop"` seconds (0.8) right before the reveal line, plays a soft Earshot riser into that silence and brings the music back softer for the ending. Options: `"riser_variant"` 1-3, `"riser_db"` (-12), `"riser": false`, `"music_arc": false`. Rules: SCRIPT-RULES.md "Retention editing".
 - **Render** is chunked (tools/render_chunks.py): a Chrome crash costs one 6 s chunk, which is retried; rerunning `--from render` resumes from the finished chunks.
 
 ## script.json rules
@@ -372,3 +373,16 @@ A body beat is a great **key beat**: `{ "on": "heavy", "do": "slump", "key": tru
 All three are kit 3 (since 2026-11-13): `role` on every shot, no cameras, a core picture shown cold and warm, and body beats (`lean_in`, `slump`).
 `studio/projects/2026-11-13_social-hangover/` is a fourth good model, with its `plan.md` picture plan.
 `studio/projects/2026-11-13_social-hangover-v2/` is the same reel re-cut with symbols, chapter notes and the `stage` scene (the battery callback runs through it).
+
+## December 2026 additions (RM_december batch, 2026-12-06)
+script.json options, all off by default:
+- `"caption_font": "Georgia"`: font for the caption, hook card, banner and cards. Any font on this PC by name. Tested: Fraunces (default), Georgia, Segoe Print, Candara (also fine: Constantia, Bookman Old Style). Change it every 5 reels.
+- `"banner": "READ THE CAPTION"`: red pill with a bouncing down arrow at the top for the whole reel (Type B).
+- `"cards_at": 9`: from that line on, the scene dims and 4 numbered face-down cards are dealt in (Type B ending). Lint then allows a last shot that is not "warm", and a `"format": "short"` reel may have 10 lines.
+- `"sfx_soft": true`: editing sounds become harp, bell, chime and paper (sfx/pixabay), 13-18 dB under the voice.
+- `"music_norm": "rms"`: level a downloaded music file by average loudness (use with `"music_db": -5`, `"music_duck": 0.3`).
+- `"finish": {"look": "pain", "calm_from": 12}`: used by `tools/finish.py` after render (see below).
+
+After render: `python ../../engine-lab/tools/finish.py .` makes `renders/<name>_final.mp4` = vignette + the hook emotion's look and
+ambience (pain, fear, validation, aspiration; owner-approved recipes in projects/RM_december/fx-test) and, from `calm_from`, the
+calm close look. Without "finish" it adds only the vignette. It uses the current data/mix.wav, so a remix needs no re-render. Post the _final file.

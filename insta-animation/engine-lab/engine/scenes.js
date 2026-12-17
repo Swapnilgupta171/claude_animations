@@ -4,8 +4,8 @@
 //   focus(S) → [x, y] where push-ins and iris transitions aim, draw(t, S).
 // S = shot state: S.v(who, name, default) value now · S.look(who) cast look · S.pose(who) person() pose
 //     S.opt(name, default) template option from the shot · S.clouds(who, x, y, s) · S.has(who)
-import { ctx, setCtx, W, H, TAU, clamp, lerp, rnd, eo, eio, eob, plane, pOf, CAM, haze } from './core/lib.js';
-import { P, sheet, closedSmooth, softSpot, mix, shade, circlePath, ribbon, smoothTo, wallSpan } from './core/paper.js';
+import { ctx, setCtx, W, H, TAU, clamp, lerp, rnd, eo, eio, eob, plane, pOf, CAM, haze, seg } from './core/lib.js';
+import { P, sheet, closedSmooth, softSpot, mix, shade, circlePath, ribbon, smoothTo, wallSpan, shadowRGBA } from './core/paper.js';
 import { wall, branch, person, fallingLeaves, dust, heart, disc, birds, foliageBand, frost } from './core/kit.js';
 import { thread, innerLight, moodCloud, boundaryRing, insetWindow, windowFrame, lamp, table, mug, phone, plant, cafeSet, librarySet, classroomSet, bedroomSet, floor,
   scar, crackedHeart, rainField, books, umbrella, balance, magnifier, benchBack, benchFront, streetLamp } from './core/intuition.js';
@@ -1295,5 +1295,269 @@ SCENES.kidhome = {
       person(380, 1060, 0.85, t, { ...S.look('me'), ...S.pose('me') });
     });
     if (shut > 0.6) { ctx.globalAlpha = (shut - 0.6) * 0.6; ctx.fillStyle = shade(P.wallDeep, -0.5); ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+  }
+};
+
+// ───────── WORLD stream (lab, 2026-12-11, projects/O_never_texts_first): paper boats on a night stream ─────────
+// Her bank on the left (Wren sits at its right end, old paper boats beached in the reeds below), open water to the right,
+// a far bank with one small house whose window can light up. Dawn turns the sky and water gold.
+const STREAM = { W: 3200, hz: 1000, bankTop: 1350, shore: 1548, meX: 1280, meY: 1030, lap: [1440, 1258], ground: [1110, 1336], chest: [1350, 1150], win: [2200, 862] };
+const OLD_BOATS = [[170, 1522, -0.2, 1], [335, 1534, 0.12, 2], [505, 1516, -0.07, 3], [665, 1532, 0.15, 1], [830, 1518, -0.11, 2], [990, 1530, 0.06, 3]];
+
+/** The new boat's place now: in her lap, set down on the bank (set), or held to her chest (hold). */
+function streamBoatAt(S) {
+  const set = eio(clamp(S.v('scene', 'set', 0))), hold = eio(clamp(S.v('scene', 'hold', 0)));
+  let x = lerp(STREAM.lap[0], STREAM.ground[0], set), y = lerp(STREAM.lap[1], STREAM.ground[1], set);
+  return [lerp(x, STREAM.chest[0], hold), lerp(y, STREAM.chest[1], hold)];
+}
+
+/** A paper boat, or the open note it is folded from. o: fold 0 (open note) → 1 (boat), flip 0 → 1 (turned face down),
+ *  tear (the "hey" corner is gone), creases 0-4 (read again and again), color, alpha, stain (an old, water-stained boat). */
+function paperBoat(x, y, s, t, o = {}) {
+  const fold = clamp(o.fold ?? 1), flip = clamp(o.flip ?? 0), base = o.color || P.cream;
+  const fy = Math.cos(Math.PI * eio(flip)), sy = Math.sign(fy || 1) * Math.max(0.06, Math.abs(fy));
+  ctx.save(); ctx.translate(x, y); ctx.rotate(o.rot || 0); ctx.scale(s, s * sy);
+  const a0 = o.alpha ?? 1, under = fy < 0;
+  if (fold < 0.99) {   // the open note
+    const k = 1 - eio(fold), w = lerp(110, 250, k), h = lerp(56, 168, k), tear = clamp(o.tear ?? 0) > 0.5;
+    const L = -w / 2, T = -h / 2 - 20;
+    const pts = tear
+      ? [[L + 78, T], [L + w, T], [L + w, T + h], [L, T + h], [L, T + 58], [L + 14, T + 50], [L + 26, T + 55], [L + 38, T + 34], [L + 52, T + 30], [L + 60, T + 12], [L + 70, T + 8]]
+      : [[L, T], [L + w, T], [L + w, T + h], [L, T + h]];
+    sheet(poly(pts), shade(base, 0.04), { z: 0.66, seed: 1711, tex: 'paper', grain: 0.5, rim: 0.7, alpha: a0 * clamp(k * 1.4) });
+    if (k > 0.55) {
+      const ta = a0 * clamp((k - 0.55) / 0.3);
+      ctx.save(); ctx.globalAlpha *= ta;
+      ctx.strokeStyle = mix(base, P.wallDeep, 0.18); ctx.lineWidth = 1.4;   // faint ruled lines
+      for (let r = 0; r < 4; r++) { ctx.beginPath(); ctx.moveTo(L + 16, T + 44 + r * 34); ctx.lineTo(L + w - 16, T + 44 + r * 34); ctx.stroke(); }
+      ctx.fillStyle = mix(P.wallDeep, '#1C2430', 0.55); ctx.font = "400 30px 'Instrument Serif'";
+      if (!tear) ctx.fillText('hey,', L + 20, T + 40);
+      ctx.fillText('how was your day?', L + 20, T + 76);
+      const cr = clamp(o.creases ?? 0, 0, 4);   // read again and again: creases and a thumb along the line
+      ctx.strokeStyle = shadowRGBA(0.22); ctx.lineWidth = 1.2;
+      for (let c = 0; c < Math.floor(cr); c++) { ctx.beginPath(); ctx.moveTo(L + 30 + c * 52, T + 6); ctx.lineTo(L + 44 + c * 50, T + h - 6); ctx.stroke(); }
+      if (cr > 0.02 && cr < 3.98) { const u = cr % 1; sheet(closedSmooth([[L + 24 + u * (w - 70), T + 82], [L + 56 + u * (w - 70), T + 80], [L + 60 + u * (w - 70), T + 112], [L + 22 + u * (w - 70), T + 114]]), P.skin, { z: 0.7, seed: 1712, grain: 0.3 }); }
+      ctx.restore();
+    }
+  }
+  if (fold > 0.01) {   // the boat
+    const k = eio(fold), g = lerp(0.7, 1, k), aa = a0 * clamp(k * 1.3);
+    ctx.save(); ctx.scale(g, g);
+    const hull = poly([[-108, 0], [108, 0], [72, 50], [-72, 50]]), sail = poly([[-64, 2], [0, -94], [64, 2]]);
+    if (under) {   // face down: only the hull's flat bottom shows, darker
+      sheet(poly([[-108, 0], [108, 0], [80, 34], [-80, 34]]), shade(base, -0.22), { z: 0.66, seed: 1713, tex: 'paper', grain: 0.5, rim: 0.6, alpha: aa });
+    } else {
+      sheet(sail, base, { z: 0.66, seed: 1714, tex: 'paper', grain: 0.5, rim: 0.8, alpha: aa });
+      sheet(poly([[0, -94], [64, 2], [10, 2]]), shade(base, -0.08), { z: 0.665, seed: 1715, tex: 'paper', grain: 0.4, rim: 0.3, alpha: aa });   // the shaded fold
+      sheet(hull, shade(base, -0.05), { z: 0.67, seed: 1716, tex: 'paper', grain: 0.5, rim: 0.8, alpha: aa });
+      ctx.save(); ctx.globalAlpha *= aa * 0.35; ctx.strokeStyle = shadowRGBA(0.6); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(0, -90); ctx.lineTo(0, 48); ctx.stroke(); ctx.restore();
+      if (o.stain) { ctx.save(); ctx.clip(hull); ctx.globalAlpha *= aa; softSpot(-30, 52, 70, shade(base, -0.35), 0.45); softSpot(50, 48, 50, shade(base, -0.3), 0.35); ctx.restore(); }
+    }
+    ctx.restore();
+  }
+  ctx.restore();
+}
+/** Her two hands at the sides of the boat (k = how visible). */
+function boatHands(x, y, k) {
+  if (k <= 0.02) return;
+  for (const sx of [-1, 1]) sheet(closedSmooth([[x + sx * 96, y - 10], [x + sx * 128, y - 22], [x + sx * 140, y + 18], [x + sx * 104, y + 34]]), P.skin, { z: 0.7, seed: 1720 + sx, grain: 0.35, alpha: k });
+}
+/** A band of reeds along y = base, swaying. */
+function reeds(x0, x1, base, t, n, seed, hMin, hMax, col, z) {
+  for (let i = 0; i < n; i++) {
+    const x = x0 + (x1 - x0) * (i + rnd(seed + i) * 0.85) / n, h = lerp(hMin, hMax, rnd(seed + i * 3)), sw = Math.sin(t * 0.8 + i * 1.7) * h * 0.035, b = base + rnd(seed + i * 7) * 22;
+    sheet(ribbon([[x, b], [x + sw * 0.4, b - h * 0.5], [x + sw, b - h]], (u) => lerp(13, 2, u)), col, { z, seed: seed + i, rim: 0.6, grain: 0.5 });
+    if (rnd(seed + i * 11) > 0.62) sheet(closedSmooth([[x + sw - 7, b - h * 0.86], [x + sw + 7, b - h * 0.86], [x + sw + 8, b - h * 0.66], [x + sw - 8, b - h * 0.66]]), shade(P.earth, -0.25), { z: z + 0.01, seed: seed + i + 50, grain: 0.6 });
+  }
+}
+
+SCENES.stream = {
+  desc: 'WORLD (lab): a night stream. HER BANK on the left: ME sits at its right end with a paper boat (or the open note) in her lap; old paper boats lie beached in the reeds along her shore (left). Open water to the right, and the FAR BANK with one small house whose window can light up. Dawn turns sky and water gold. Use with "direction": "world" and a "path".',
+  slots: { me: 'sits on the bank (facing right, toward the water)' },
+  options: {},
+  beats: ['boat_fold', 'boat_open', 'reread', 'tear_hey', 'window_lit', 'boat_flip', 'boat_unflip', 'boat_set', 'boat_hold', 'dawn', 'old_glow'],
+  world: [STREAM.W, 1920],
+  focus: () => [1740, 1100],
+  points: (S) => {
+    const b = S ? streamBoatAt(S) : STREAM.lap, dr = S ? clamp(S.v('scene', 'drift', 0)) : 0;
+    return { boat: [b[0], b[1] - 30], note: [b[0], b[1] - 30], window: STREAM.win, house: [2200, 900], farbank: [2300, 960], water: [1900, 1250],
+      drift: [lerp(1750, 2350, dr), lerp(1560, 1200, dr)], oldboats: [580, 1500], oldest: [170, 1500], ground: [STREAM.ground[0], STREAM.ground[1] - 30], bank: [1000, 1280], wide: [1740, 1080], peace: [1560, 1080] };
+  },
+  draw(t, S) {
+    const was = CAM.depth; CAM.depth = 1;
+    try {
+      const Wd = STREAM.W, hz = STREAM.hz, dawn = eio(clamp(S.v('scene', 'dawn', 0))), lit = clamp(S.v('scene', 'lit', 0)), oglow = clamp(S.v('scene', 'oglow', 0));
+      const night = shade(P.wallDeep, -0.42), dawnSky = mix('#F4C58C', P.cream, 0.3);
+      // ── sky ──
+      ctx.fillStyle = mix(night, dawnSky, dawn); ctx.fillRect(-200, -200, Wd + 400, hz + 300);
+      const sg = ctx.createLinearGradient(0, hz - 700, 0, hz); sg.addColorStop(0, 'rgba(255,236,214,0)'); sg.addColorStop(1, `rgba(255,226,190,${0.12 + 0.35 * dawn})`);
+      ctx.fillStyle = sg; ctx.fillRect(-200, hz - 700, Wd + 400, 700);
+      par(0.4, () => {
+        if (dawn < 0.95) { for (let i = 0; i < 70; i++) { const sx = rnd(i * 3 + 1) * (Wd + 400) - 200, sy = rnd(i * 5 + 2) * (hz - 260); ctx.globalAlpha = (1 - dawn) * (0.35 + 0.5 * rnd(i + 9)) * (0.8 + 0.2 * Math.sin(t * 1.3 + i)); ctx.fillStyle = '#FFF4E0'; ctx.beginPath(); ctx.arc(sx, sy, 1.6 + rnd(i + 4) * 2.2, 0, TAU); ctx.fill(); }
+          ctx.globalAlpha = 1 - dawn; softSpot(760, 300, 150, '#FFF0D8', 0.35); sheet(circlePath(760, 300, 46), '#FFF2E2', { z: 0.1, seed: 1730, grain: 0.3, rim: 0, alpha: 1 - dawn }); ctx.globalAlpha = 1; }
+      });
+      if (dawn > 0.02) { const sunY = lerp(hz + 80, hz - 260, dawn); softSpot(1880, sunY, 900, '#FFD49A', 0.75 * dawn); sheet(circlePath(1880, sunY, 70), '#FFE6BC', { z: 0.1, seed: 1731, rim: 0, grain: 0.2, alpha: dawn }); }   // the sun rises over the open water, between her and the house
+      // ── the far bank: low hills, trees, one small house (no parallax: the camera lands on its window) ──
+      {
+        const hill = mix(shade(P.wallDeep, -0.3), mix(P.wall, '#D9925A', 0.45), dawn * 0.7);
+        sheet(closedSmooth([[-200, hz + 6], [300, hz - 40], [900, hz - 20], [1500, hz - 55], [2050, hz - 30], [2050, hz + 20], [-200, hz + 20]]), mix(hill, P.cream, 0.18), { z: 0.12, seed: 1732, rim: 0.5 });
+        sheet(closedSmooth([[1950, hz + 12], [2080, hz - 90], [2300, hz - 150], [2650, hz - 165], [3050, hz - 120], [3500, hz - 60], [3500, hz + 24], [1950, hz + 24]]), hill, { z: 0.15, seed: 1733, rim: 0.6 });
+        for (const [tx, ts] of [[1990, 0.8], [2400, 1.0], [2540, 0.8], [3080, 1.1], [3190, 0.85]]) { sheet(ribbon([[tx, hz - 60], [tx, hz - 60 - 120 * ts]], 12), shade(hill, -0.25), { z: 0.16, seed: 1734 + tx }); sheet(closedSmooth([[tx - 70 * ts, hz - 140 * ts], [tx, hz - 290 * ts], [tx + 70 * ts, hz - 140 * ts], [tx, hz - 110 * ts]]), shade(hill, -0.12), { z: 0.17, seed: 1735 + tx, rim: 0.6 }); }
+        const hx = 2130, hy = hz - 150;
+        sheet(rrect(hx, hy - 150, 150, 150, 4), mix(shade(P.wallDeep, -0.15), mix(P.cream, '#E7B07A', 0.4), dawn * 0.7), { z: 0.18, seed: 1736 });
+        sheet(poly([[hx - 22, hy - 146], [hx + 75, hy - 230], [hx + 172, hy - 146]]), shade(hill, -0.3), { z: 0.19, seed: 1737 });
+        const [wx, wy] = STREAM.win;
+        if (lit > 0.02) softSpot(wx, wy, 190, '#FFD08A', 0.55 * lit);
+        sheet(rrect(wx - 26, wy - 30, 52, 60, 3), mix(shade(P.wallDeep, -0.5), '#FFD58F', lit), { z: 0.2, seed: 1738, rim: 0.4, grain: 0.3 });
+        sheet(ribbon([[wx, wy - 30], [wx, wy + 30]], 4), shade(P.wallDeep, -0.35), { z: 0.21, seed: 1739, rim: 0 });
+      }
+      // ── water ──
+      const deep = mix(shade(P.leaf[0], -0.3), '#B9773E', dawn * 0.5), lite = mix(shade(P.leaf[1], -0.08), '#F3C37A', dawn * 0.75);
+      ctx.fillStyle = deep; ctx.fillRect(-200, hz, Wd + 400, H + 120 - hz);
+      for (let i = 0; i < 11; i++) {
+        const y = hz + 10 + i * 22 + i * i * 6, amp = 2 + i * 1.6, sp = 0.35 + i * 0.05, pts = [];
+        for (let x = -240; x <= Wd + 240; x += 160) pts.push([x, y + Math.sin(x * 0.0045 + t * sp + i * 1.3) * amp]);
+        sheet(ribbon(pts, 3 + i * 1.6), lite, { z: 0.2, seed: 1740 + i, rim: 0, alpha: 0.16 + 0.025 * i, noShadow: true });
+      }
+      if (lit > 0.02) for (let j = 0; j < 9; j++) { const yy = hz + 16 + j * 34, ww = 26 + j * 6, ox = Math.sin(t * 1.1 + j * 1.9) * (6 + j * 2); ctx.globalAlpha = lit * (0.5 - j * 0.04); ctx.fillStyle = '#FFD58F'; ctx.fillRect(STREAM.win[0] - ww / 2 + ox, yy, ww, 7); ctx.globalAlpha = 1; }
+      if (dawn > 0.02) for (let j = 0; j < 12; j++) { const yy = hz + 12 + j * 40, ww = 120 + j * 30, ox = Math.sin(t * 0.9 + j * 1.4) * (10 + j * 3); ctx.globalAlpha = dawn * (0.45 - j * 0.03); ctx.fillStyle = '#FFE1A8'; ctx.fillRect(1880 - ww / 2 + ox, yy, ww, 9); ctx.globalAlpha = 1; }
+      par(0.6, () => { for (let m = 0; m < 4; m++) { const off = ((t * (6 + m * 3) + m * 500) % 900) - 450, y = hz - 50 + m * 34; sheet(ribbon([[-300 + off, y], [1200 + off, y - 12], [2600 + off, y + 8], [3700 + off, y - 6]], 26 + m * 8), P.cream, { z: 0.22, seed: 1760 + m, rim: 0, alpha: (0.1 + 0.03 * m) * (1 - 0.75 * dawn), noShadow: true }); } });
+      // ── her bank ──
+      const earth = mix(shade(P.earth, -0.35), shade(P.wallDeep, -0.2), 0.4), grass = mix(shade(P.leaf[0], -0.15), mix(P.leaf[2], '#C9A55A', 0.4), dawn * 0.6);
+      const bankPath = closedSmooth([[-260, STREAM.bankTop + 6], [380, STREAM.bankTop - 14], [880, STREAM.bankTop + 4], [1300, STREAM.bankTop - 6], [1570, STREAM.bankTop + 30], [1680, STREAM.shore - 40], [1750, STREAM.shore + 14], [-260, STREAM.shore + 14]]);
+      sheet(bankPath, earth, { z: 0.4, seed: 1770, rim: 1.0 });
+      reeds(-200, 1150, STREAM.bankTop + 10, t, 26, 1780, 60, 170, mix(grass, P.cream, 0.08), 0.42);
+      // the old boats, beached along her shore (the oldest catches the warm light at the reveal)
+      if (oglow > 0.02) softSpot(OLD_BOATS[0][0], OLD_BOATS[0][1] - 30, 300, '#FFD9A0', 0.6 * oglow);
+      OLD_BOATS.forEach(([ox, oy, rot, li], i) => paperBoat(ox, oy, 0.62, t, { color: mix(P.cream, P.leaf[li], 0.32 + 0.05 * i), rot, stain: true, alpha: 0.9 - i * 0.03 }));
+      // ── Wren on the bank, facing the water ──
+      S.body('me', STREAM.meX, STREAM.bankTop, 1, () => {
+        ctx.save(); ctx.beginPath(); ctx.rect(-600, -600, STREAM.W + 1200, STREAM.bankTop + 610); ctx.clip();   // she sits: nothing below the bank top
+        person(STREAM.meX, STREAM.meY, 0.8, t, { ...S.look('me'), ...S.pose('me') });
+        ctx.restore();
+        const li = S.v('me', 'light', 0); if (li > 0.02) innerLight(STREAM.meX + 50, 1086, 16, t, li);
+      });
+      sheet(ribbon([[1100, STREAM.bankTop - 2], [1350, STREAM.bankTop - 10], [1570, STREAM.bankTop + 20]], 46), grass, { z: 0.5, seed: 1790, rim: 0.8 });   // grass lip over her hips
+      sheet(closedSmooth([[1210, 1296], [1430, 1284], [1525, 1300], [1540, 1342], [1220, 1356]]), shade(P.coat, -0.14), { z: 0.55, seed: 1791 });   // her knees
+      sheet(closedSmooth([[1495, 1304], [1548, 1312], [1588, 1432], [1540, 1446]]), shade(P.coat, -0.2), { z: 0.54, seed: 1792 });   // shins over the edge
+      // ── the new boat ──
+      const [bx, by] = streamBoatAt(S), set = clamp(S.v('scene', 'set', 0)), tear = S.v('scene', 'tear', 0);
+      paperBoat(bx, by, 1.0, t, { fold: S.v('scene', 'fold', 1), flip: S.v('scene', 'flip', 0), tear, creases: S.v('scene', 'reread', 0) });
+      boatHands(bx, by, 1 - clamp(set * 2));
+      // the torn "hey," drifts off on the water
+      const dr = clamp(S.v('scene', 'drift', 0));
+      if (tear > 0.05 && dr < 0.995) {
+        const fall = eio(seg(dr, 0, 0.18)), on = seg(dr, 0.18, 1);
+        const x = fall < 1 ? lerp(STREAM.lap[0] - 90, 1750, fall) : lerp(1750, 2350, on), y = fall < 1 ? lerp(STREAM.lap[1] - 70, 1565, fall) : lerp(1565, 1200, on) + Math.sin(t * 2.2) * 5;
+        const sc = lerp(1, 0.45, on), al = 1 - seg(dr, 0.82, 1);
+        ctx.save(); ctx.translate(x, y); ctx.rotate(-0.2 + Math.sin(t * 1.6) * 0.12 * on); ctx.scale(sc, sc);
+        sheet(poly([[-36, -26], [30, -28], [38, -6], [24, 4], [32, 22], [-34, 24]]), shade(P.cream, 0.04), { z: 0.6, seed: 1793, tex: 'paper', grain: 0.4, rim: 0.6, alpha: al });
+        ctx.globalAlpha = al; ctx.fillStyle = mix(P.wallDeep, '#1C2430', 0.55); ctx.font = "400 26px 'Instrument Serif'"; ctx.fillText('hey,', -26, 8);
+        ctx.restore();
+      }
+      // ── NEAR: the water in front, reeds that pass the lens ──
+      par(1.25, () => {
+        reeds(-300, 1850, 1640, t, 30, 1800, 160, 360, shade(grass, -0.2), 0.9);
+        reeds(2700, 3500, 1700, t, 7, 1840, 200, 420, shade(grass, -0.25), 0.92);
+      });
+    } finally { CAM.depth = was; }
+  }
+};
+
+// ───────── monster (lab, 2026-12-12, Guilt Flip dark endings): she goes cold. Two pictures, options.kind ─────────
+//   'shadow': a low lamp; her shadow on the wall grows tall and its edge tears into jagged spikes, two pale eyes (shadow_grow)
+//   'mask'  : close on her; she lifts a calm paper mask to her face (mask_on), then it cracks at the edges (mask_crack)
+function calmMask(cx, cy, r, crack, t, smile = false) {
+  ctx.save();
+  const m = new Path2D(); m.ellipse(cx, cy, r * 0.74, r, 0, 0, TAU);
+  sheet(m, mix(P.cream, '#DCE3EA', 0.25), { z: 0.7, seed: 1901, tex: 'paper', grain: 0.5, rim: 0.9 });
+  ctx.strokeStyle = shade(P.wallDeep, -0.25); ctx.lineCap = 'round'; ctx.lineWidth = r * 0.035;
+  if (smile) {   // the fake one: happy upturned eyes and a wide painted smile
+    for (const ex of [-1, 1]) { ctx.beginPath(); ctx.arc(cx + ex * r * 0.3, cy - r * 0.1, r * 0.13, 1.15 * Math.PI, 1.85 * Math.PI); ctx.stroke(); }
+    ctx.beginPath(); ctx.arc(cx, cy + r * 0.2, r * 0.3, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke();
+  } else {
+  for (const ex of [-1, 1]) { ctx.beginPath(); ctx.arc(cx + ex * r * 0.3, cy - r * 0.16, r * 0.13, 0.15 * Math.PI, 0.85 * Math.PI); ctx.stroke(); }  // closed, peaceful eyes
+  ctx.beginPath(); ctx.moveTo(cx - r * 0.17, cy + r * 0.42); ctx.lineTo(cx + r * 0.17, cy + r * 0.42); ctx.stroke();                              // a flat, polite mouth
+  }
+  softSpot(cx - r * 0.38, cy + r * 0.18, r * 0.14, '#E9A9A0', 0.35); softSpot(cx + r * 0.38, cy + r * 0.18, r * 0.14, '#E9A9A0', 0.35);   // painted cheeks
+  if (crack > 0.01) {   // cracks run in from the edge; the dark shows through them
+    const k = eio(clamp(crack));
+    for (let j = 0; j < 5; j++) {
+      const a = [-2.4, -0.9, 0.5, 1.9, 2.8][j], n = 5, pts = [];
+      for (let q = 0; q <= n; q++) { const rr = r * (1 - 0.55 * q / n * k), w = (q % 2 ? 1 : -1) * 0.09 * (q / n); pts.push([cx + Math.cos(a + w) * rr * 0.74, cy + Math.sin(a + w) * rr]); }
+      ctx.strokeStyle = '#0D0F14'; ctx.lineWidth = r * (0.05 - 0.008 * j); ctx.lineJoin = 'miter';
+      ctx.beginPath(); pts.forEach(([x, y], q) => q ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.stroke();
+    }
+  }
+  ctx.restore();
+}
+SCENES.monster = {
+  desc: 'End picture for "I have become the monster they said I was". options.kind "shadow": ME small in front of a wall, a low lamp; shadow_grow makes her shadow rise tall and dark, its edge tears into jagged paper spikes and two pale eyes open, the light turns cold. options.kind "mask": ME close; mask_on lifts a calm paper mask (closed eyes, flat mouth) up over her face; mask_crack splits it from the edges, dark showing through; mask_off lets it fall away (the face underneath). Cast any preset in ME (e.g. a fake friend with options.face "smile" and scene start {mask:1}). Slow beats; hold at the end. No warm turn.',
+  slots: { me: 'the one who went cold (left-centre, facing right)' },
+  options: { kind: '"shadow" (default) or "mask"', face: 'mask face: "calm" (closed eyes, flat mouth; default) or "smile" (a fake painted smile)' },
+  beats: ['shadow_grow', 'mask_on', 'mask_crack', 'mask_off'],
+  focus: (S) => S && S.opt && S.opt('kind', 'shadow') === 'mask' ? [520, 900] : [520, 1000],
+  points: () => ({ shadow: [560, 760], wall: [540, 900], her: [330, 1150], face: [560, 760], mask: [560, 760], body: [520, 1000] }),
+  draw(t, S) {
+    const kind = S.opt('kind', 'shadow'), look = S.look('me');
+    wall(t);
+    if (kind === 'mask') {
+      const k = eio(clamp(S.v('scene', 'mask', 0))), cr = S.v('scene', 'mcrack', 0);
+      softSpot(560, 760, 620, mix(P.cream, '#BCD0E4', 0.6 * k + 0.2), 0.42);
+      softSpot(560, 760, 300, mix(P.cream, '#BCD0E4', k), 0.3);
+      const x = 470, y = 950, s = 1.15;
+      S.body('me', x, 1900, 1, () => {
+        person(x, y, s, t, { ...look, ...S.pose('me'), sad: 0, tear: 0, sob: 0 });
+        // the face centre of person() is about (72,-200) in its own units
+        const fx = x + 86 * s, fy = y - 196 * s, hx = x + 150 * s, hy = y + 330 * s;
+        const drop = eio(clamp(S.v('scene', 'mdrop', 0)));   // mask_off: the mask falls away, the real face underneath
+        const mx = lerp(hx, fx, k) - 60 * drop, my = lerp(hy, fy, k) + Math.sin(t * 0.9) * 3 * (1 - k) + 1300 * drop * drop;
+        ctx.save(); ctx.translate(mx, my); ctx.rotate(-0.9 * drop); ctx.translate(-mx, -my);
+        calmMask(mx, my, 138 * s * lerp(0.9, 1, k), cr, t, S.opt('face', 'calm') === 'smile');
+        ctx.restore();
+        if (drop > 0.05) return;
+        const hand = new Path2D(); hand.ellipse(mx + 70 * s, my + 150 * s * lerp(1.05, 0.95, k), 46 * s, 34 * s, -0.4, 0, TAU);   // her hand holding it
+        sheet(hand, P.skin, { z: 0.72, seed: 1902, grain: 0.5 });
+      });
+      return;
+    }
+    const k = eio(clamp(S.v('scene', 'mon', 0)));
+    const lampCol = mix(P.cream, '#BCD0E4', k);
+    softSpot(560, 980, 560, lampCol, 0.45 * (1 - 0.35 * k));
+    softSpot(980, 1640, 360, lampCol, 0.35);   // the lamp itself, low on the right
+    const dark = mix(P.wallDeep, '#000000', 0.35 + 0.3 * k);
+    // the shadow (v3): one smooth shape. It turns to face her, grows, its hair lifts, and one long arm reaches over her
+    // head with thin fingers curling down. Drawn as a single silhouette so the parts never show seams.
+    const sx = lerp(600, 690, k), sy = lerp(900, 800, k), ss = lerp(1.05, 1.5, k), fc = k > 0.5 ? -1 : 1;
+    const bezier = (A, C, B, u) => [(1 - u) * (1 - u) * A[0] + 2 * (1 - u) * u * C[0] + u * u * B[0], (1 - u) * (1 - u) * A[1] + 2 * (1 - u) * u * C[1] + u * u * B[1]];
+    const taper = (A, C, B, w0, w1, n = 18) => {   // a tapered limb along a curve, as one closed shape
+      const pts = []; for (let i = 0; i <= n; i++) pts.push(bezier(A, C, B, i / n));
+      const L = [], R = [];
+      pts.forEach((pt, i) => { const q = pts[Math.min(n, i + 1)], o = pts[Math.max(0, i - 1)], dx = q[0] - o[0], dy = q[1] - o[1], d = Math.hypot(dx, dy) || 1, w = lerp(w0, w1, i / n) / 2; L.push([pt[0] - dy / d * w, pt[1] + dx / d * w]); R.push([pt[0] + dy / d * w, pt[1] - dx / d * w]); });
+      ctx.beginPath(); [...L, ...R.reverse()].forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.closePath(); ctx.fill();
+    };
+    silhouette(() => {
+      ctx.fillStyle = '#000';
+      person(sx, sy, ss, t, { ...look, preset: undefined, hair: 'long', facing: fc, sad: 0, tear: 0, sob: 0, flow: 0.4 + 1.6 * k });
+      if (k > 0.02 && S.opt('arm', false)) {
+        const sh = [sx - 110 * ss, sy + 70 * ss], el = [lerp(sh[0], sx - 430 * ss, k), lerp(sh[1] + 200, sy - 330 * ss + Math.sin(t * 0.6) * 8, k)], hand = [lerp(sh[0], 400, k), lerp(sh[1] + 300, 740, k)];
+        taper(sh, el, hand, 95, 42);
+        for (let f = 0; f < 4; f++) {   // long thin fingers curling down toward her head
+          const a = 1.05 + f * 0.3, len = (150 + 30 * (f % 2)) * k, c = 0.55 + 0.08 * Math.sin(t * 0.8 + f);
+          const tip = [hand[0] + Math.cos(a) * len, hand[1] + Math.sin(a) * len], mid = [hand[0] + Math.cos(a - c) * len * 0.65, hand[1] + Math.sin(a - c) * len * 0.65];
+          taper(hand, mid, tip, 26, 3);
+        }
+      }
+    }, dark, 0.45 + 0.4 * k, 3);
+    if (k > 0.3) {   // two narrow pale slit eyes on the shadow's face (it faces left, towards her, after the turn)
+      ctx.save(); ctx.globalAlpha = 0.9 * clamp((k - 0.3) / 0.5); ctx.fillStyle = '#E8EEF6';
+      ctx.beginPath(); ctx.ellipse(sx - 100 * ss, sy - 188 * ss, 14 * ss, 4 * ss, -0.2, 0, TAU); ctx.fill();
+      ctx.restore();
+    }
+    floor(1640);
+    S.body('me', 330, 1700, 1, () => {
+      person(330, 1160, 0.82, t, { ...look, ...S.pose('me') });
+      paperCrack(372, 1200, 380, S.v('me', 'crack', 0), t);
+    });
   }
 };

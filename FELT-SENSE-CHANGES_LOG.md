@@ -7,6 +7,46 @@ Add one entry for every change to how reels are written, drawn, voiced, posted o
 
 ---
 
+## 2026-12-13 · Every trial reel unique from the first frame
+*Why:* Instagram refused to share a trial reel because it had "already been shared". The three "texting first" versions differed only in their first two lines; everything else (pictures, voice, music) was identical.
+- **Rule:** versions of one script must not look or sound alike. Each one gets its own opening scene, palette, voice (or the same voice at a clearly different pace), music, caption font, finish look and middle pictures. The words may stay the same.
+- **Applied:** FK01-08 and GF02-08 rebuilt this way (`projects/FK_fake/build.py`, `projects/GF_dark/build.py` v2). The old GF02-07 renders were moved to `videos/_superseded_2026-12-12/`. GF01 kept.
+- **Voices available:** af_heart, af_nicole, af_bella, bf_emma, af_kore, bf_isabella (female). Lint rejects others.
+
+## 2026-12-12 · Test: "superior" angle · Fake people batch
+*Why:* the owner asked for reels that let the audience look down on others and feel superior. Claude chose the topic while the owner was at an exam.
+- **Topic:** "Why fake people get uneasy around you." The viewer is the quiet empath who sees through fake people. Line 10 (the reveal): "They're afraid of the quiet one who sees everything." Ending: "They already know you know. That's a kind of power they'll never have."
+- **Batch:** 8 reels `FK01-FK08`, built by `insta-animation/projects/FK_fake/build.py`. 4 hooks (identity label · why + identity · want/problem · "one thing they hate") × 2 angles (a fake friend who is "so happy for you"; a coworker who is "the nicest guy in the office").
+- **Visuals:** slow, 5 shots per reel. The fake one wears a painted smiling paper mask that cracks and falls away (the `monster` scene with kind mask, face smile, and the new `mask_off` beat). The ending turns warm: her light grows and a halo appears.
+- **Judge it:** skip rate, watch time and shares vs the warm-ending and dark-ending reels.
+
+## 2026-12-12 · One-time test: dark ending (no positive turn) · Guilt Flip batch
+*Why:* the owner chose to break the calm "you are seen" ending rule once, on purpose, to see whether a dark, honest ending holds attention better.
+- **Batch:** 8 reels `GF01-GF08` built by `insta-animation/projects/GF_dark/build.py`. Topic: The Guilt Flip (manipulator), the best-performing topic. The December middles (partner, parent, work) are kept as written. Each of the 4 new hooks is used on 2 angles: H1 identity label, H2 "why" + identity, H3 "I want X / the problem is Y", H4 verdict.
+- **Ending:** no warm turn, lesson or comment card. "One day he cries, and you feel nothing… Yes, it hurts me. I've become the cold one. The monster they always said I was. And nothing can undo it."
+- **Visuals:** slow, 5 shots per reel. New engine scene `monster` (lab): her shadow grows and turns to look at her with one pale eye (GF01-04), or a calm paper mask rises over her face and cracks (GF05-08).
+- **Judge it:** skip rate and average watch time vs the warm-ending reels; shadow vs mask; and which hook wins.
+- **Not a new rule:** the calm ending stays the default unless this test wins.
+
+## 2026-12-11 · Slow and calming pace · stronger hooks
+*Why:* views are falling. Last 7 days: 37.9K views vs 84.9K the week before. The 6-9 Dec reels got about 1.1-1.6K views each (2-3K in November), with skip rate up to 49-56% and average watch 7-10 s. The owner named two problems: weak hooks, and too many cuts and fast-paced edits.
+- **Pace:** hold one picture for 6-10 s with a slow drift or push-in. Change the picture when the thought changes, not on every line. No whips, punch-ins or shakes. Normal-speed voice with real gaps; 40-45 s is fine. Calm "you are seen" ending as before. Felt Sense no longer follows the YouTube "cut every 3-5 s" rule.
+- **Hooks:** line 0 lands in the first second, spoken and on screen. It names who she is plus something she feels privately, and promises a payoff later. "I want X, the problem is I'm Y" is a good form. No scenic openers, no vague half-sentences ("If he's said #2, read this twice").
+- Evidence the hooks work: "Why an Empath Wins Against a Manipulator" (39% skip, 19 s watch) and "The Intuitive Empath Knew First" (38% skip, 22.7 s watch).
+- Judge it: trial skip rate (target back under 40%) and average watch time against the 12-15 s baseline.
+- First use: the "why girls don't text first" remake, told through the overthinker lens.
+- Built 2026-12-11: new `stream` world in engine-lab (paper boats, one slow camera, 5 shots in one world). The lint repeat rules (3 shots per scene, not 3 in a row) no longer apply to one-world reels.
+- Where: Claude memory (felt-sense-pace-calm-ending, felt-sense-hooks). `insta-animation/SCRIPT-RULES.md` is not updated yet.
+
+## 2026-12-05 · Retention editing: music arc · silence before the reveal · soft riser
+*Why:* reel study (5 Dec): a looping bed with no change makes a video feel flat; risers build anticipation; dropping the music just before a reveal makes the voice land close. Our "sad" bed looped the same four chords the whole reel.
+- **The mixer does it automatically** when `"reveal"` is set: music a little lower under the hook, lifts toward the reveal, **0.8 s of silence** right before the reveal line (inside the voice gap), a **soft Earshot riser** peaking into that silence, music back softer for the calm ending. No cues inside the silence.
+- Tested on R03: the gap before the reveal went from music at -33 dB to silence (-52 dB); the rest of the reel's loudness is unchanged.
+- **Direction rules (not automatic):** slow push-in + warm light on the key object at the reveal (no arrows); one visual metaphor per reel; optional "here's the catch" re-hook at 60-70 %.
+- Earlier sound change (2026-12-04): the Earshot pack is the default SFX (owner preferred it over Wyzowl in an A/B).
+- Measure it: post the same reel as two trials, arc on and `"music_arc": false`, and compare watch-through.
+- Where: `insta-animation/engine-lab/tools/mix.py`, `insta-animation/SCRIPT-RULES.md` ("Retention editing"), A/B files `studio/sfx/ab-test/R03/`
+
 ## 2026-11-29 · Viewer-state hooks · stronger highlights · per-line voice
 *Why:* hooks were generic. The owner wants each reel to open on how the viewer feels at that moment, and the voice to carry more emotion.
 - **Rule 0:** name who's watching and their state first (tired and wanting to be seen; panicking at 2 AM and afraid of being a burden; wanting to feel like the smartest one in the room). Line 0 speaks to that state, dramatically.

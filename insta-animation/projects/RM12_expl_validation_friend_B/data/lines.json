@@ -1,0 +1,61 @@
+{
+ "duration": 34.706,
+ "voice": "af_nicole",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You're not bad at explaining.",
+   "start": 0.15,
+   "end": 1.926
+  },
+  {
+   "i": 1,
+   "text": "They're choosing not to hear.",
+   "start": 2.126,
+   "end": 3.851
+  },
+  {
+   "i": 2,
+   "text": "Your friend makes the same joke about you in the group chat.",
+   "start": 4.251,
+   "end": 8.203
+  },
+  {
+   "i": 3,
+   "text": "You text her privately. Calm. Careful. Kind.",
+   "start": 8.502,
+   "end": 11.961
+  },
+  {
+   "i": 4,
+   "text": "It was just a joke. You're too sensitive.",
+   "start": 12.261,
+   "end": 15.254
+  },
+  {
+   "i": 5,
+   "text": "So you explain why it hurt, then explain your explanation.",
+   "start": 15.554,
+   "end": 19.579
+  },
+  {
+   "i": 6,
+   "text": "Three paragraphs later, you're apologizing for bringing it up.",
+   "start": 19.879,
+   "end": 23.961
+  },
+  {
+   "i": 7,
+   "text": "And the joke? She'll make it again.",
+   "start": 24.261,
+   "end": 26.363
+  },
+  {
+   "i": 8,
+   "text": "There are 4 lines they use to keep you explaining. Have you heard them?",
+   "start": 26.913,
+   "end": 32.056
+  }
+ ]
+}

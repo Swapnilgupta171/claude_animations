@@ -1,0 +1,24 @@
+Pixabay sound effects, Pixabay Content License (free, no credit needed). Downloaded 2026-12-06 for Felt Sense emotion ambience and soft editing cues.
+amb-rain-window|https://cdn.pixabay.com/download/audio/2022/07/10/audio_55316fd3f8.mp3?filename=donrain-rain-on-the-window-114709.mp3
+amb-rain-glass-soft|https://cdn.pixabay.com/download/audio/2025/10/18/audio_7925a4c8d7.mp3?filename=eryliaa-soft-rain-on-window-glass-422406.mp3
+amb-rain-soft|https://cdn.pixabay.com/download/audio/2022/05/13/audio_257112ce99.mp3?filename=soundsforyou-soft-rain-ambient-111154.mp3
+amb-thunder-distant|https://cdn.pixabay.com/download/audio/2025/09/15/audio_748ed78cbb.mp3?filename=capaholiczsfx-distant-thunder-405128.mp3
+amb-wind-soft|https://cdn.pixabay.com/download/audio/2026/01/31/audio_d5fdcab56b.mp3?filename=storegraphic-soft-wind-477404.mp3
+amb-wind-leaves|https://cdn.pixabay.com/download/audio/2025/03/20/audio_0306a4cef9.mp3?filename=storegraphic-soft-wind-leaves-316393.mp3
+amb-wind-winter|https://cdn.pixabay.com/download/audio/2026/03/10/audio_e37c77487c.mp3?filename=dragon-studio-freezing-winter-wind-499654.mp3
+amb-room-tone|https://cdn.pixabay.com/download/audio/2023/02/13/audio_b3a678ca3f.mp3?filename=soundsforyou-the-ambience-room-tone-139064.mp3
+amb-rain-windchimes|https://cdn.pixabay.com/download/audio/2025/03/16/audio_f3253552b1.mp3?filename=lofivision-rain-and-wind-chimes-314370.mp3
+acc-heartbeat-slow|https://cdn.pixabay.com/download/audio/2026/05/05/audio_389d907fab.mp3?filename=tomas_herudek-heartbeat-slow-and-simple-529663.mp3
+acc-heartbeat-intense|https://cdn.pixabay.com/download/audio/2026/08/12/audio_5ab3d58586.mp3?filename=lenspulse-intense-cinematic-heartbeat-sound-effect-584627.mp3
+acc-clock-slow|https://cdn.pixabay.com/download/audio/2025/06/10/audio_63b6707ae6.mp3?filename=dragon-studio-slow-cinematic-clock-ticking-357979.mp3
+acc-breath-sigh|https://cdn.pixabay.com/download/audio/2022/03/24/audio_5e2531d9a6.mp3?filename=locrpg-deep-breath-sigh-104109.mp3
+soft-harp-up|https://cdn.pixabay.com/download/audio/2024/01/16/audio_596b88f0a3.mp3?filename=floraphonic-harp-glissando-up-c7-1-186382.mp3
+soft-harp-down|https://cdn.pixabay.com/download/audio/2022/03/14/audio_178a786d3c.mp3?filename=freesound_community-harp-glissando-down-69334.mp3
+soft-harp-angelic|https://cdn.pixabay.com/download/audio/2026/01/23/audio_8bc8c6c0a8.mp3?filename=meditativetiger-angelic-harp-glissando-471833.mp3
+soft-harp-chimes|https://cdn.pixabay.com/download/audio/2022/12/05/audio_37d58c9d9c.mp3?filename=shidenbeatsmusic-harp-glissando-with-chimes-sound-effect-128349.mp3
+soft-chime-celestial|https://cdn.pixabay.com/download/audio/2025/12/13/audio_d80ddb4f10.mp3?filename=gigidelaromusic-celestial-chime-soft-short-450958.mp3
+soft-bell-air|https://cdn.pixabay.com/download/audio/2025/12/13/audio_690c573065.mp3?filename=gigidelaromusic-soft-bell-air-short-450961.mp3
+soft-bell-clear|https://cdn.pixabay.com/download/audio/2026/02/20/audio_547f040f5a.mp3?filename=universfield-clear-bell-chime-487898.mp3
+soft-windchimes|https://cdn.pixabay.com/download/audio/2022/03/10/audio_0726adf887.mp3?filename=freesound_community-wind-chimes-37762.mp3
+soft-page-turn|https://cdn.pixabay.com/download/audio/2025/05/05/audio_ca4220361e.mp3?filename=creatorshome-turn-a-page-336933.mp3
+soft-paper-land|https://cdn.pixabay.com/download/audio/2022/03/10/audio_a2d999239c.mp3?filename=freesound_community-paper-landing-42033.mp3

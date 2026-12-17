@@ -1,0 +1,14 @@
+lang=en dur=64s
+[  0.0] Sometimes I wish to be sick to prove that I'm struggling. I wish my depression came with a fever
+[  5.2] high enough for someone to put the back of their hand against my head and tell me I didn't look
+[  9.4] well. I wish the emptiness in my soul would show up on blood tests. I wish an x-ray could point
+[ 14.3] to the exact place inside of me that's hurting. I wish I could cough up all the things I cannot
+[ 19.4] say and leave them bloody in the sink so nobody could tell me I'm being dramatic.
+[ 24.4] Sometimes I wish my body would finally look the way my brain feels. I wish my eyes would
+[ 29.0] bruise, my bones would crumble, my skin would turn some terrible color that made people stop asking
+[ 34.4] me why I'm so tired. Because when you're physically sick people let you rest. They bring you water,
+[ 39.8] they tell you to stay home and no one calls you lazy for sleeping through the day.
+[ 44.2] Maybe I don't actually want to be sick. Maybe I just want an excuse to stop pretending that
+[ 49.0] I'm not. I want something people can see so they finally believe me. The saddest part of being
+[ 55.0] depressed is not wanting to die. It's wondering how close you would have to get before anyone believed
+[ 60.6] you were sick in the first place.

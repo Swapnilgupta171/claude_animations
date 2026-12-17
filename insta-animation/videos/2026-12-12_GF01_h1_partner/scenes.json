@@ -1,0 +1,194 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "ink",
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "role": "hook",
+   "scene": "home",
+   "options": {
+    "mode": "call",
+    "chat": {
+     "time": "11:52",
+     "from": "PM · Him",
+     "in": [
+      "you're always blaming me",
+      "after everything i do??"
+     ],
+     "out": [
+      "",
+      ""
+     ],
+     "typed": "ok."
+    }
+   },
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "empath",
+     "do": "notify"
+    },
+    {
+     "on": "years",
+     "do": "msgs"
+    },
+    {
+     "on": "guilt",
+     "do": "sent",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    },
+    {
+     "on": "years",
+     "at": "phone",
+     "size": "close",
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "role": "feel",
+   "scene": "split",
+   "cast": {
+    "me": "woman",
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "hurt",
+     "do": "sad",
+     "who": "other"
+    },
+    {
+     "on": "tears",
+     "do": "sob",
+     "who": "other",
+     "key": true
+    },
+    {
+     "on": "apologize",
+     "do": "sob_off",
+     "who": "other"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "role": "cost",
+   "scene": "room",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "mistake",
+     "do": "cloud_in"
+    },
+    {
+     "on": "again",
+     "do": "clouds_stack",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10,
+    11
+   ],
+   "role": "cost",
+   "scene": "mirror",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "nothing",
+     "do": "light_dim",
+     "key": true
+    },
+    {
+     "on": "watch",
+     "do": "fog"
+    }
+   ]
+  },
+  {
+   "lines": [
+    12,
+    13,
+    14
+   ],
+   "role": "warm",
+   "scene": "monster",
+   "options": {
+    "kind": "shadow"
+   },
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "hurts",
+     "do": "crack"
+    },
+    {
+     "on": "monster",
+     "do": "shadow_grow",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "her",
+     "size": "mid"
+    },
+    {
+     "on": "monster",
+     "at": "shadow",
+     "size": "wide",
+     "dur": 3.5
+    }
+   ]
+  }
+ ]
+}

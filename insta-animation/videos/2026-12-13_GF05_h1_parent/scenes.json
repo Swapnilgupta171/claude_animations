@@ -1,0 +1,183 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "olive",
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "role": "hook",
+   "scene": "wide",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "years",
+     "do": "look_down"
+    },
+    {
+     "on": "guilt",
+     "do": "light_dim",
+     "key": true
+    }
+   ],
+   "options": {
+    "frost": true
+   }
+  },
+  {
+   "lines": [
+    2,
+    3,
+    4
+   ],
+   "role": "feel",
+   "scene": "cafe",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    },
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "eyes",
+     "do": "tear",
+     "who": "other"
+    },
+    {
+     "on": "mother",
+     "do": "sob",
+     "who": "other",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "role": "fact",
+   "scene": "umbrella",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 1
+     }
+    },
+    "other": {
+     "preset": "woman",
+     "start": {
+      "sad": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "comforting",
+     "do": "shelter_other",
+     "key": true
+    },
+    {
+     "on": "disappears",
+     "do": "sob_off",
+     "who": "other"
+    },
+    {
+     "on": "swallow",
+     "do": "look_down"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10,
+    11
+   ],
+   "role": "cost",
+   "scene": "doorway",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 1
+     }
+    },
+    "other": {
+     "preset": "woman",
+     "start": {
+      "sad": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "cries",
+     "do": "sob",
+     "who": "other"
+    },
+    {
+     "on": "nothing",
+     "do": "light_dim",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    12,
+    13,
+    14
+   ],
+   "role": "warm",
+   "scene": "monster",
+   "options": {
+    "kind": "mask"
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "hurts",
+     "do": "mask_on"
+    },
+    {
+     "on": "monster",
+     "do": "mask_crack",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "body",
+     "size": "mid"
+    },
+    {
+     "on": "monster",
+     "at": "face",
+     "size": "close",
+     "dur": 3.5
+    }
+   ]
+  }
+ ]
+}

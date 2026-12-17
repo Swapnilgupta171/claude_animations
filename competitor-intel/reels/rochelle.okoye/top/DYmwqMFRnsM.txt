@@ -1,0 +1,2 @@
+lang=en dur=31s
+[  1.8] You

@@ -1,0 +1,190 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "dusk",
+ "warm_turn": {
+  "from_line": 11,
+  "to": "amber",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "role": "hook",
+   "scene": "office",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 0.4
+     }
+    },
+    "other": {
+     "preset": "man",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "fake",
+     "do": "forced_smile",
+     "who": "other",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "desk",
+     "size": "mid"
+    },
+    {
+     "on": "notice",
+     "at": "door",
+     "size": "mid",
+     "dur": 3.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "role": "feel",
+   "scene": "stage",
+   "options": {
+    "crowd": 4,
+    "crowd_side": "around"
+   },
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 0.4
+     }
+    },
+    "other": {
+     "preset": "man",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "sweet",
+     "do": "forced_smile",
+     "who": "other",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "at": "other",
+     "on": "nicest",
+     "label": "NICEST GUY"
+    }
+   ]
+  },
+  {
+   "lines": [
+    4,
+    5,
+    6
+   ],
+   "role": "fact",
+   "scene": "peel",
+   "options": {
+    "inside": [
+     "stone"
+    ]
+   },
+   "cast": {
+    "other": {
+     "preset": "man",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "drop",
+     "do": "forced_smile",
+     "who": "other"
+    },
+    {
+     "on": "knows",
+     "do": "peel",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "role": "cost",
+   "scene": "doorway",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 0.4
+     }
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "eye",
+     "do": "turn_away",
+     "who": "other"
+    },
+    {
+     "on": "everything",
+     "do": "door_close",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    11,
+    12,
+    13
+   ],
+   "role": "warm",
+   "scene": "mirror",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 0.6
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "knows",
+     "do": "smile"
+    },
+    {
+     "on": "power",
+     "do": "reflect_glow",
+     "key": true
+    },
+    {
+     "on": "power",
+     "do": "halo"
+    }
+   ]
+  }
+ ]
+}

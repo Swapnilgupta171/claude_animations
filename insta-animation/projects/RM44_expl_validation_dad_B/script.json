@@ -1,0 +1,90 @@
+{
+  "title": "The Explaining Loop: validation hook, dad, Type B",
+  "voice": "af_nicole",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 2.4,
+  "gap": 0.25,
+  "series": "boundaries",
+  "music": "file:pixabay/strings-violin.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Segoe Print",
+  "reveal": 8,
+  "hook_card": "THEY'RE NOT | *LISTENING",
+  "hook_card_t": 1.25,
+  "script_method": "classic",
+  "finish": {
+    "look": "validation"
+  },
+  "sources": [
+    "RM_december/SCRIPTS.md: expl hook validation + middle dad + Type B."
+  ],
+  "post": {
+    "caption": "#1 made you feel ungrateful for years. 👇\n\n4 lines parents use that keep you explaining:\n\n1. \"We did our best.\": their effort becomes the reason your hurt doesn't count.\n2. \"You had everything.\": food and a roof don't cancel how it felt.\n3. \"Other kids had it worse.\": someone else's pain doesn't shrink yours.\n4. \"Why are you bringing this up now?\": because you finally feel safe enough to.\n\nBoth can be true: they tried, and it still hurt.\n\nWhich one did you hear growing up? Tell us below.",
+    "hashtags": [
+      "empath",
+      "boundaries",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "RM_december expl validation dad B",
+    "hook_type": "validation",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "read caption + comment"
+  },
+  "lines": [
+    {
+      "text": "You're not bad at explaining.",
+      "gap": 0.2,
+      "speed": 1.2
+    },
+    {
+      "text": "They're choosing not to hear.",
+      "gap": 0.4,
+      "speed": 1.2
+    },
+    {
+      "text": "You sit him down and explain how it felt growing up.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "You've practiced it in your head for years.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "He says, We did our best. You had everything.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "So you explain it again, smaller this time,",
+      "gap": 0.15,
+      "speed": 1.2
+    },
+    {
+      "text": "until your pain sounds like a complaint.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "And you leave feeling like the ungrateful one.",
+      "gap": 0.55,
+      "speed": 1.2
+    },
+    {
+      "text": "There are 4 lines they use to keep you explaining. Have you heard them?",
+      "caps": "THERE ARE *4 LINES | THEY USE TO KEEP | YOU EXPLAINING. | HAVE YOU *HEARD THEM?",
+      "speed": 1.06
+    }
+  ],
+  "format": "short",
+  "banner": "READ THE CAPTION",
+  "cards_at": 8
+}

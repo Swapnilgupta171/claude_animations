@@ -1,0 +1,297 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "ink",
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "home",
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "2:14",
+          "from": "AM · Him",
+          "in": [
+            "you're always blaming me",
+            "after everything i do??"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "i've explained this so many times"
+        }
+      },
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "explained",
+          "do": "notify"
+        },
+        {
+          "on": "calmly",
+          "do": "msgs"
+        },
+        {
+          "on": "times",
+          "do": "type_delete",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "calmly",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "hook",
+      "scene": "room",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "nothing",
+          "do": "cloud_in"
+        },
+        {
+          "on": "changed",
+          "do": "slump",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "home",
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "2:03",
+          "from": "AM · Him",
+          "in": [
+            "k",
+            "can we talk later"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "i just want you to understand how it felt"
+        }
+      },
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "typing",
+          "do": "msgs"
+        },
+        {
+          "on": "again",
+          "do": "type_delete",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "phone",
+          "size": "detail"
+        },
+        {
+          "on": "again",
+          "at": "me",
+          "size": "mid",
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "portrait",
+      "options": {
+        "night": true
+      },
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "softer",
+          "do": "look_down"
+        },
+        {
+          "on": "felt",
+          "do": "eyes_close",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "delete",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "delete",
+          "label": "YOU HURT ME"
+        },
+        {
+          "show": "bubble",
+          "on": "write",
+          "label": "I FELT A LITTLE HURT"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "cost",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "sorry",
+          "do": "forced_smile"
+        },
+        {
+          "on": "dramatic",
+          "do": "fog",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "dramatic",
+          "label": "DRAMATIC"
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "reads",
+          "do": "look_up"
+        },
+        {
+          "on": "now",
+          "do": "turn_away",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "wide",
+      "options": {
+        "frost": true
+      },
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "tomorrow",
+          "do": "look_down"
+        },
+        {
+          "on": "again",
+          "do": "slump",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "cost",
+      "scene": "doorway",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "explaining",
+          "do": "door_try",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

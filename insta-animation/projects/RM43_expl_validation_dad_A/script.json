@@ -1,0 +1,118 @@
+{
+  "title": "The Explaining Loop: validation hook, dad, Type A",
+  "voice": "af_nicole",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 1.6,
+  "gap": 0.25,
+  "series": "boundaries",
+  "music": "file:pixabay/strings-quartet.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Segoe Print",
+  "reveal": 8,
+  "hook_card": "THEY'RE NOT | *LISTENING",
+  "hook_card_t": 1.25,
+  "script_method": "classic",
+  "finish": {
+    "look": "validation",
+    "calm_from": 11
+  },
+  "sources": [
+    "RM_december/SCRIPTS.md: expl hook validation + middle dad + Type A."
+  ],
+  "post": {
+    "caption": "They tried, and it still hurt. Both can be true.\n\nWhat did they say when you finally explained? Tell us below.",
+    "hashtags": [
+      "empath",
+      "boundaries",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "RM_december expl validation dad A",
+    "hook_type": "validation",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "comment"
+  },
+  "lines": [
+    {
+      "text": "You're not bad at explaining.",
+      "gap": 0.2,
+      "speed": 1.2
+    },
+    {
+      "text": "They're choosing not to hear.",
+      "gap": 0.4,
+      "speed": 1.2
+    },
+    {
+      "text": "You sit him down and explain how it felt growing up.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "You've practiced it in your head for years.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "He says, We did our best. You had everything.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "So you explain it again, smaller this time,",
+      "gap": 0.15,
+      "speed": 1.2
+    },
+    {
+      "text": "until your pain sounds like a complaint.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "And you leave feeling like the ungrateful one.",
+      "gap": 0.55,
+      "speed": 1.2
+    },
+    {
+      "text": "Here's the hard part. They already understand.",
+      "gap": 0.5,
+      "speed": 1.06
+    },
+    {
+      "text": "People who care don't need a case file to stop hurting you.",
+      "gap": 0.3,
+      "speed": 1.04
+    },
+    {
+      "text": "Every explanation just teaches them you'll stay.",
+      "gap": 0.45,
+      "speed": 1.04
+    },
+    {
+      "text": "Your hurt is real, even if they never say sorry.",
+      "gap": 0.35,
+      "speed": 1.04
+    },
+    {
+      "text": "Close the chat. Keep the lesson.",
+      "gap": 0.45,
+      "speed": 1.0
+    },
+    {
+      "text": "You were never meant to earn kindness by hurting longer.",
+      "gap": 0.55,
+      "vol": 0.95,
+      "speed": 0.94
+    },
+    {
+      "text": "What did they say when you finally explained? Tell us below.",
+      "speed": 1.1
+    }
+  ]
+}

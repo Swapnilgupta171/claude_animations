@@ -1,0 +1,95 @@
+{
+  "title": "The Guilt Flip: pain hook, parent, Type B",
+  "voice": "af_nicole",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 2.4,
+  "gap": 0.25,
+  "series": "boundaries",
+  "music": "file:pixabay/sad-piano-story-past.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Constantia",
+  "reveal": 9,
+  "hook_card": "YOU END UP | SAYING *SORRY",
+  "hook_card_t": 1.25,
+  "script_method": "classic",
+  "finish": {
+    "look": "pain"
+  },
+  "sources": [
+    "RM_december/SCRIPTS.md: manip hook pain + middle parent + Type B."
+  ],
+  "post": {
+    "caption": "The 4th one is why you still feel guilty. 👇\n\n4 moves a manipulative parent uses when you bring up the past:\n\n1. \"So I was a bad mother?\": your hurt becomes an attack on them.\n2. The sacrifice list: \"We gave up everything for you.\"\n3. The rewrite: \"That never happened. You're exaggerating.\"\n4. The guilt hand-off: they cry, and you end up comforting them.\n\nYou can love them and still name what happened.\n\nWhich one did you grow up with? Tell us below.",
+    "hashtags": [
+      "empath",
+      "emotionalmanipulation",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "RM_december manip pain parent B",
+    "hook_type": "pain",
+    "pillar": "1 personality",
+    "funnel": "describe me",
+    "target_action": "read caption + comment"
+  },
+  "lines": [
+    {
+      "text": "You bring up what they did.",
+      "gap": 0.15,
+      "speed": 1.2
+    },
+    {
+      "text": "Ten minutes later, you're the one saying sorry.",
+      "gap": 0.35,
+      "speed": 1.2
+    },
+    {
+      "text": "You bring up something from your childhood.",
+      "gap": 0.25,
+      "speed": 1.2
+    },
+    {
+      "text": "Her eyes fill before you finish.",
+      "gap": 0.15,
+      "speed": 1.2
+    },
+    {
+      "text": "So I was a bad mother?",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "Now you're comforting her, for what she did to you.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "Her pain only appears when you're the one hurting,",
+      "gap": 0.15,
+      "speed": 1.2
+    },
+    {
+      "text": "and it disappears the moment you say, That's not what I meant.",
+      "gap": 0.3,
+      "speed": 1.2
+    },
+    {
+      "text": "So you swallow it. Again.",
+      "gap": 0.55,
+      "speed": 1.2
+    },
+    {
+      "text": "They use the same 4 moves every time. Do you know them?",
+      "caps": "THEY USE | THE SAME *4 MOVES | EVERY TIME. | DO YOU *KNOW THEM?",
+      "speed": 1.06
+    }
+  ],
+  "format": "short",
+  "banner": "READ THE CAPTION",
+  "cards_at": 9
+}

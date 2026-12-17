@@ -1,0 +1,17 @@
+lang=en dur=39s
+[  0.0] Is love enough?
+[  2.0] Love the feeling or love the action?
+[  4.0] You tell me.
+[  5.0] Love the action is.
+[  7.0] Because love as an action is willingness.
+[ 12.0] People say, I would die for my partner.
+[ 15.0] I love them more than anything in this world.
+[ 17.0] I would literally lay down and die for them.
+[ 19.0] Okay, but would you put your phone down
+[ 21.0] when they're telling you about your day?
+[ 23.0] Do you take their hand when you're walking down the sidewalk with them?
+[ 27.0] Do you notice when they come home from work
+[ 29.0] and their mood is a little off?
+[ 31.0] Do you take the time to stop and ask them about it?
+[ 33.0] To remember the little things that they tell you to care?
+[ 36.0] That's love. That's love as an action.

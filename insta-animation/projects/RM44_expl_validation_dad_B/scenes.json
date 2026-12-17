@@ -1,0 +1,249 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "teal",
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "mirror",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "bad",
+          "do": "look_up"
+        },
+        {
+          "on": "explaining",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "not",
+          "label": "BAD AT WORDS"
+        },
+        {
+          "show": "tag",
+          "on": "explaining",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "hook",
+      "scene": "split",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "calm"
+        },
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "choosing",
+          "do": "turn_away",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "hear",
+          "do": "calm"
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "cafe",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "explain",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "memory",
+      "cast": {
+        "me": "child",
+        "other": {
+          "preset": "bearded",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "years",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "everything",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "best",
+          "label": "WE DID OUR BEST"
+        },
+        {
+          "show": "bubble",
+          "at": "other",
+          "on": "everything",
+          "label": "YOU HAD EVERYTHING"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "scales",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "options": {
+        "left": "heart",
+        "right": "cloud"
+      },
+      "beats": [
+        {
+          "on": "smaller",
+          "do": "weigh_theirs",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "beam",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "pain",
+          "do": "sad",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "complaint",
+          "label": "COMPLAINING"
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "stage",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "leave",
+          "do": "turn_away",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "ungrateful",
+          "label": "UNGRATEFUL"
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "cost",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bearded",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "explaining",
+          "do": "door_try",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

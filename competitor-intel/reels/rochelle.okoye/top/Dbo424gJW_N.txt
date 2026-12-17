@@ -1,0 +1,15 @@
+lang=fr dur=43s
+[  0.0] Bien mieux qu'être mal accompagné, pas vrai
+[  3.0] Où est ton papa ?
+[  5.0] Dis-moi où est ton papa ?
+[  7.0] Sans même devoir lui parler
+[ 10.0] C'est ce qui ne va pas
+[ 12.0] A sacré papa
+[ 14.0] Dis-moi où est tu caché ?
+[ 16.0] Ça doit
+[ 17.0] Faire au moins mille fois que j'ai
+[ 20.0] Conte tes médoires, hey
+[ 22.0] Où t'es papa ? Où t'es ?
+[ 25.0] Où t'es papa ? Où t'es ?
+[ 27.0] Où t'es papa ? Où t'es ?
+[ 29.0] Où t'es papa ? Où t'es ?

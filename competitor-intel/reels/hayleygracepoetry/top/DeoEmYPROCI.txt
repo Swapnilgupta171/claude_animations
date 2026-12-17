@@ -1,0 +1,10 @@
+lang=en dur=43s
+[  0.0] I heard someone once say that the loneliest people in this world are the kindest because they know
+[  4.2] exactly what it feels like to be forgotten. They remember birthdays because no one remembered
+[  9.0] theirs. They write paragraphs no one asked for just to make sure you feel loved. They check in
+[ 13.9] just because, even when no one checks on them. They remember little things, the brand of
+[ 18.8] moisturizer you use, the stuffed animals on your bed, because no one ever remembered theirs.
+[ 24.1] The loneliest people are never the ones you worry about. They don't ask for help because
+[ 28.1] over time they learned no one comes running. So instead they become the person everyone runs to.
+[ 34.1] And maybe that's the problem. You think loneliness is something you'd recognize,
+[ 38.3] when really it's been answering your calls this whole time.

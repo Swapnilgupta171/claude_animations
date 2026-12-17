@@ -224,6 +224,9 @@ def music_file(f):
     reps = int(np.ceil(N / max(1, len(a)))); x = np.tile(a, reps)[:N]
     fl = int(1.5 * SR); fade = np.ones(N); fade[:fl] = np.linspace(0, 1, fl); fade[-fl:] = np.linspace(1, 0, fl)
     x = x * fade
+    if script.get('music_norm') == 'rms':   # 2026-12-06: level downloaded tracks by average loudness (RMS -20 dBFS), not peak
+        body = x[int(2 * SR):max(int(2 * SR) + 1, len(x) - int(2 * SR))]
+        return x / (np.sqrt(np.mean(body ** 2)) + 1e-9) * db(-20)
     return x / (np.abs(x).max() + 1e-9)
 
 
@@ -306,6 +309,22 @@ if vf.exists():
     voice *= db(-19) / rms
     mix += voice
 
+# 1b. Retention arc (2026-12-05, from the reel study; owner: "for felt sense, from now add this"):
+# no flat looping bed. The music sits a little lower under the hook, lifts toward the reveal line, drops to SILENCE for
+# "reveal_drop" seconds (default 0.8) right before it so the voice lands close, then comes back softer for the calm ending.
+# A soft Earshot riser swells into that silence. The reveal line = script.json "reveal" (0-based line index, SCRIPT-RULES rule 3),
+# else the line starting nearest 68 % of the reel. Turn off with "music_arc": false; "riser": false drops only the riser.
+ARC = None
+_lf = P / 'data/lines.json'
+if _lf.exists() and script.get('music_arc', True):
+    _L = json.loads(_lf.read_text(encoding='utf-8'))['lines']
+    if len(_L) >= 4:
+        _ri = script.get('reveal', script.get('reveal_line'))  # SCRIPT-RULES rule 3 marks the reveal line as "reveal"
+        if _ri is None: _ri = min(range(1, len(_L)), key=lambda i: abs(_L[i]['start'] - 0.68 * DUR))
+        ARC = {'line': int(_ri), 'reveal': float(_L[_ri]['start']), 'hook_end': float(_L[0]['end']),
+               'drop': float(script.get('reveal_drop', 0.8))}
+        print(f"arc: reveal = line {ARC['line']} at {ARC['reveal']:.2f} s, silence {ARC['drop']} s before it: \"{_L[_ri]['text'][:60]}\"")
+
 # 2. Ethereal Music Bed (Ducked under narration)
 mus = script.get('music', 'ethereal')
 if mus and mus != 'none':
@@ -322,6 +341,12 @@ if mus and mus != 'none':
         lev /= lev.max() + 1e-9
         # Duck when voice speaks (0.65 is about -9 dB)
         m *= (1 - float(script.get('music_duck', 0.65)) * np.clip(lev * 2.8, 0, 1))[:, None]
+    if ARC:  # retention arc: quieter under the hook, lift toward the reveal, silence just before it, calmer return
+        rv, dr = ARC['reveal'], ARC['drop']; ts = np.arange(N) / SR
+        curve = np.interp(ts, [0, ARC['hook_end'], ARC['hook_end'] + 2.5, rv - dr - 0.12, rv + 0.6, rv + 2.6, DUR],
+                          [-3, -3, -1.5, 1.0, -3, -3, -3])
+        gate = np.interp(ts, [rv - dr - 0.12, rv - dr, rv + 0.6, rv + 2.6], [1, 0, 0, 1])
+        m *= (db(curve) * gate)[:, None]
     mix += m
 
 # 3. Sound Cues
@@ -337,16 +362,53 @@ KIT_MAP = {   # cue type -> variants (rotated so the same file never plays twice
     'snip': (['props-scissors'], -6), 'snap': (['foley-card-touch'], -3), 'woodblock': (['foley-wood-touch'], -3),
     'gong': (['shimmer-long-soft'], -9),
 }
+# DEFAULT (2026-12-04, owner preferred it in an A/B): the Earshot pack (sfx/earshot, Wyzowl-format sounds.json, 3 code-rendered
+# variants per cue, real heartbeat). script.json "sfx": "wyzowl" -> the old Wyzowl kit; "sfx": "synth" -> synthesized set.
+KIT_NAME = 'Wyzowl SFX Kit (CC0)'
+if script.get('sfx', 'earshot') == 'earshot' and (KIT.parent / 'earshot' / 'sounds.json').exists():
+    KIT, KIT_NAME = KIT.parent / 'earshot', 'Earshot pack'
+    KIT_MAP = {t: ([f'es-{t}-{k}' for k in (1, 2, 3)], g) for t, g in {
+        'swish': -4, 'whoosh': -3, 'tap': -3, 'rustle': -4, 'thud': -6, 'snip': -6, 'snap': -3, 'woodblock': -3,
+        'gong': -12, 'heartbeat': -8}.items()}
 KIT_DATA = {}
 if KIT.exists() and script.get('sfx', 'kit') != 'synth':
     KIT_DATA = {s['id']: s for s in json.loads((KIT / 'sounds.json').read_text(encoding='utf-8'))['sounds']}
 _kit_cache, _turn = {}, {}
 
+# 2026-12-06 owner: editing sounds quieter and softer (chimes, harp). script.json "sfx_soft": true swaps the transition / tap /
+# impact cues for trimmed Pixabay harp, bell, chime and paper sounds (insta-animation/sfx/pixabay), levelled by RMS and set
+# about 13-18 dB under the voice. Heartbeat and the reveal riser stay from the default kit (heartbeat 6 dB quieter). Off by default.
+SOFT_DIR = Path(__file__).resolve().parents[2] / 'sfx' / 'pixabay'
+SOFT = {}   # sound id -> (file, length s)
+if script.get('sfx_soft') and SOFT_DIR.exists():
+    _S = {'harp-up': ('soft-harp-up', 1.8), 'harp-chimes': ('soft-harp-chimes', 1.8), 'windchimes': ('soft-windchimes', 1.6),
+          'page': ('soft-page-turn', 1.0), 'bell': ('soft-bell-clear', 1.4), 'celestial-short': ('soft-chime-celestial', 1.4),
+          'paper': ('soft-paper-land', 0.9), 'celestial': ('soft-chime-celestial', 3.5), 'angelic': ('soft-harp-angelic', 3.5)}
+    SOFT = {k: (SOFT_DIR / f'{f}.mp3', d) for k, (f, d) in _S.items() if (SOFT_DIR / f'{f}.mp3').exists()}
+    _hb = KIT_MAP.get('heartbeat')
+    KIT_MAP = {'whoosh': (['harp-up', 'harp-chimes', 'windchimes'], -16), 'swish': (['page', 'harp-up', 'windchimes'], -18),
+               'tap': (['bell', 'celestial-short'], -19), 'snap': (['bell'], -19), 'woodblock': (['celestial-short'], -19),
+               'rustle': (['page'], -18), 'thud': (['paper'], -17), 'snip': (['page'], -19), 'gong': (['celestial', 'angelic'], -15)}
+    if _hb: KIT_MAP['heartbeat'] = (_hb[0], _hb[1] - 6)
+    KIT_NAME += ' + soft Pixabay cues'
+
+def soft_clip(sid):
+    """Trim a long Pixabay sound to its first strike: start just before the onset, keep 'length' s, fade out, RMS -20 dBFS."""
+    f, d = SOFT[sid]; a = load_audio(f); mono = np.abs(a.mean(1))
+    on = int(np.argmax(mono > 0.2 * mono.max())); s = max(0, on - int(0.02 * SR))
+    x = a[s:s + int(d * SR)].copy(); fl = min(len(x), int(0.6 * d * SR))
+    x[-fl:] *= np.linspace(1, 0, fl)[:, None] ** 2
+    x[:int(0.005 * SR)] *= np.linspace(0, 1, int(0.005 * SR))[:, None]
+    return x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * db(-20)
+
 def kit_sound(typ):
     """(stereo samples, sync seconds, gain dB) for a cue type, or None to synthesize."""
-    if not KIT_DATA or typ not in KIT_MAP: return None
+    if typ not in KIT_MAP or not (KIT_DATA or SOFT): return None
     ids, g = KIT_MAP[typ]; k = _turn.get(typ, 0); _turn[typ] = k + 1
     sid = ids[k % len(ids)]
+    if sid in SOFT:
+        if sid not in _kit_cache: _kit_cache[sid] = soft_clip(sid)
+        return _kit_cache[sid], 0.02, g
     if sid not in KIT_DATA: return None
     if sid not in _kit_cache: _kit_cache[sid] = load_audio(KIT / KIT_DATA[sid]['file'])
     return _kit_cache[sid], float(KIT_DATA[sid]['sync']['at']), g
@@ -363,8 +425,10 @@ PRIO = {'notify': 0, 'heartbeat': 0, 'chime': 0, 'gong': 0, 'thud': 1, 'snip': 1
 kept = []   # meaningful sounds first (heart, letting go, impacts), transition air last; nothing within 0.9 s of a kept sound
 for c in sorted(cues, key=lambda c: (PRIO.get(c['type'], 3), -c.get('gain', 0.4), c['t'])):
     if all(abs(c['t'] - k['t']) >= 0.9 for k in kept): kept.append(c)
+if ARC:  # keep the silence before the reveal clean: no cue inside it
+    kept = [c for c in kept if not (ARC['reveal'] - ARC['drop'] - 0.1 <= c['t'] <= ARC['reveal'] + 0.3)]
 kept.sort(key=lambda c: c['t'])
-print(f'cues: {len(cues)} -> {len(kept)} after thinning' + (' · samples: Wyzowl SFX Kit (CC0)' if KIT_DATA else ' · samples: synthesized'))
+print(f'cues: {len(cues)} -> {len(kept)} after thinning' + (f' · samples: {KIT_NAME}' if KIT_DATA else ' · samples: synthesized'))
 nchime = 0
 for c in kept:
     typ = c['type']; ks = kit_sound(typ); sync = 0.0
@@ -382,6 +446,20 @@ for c in kept:
     if i < 0: x = x[-i:]; i = 0
     n = min(len(x), N - i)
     if n > 0: mix[i:i + n] += x[:n]
+
+# 3b. Soft riser into the reveal silence (Earshot "softriser"; its peak lands where the silence starts)
+if ARC and script.get('riser', True) and KIT_DATA:
+    _sid = f"es-softriser-{int(script.get('riser_variant', 1))}"
+    if _sid in KIT_DATA:
+        x = load_audio(KIT / KIT_DATA[_sid]['file']) * db(float(script.get('riser_db', -12)))
+        _end = ARC['reveal'] - ARC['drop']
+        i = int((_end - float(KIT_DATA[_sid]['sync']['at'])) * SR); x = x[:max(0, int(_end * SR) - i)]
+        if i < 0: x = x[-i:]; i = 0
+        x[-min(len(x), int(0.04 * SR)):] *= np.linspace(1, 0, min(len(x), int(0.04 * SR)))[:, None]  # clean cut into the silence
+        n = min(len(x), N - i)
+        if n > 0: mix[i:i + n] += x[:n]; print(f'riser: {_sid} peaking at {_end:.2f} s')
+    else:
+        print('riser: no softriser in this kit, skipped')
 
 # 4. Master Limiter: Peak at -1 dBFS, LUFS friendly
 mix = np.tanh(mix * 1.15) / 1.15

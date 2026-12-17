@@ -1,0 +1,207 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "ink",
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "role": "hook",
+   "scene": "home",
+   "options": {
+    "mode": "call",
+    "chat": {
+     "time": "11:52",
+     "from": "PM · Mom",
+     "in": [
+      "so i was a bad mother?",
+      "after everything we did"
+     ],
+     "out": [
+      "",
+      ""
+     ],
+     "typed": "ok."
+    }
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "empath",
+     "do": "notify"
+    },
+    {
+     "on": "years",
+     "do": "msgs"
+    },
+    {
+     "on": "guilt",
+     "do": "sent",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "me",
+     "size": "mid"
+    },
+    {
+     "on": "years",
+     "at": "phone",
+     "size": "close",
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3,
+    4
+   ],
+   "role": "feel",
+   "scene": "details",
+   "cast": {
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "eyes",
+     "do": "tear",
+     "who": "other"
+    },
+    {
+     "on": "mother",
+     "do": "sob",
+     "who": "other",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "other",
+     "size": "mid"
+    },
+    {
+     "on": "eyes",
+     "at": "other",
+     "size": "close",
+     "dur": 3.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "role": "fact",
+   "scene": "split",
+   "cast": {
+    "me": "girl",
+    "other": {
+     "preset": "woman",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "appears",
+     "do": "sob",
+     "who": "other"
+    },
+    {
+     "on": "disappears",
+     "do": "sob_off",
+     "who": "other",
+     "key": true
+    },
+    {
+     "on": "swallow",
+     "do": "look_down"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10,
+    11
+   ],
+   "role": "cost",
+   "scene": "mirror",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "nothing",
+     "do": "light_dim",
+     "key": true
+    },
+    {
+     "on": "watch",
+     "do": "fog"
+    }
+   ]
+  },
+  {
+   "lines": [
+    12,
+    13,
+    14
+   ],
+   "role": "warm",
+   "scene": "monster",
+   "options": {
+    "kind": "mask"
+   },
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "hurts",
+     "do": "mask_on"
+    },
+    {
+     "on": "monster",
+     "do": "mask_crack",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "body",
+     "size": "mid"
+    },
+    {
+     "on": "monster",
+     "at": "face",
+     "size": "close",
+     "dur": 3.5
+    }
+   ]
+  }
+ ]
+}

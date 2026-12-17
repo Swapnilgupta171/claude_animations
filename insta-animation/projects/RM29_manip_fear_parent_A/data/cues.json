@@ -1,0 +1,165 @@
+{
+ "duration": 41.568,
+ "cues": [
+  {
+   "t": 0.15,
+   "type": "tap",
+   "gain": 0.5
+  },
+  {
+   "t": 1.7,
+   "type": "tap",
+   "gain": 0.5
+  },
+  {
+   "t": 2.62,
+   "type": "swish",
+   "gain": 0.3
+  },
+  {
+   "t": 3.28,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 5.42,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 6.46,
+   "type": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 9.16,
+   "type": "swish",
+   "gain": 0.3
+  },
+  {
+   "t": 10.38,
+   "type": "swish",
+   "gain": 0.4
+  },
+  {
+   "t": 13.12,
+   "type": "swish",
+   "gain": 0.3
+  },
+  {
+   "t": 15.32,
+   "type": "snip",
+   "gain": 0.5
+  },
+  {
+   "t": 18.66,
+   "type": "heartbeat",
+   "gain": 0.4
+  },
+  {
+   "t": 19.5,
+   "type": "rustle",
+   "gain": 0.55
+  },
+  {
+   "t": 20.96,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 20.96,
+   "type": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 22.42,
+   "type": "snip",
+   "gain": 0.45
+  },
+  {
+   "t": 24.14,
+   "type": "thud",
+   "gain": 0.45
+  },
+  {
+   "t": 26.34,
+   "type": "tap",
+   "gain": 0.4
+  },
+  {
+   "t": 27.22,
+   "type": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 28.6,
+   "type": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 28.86,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 29.88,
+   "type": "rustle",
+   "gain": 0.4
+  },
+  {
+   "t": 29.88,
+   "type": "thud",
+   "gain": 0.45
+  },
+  {
+   "t": 31.32,
+   "type": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 32.38,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 32.78,
+   "type": "snip",
+   "gain": 0.45
+  },
+  {
+   "t": 32.78,
+   "type": "swish",
+   "gain": 0.3
+  },
+  {
+   "t": 34.58,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 35.74,
+   "type": "snip",
+   "gain": 0.45
+  },
+  {
+   "t": 35.74,
+   "type": "chime",
+   "gain": 0.45
+  },
+  {
+   "t": 35.74,
+   "type": "chime",
+   "gain": 0.5
+  },
+  {
+   "t": 37.16,
+   "type": "chime",
+   "gain": 0.35
+  },
+  {
+   "t": 38.96,
+   "type": "tap",
+   "gain": 0.45
+  }
+ ]
+}

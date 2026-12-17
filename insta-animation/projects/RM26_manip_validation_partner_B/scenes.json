@@ -1,0 +1,252 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "teal",
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "overthinking",
+          "do": "look_up"
+        },
+        {
+          "on": "it",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "not",
+          "label": "OVERTHINKING"
+        },
+        {
+          "show": "tag",
+          "on": "it",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "hook",
+      "scene": "split",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "calm"
+        },
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "tears",
+          "do": "sob",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "time",
+          "do": "look_down"
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "finally",
+          "do": "step_in"
+        },
+        {
+          "on": "hurt",
+          "do": "sad",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "tears",
+          "do": "sob",
+          "who": "other",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "other",
+          "size": "mid"
+        },
+        {
+          "on": "tears",
+          "at": "other",
+          "size": "close",
+          "dur": 0.6,
+          "ease": "snap"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "fact",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "caught",
+          "do": "sob",
+          "who": "other"
+        },
+        {
+          "on": "second",
+          "do": "look_down"
+        },
+        {
+          "on": "apologize",
+          "do": "sob_off",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "mistake",
+          "do": "sad"
+        },
+        {
+          "on": "guilt",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "guilt",
+          "label": "YOUR FAULT"
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "cost",
+      "scene": "room",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "did",
+          "do": "cloud_in"
+        },
+        {
+          "on": "again",
+          "do": "clouds_stack",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "cost",
+      "scene": "scales",
+      "cast": {
+        "me": "woman",
+        "other": {
+          "preset": "man",
+          "start": {
+            "sob": 1,
+            "sad": 1
+          }
+        }
+      },
+      "options": {
+        "left": "crack",
+        "right": "tear"
+      },
+      "beats": [
+        {
+          "on": "moves",
+          "do": "weigh_mine",
+          "key": true
+        },
+        {
+          "on": "know",
+          "do": "tears_land"
+        }
+      ],
+      "path": [
+        {
+          "at": "beam",
+          "size": "wide"
+        }
+      ]
+    }
+  ]
+}

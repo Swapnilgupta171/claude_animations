@@ -12,7 +12,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 CAT = json.loads((HERE.parent / 'catalog.json').read_text(encoding='utf-8'))
-VOICES = ['af_heart', 'af_nicole', 'af_bella', 'bf_emma', 'bm_fable', 'bm_george', 'am_michael', 'am_puck', 'am_fenrir', 'am_onyx']
+VOICES = ['af_heart', 'af_nicole', 'af_bella', 'bf_emma', 'bm_fable', 'bm_george', 'am_michael', 'am_puck', 'am_fenrir', 'am_onyx', 'af_kore', 'bf_isabella']
 BANNED = ['scientifically proven', 'proven that psychic', 'guaranteed', 'cure', 'diagnos', 'always means', '100%']
 norm = lambda w: re.sub(r"[^a-z0-9']+", '', w.lower())
 errors, warns = [], []
@@ -72,7 +72,7 @@ def lint_script(P):
         if not _mf.exists(): E(f'script.json: music file not found: {_mf}')
     lines = S.get('lines', [])
     short = S.get('format') == 'short'   # a 15-25 s one-idea reel (REFERENCE-REELS set 3: an 18 s one-liner had 207K likes)
-    if short and not 5 <= len(lines) <= 9: E(f'script.json: {len(lines)} lines. A "short" reel has 5-9 lines.')
+    if short and not 5 <= len(lines) <= (10 if S.get('banner') else 9): E(f'script.json: {len(lines)} lines. A "short" reel has 5-9 lines.')
     if not short and not 8 <= len(lines) <= 20: E(f'script.json: {len(lines)} lines. Use 10-17 lines (one line = one picture change, 2-4 s each).')
     total = 0
     for i, ln in enumerate(lines):
@@ -92,7 +92,7 @@ def lint_script(P):
         for b in BANNED:
             if b in txt.lower(): E(f'line {i}: avoid "{b}". Frame claims as lived experience or "psychologists think…"')
     if short:
-        if not 35 <= total <= 80: E(f'script has {total} words. A "short" reel has 40-70 (about 15-25 s).')
+        if not 35 <= total <= (85 if S.get('banner') else 80): E(f'script has {total} words. A "short" reel has 40-70 (about 15-25 s).')
     elif not 80 <= total <= 140: E(f'script has {total} words. Aim for 95-125 (about 38-48 s).')
     elif not 95 <= total <= 125: Wn(f'script has {total} words; 95-125 fits a 38-48 s short best')
     if S.get('script_method') != 'classic': lint_open_loop(S, lines)
@@ -120,16 +120,19 @@ def lint_kit3(P, S, C, shots):
         if sh.get('transition_from') and sh['transition_from'] not in CAT['sheet_from']: E(f'{tag}: transition_from must be one of {CAT["sheet_from"]}')
         if sum(1 for b in sh.get('beats', []) if b.get('key')) > 1: E(f'{tag}: only one beat may have "key": true (the word the camera reacts to)')
     if shots[0].get('role') in roles and shots[0]['role'] != 'hook': E('shot 1: the first shot must have "role": "hook"')
-    if shots[-1].get('role') in roles and shots[-1]['role'] != 'warm': E(f'shot {n}: the last shot must have "role": "warm"')
+    if shots[-1].get('role') in roles and shots[-1]['role'] != 'warm' and S.get('cards_at') is None: E(f'shot {n}: the last shot must have "role": "warm"')
     used = [sh.get('role') for sh in shots]
     for r in ('cost', 'fact', 'help'):
         if r not in used: Wn(f'no shot has "role": "{r}". The channel arc is hook, feel, cost, fact, help, warm; check your roles')
     # variety: scenes
     seq = [sh.get('scene') for sh in shots]
-    for s in sorted(set(seq)):
+    # 2026-12-11 (owner: Felt Sense is slow and calming): a "direction": "world" reel may stay in ONE world template the
+    # whole time; the picture changes by camera travel and beats, not by changing scenes. The repeat rules don't apply there.
+    one_world = C.get('direction') == 'world' and all(str(CAT['scenes'].get(x, {}).get('desc', '')).startswith('WORLD') for x in set(seq))
+    for s in ([] if one_world else sorted(set(seq))):
         if seq.count(s) > 3: E(f'scene "{s}" is used in {seq.count(s)} shots. Use a scene in at most 3 shots; move the others to a scene this video does not use yet: {[x for x in CAT["scenes"] if x not in seq]}')
     if n >= 8 and len(set(seq)) < 5: E(f'only {len(set(seq))} different scenes in {n} shots. Use at least 5. Not used yet: {[x for x in CAT["scenes"] if x not in seq]}')
-    for i in range(2, n):
+    for i in range(2, 0 if one_world else n):
         if seq[i] == seq[i - 1] == seq[i - 2]: E(f'shots {i - 1}-{i + 1}: scene "{seq[i]}" three times in a row. Change the middle or last one')
     if n < 7: Wn(f'only {n} shots. 8 to 11 shots keeps the picture changing')
     if sum(1 for sh in shots if sh.get('transition') == 'leaves') > 2: Wn('more than 2 "leaves" transitions. Delete "transition" on some shots and the director will vary them')

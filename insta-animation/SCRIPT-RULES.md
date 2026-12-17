@@ -40,6 +40,20 @@ The lab lint (`engine-lab/tools/lint.py`) warns when a script breaks rules 1-5. 
   - a 0.7-0.8 s gap before the question and before the reveal
 - Short sentences inside a line ("Stay. By the end...") give the voice natural stops, which reads as emphasis.
 
+## Retention editing (5 Dec 2026, from the reel study; owner: "from now add this, at least the editing part")
+
+**Done by the mixer automatically** (`engine-lab/tools/mix.py`), as long as `"reveal"` is set:
+- **No flat music.** The bed sits a little lower under the hook, lifts toward the reveal, then comes back softer for the ending. A loop that never changes makes a reel feel flat.
+- **Silence before the reveal.** The music cuts out for 0.8 s (`"reveal_drop"`) right before the reveal line, inside the voice gap from rule 4, so the voice suddenly feels close. No sound cues play in that window.
+- **A soft riser into the silence.** A gentle Earshot swell (`es-softriser-1..3`) builds under the last words before the reveal and peaks where the silence starts. `"riser_variant": 2` or `3` picks another one, `"riser_db"` sets its level (default -12), `"riser": false` leaves it out.
+- `"music_arc": false` turns all of it off, for an A/B or a reel that shouldn't have it.
+
+**For the writer and the direction:**
+- **Set `"reveal"` on every reel.** Without it the mixer guesses the line nearest 68 %.
+- **Guide the eye at the reveal:** a slow camera push-in toward the one thing that matters (her face, the phone, the cup), with warm light on it. No arrows or stickers: they break the cozy look. The caption's highlighted word does the text part.
+- **One visual metaphor per reel,** carried from start to end (a path through tall grass that grows back; a cup that keeps getting refilled). It makes the "why" something you can see.
+- **Optional re-hook "here's the catch"** at about 60-70 %, one short line that re-opens the loop just before the question.
+
 ## Rules that still hold
 
 - 1-2 `*` key words per caption line (see above), chunks of 4 words or fewer, 16 words max per line.

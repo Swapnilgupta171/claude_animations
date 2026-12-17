@@ -1,0 +1,61 @@
+{
+ "duration": 31.724,
+ "voice": "af_nicole",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You're not bad at explaining.",
+   "start": 0.15,
+   "end": 1.926
+  },
+  {
+   "i": 1,
+   "text": "They're choosing not to hear.",
+   "start": 2.126,
+   "end": 3.851
+  },
+  {
+   "i": 2,
+   "text": "You sit him down and explain how it felt growing up.",
+   "start": 4.251,
+   "end": 7.976
+  },
+  {
+   "i": 3,
+   "text": "You've practiced it in your head for years.",
+   "start": 8.276,
+   "end": 10.593
+  },
+  {
+   "i": 4,
+   "text": "He says, We did our best. You had everything.",
+   "start": 10.893,
+   "end": 13.998
+  },
+  {
+   "i": 5,
+   "text": "So you explain it again, smaller this time,",
+   "start": 14.298,
+   "end": 17.188
+  },
+  {
+   "i": 6,
+   "text": "until your pain sounds like a complaint.",
+   "start": 18.198,
+   "end": 20.447
+  },
+  {
+   "i": 7,
+   "text": "And you leave feeling like the ungrateful one.",
+   "start": 20.747,
+   "end": 23.38
+  },
+  {
+   "i": 8,
+   "text": "There are 4 lines they use to keep you explaining. Have you heard them?",
+   "start": 23.93,
+   "end": 29.073
+  }
+ ]
+}

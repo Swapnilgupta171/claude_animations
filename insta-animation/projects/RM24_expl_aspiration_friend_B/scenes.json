@@ -1,0 +1,275 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "dusk",
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "home",
+      "options": {
+        "morning": true
+      },
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "stop",
+          "do": "phone_flip",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "phone",
+          "size": "detail"
+        },
+        {
+          "on": "explaining",
+          "at": "me",
+          "size": "mid",
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "hook",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "day",
+          "do": "straighten"
+        },
+        {
+          "on": "lose",
+          "do": "light_on"
+        },
+        {
+          "on": "hold",
+          "do": "light_bright",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "home",
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "9:41",
+          "from": "PM · Girls Group",
+          "in": [
+            "lol she's so dramatic",
+            "classic her haha"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "that wasn't funny"
+        }
+      },
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "friend",
+          "do": "notify"
+        },
+        {
+          "on": "joke",
+          "do": "msgs",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "joke",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "portrait",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "text",
+          "do": "look_down"
+        },
+        {
+          "on": "kind",
+          "do": "forced_smile",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "joke",
+          "do": "laugh",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "sensitive",
+          "do": "sad"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "at": "me",
+          "on": "sensitive",
+          "label": "TOO SENSITIVE"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "stage",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "explanation",
+          "do": "weary",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "explain",
+          "label": "IT HURT BECAUSE..."
+        },
+        {
+          "show": "bubble",
+          "on": "explanation",
+          "label": "WHAT I MEANT..."
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "room",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "paragraphs",
+          "do": "cloud_in"
+        },
+        {
+          "on": "apologizing",
+          "do": "slump",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "stage",
+      "options": {
+        "crowd": 3,
+        "crowd_side": "around"
+      },
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "joke",
+          "do": "applause"
+        },
+        {
+          "on": "again",
+          "do": "laugh",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "cost",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "woman",
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "explaining",
+          "do": "door_try",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

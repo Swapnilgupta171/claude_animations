@@ -1,0 +1,181 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "dusk",
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "role": "hook",
+   "scene": "portrait",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "problem",
+     "do": "look_down"
+    },
+    {
+     "on": "anymore",
+     "do": "wall",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3,
+    4
+   ],
+   "role": "feel",
+   "scene": "stage",
+   "cast": {
+    "me": "woman",
+    "other": {
+     "preset": "bob",
+     "start": {
+      "sad": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "crying",
+     "do": "sob",
+     "who": "other",
+     "key": true
+    },
+    {
+     "on": "looking",
+     "do": "look_down"
+    }
+   ],
+   "options": {
+    "crowd": 4,
+    "crowd_side": "around"
+   }
+  },
+  {
+   "lines": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "role": "fact",
+   "scene": "split",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "tired"
+    },
+    "other": {
+     "preset": "bob",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "harsh",
+     "do": "look_down"
+    },
+    {
+     "on": "feelings",
+     "do": "sob",
+     "who": "other"
+    },
+    {
+     "on": "vanish",
+     "do": "sob_off",
+     "who": "other",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10,
+    11
+   ],
+   "role": "cost",
+   "scene": "bench",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 1
+     }
+    },
+    "other": {
+     "preset": "bob",
+     "start": {
+      "sad": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "cries",
+     "do": "sob",
+     "who": "other"
+    },
+    {
+     "on": "nothing",
+     "do": "light_dim",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    12,
+    13,
+    14
+   ],
+   "role": "warm",
+   "scene": "monster",
+   "options": {
+    "kind": "shadow"
+   },
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "hurts",
+     "do": "crack"
+    },
+    {
+     "on": "monster",
+     "do": "shadow_grow",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "her",
+     "size": "mid"
+    },
+    {
+     "on": "monster",
+     "at": "shadow",
+     "size": "wide",
+     "dur": 3.5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "rose",
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "role": "hook",
+   "scene": "scales",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 1
+     }
+    },
+    "other": {
+     "preset": "man",
+     "start": {
+      "sad": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "want",
+     "do": "tears_land"
+    },
+    {
+     "on": "anymore",
+     "do": "weigh_mine",
+     "key": true
+    }
+   ],
+   "options": {
+    "left": "crack",
+    "right": "tear"
+   }
+  },
+  {
+   "lines": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "role": "feel",
+   "scene": "cafe",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "tired"
+    },
+    "other": {
+     "preset": "man",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "hurt",
+     "do": "sad",
+     "who": "other"
+    },
+    {
+     "on": "tears",
+     "do": "sob",
+     "who": "other",
+     "key": true
+    },
+    {
+     "on": "apologize",
+     "do": "sob_off",
+     "who": "other"
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8
+   ],
+   "role": "cost",
+   "scene": "stage",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "guilt",
+     "do": "look_down",
+     "key": true
+    }
+   ],
+   "symbols": [
+    {
+     "show": "tag",
+     "on": "guilt",
+     "label": "YOUR FAULT"
+    }
+   ]
+  },
+  {
+   "lines": [
+    9,
+    10,
+    11
+   ],
+   "role": "cost",
+   "scene": "wide",
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "start": {
+      "light": 1
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "nothing",
+     "do": "light_dim",
+     "key": true
+    }
+   ],
+   "options": {
+    "frost": true
+   }
+  },
+  {
+   "lines": [
+    12,
+    13,
+    14
+   ],
+   "role": "warm",
+   "scene": "monster",
+   "options": {
+    "kind": "mask"
+   },
+   "cast": {
+    "me": {
+     "preset": "woman",
+     "mood": "tired"
+    }
+   },
+   "beats": [
+    {
+     "on": "hurts",
+     "do": "mask_on"
+    },
+    {
+     "on": "monster",
+     "do": "mask_crack",
+     "key": true
+    }
+   ],
+   "path": [
+    {
+     "at": "body",
+     "size": "mid"
+    },
+    {
+     "on": "monster",
+     "at": "face",
+     "size": "close",
+     "dur": 3.5
+    }
+   ]
+  }
+ ]
+}

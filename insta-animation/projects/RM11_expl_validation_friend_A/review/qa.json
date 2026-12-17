@@ -1,0 +1,15 @@
+{
+ "duration": 57.694,
+ "problems": [
+  {
+   "shot": "S10",
+   "issue": "the caption sits on a face for 3.0 s around 32.8-35.3 s",
+   "fix": "raise the framing (smaller size) or set capY"
+  },
+  {
+   "shot": "S12",
+   "issue": "a face is cut by the frame edge for 1.0 s around 42.3-42.8 s",
+   "fix": "frame the person fully (size mid/close on them) or keep them fully out of frame"
+  }
+ ]
+}

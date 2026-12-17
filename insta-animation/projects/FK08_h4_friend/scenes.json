@@ -1,0 +1,187 @@
+{
+ "kit": 3,
+ "direction": "world",
+ "palette": "amber",
+ "warm_turn": {
+  "from_line": 11,
+  "to": "rose",
+  "over_lines": 2
+ },
+ "shots": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "role": "hook",
+   "scene": "doorway",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 0.4
+     }
+    },
+    "other": {
+     "preset": "bob",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "hate",
+     "do": "forced_smile",
+     "who": "other"
+    },
+    {
+     "on": "hide",
+     "do": "light_on",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    2,
+    3,
+    4
+   ],
+   "role": "feel",
+   "scene": "cafe",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 0.4
+     }
+    },
+    "other": {
+     "preset": "bob",
+     "mood": "happy"
+    }
+   },
+   "beats": [
+    {
+     "on": "happy",
+     "do": "forced_smile",
+     "who": "other"
+    },
+    {
+     "on": "eyes",
+     "do": "light_on",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "role": "fact",
+   "scene": "monster",
+   "options": {
+    "kind": "mask",
+    "face": "smile"
+   },
+   "start": {
+    "mask": 1
+   },
+   "cast": {
+    "me": {
+     "preset": "bob",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "pause",
+     "do": "mask_crack",
+     "key": true
+    },
+    {
+     "on": "quiet",
+     "do": "mask_off"
+    }
+   ],
+   "path": [
+    {
+     "at": "body",
+     "size": "mid"
+    },
+    {
+     "on": "pause",
+     "at": "face",
+     "size": "close",
+     "dur": 3.0
+    }
+   ]
+  },
+  {
+   "lines": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "role": "cost",
+   "scene": "split",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 0.4
+     }
+    },
+    "other": {
+     "preset": "bob",
+     "mood": "calm"
+    }
+   },
+   "beats": [
+    {
+     "on": "eye",
+     "do": "turn_away",
+     "who": "other"
+    },
+    {
+     "on": "everything",
+     "do": "light_on",
+     "key": true
+    }
+   ]
+  },
+  {
+   "lines": [
+    11,
+    12,
+    13
+   ],
+   "role": "warm",
+   "scene": "mirror",
+   "cast": {
+    "me": {
+     "preset": "girl",
+     "start": {
+      "light": 0.6
+     }
+    }
+   },
+   "beats": [
+    {
+     "on": "knows",
+     "do": "smile"
+    },
+    {
+     "on": "power",
+     "do": "reflect_glow",
+     "key": true
+    },
+    {
+     "on": "power",
+     "do": "halo"
+    }
+   ]
+  }
+ ]
+}

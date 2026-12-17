@@ -1,0 +1,110 @@
+{
+  "title": "She Never Begs for Attention",
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.45,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "series": "boundaries",
+  "reveal": 9,
+  "hook_card": "WHY SHE | STOPPED *ASKING",
+  "hook_card_t": 1.3,
+  "cover": "She Won't *Beg",
+  "cover_t": 2.0,
+  "sources": [
+    "Re-make of a top @psykeeu reel (Df66U59NEnJ, 2.7M views), rewritten in our own words for the Felt Sense viewer: open-loop method, warm inspirational ending. Lived-experience framing; no clinical claims."
+  ],
+  "reel_lab": {
+    "variant": "PK psykee remake",
+    "source_reel": "Df66U59NEnJ, 2.7M views",
+    "pillar": "1 personality",
+    "ending": "warm, you are seen"
+  },
+  "lines": [
+    {
+      "text": "You want them to notice you. The problem is, you'll never beg for it again.",
+      "caps": "YOU WANT THEM TO | NOTICE YOU. | THE PROBLEM IS, | YOU'LL NEVER *BEG FOR | IT AGAIN.",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "People call it ego. Stay. It's the opposite.",
+      "caps": "PEOPLE CALL IT EGO. | STAY. IT'S THE *OPPOSITE.",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "You used to send the second text. And the third.",
+      "caps": "YOU USED TO SEND | THE SECOND TEXT. | AND THE *THIRD.",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "Did you see my message? Is everything okay?",
+      "caps": "\"DID YOU SEE MY | MESSAGE? IS EVERYTHING *OKAY?\"",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "Sorry, I just meant... You explained when no one asked.",
+      "caps": "\"SORRY, I JUST MEANT...\" | YOU *EXPLAINED WHEN NO | ONE ASKED.",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "You waited by the phone for someone who was always busy.",
+      "caps": "YOU WAITED BY THE | PHONE FOR SOMEONE WHO | WAS ALWAYS *BUSY.",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "And one night, you just put it down.",
+      "caps": "AND ONE NIGHT, | YOU JUST PUT IT | *DOWN.",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "Now you give your attention once. Then you watch what they do with it.",
+      "caps": "NOW YOU GIVE YOUR | ATTENTION ONCE. | THEN YOU *WATCH WHAT | THEY DO WITH IT.",
+      "speed": 1.0,
+      "gap": 0.8
+    },
+    {
+      "text": "So why does it look so cold from the outside?",
+      "caps": "SO WHY DOES IT | LOOK SO *COLD FROM | THE OUTSIDE?",
+      "speed": 0.9,
+      "gap": 0.8
+    },
+    {
+      "text": "Because you learned that love you have to beg for was never really yours.",
+      "caps": "BECAUSE YOU LEARNED THAT | LOVE YOU HAVE TO | BEG FOR WAS *NEVER | REALLY YOURS.",
+      "speed": 0.9,
+      "gap": 0.6
+    },
+    {
+      "text": "If they meet you there, they get all of you.",
+      "caps": "IF THEY MEET YOU | THERE, THEY GET *ALL | OF YOU.",
+      "speed": 0.86,
+      "gap": 0.9,
+      "vol": 0.9
+    },
+    {
+      "text": "That's not coldness. That's a heart that finally knows its worth.",
+      "caps": "THAT'S NOT COLDNESS. | THAT'S A HEART THAT | FINALLY KNOWS ITS *WORTH.",
+      "speed": 0.85,
+      "gap": 0.0,
+      "vol": 0.9
+    }
+  ],
+  "post": {
+    "caption": "Quiet isn't cold. Quiet is someone who already gave everything once. 🤍\n\nWhen did you stop asking?",
+    "hashtags": [
+      "selfworth",
+      "empath",
+      "feltsense"
+    ]
+  }
+}

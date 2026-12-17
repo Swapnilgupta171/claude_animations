@@ -1,0 +1,7 @@
+lang=fr dur=13s
+[  0.0] Qu'est-ce qu'elle m'a l'accompagné ? Pas vrai ?
+[  2.0] Où est ton papa ?
+[  4.0] Tu n'aurais ton papa ?
+[  6.0] Sonnain de voir lui parler
+[  9.0] Il sait ce qu'il ne va pas
+[ 11.0] Ah ça !

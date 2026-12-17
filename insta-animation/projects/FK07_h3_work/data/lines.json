@@ -1,0 +1,91 @@
+{
+ "duration": 37.947,
+ "voice": "af_heart",
+ "speed": 1.07,
+ "lines": [
+  {
+   "i": 0,
+   "text": "They want you to believe them.",
+   "start": 0.15,
+   "end": 1.461
+  },
+  {
+   "i": 1,
+   "text": "The problem is, you see right through them.",
+   "start": 1.761,
+   "end": 3.746
+  },
+  {
+   "i": 2,
+   "text": "He's sweet to the boss, and cold to the intern.",
+   "start": 4.346,
+   "end": 6.725
+  },
+  {
+   "i": 3,
+   "text": "Everyone calls him the nicest guy in the office.",
+   "start": 7.175,
+   "end": 9.817
+  },
+  {
+   "i": 4,
+   "text": "But you saw his face drop when someone else got the credit.",
+   "start": 10.267,
+   "end": 13.063
+  },
+  {
+   "i": 5,
+   "text": "You heard the joke that wasn't really a joke.",
+   "start": 13.513,
+   "end": 15.611
+  },
+  {
+   "i": 6,
+   "text": "And he knows you saw it.",
+   "start": 16.061,
+   "end": 17.173
+  },
+  {
+   "i": 7,
+   "text": "So now he's careful around you.",
+   "start": 17.973,
+   "end": 19.496
+  },
+  {
+   "i": 8,
+   "text": "Less eye contact. A little too nice.",
+   "start": 19.946,
+   "end": 22.025
+  },
+  {
+   "i": 9,
+   "text": "Because fake people aren't afraid of loud people.",
+   "start": 22.725,
+   "end": 25.191
+  },
+  {
+   "i": 10,
+   "text": "They're afraid of the quiet one who sees everything.",
+   "start": 25.691,
+   "end": 28.106
+  },
+  {
+   "i": 11,
+   "text": "You don't have to say a word.",
+   "start": 29.006,
+   "end": 30.363
+  },
+  {
+   "i": 12,
+   "text": "He already knows you know.",
+   "start": 30.963,
+   "end": 32.148
+  },
+  {
+   "i": 13,
+   "text": "And that's a kind of power he'll never have.",
+   "start": 32.848,
+   "end": 34.847
+  }
+ ]
+}
