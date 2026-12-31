@@ -1,0 +1,37 @@
+{
+ "duration": 25.07,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "She answers every message the night it arrives, even at midnight.",
+   "start": 1.7,
+   "end": 5.228
+  },
+  {
+   "i": 1,
+   "text": "Tonight, there's one you're still holding.",
+   "start": 5.728,
+   "end": 7.581
+  },
+  {
+   "i": 2,
+   "text": "You could reply to it tomorrow instead.",
+   "start": 8.581,
+   "end": 10.713
+  },
+  {
+   "i": 3,
+   "text": "Phone face down. The message will keep. Your rest won't.",
+   "start": 15.713,
+   "end": 19.159
+  },
+  {
+   "i": 4,
+   "text": "Save this for the next late message.",
+   "start": 19.859,
+   "end": 21.97
+  }
+ ]
+}

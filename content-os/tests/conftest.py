@@ -40,8 +40,12 @@ def cfg(roots):
     # Tests were written for the original Felt Sense Instagram schedule (09:00 + 18:00, 2 a day). The owner's
     # live schedule (Reel Lab, 2026-11-27: one 19:30 main + three trial slots) must not break them.
     fs = c["channels"]["felt-sense"]["platforms"]
-    fs["instagram"].update(slots={"reel": {"times": ["09:00", "18:00"]}}, max_per_day=2, min_gap_hours=4)
+    fs["instagram"].update(label="Instagram", slots={"reel": {"times": ["09:00", "18:00"]}}, max_per_day=2, min_gap_hours=4)
     fs.pop("instagram_trial", None)
+    # Tests keep the original Next Word schedule (Shorts 11:00 + 17:00, long on Tue/Fri); the owner changes the live one.
+    nw = c["channels"]["next-word"]["platforms"]["youtube"]["slots"]
+    nw["short"]["times"] = ["11:00", "17:00"]
+    nw["long"]["weekdays"] = ["Tue", "Fri"]
     # The owner switched Felt Sense YouTube Shorts off and made trials + Next Word bonus targets (2026-11-30).
     # Tests keep the original shape: Felt Sense YouTube on, every target required.
     fs_ch = c["channels"]["felt-sense"]

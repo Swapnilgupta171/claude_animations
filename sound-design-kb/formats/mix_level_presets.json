@@ -1,0 +1,57 @@
+{
+  "_read_first": "Each source's numbers side by side; none is picked over another. 'said' values are dB on an unnamed meter or clip gain (v1 does not say peak/RMS/LUFS). 'measured' values are LUFS / dBTP from Earshot or ffmpeg on the decoded YouTube audio of the tutorial (usually with narration or bed mixed in). Do not convert between the two. No source states a delivery loudness (LUFS) target or ducking values.",
+  "said_presets": {
+    "v1_film_editing_pro": {
+      "_source": "v1 14:06-14:34 (said) + meter graphic (shown, still analysis/v1/checks/t_001434.jpg)",
+      "meter": "unspecified 'audio meters'",
+      "peaks": {"max_db": 0, "text": "make sure nothing peaks / nothing above 0 dB, clipping is bad"},
+      "dialogue_db": {"said": -12, "graphic_line": -10, "note": "speech and graphic disagree; dialogue is one of the loudest layers"},
+      "sfx_db_range": [-30, -10],
+      "score_db_range": [-30, -20],
+      "ambience": "lower to a suitable level (no number, 05:38-05:46)",
+      "foley": null,
+      "graphic_scale_ticks": [0, -5, -10, -16, -20, -30, -40, -50],
+      "graphic_colours": {"red": "0 to about -10", "yellow": "-10 to about -20", "green": "below -20"}
+    },
+    "v4_balladarez": {
+      "_source": "v4 said 2:16-2:22, 26:03; shown 20:22, 20:30",
+      "pads_db_range": [-20, -15],
+      "pads_note": "never overpower your visuals or story",
+      "main_score_clip_volume_db": {"value": -3.8, "ev": "shown in Inspector, not explained"},
+      "crossfade": {"type": "Cross Fade", "gain_db": 0, "duration_s": 5.2, "frames": 124, "alignment": "centre"},
+      "vocal_improv": "very low",
+      "process": "structure first while 'really loud', levels later (12:44-12:57)"
+    },
+    "v3_film_editing_pro": {"_source": "v3", "levels": "none said"},
+    "v2_edit_with_pal": {"_source": "v2", "levels": "none said"}
+  },
+  "measured_relative_levels": {
+    "host_voice_no_music_lufs": {"value": -14.5, "src": "v4 5:27-5:55 integrated"},
+    "presenter_voice_lufs": {"value": "about -16 short-term; chapters -14.9 to -17.4 integrated", "src": "v1"},
+    "narration_over_bed_lufs": {"value": "-13 to -15 (un-narrated -17)", "src": "v2 1:58-3:10"},
+    "ambience_alone_lufs": {"value": -26, "vs_voice_lufs": -14, "src": "v4 4:29.3-4:41.5 short-term"},
+    "foley_alone_lufs": {"value": -27, "vs_surrounding_lufs": "-11 to -14", "src": "v4 5:19.55-5:27"},
+    "pad_stack_alone_lufs": {"value": -21, "src": "v4 2:31.05-2:38.65 short-term"},
+    "drone_leadin_alone_lufs": {"value": "-24.5 / -23.8 momentary mean", "with_music": "-15.2 / -14.4", "src": "v3 10:29-11:24"},
+    "music_only_promo_with_dialogue_lufs": {"value": "-17.3 momentary mean", "src": "v3 2:12-2:34"},
+    "promo_with_sd_lufs": {"value": "-14.1 momentary mean (+3 LU)", "src": "v3 12:41-13:00.5"},
+    "sd_stem_alone_lufs": {"value": "-16.4 momentary mean", "src": "v3 13:19-13:34"},
+    "closing_piano_lufs": {"value": -32, "note": "about 18 LU under the rest", "src": "v2 3:45-3:51"},
+    "music_under_vo_vs_alone_lufs": {"under_vo": "-16 to -20", "alone": "-8 to -12", "src": "v4 9:17-23:44"}
+  },
+  "measured_finished_pieces": [
+    {"what": "v1 first pass", "integrated_lufs": -21.4, "true_peak_dbtp": -0.6, "src": "v1 1:50-2:35"},
+    {"what": "v1 second pass", "integrated_lufs": -15.6, "true_peak_dbtp": 1.0, "clipped_runs": 24, "src": "v1 14:36-15:31"},
+    {"what": "v2 audio-match montage", "integrated_lufs": -14.9, "true_peak_dbtp": 0.1, "clipped_runs": 2, "src": "v2 1:58-3:10"},
+    {"what": "v3 promo with SD", "momentary_mean_lufs": -14.1, "max_momentary_lufs": -10.7, "src": "v3 12:41-13:00.5"},
+    {"what": "v4 full edit (score + tonal SFX)", "integrated_lufs": -12.0, "true_peak_dbtp": -0.8, "loudest_short_term_lufs": -8.3, "lra_lu": 9.3, "src": "v4 22:09-23:44"},
+    {"what": "v4 Peru intro", "integrated_lufs": -13.0, "true_peak_dbtp": -0.5, "src": "v4 26:37-27:46"}
+  ],
+  "peak_guidance": {
+    "said": "v1: nothing above 0 dB",
+    "derived": "check true peak after final hits and stacks; keep it at or below about -1 dBTP (note-takers' recommendation from the clipping examples; no presenter states it)",
+    "negative_examples_dbtp": {"v1_second_pass": 1.0, "v1_box_hit": 1.0, "v1_climax": 0.8, "v2_intro": 0.8, "v2_montage": 0.1, "v3_intro": 0.2, "v3_combo_window": 0.2},
+    "clean_example": "v4 whole video -0.3 to -1.5 dBTP"
+  },
+  "related_outside_these_sources": "../video-editor-kb/formats/audio_mix_levels.json (Dan Mace: vocals -9 to -12 dB, music about -20 dB, ducking -24 dB)"
+}

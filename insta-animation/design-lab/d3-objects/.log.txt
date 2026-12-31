@@ -1,0 +1,9 @@
+﻿D:\cluade-animations\insta-animation\design-lab\d3-objects\review\envelope_hero_t1.50.jpg
+D:\cluade-animations\insta-animation\design-lab\d3-objects\review\envelope_hero_t4.00.jpg
+node : Chrome timeout on Runtime.evaluate
+At line:1 char:420
++ ... design-lab; node harness/shoot.mjs d3-objects/plates/envelope_hero.js ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Chrome timeout on Runtime.evaluate:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

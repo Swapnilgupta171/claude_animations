@@ -1,0 +1,331 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "midnight",
+  "warm_turn": {
+    "from_line": 8,
+    "to": "amber",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": "bob"
+      },
+      "beats": [
+        {
+          "on": "text",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "home",
+          "do": "exit_right",
+          "who": "other",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "text",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "facade",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "waits",
+          "do": "others_dark",
+          "key": true
+        },
+        {
+          "on": "worry",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "big",
+          "do": "light_bright",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "waits",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "supper",
+      "cast": {
+        "me": "girl",
+        "f1": "bob",
+        "f2": "man",
+        "f3": "woman"
+      },
+      "beats": [
+        {
+          "on": "Did",
+          "do": "serve",
+          "key": true
+        },
+        {
+          "on": "saved",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "Did",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "serve": 0
+      }
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "cost",
+      "scene": "bed",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "name",
+          "do": "phone_glow",
+          "key": true
+        },
+        {
+          "on": "up",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "awake",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "phone": true
+      }
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "kidkitchen",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "p": "woman"
+      },
+      "beats": [
+        {
+          "on": "Love",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "learned",
+          "do": "fruit",
+          "key": true
+        },
+        {
+          "on": "show",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "learned",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "role": "cost",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "safe",
+          "do": "exit_right",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "wonder",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "maybe",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "role": "help",
+      "scene": "frontdoor",
+      "cast": {
+        "other": "bob"
+      },
+      "beats": [
+        {
+          "on": "unlock",
+          "do": "unlock",
+          "key": true
+        },
+        {
+          "on": "love",
+          "do": "text_sent"
+        },
+        {
+          "on": "awake",
+          "do": "smile",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "unlock",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "facade",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "welcome",
+          "do": "windows_lit",
+          "key": true
+        },
+        {
+          "on": "found",
+          "do": "phone_glow"
+        },
+        {
+          "on": "people",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "found",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "dark": 1
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

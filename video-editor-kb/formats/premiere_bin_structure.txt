@@ -1,0 +1,36 @@
+# Premiere Team Project bins — as shown on screen.
+# Sequence settings: 23.976 fps, 3840x2160, Rec.709 (01:15:37). A "SEQUENCE TEMPLATE" sequence lives in the root.
+
+## At the start of the edit (01:16:40)
+1_SEQUENCES/
+├── 1_MASTER/          Master_Story_01 ... (MASTER STORY V1, V2 seen later)
+├── 2_SELECTS/         by shot type / scene / BTS / theme / event, e.g. FACES (View only), DRONE ALL, NEW HOSPITAL,
+│                      HOSPITAL MATCH CUT SEQUENCE, LANDSCAPE NEPAL (View only)
+├── 3_SCENES/          <Name> SCENE, e.g. DAN HOSPITAL SCENE, LIVING CONDITIONS, SOLAR PANEL CONSTRUCTION, DAN TRANSPORT - CAR DRIVING
+├── 4_INTERVIEWS/<Person>/   <Person>_Synced -> <Person>_Cut -> <Person>_Selected
+└── 99_OLD/            never delete
+SEQUENCE TEMPLATE
+
+## Final project (02:00:00) — each bin has its own label colour
+#_BP_END CARD_FILES   (orange)
+0_JIMMY TO CAM        (orange)
+1_SEQUENCES           (lavender)
+2_FOOTAGE             (blue)
+3_MUSIC               (mint)        -> Nepal Tracks STEMS V1/Track N - Name/<Track> - Bass|Clicks|Full Mix|Horns|Percussion|Piano|Strings
+4_SOUND               (dark green)
+5_ANIMATION           (yellow)
+6_NESTED              (green)
+7_VFX                 (blue)
+8_MISC                (purple)
+9_NEW VO              (red)
+10_FOUND FOOTAGE      (pink)
+11_OFFLINE STOCK      (orange)
+z_OLD                 (orange)
+
+## Sequence chain at the end
+NEPAL_FINAL_CHANGES_PICTURE LOCK -> NEPAL_FINAL_4K -> NEPAL_FINAL_4K_FOR GRADE AND SOUND -> NEPAL_FINAL_FOR BRAND
+
+## Master track layout (02:00:00)
+V1 main footage | V2 stock + nests | V3 MATCH CUT nest | V4 titles (BIG MOUNTAIN) | V5-V6 animation (4K WITH ALPHA)
+V7 BASE REC709 adjustment layers (grade) | V8 locked spare
+A1-A3 dialogue/VO (cyan) | A4.. SFX | lower A tracks music stems (green)

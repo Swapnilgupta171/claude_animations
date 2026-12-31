@@ -1,0 +1,310 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "midnight",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "rose",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "outline",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "falls",
+          "do": "outline_on",
+          "key": true
+        },
+        {
+          "on": "potential",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "falls",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "setplace",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "guest": "man"
+      },
+      "beats": [
+        {
+          "on": "good",
+          "do": "guest_glow",
+          "key": true
+        },
+        {
+          "on": "evening",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "time",
+          "do": "guest_gone"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "evening",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "lens",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "blind",
+          "do": "lens_in",
+          "key": true
+        },
+        {
+          "on": "twice",
+          "do": "look_down",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ],
+      "options": {
+        "inside": "heart"
+      }
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "fact",
+      "scene": "setplace",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "guest": "man"
+      },
+      "beats": [
+        {
+          "on": "waiting",
+          "do": "candle_down"
+        },
+        {
+          "on": "early",
+          "do": "look_down",
+          "who": "me",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "learned",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "doorway",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": {
+          "preset": "man",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "chair",
+          "do": "look_up",
+          "who": "me"
+        },
+        {
+          "on": "did",
+          "do": "enter_right",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "down",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "help",
+      "scene": "outline",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "faith",
+          "do": "light_bright",
+          "who": "me"
+        },
+        {
+          "on": "promise",
+          "do": "outline_off",
+          "key": true
+        },
+        {
+          "on": "person",
+          "do": "look_down",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "promise",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "oline": 1
+      }
+    },
+    {
+      "lines": [
+        11,
+        12
+      ],
+      "role": "warm",
+      "scene": "outline",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "f2": "bob",
+        "f3": "woman"
+      },
+      "beats": [
+        {
+          "on": "choose",
+          "do": "own_step",
+          "key": true
+        },
+        {
+          "on": "welcome",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "found",
+          "do": "pop_in",
+          "who": "f2"
+        },
+        {
+          "on": "people",
+          "do": "pop_in",
+          "who": "f3"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "still",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "own": true
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

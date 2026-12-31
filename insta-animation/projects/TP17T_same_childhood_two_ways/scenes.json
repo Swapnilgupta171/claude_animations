@@ -1,0 +1,225 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "slate",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "kidhome",
+      "cast": {
+        "me": "child",
+        "other": "bearded"
+      },
+      "beats": [
+        {
+          "on": "home",
+          "do": "door_shut",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "memory",
+      "cast": {
+        "me": "child",
+        "other": "bearded"
+      },
+      "beats": [
+        {
+          "on": "loud",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "shadow",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "control",
+          "do": "shadow_child",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "kidhome",
+      "cast": {
+        "me": "child",
+        "other": "woman"
+      },
+      "beats": [
+        {
+          "on": "peace",
+          "do": "stone_add",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "bench",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "fate",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "unfold",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "past",
+          "do": "unfold"
+        },
+        {
+          "on": "boy",
+          "do": "child_smile",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "empaths",
+          "do": "look_up"
+        },
+        {
+          "on": "could",
+          "do": "turn_away",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "scales",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "stays",
+          "do": "weigh_theirs"
+        },
+        {
+          "on": "hurting",
+          "do": "tears_land",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "doorway",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "stay",
+          "do": "door_close",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "protect",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "naive",
+          "do": "light_bright"
+        },
+        {
+          "on": "survive",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

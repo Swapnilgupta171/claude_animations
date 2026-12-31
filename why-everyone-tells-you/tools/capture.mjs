@@ -13,6 +13,29 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// Temporary Chrome profiles. Killing only the main Chrome process leaves its helpers running with the
+// folder locked, and one delayed delete with the error ignored left every profile behind (GBs in Temp).
+// So stop the whole process tree, then let a small separate process keep retrying the delete.
+import { spawnSync as runSync } from 'node:child_process';
+const PROFILES = new Map();   // profile folder -> its Chrome process
+const CLEANER = "const fs=require('fs'),d=process.argv[1];let n=0;(function go(){try{fs.rmSync(d,{recursive:true,force:true})}catch{}if(fs.existsSync(d)&&++n<300)setTimeout(go,2000)})()";
+function dropProfile(dir) {
+  const chrome = PROFILES.get(dir);
+  if (!chrome) return;
+  PROFILES.delete(dir);
+  if (process.platform === 'win32' && chrome.exitCode === null && chrome.signalCode === null) runSync('taskkill', ['/pid', String(chrome.pid), '/t', '/f'], { stdio: 'ignore', timeout: 15000 });
+  else chrome.kill('SIGKILL');
+  chrome.unref();   // a dying Chrome can linger; do not keep this script waiting for it
+  spawn(process.execPath, ['-e', CLEANER, dir], { detached: true, stdio: 'ignore', windowsHide: true }).unref();
+}
+process.on('exit', () => { for (const dir of [...PROFILES.keys()]) dropProfile(dir); });
+try {   // leftovers of runs that were force-closed more than 6 hours ago
+  for (const n of fs.readdirSync(os.tmpdir())) {
+    const p = path.join(os.tmpdir(), n);
+    try { if (/^(fs|dl)-chrome-/.test(n) && Date.now() - fs.statSync(p).mtimeMs > 6 * 36e5) fs.rmSync(p, { recursive: true, force: true }); } catch {}
+  }
+} catch {}
+
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const FPS = +(process.env.FPS || 30);
 const CHROME = [process.env.CHROME, '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/Applications/Chromium.app/Contents/MacOS/Chromium',
@@ -40,8 +63,9 @@ function serve(port = 0) {
 async function openPage(port) {
   if (!CHROME) throw new Error('Chrome not found: install Google Chrome or set CHROME=/path/to/chrome');
   const prof = fs.mkdtempSync(path.join(os.tmpdir(), 'fs-chrome-'));
-  const chrome = spawn(CHROME, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${prof}`, '--no-first-run', '--no-default-browser-check',
+  const chrome = spawn(CHROME, ['--headless=new', '--disable-component-update', '--disable-background-networking', '--remote-debugging-port=0', `--user-data-dir=${prof}`, '--no-first-run', '--no-default-browser-check',
     '--hide-scrollbars', '--window-size=1080,1920', '--ignore-gpu-blocklist', '--enable-unsafe-swiftshader', ...(process.env.SOFTWARE_GL ? ['--use-angle=swiftshader'] : []), ...(process.getuid?.() === 0 ? ['--no-sandbox'] : []), '--disable-background-timer-throttling', '--disable-renderer-backgrounding', 'about:blank'], { stdio: 'ignore' });
+  PROFILES.set(prof, chrome);
   let dbg;
   for (let i = 0; i < 200 && !dbg; i++) { try { dbg = fs.readFileSync(path.join(prof, 'DevToolsActivePort'), 'utf8').split('\n')[0].trim(); } catch { await sleep(100); } }
   if (!dbg) throw new Error('Chrome did not start');
@@ -66,7 +90,7 @@ async function openPage(port) {
     if (i > 1200) throw new Error('boot timeout\n' + logs.join('\n'));
     await sleep(100);
   }
-  const close = () => { try { ws.close(); } catch {} chrome.kill('SIGKILL'); setTimeout(() => { try { fs.rmSync(prof, { recursive: true, force: true }); } catch {} }, 300); };
+  const close = () => { try { ws.close(); } catch {} dropProfile(prof); };
   return { ev, logs, close };
 }
 const jpg = (d) => Buffer.from(d.slice(d.indexOf(',') + 1), 'base64');

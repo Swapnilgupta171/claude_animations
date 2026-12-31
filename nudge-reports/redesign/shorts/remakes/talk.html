@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,"><title>Nudge Reports: talking reels</title>
+<script>
+const B='/nudge-reports/redesign/shorts/',M=B+'remakes/',Q0=new URLSearchParams(location.search),N0=Q0.get('r')||'r03t';
+window.REEL={calm:true,name:N0,v:N0.slice(0,3),dir:M,kit:B+'collage/kit/',mix:M+'voice/'+(Q0.has('voice')?N0.slice(0,3):N0)+(Q0.has('voice')?'':'.mix')+'.wav'};
+document.write('<link rel="stylesheet" href="'+REEL.kit+'player.css"><style>'+['Sign','Cap'].map(f=>'@font-face{font-family:'+f+';src:url('+REEL.kit+'fonts/Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}').join('')+'@font-face{font-family:Body;src:url('+REEL.kit+'fonts/Inter-ExtraBold.otf);font-weight:800}</style>');
+</script></head><body><div id="fit"><div id="stage"><canvas id="c" width="1080" height="1920"></canvas></div></div>
+<script>
+const SOFT=s=>s.replace(/const outBack = .*?;(?= \/\/|\r?\n)/,'const outBack = u => 1 - (1 - clamp(u)) ** 3;')
+ .replace(/const spring = .*?;(?=\r?\n)/,'const spring = (u, f = 9, d = 6) => u <= 0 ? 0 : 1 - Math.exp(-d * u);')
+ .replace(/const bump = .*?;(?=\r?\n)/,'const bump = (t, t0, d = .35) => t < t0 || t > t0 + d * 1.6 ? 0 : .22 * sin((t - t0) / (d * 1.6) * Math.PI) ** 2;')
+ .replace(/const wobble = .*?;(?=\r?\n)/,'const wobble = () => 0;')
+ .replace(/outBack\(\(t - t0\) \/ dur, k\)/g,'outBack((t - t0) / (dur * 1.8), k)').replace(/lerp\(2\.2, 1, eOut/g,'lerp(1.12, 1, eOut')
+ .replace(/\b(sin|cos)\(t \* (\d+(?:\.\d+)?)/g,(m,f,n)=>f+'(t * '+(n>=10?0:n>3?+(n*.4).toFixed(2):n));
+const INL=u=>{const x=new XMLHttpRequest();x.open('GET',u,false);x.send();if(x.status!==200)throw Error('missing '+u);document.write('<script>'+SOFT(x.responseText).replace(/<\/script/g,'<\\/script')+'<\/script>')};
+var SHORT={};INL(B+'format/short6/src/draw.js');INL(B+'format/short6/src/kit.js');INL(M+'src/props.js');INL(M+'src/talk.js');INL(M+'reels/'+N0+'.js');
+document.write('<script type="module">import{player,load}from"'+REEL.kit+'player.js";await talkLoad(load);window.__draw=drawTalk;player({total:TOTAL,draw:drawTalk,audio:REEL.mix});<\/script>');
+</script></body></html>

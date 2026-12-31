@@ -1,0 +1,125 @@
+ 96.09x age17.8  16.6m wpm177.5 q10 you1.83 | hook the-comparison | titleConf 38s | payoff 68% | loops 4 rdpm 1.2 | end callback | logic 7 | 02-martiboard | The Rise of the Alo Girl: How a Brand Became a Lifes
+      hook > self-intro > receipts (fabric, factories, cost, UK accounts) > 'so is it worth it?'
+ 41.93x age29.5  14.2m wpm183.4 q1 you0.39 | hook the-before-after | titleConf 0s | payoff 88% | loops 5 rdpm 1.0 | end verdict | logic 7 | 01-philosophy- | How Crumbl Cookies Fooled The World And Got What The
+      hook (2022 peak vs 2026 collapse) > crepe-shop origin > recipe testing > one-cookie launch
+ 10.92x age 3.8  16.4m wpm173.3 q9 you2.08 | hook the-teardown | titleConf 36s | payoff 87% | loops 6 rdpm 1.0 | end question | logic 6 | 02-martiboard | Rhode Has a Hailey Bieber Problem
+      hook > intro > 'Rhode is me' quote > Rhode sells Hailey > where her image came from > prod
+  6.19x age 4.3  11.4m wpm191.2 q13 you2.07 | hook contrarian-flip | titleConf 17s | payoff 78% | loops 8 rdpm 2.5 | end verdict | logic 8 | 08-nico-rojas | Why People Pay $500,000 for a Watch That Looks Like 
+      hook (paradox + 3 teasers) > the three rules of luxury watches + held question > founder b
+  5.54x age 2.6  11.8m wpm178.4 q0 you2.29 | hook the-direct-address | titleConf 37s | payoff 18% | loops 4 rdpm 0.9 | end verdict | logic 9 | 09-fortune-and | Why You Never Make Profit from Buffet
+      second-person scene > a dollar of profit > insurance flip + roadmap > intro > insurance ma
+  5.08x age 4.0  21.0m wpm170.1 q30 you1.34 | hook the-question | titleConf 24s | payoff 82% | loops 5 rdpm 1.1 | end question | logic 7 | ref-think-scho | India’s Game of Thrones! | How the Delimitation Bill
+      political conflict > sponsor > basic rule > four objections > party reversal > remaining d
+  4.55x age10.8  13.2m wpm148.6 q4 you1.02 | hook the-reveal | titleConf 62s | payoff 89% | loops 3 rdpm 0.9 | end callback | logic 7 | 02-martiboard | Taehyung Is Not Your Fan Theory
+      visual cold open > 'one story' reveal > roadmap > intimacy at distance > version 1 shipper
+  4.48x age15.9  11.3m wpm187.7 q3 you0.8 | hook the-origin | titleConf 56s | payoff 83% | loops 5 rdpm 1.3 | end question | logic 7 | 12-company-man | The Root Beer Wars
+      origin + 'deceptive name' > big three own top three brands > Hires > A&W > Mug + Ramblin' 
+  3.50x age 4.6  13.9m wpm173.6 q3 you0.5 | hook contrarian-flip | titleConf 19s | payoff 93% | loops 5 rdpm 1.0 | end callback | logic 8 | 09-fortune-and | The Downfall of Lunchly – MrBeast’s Most Hated Produ
+      mold scene + lead + missing Prime > flip (it didn't die) + question + intro > Lunchables o
+  3.30x age23.8  26.9m wpm202.5 q11 you1.03 | hook the-question | titleConf 140s | payoff 89% | loops 7 rdpm 0.8 | end tease next | logic 7 | 11-how-money-w | Why China's AI Bubble Popped... And Ours Hasn't...
+      hook (why hasn't it popped) > China/Korea teaser + news montage > balance sheet > deprecia
+  3.03x age25.6  32.9m wpm209.9 q24 you1.28 | hook the-question | titleConf 33s | payoff 40% | loops 5 rdpm 0.7 | end question | logic 6 | 03-by-kayleigh | The branding lessons of Blackpink's Lisa
+      hook > fan-bias disclosure > five V's frame > Lisa history > solo visuals (Rockstar, New W
+  2.56x age13.4  18.4m wpm243.4 q23 you2.19 | hook the-origin | titleConf 355s | payoff 83% | loops 4 rdpm 1.3 | end verdict | logic 4 | 07-angelika-ol | Tana Mongeau EXPOSED by Brooke…? 
+      recap of the podcast split > what each does now > missed birthdays > Bronco story > Bronco
+  2.39x age10.6  14.1m wpm180.1 q1 you0.2 | hook the-before-after | titleConf 0s | payoff 87% | loops 5 rdpm 0.85 | end verdict | logic 6 | 01-philosophy- | How Gillette Fooled The World And Got What They Dese
+      hook (70% to price cut) > patent and monopoly > women market > war contracts > patent expi
+  2.05x age12.3  34.9m wpm146.5 q1 you0.37 | hook the-before-after | titleConf 20s | payoff 99% | loops 6 rdpm 0.4 | end verdict | logic 7 | 10-build-inc | From $4.5 Billion To Hated: How Abercrombie Lost Eve
+      hook (quote + 2006 vs 2017) > 1892 origin and decline > Jeffries hired and his theory > st
+  2.04x age388.2  22.6m wpm155.1 q28 you2.06 | hook the-before-after | titleConf 3s | payoff 92% | loops 6 rdpm 1.2 | end verdict | logic 6 | ref-think-scho | BYD’s Rise: How China Built the World’s EV Giant | B
+      mockery versus rise > questions > sponsor > battery origins > crisis > EV technology and c
+  1.98x age218.1  14.6m wpm174.9 q19 you1.26 | hook contrarian-flip | titleConf 2s | payoff 92% | loops 4 rdpm 1.7 | end verdict | logic 7 | ref-think-scho | What Diet Coke Paradox tells you about Indian Econom
+      shortage paradox > question stack > sponsor > value chain > three-part trap > national les
+  1.97x age56.1  18.1m wpm177.5 q27 you1.84 | hook contrarian-flip | titleConf 0s | payoff 90% | loops 5 rdpm 1.4 | end question | logic 7 | ref-think-scho | Strange Fall of Oracle | How a $300 Billion AI Deal 
+      profit versus stock fall > questions > sponsor > database and cloud history > order book >
+  1.95x age98.2  17.5m wpm168.0 q12 you1.23 | hook the-impossible | titleConf 1s | payoff 88% | loops 5 rdpm 1.4 | end verdict | logic 7 | ref-think-scho | INSANE Rise of BMW: The Blind Billionaire's Bet That
+      near-collapse > investor mystery > sponsor > failed products > identity gap > 1500 > produ
+  1.86x age 9.4  32.5m wpm150.5 q3 you0.29 | hook the-before-after | titleConf 0s | payoff 99% | loops 5 rdpm 0.5 | end callback | logic 7 | 10-build-inc | $700 Million To Forgotten: How Rocawear Lost Everyth
+      hook (layoffs, sale price, buy-back, billionaire twist) > origin and Iceberg snub > foundi
+  1.73x age86.1  21.6m wpm165.3 q17 you2.29 | hook the-comparison | titleConf 198s | payoff 93% | loops 5 rdpm 1.2 | end verdict | logic 7 | ref-think-scho | How Tim Cook Built Apple’s $4.5 Trillion Empire | Un
+      Jobs versus Cook > result and questions > sponsor > inventory problem > cash cycle > opera
+  1.49x age16.7  29.4m wpm196.2 q10 you0.59 | hook the-receipt | titleConf 135s | payoff 90% | loops 6 rdpm 0.6 | end tease next | logic 6 | 11-how-money-w | Why is Anthropic's Business Model So... Strange?
+      hook (everyone announces 'public good') > the question > PR angle > roadmap of three views
+  1.32x age 8.9  11.3m wpm189.2 q5 you0.88 | hook the-before-after | titleConf 37s | payoff 75% | loops 4 rdpm 1.5 | end question | logic 7 | 12-company-man | The Decline of Big Boy...What Happened?
+      peak vs now (1,000 to 4 in California) > Austin Powers joke as proof > 'no list, a story' 
+  1.26x age22.9  11.1m wpm193.6 q9 you0.89 | hook the-before-after | titleConf 0s | payoff 19% | loops 2 rdpm 1.5 | end question | logic 6 | 12-company-man | Panera Bread - The Rise and Fall?
+      before-after hook > comments proof > fast-casual sales comparison > comeback plan > JAB th
+  1.16x age 1.9  11.3m wpm177.9 q4 you0.89 | hook the-superlative | titleConf 0s | payoff 43% | loops 2 rdpm 1.2 | end question | logic 5 | 12-company-man | Walmart vs. Target
+      rivalry claim > 1962 origins > seven categories roadmap > foundation > growth > size > int
+  1.15x age16.7  28.2m wpm222.6 q26 you3.17 | hook the-list | titleConf 90s | payoff 88% | loops 3 rdpm 1.1 | end CTA only | logic 6 | 03-by-kayleigh | the cost of fame
+      hook > series finale and recap > four-part frame > volume > time > stakes > speed > burnou
+  1.10x age18.4  22.2m wpm196.1 q32 you3.37 | hook the-reveal | titleConf 0s | payoff 65% | loops 4 rdpm 0.7 | end verdict | logic 6 | 06-kiana-doche | McDonald's FINALLY Went Too Far
+      cold open + 3-item roadmap > sponsor > hypothetical $15 vs $17 > Reuters AI pricing report
+  1.03x age29.9  11.4m wpm197.3 q5 you0.8 | hook the-statistic | titleConf 38s | payoff 85% | loops 2 rdpm 1.2 | end question | logic 6 | 12-company-man | The Decline of Oscar Mayer...What Happened?
+      brand intro + jingle clip > stakes ($15B impairment, sale rumours) > roadmap of 5 reasons 
+  1.02x age19.7  23.8m wpm168.8 q3 you0.75 | hook the-before-after | titleConf 0s | payoff 51% | loops 3 rdpm 0.5 | end verdict | logic 6 | 04-underskin | The Immense Disappointment That Was Illamasqua
+      personal hook > sponsor > origin (a bet) > team and launch > fast expansion > diagnosis (n
+  1.01x age 9.3  22.3m wpm258.5 q16 you0.97 | hook the-receipt | titleConf 379s | payoff 28% | loops 2 rdpm 1.1 | end tease next | logic 3 | 07-angelika-ol | HILA EXPOSES ETHAN KLEIN! (everything is coming out)
+      airport apology > earlier clip > unfollows and statements > leaked messages (declined) > H
+  1.00x age12.7  44.4m wpm160.0 q13 you0.65 | hook the-stack | titleConf 0s | payoff 52% | loops 4 rdpm 0.6 | end tease next | logic 5 | 05-understitch | Marc Jacobs: The Man Who Invented Louis Vuitton
+      hook (list of inventions + sales) > LV before Marc > hiring > debut and veto > breakthroug
+  0.97x age12.3  22.2m wpm170.9 q25 you1.9 | hook the-comparison | titleConf 67s | payoff 91% | loops 6 rdpm 1.1 | end verdict | logic 7 | ref-think-scho | Dirty Business Behind GTA VI | How Rockstar turned c
+      clips > scale paradox > sponsor > industry gap > controversy > 3D breakthrough > scandals 
+  0.95x age160.1  18.4m wpm174.8 q17 you2.64 | hook the-receipt | titleConf 76s | payoff 88% | loops 5 rdpm 1.3 | end verdict | logic 7 | ref-think-scho | Billionaires Can't Apply for This Card (Here's Why)
+      spectacular purchase > invitation mystery > sponsor > trust history > scandal > closed-loo
+  0.93x age 6.7  36.0m wpm145.3 q3 you0.31 | hook the-statistic | titleConf 19s | payoff 72% | loops 8 rdpm 0.7 | end callback | logic 8 | 10-build-inc | Bankruptcy To Billions: The Rebirth Of Converse
+      hook (70-80% share to bankruptcy, rival buys it) > boots to All-Star > Chuck Taylor > firs
+  0.90x age 7.0  16.6m wpm169.8 q27 you1.52 | hook the-comparison | titleConf 47s | payoff 90% | loops 5 rdpm 1.3 | end verdict | logic 7 | ref-think-scho | It's Easier Than We Think! | How China Solved Its Ai
+      city comparison > questions > sponsor > pollution mechanics > three solutions > lessons
+  0.85x age 6.0  19.7m wpm180.4 q13 you1.41 | hook the-contrarian-flip | titleConf 7s | payoff 80% | loops 5 rdpm 1.2 | end question | logic 7 | ref-think-scho | IndiGo Wants to Destroy Itself! | The Genius Strateg
+      aircraft bet > failed rivals > sponsor > old model > market gap > new plane > lessons
+  0.84x age 6.3  14.6m wpm202.7 q9 you1.05 | hook the-statistic | titleConf 41s | payoff 86% | loops 5 rdpm 1.1 | end tease next | logic 6 | 11-how-money-w | Why The Market (actually) Cared So Much About Jensen
+      hook ($3 trillion in a day) > three questions + news clips > roadmap (three problems) > pr
+  0.68x age 3.0  16.1m wpm161.7 q23 you1.65 | hook the-direct-address | titleConf 0s | payoff 93% | loops 5 rdpm 1.1 | end tease next | logic 7 | 13-logically-a | Airbnb Hosts Are (Finally) Getting What They Deserve
+      title-as-opening-line > guest pain (chores plus fee) > review leverage > sponsor > extra f
+  0.67x age28.7  29.1m wpm217.2 q30 you3.91 | hook the-question | titleConf 54s | payoff 20% | loops 3 rdpm 1.2 | end CTA only | logic 6 | 03-by-kayleigh | The Psychology of Fame
+      hook > series recap > what do we want (significance) > validation and hedonic treadmill > 
+  0.65x age24.8  11.3m wpm165.5 q15 you0.64 | hook the-question | titleConf 34s | payoff 84% | loops 4 rdpm 1.3 | end question | logic 6 | 02-martiboard | Charles Leclerc vs Kimi Antonelli: Who Would Italy H
+      hook > intro > Monza two reactions > Ferrari is Italy > how Charles became ours > MotoGP c
+  0.62x age 4.7  33.3m wpm142.3 q3 you0.13 | hook the-before-after | titleConf 18s | payoff 52% | loops 7 rdpm 0.6 | end verdict | logic 6 | 10-build-inc | Iconix Is Losing Everything: Ed Hardy, Rocawear, and
+      hook (sale price, $3B peak, fall, fraud, twist) > Cole family and Candie's > Neil's licens
+  0.62x age13.8  12.6m wpm177.2 q17 you3.28 | hook the-question | titleConf 107s | payoff 57% | loops 5 rdpm 1.9 | end CTA only | logic 7 | 15-zoeunlimite | america’s smartest woman
+      hook question > clip montage of backlash > credentials + promise of 3 laws > sponsor > Syd
+  0.58x age 3.3  20.3m wpm202.3 q52 you2.85 | hook the-question | titleConf 0s | payoff 78% | loops 4 rdpm 0.7 | end CTA only | logic 5 | 06-kiana-doche | The 'DoorDash Kids' Situation Is INSANE
+      cold open on news clips + concept teaser > sponsor > Baltimore story > reaction > school s
+  0.56x age13.8  12.6m wpm161.4 q11 you2.17 | hook the-receipt | titleConf 23s | payoff 52% | loops 4 rdpm 1.0 | end tease next | logic 6 | 13-logically-a | OpenAI Reserved 40% Of The World's RAM. It Never Had
+      quote hook > sarcastic 'think of Sam' list > Sam's clarification > RAM industry history > 
+  0.55x age 3.7  13.6m wpm196.7 q7 you1.12 | hook contrarian-flip | titleConf 0s | payoff 23% | loops 4 rdpm 1.2 | end tease next | logic 7 | 11-how-money-w | The Only Economic Variable That Matters (to most peo
+      hook (reveal: gas prices) > the flip (only 3.1% of budget) > four reasons promised > reaso
+  0.52x age 5.2  68.0m wpm197.2 q281 you2.01 | hook the-comparison | titleConf 22s | payoff 91% | loops 3 rdpm 0.4 | end verdict | logic 6 | ref-think-scho | India vs USA: Which Market Makes You Richer by 2030?
+      contrasting clips > introductions > opening cases > sponsor > rebuttals > conclusions
+  0.49x age 1.7  32.5m wpm149.8 q3 you0.6 | hook the-question | titleConf 34s | payoff 98% | loops 6 rdpm 0.6 | end callback | logic 7 | 10-build-inc | From $187 Million To Nothing: How JNCO Lost Everythi
+      hook (1998 scene, $187M, 2018 goodbye, two questions) > Revah brothers and 8-week speed > 
+  0.47x age 4.8  12.8m wpm173.8 q14 you2.69 | hook the-statistic | titleConf 18s | payoff 93% | loops 5 rdpm 1.6 | end verdict | logic 6 | 15-zoeunlimite | pretty privilege is a CURSE
+      stats hook > roadmap questions > TikTok context > credentials + promise > sponsor (Gamma) 
+  0.45x age 6.8  15.7m wpm161.6 q25 you0.99 | hook the-question | titleConf 0s | payoff 42% | loops 4 rdpm 1.0 | end tease next | logic 7 | 13-logically-a | Delivery apps are drowning in AI slop...
+      question hook > gross examples (Just Eat) > Uber Eats and DoorDash AI tools > effects on t
+  0.42x age10.8  11.2m wpm163.3 q10 you0.66 | hook the-impossible | titleConf 0s | payoff 48% | loops 4 rdpm 1.4 | end tease next | logic 8 | 13-logically-a | Americans Paid $21 Billion For Data Centers That Don
+      paradox hook > how a power bill works (capacity) > auction example with Plants A, B, C > p
+  0.37x age11.0  46.0m wpm180.7 q17 you1.5 | hook the-reveal | titleConf 24s | payoff 94% | loops 7 rdpm 0.6 | end question | logic 6 | 14-mina-le | The Crazy World of Vertical Microdramas
+      sponsor line + skit cold open > what they are > personal story (Breaking the Ice) > price 
+  0.33x age12.6  15.3m wpm157.5 q2 you0.83 | hook the-insider | titleConf 108s | payoff 66% | loops 5 rdpm 0.8 | end callback | logic 7 | 09-fortune-and | The Phone Call Behind GTA 6
+      meme + launch-day numbers > the phone call > thesis (studio holds power) > roadmap + intro
+  0.30x age 7.8  14.8m wpm167.1 q4 you0.69 | hook the-receipt | titleConf 55s | payoff 91% | loops 4 rdpm 0.8 | end callback | logic 8 | 09-fortune-and | Money Laundering: How It Really Works
+      TD Bank scene > question > intro > Capone (why laundering exists) > three-step definition 
+  0.21x age 8.1  45.4m wpm208.7 q106 you2.8 | hook the-question | titleConf 0s | payoff 12% | loops 4 rdpm 0.5 | end verdict | logic 6 | ref-think-scho | Why Most Brands Fail at Influencer Marketing | How S
+      interview highlights > host questions > sponsor > framework > examples > advice
+  0.10x age20.4  14.1m wpm203.8 q10 you1.71 | hook the-question | titleConf 18s | payoff 94% | loops 7 rdpm 1.8 | end verdict | logic 6 | 08-nico-rojas | The Can That Broke Energy Drinks
+      hook > Red Bull sells a POV for 'the bro' > neglected-customer stat > TikTok 'that girl' d
+  0.09x age 0.2  27.2m wpm219.2 q66 you2.43 | hook the-direct-address | titleConf Nones | payoff 96% | loops 4 rdpm 1.1 | end verdict | logic 3 | 07-angelika-ol | Rhode has TRULY LOST THE PLOT.
+      hedged opening > Rhode is doing well > launch haul > early access and site crash > mini bl
+  0.03x age 0.6  26.1m wpm161.7 q3 you0.5 | hook the-reveal | titleConf 75s | payoff 97% | loops 2 rdpm 0.3 | end callback | logic 6 | 09-fortune-and | Remembering the Legendary Warren Buffett (1930–2026)
+      news statement + tributes > his last Thanksgiving message > 'this video is that obituary' 
+rdpm top(>=2x, n=10) 0.95  below-median(<1x, n=13) 1.2
+loops top(>=2x, n=10) 5.0  below-median(<1x, n=13) 5
+tc top(>=2x, n=10) 35.5  below-median(<1x, n=13) 47
+po_pct top(>=2x, n=10) 87.5  below-median(<1x, n=13) 84
+wpm top(>=2x, n=10) 181.75  below-median(<1x, n=13) 170.9
+q top(>=2x, n=10) 7.0  below-median(<1x, n=13) 17
+you top(>=2x, n=10) 1.02  below-median(<1x, n=13) 1.71
+dur top(>=2x, n=10) 17.5  below-median(<1x, n=13) 15.3
+logic top(>=2x, n=10) 7.0  below-median(<1x, n=13) 7
+hooks top Counter({'the-before-after': 4, 'the-origin': 2, 'the-question': 2, 'the-comparison': 1, 'the-reveal': 1})
+hooks rest Counter({'the-question': 5, 'the-receipt': 3, 'the-comparison': 2, 'the-impossible': 1, 'the-reveal': 1, 'the-insider': 1})
+end top Counter({'verdict': 5, 'callback': 2, 'question': 2, 'tease next': 1})
+end rest Counter({'verdict': 5, 'CTA only': 2, 'question': 2, 'tease next': 2, 'callback': 2})

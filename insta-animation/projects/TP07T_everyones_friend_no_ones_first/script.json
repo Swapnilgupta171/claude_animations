@@ -1,0 +1,113 @@
+{
+  "title": "Everyone's Friend, No One's First Call",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "none",
+  "sfx_soft": true,
+  "caption_font": "Constantia",
+  "series": "none",
+  "reveal": 6,
+  "hook_card": "NOBODY'S | *FIRST CALL",
+  "hook_card_t": 1.3,
+  "cover": "No One's First *Call",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "pain",
+    "calm_from": 9
+  },
+  "sources": [
+    "Topic from @psykeeu, 2.4M views, 73x median: the floater friend (https://www.instagram.com/reel/DetunUCNILn/). Our own words; no lines copied.",
+    "competitor-intel/ 531-reel study (sheets/creator-funnels.xlsx)."
+  ],
+  "post": {
+    "caption": "Getting along with everyone and being close to someone are different kinds of tired.\n\nWho is the one person who calls you first?",
+    "hashtags": [
+      "empath",
+      "friendship",
+      "floaterfriend",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "TP07T",
+    "version": "trial",
+    "look": "slate",
+    "source_reel": "DetunUCNILn",
+    "batch": "TOP20_remakes 2026-12-20",
+    "series": "none (owner: no series for now)"
+  },
+  "lines": [
+    {
+      "text": "Some people get along with everyone, and still nobody calls them first.",
+      "caps": "SOME PEOPLE GET ALONG | WITH EVERYONE, | AND STILL NOBODY CALLS | THEM *FIRST.",
+      "speed": 0.95,
+      "gap": 0.4
+    },
+    {
+      "text": "She laughs at inside jokes she was never in on.",
+      "caps": "SHE LAUGHS AT INSIDE | JOKES SHE WAS NEVER | *IN ON.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "She's in six group chats, and no one to call at 2 AM.",
+      "caps": "SHE'S IN SIX GROUP | CHATS, AND NO ONE | TO CALL AT *2 | AM.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "She keeps the peace, reads the mood, makes the new girl feel welcome.",
+      "caps": "SHE KEEPS THE PEACE, | READS THE MOOD, | MAKES THE NEW GIRL | FEEL *WELCOME.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "And she still goes home feeling unseen.",
+      "caps": "AND SHE STILL GOES | HOME FEELING *UNSEEN.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "It isn't that people don't like her. They like how easy she makes it.",
+      "caps": "IT ISN'T THAT PEOPLE | DON'T LIKE HER. | THEY LIKE HOW *EASY | SHE MAKES IT.",
+      "speed": 0.902,
+      "gap": 0.75
+    },
+    {
+      "text": "Because the person who adapts to every room rarely gets asked who she is.",
+      "caps": "BECAUSE THE PERSON WHO | ADAPTS TO EVERY ROOM | RARELY GETS *ASKED WHO | SHE IS.",
+      "speed": 0.855,
+      "gap": 0.45
+    },
+    {
+      "text": "So she's liked everywhere and known almost nowhere.",
+      "caps": "SO SHE'S LIKED EVERYWHERE | AND *KNOWN ALMOST NOWHERE.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "The fix isn't being louder. It's noticing who comes looking for her.",
+      "caps": "THE FIX ISN'T BEING | LOUDER. IT'S NOTICING WHO | COMES *LOOKING FOR HER.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "One person who remembers beats a room that only likes her.",
+      "caps": "ONE PERSON WHO REMEMBERS | BEATS A ROOM THAT | ONLY *LIKES HER.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "She isn't hard to love. She's just hard to find.",
+      "caps": "SHE ISN'T HARD TO | LOVE. SHE'S JUST HARD | TO *FIND.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+ "duration": 54.172,
+ "cues": [
+  {
+   "t": 0.12,
+   "type": "swish",
+   "gain": 0.25
+  },
+  {
+   "t": 10.894999999999998,
+   "type": "swish",
+   "gain": 0.25
+  },
+  {
+   "t": 17.92,
+   "type": "swish",
+   "gain": 0.25
+  },
+  {
+   "t": 25.224,
+   "type": "heartbeat",
+   "gain": 0.25
+  },
+  {
+   "t": 28.648,
+   "type": "swish",
+   "gain": 0.25
+  },
+  {
+   "t": 36.342,
+   "type": "swish",
+   "gain": 0.25
+  },
+  {
+   "t": 44.112,
+   "type": "swish",
+   "gain": 0.25
+  },
+  {
+   "t": 48.142,
+   "type": "rustle",
+   "gain": 0.25
+  }
+ ]
+}

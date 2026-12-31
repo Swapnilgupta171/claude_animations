@@ -330,6 +330,14 @@ KIT_MAP = {   # cue type -> variants (rotated so the same file never plays twice
     'snip': (['props-scissors'], -6), 'snap': (['foley-card-touch'], -3), 'woodblock': (['foley-wood-touch'], -3),
     'gong': (['shimmer-long-soft'], -9),
 }
+# DEFAULT (2026-12-04, owner preferred it in an A/B): the Earshot pack (sfx/earshot, Wyzowl-format sounds.json, 3 code-rendered
+# variants per cue, real heartbeat). script.json "sfx": "wyzowl" -> the old Wyzowl kit; "sfx": "synth" -> synthesized set.
+KIT_NAME = 'Wyzowl SFX Kit (CC0)'
+if script.get('sfx', 'earshot') == 'earshot' and (KIT.parent / 'earshot' / 'sounds.json').exists():
+    KIT, KIT_NAME = KIT.parent / 'earshot', 'Earshot pack'
+    KIT_MAP = {t: ([f'es-{t}-{k}' for k in (1, 2, 3)], g) for t, g in {
+        'swish': -4, 'whoosh': -3, 'tap': -3, 'rustle': -4, 'thud': -6, 'snip': -6, 'snap': -3, 'woodblock': -3,
+        'gong': -12, 'heartbeat': -8}.items()}
 KIT_DATA = {}
 if KIT.exists() and script.get('sfx', 'kit') != 'synth':
     KIT_DATA = {s['id']: s for s in json.loads((KIT / 'sounds.json').read_text(encoding='utf-8'))['sounds']}
@@ -357,7 +365,7 @@ kept = []   # meaningful sounds first (heart, letting go, impacts), transition a
 for c in sorted(cues, key=lambda c: (PRIO.get(c['type'], 3), -c.get('gain', 0.4), c['t'])):
     if all(abs(c['t'] - k['t']) >= 0.9 for k in kept): kept.append(c)
 kept.sort(key=lambda c: c['t'])
-print(f'cues: {len(cues)} -> {len(kept)} after thinning' + (' · samples: Wyzowl SFX Kit (CC0)' if KIT_DATA else ' · samples: synthesized'))
+print(f'cues: {len(cues)} -> {len(kept)} after thinning' + (f' · samples: {KIT_NAME}' if KIT_DATA else ' · samples: synthesized'))
 nchime = 0
 for c in kept:
     typ = c['type']; ks = kit_sound(typ); sync = 0.0

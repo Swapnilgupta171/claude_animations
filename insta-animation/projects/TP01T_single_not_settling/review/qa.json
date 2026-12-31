@@ -1,0 +1,10 @@
+{
+ "duration": 55.315,
+ "problems": [
+  {
+   "shot": "S1",
+   "issue": "a face is cut by the frame edge for 5.5 s around 1.3-6.3 s",
+   "fix": "frame the person fully (size mid/close on them) or keep them fully out of frame"
+  }
+ ]
+}

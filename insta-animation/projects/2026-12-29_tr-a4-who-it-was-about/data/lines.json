@@ -1,0 +1,79 @@
+{
+ "duration": 50.0,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "One video of ours was sent 4,300 times. Here's who it was about.",
+   "start": 0.15,
+   "end": 4.98
+  },
+  {
+   "i": 1,
+   "text": "The friend who can explain everyone, and goes blank about herself.",
+   "start": 5.48,
+   "end": 8.948
+  },
+  {
+   "i": 2,
+   "text": "She knows why he pulled away, and what her sister meant.",
+   "start": 9.398,
+   "end": 12.096
+  },
+  {
+   "i": 3,
+   "text": "It's not that she lacks insight, it's that hers only points outward.",
+   "start": 12.546,
+   "end": 16.393
+  },
+  {
+   "i": 4,
+   "text": "Researchers call this Solomon's paradox.",
+   "start": 16.893,
+   "end": 19.242
+  },
+  {
+   "i": 5,
+   "text": "In experiments, people reasoned more wisely about a friend's problem than their own.",
+   "start": 20.042,
+   "end": 24.885
+  },
+  {
+   "i": 6,
+   "text": "But when they stepped back from their own, that gap closed.",
+   "start": 25.485,
+   "end": 28.447
+  },
+  {
+   "i": 7,
+   "text": "So you hand out clear answers all day, and lie awake over yours.",
+   "start": 29.047,
+   "end": 32.942
+  },
+  {
+   "i": 8,
+   "text": "So what would you tell a friend, if this were her story?",
+   "start": 33.442,
+   "end": 36.258
+  },
+  {
+   "i": 9,
+   "text": "You were always wise. You were just standing too close.",
+   "start": 37.058,
+   "end": 40.103
+  },
+  {
+   "i": 10,
+   "text": "If you see everyone clearly but yourself, you're not alone here.",
+   "start": 40.803,
+   "end": 44.433
+  },
+  {
+   "i": 11,
+   "text": "Follow, for the things you can't see from that close.",
+   "start": 45.233,
+   "end": 47.8
+  }
+ ]
+}

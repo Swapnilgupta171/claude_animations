@@ -1,0 +1,58 @@
+{
+  "voice": "af_heart",
+  "speed": 0.98,
+  "lead": 1.7,
+  "gap": 0.26,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "sfx": "earshot",
+  "end_sound": true,
+  "sources": [
+    "Original Felt Sense fictional vignette and reflective prompt. No clinical or factual claims."
+  ],
+  "publish_date": "2026-12-20",
+  "title": "One more plate",
+  "series": "qa",
+  "pillar": "door",
+  "format": "short",
+  "script_method": "classic",
+  "hook_card": "ONE MORE *PLATE?",
+  "hook_card_t": 1.7,
+  "outro": 1.25,
+  "reveal": 3,
+  "lines": [
+    {
+      "text": "Everyone starts clearing plates except the person telling the story.",
+      "caps": "EVERYONE STARTS | CLEARING *PLATES | EXCEPT THE PERSON | TELLING THE STORY."
+    },
+    {
+      "text": "Your hand reaches for theirs, too.",
+      "caps": "YOUR HAND *REACHES | FOR THEIRS, TOO."
+    },
+    {
+      "text": "Before you lift it, try this question.",
+      "caps": "BEFORE YOU *LIFT IT, | TRY THIS QUESTION.",
+      "gap": 1.05
+    },
+    {
+      "text": "Would I still offer if nobody noticed?",
+      "caps": "WOULD I STILL *OFFER | IF NOBODY NOTICED?",
+      "gap": 5.1
+    },
+    {
+      "text": "You could leave one plate where it is.",
+      "caps": "YOU COULD LEAVE | ONE *PLATE | WHERE IT IS."
+    },
+    {
+      "text": "Save this for the next family dinner.",
+      "caps": "SAVE THIS | FOR THE NEXT | FAMILY *DINNER."
+    }
+  ],
+  "post": {
+    "caption": "A question for the next family dinner.",
+    "hashtags": [
+      "feltsense"
+    ]
+  }
+}

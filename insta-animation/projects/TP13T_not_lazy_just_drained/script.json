@@ -1,0 +1,116 @@
+{
+  "title": "You're Not Lazy. You're Drained.",
+  "voice": "af_nicole",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "file:pixabay/strings-quartet.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Fraunces",
+  "series": "none",
+  "reveal": 6,
+  "hook_card": "CALLED | *LAZY",
+  "hook_card_t": 1.3,
+  "cover": "Not Lazy. *Drained.",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "pain",
+    "calm_from": 9
+  },
+  "sources": [
+    "Topic from @psykeeu, 1.4M views, 43x median: staying home, losing desire (https://www.instagram.com/reel/DfzmMyHt_H8/). Our own words; no lines copied.",
+    "competitor-intel/ 531-reel study (sheets/creator-funnels.xlsx)."
+  ],
+  "post": {
+    "caption": "Some tired doesn't go away with a nap.\n\nWhat's one small thing that helps you on heavy days?",
+    "hashtags": [
+      "empath",
+      "burnout",
+      "mentalhealth",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "TP13T",
+    "version": "trial",
+    "look": "midnight",
+    "source_reel": "DfzmMyHt_H8",
+    "batch": "TOP20_remakes 2026-12-20",
+    "series": "none (owner: no series for now)"
+  },
+  "lines": [
+    {
+      "text": "People who stop wanting to leave the house often get called lazy.",
+      "caps": "PEOPLE WHO STOP WANTING | TO LEAVE THE HOUSE | OFTEN GET CALLED *LAZY.",
+      "speed": 1.15,
+      "gap": 0.4
+    },
+    {
+      "text": "She reads the message, puts the phone down, and doesn't reply.",
+      "caps": "SHE READS THE MESSAGE, | PUTS THE PHONE DOWN, | AND DOESN'T *REPLY.",
+      "speed": 1.184,
+      "gap": 0.3
+    },
+    {
+      "text": "She plans a full day, and watches it disappear under a blanket.",
+      "caps": "SHE PLANS A FULL | DAY, AND WATCHES IT | DISAPPEAR UNDER A *BLANKET.",
+      "speed": 1.184,
+      "gap": 0.3
+    },
+    {
+      "text": "Even small things feel heavy.",
+      "caps": "EVEN SMALL THINGS FEEL | *HEAVY.",
+      "speed": 1.184,
+      "gap": 0.3
+    },
+    {
+      "text": "It looks like rest. It's often rumination.",
+      "caps": "IT LOOKS LIKE REST. | IT'S OFTEN *RUMINATION.",
+      "speed": 1.184,
+      "gap": 0.3
+    },
+    {
+      "text": "A mind looping the past and the future, until the present feels too loud.",
+      "caps": "A MIND LOOPING THE | PAST AND THE FUTURE, | UNTIL THE PRESENT FEELS | TOO *LOUD.",
+      "speed": 1.092,
+      "gap": 0.75
+    },
+    {
+      "text": "Because for people who feel everything, exhaustion often hides inside the quiet.",
+      "caps": "BECAUSE FOR PEOPLE WHO | FEEL EVERYTHING, | EXHAUSTION OFTEN HIDES *INSIDE | THE QUIET.",
+      "speed": 1.035,
+      "gap": 0.45
+    },
+    {
+      "text": "She isn't failing at life. She's drained from carrying it.",
+      "caps": "SHE ISN'T FAILING AT | LIFE. SHE'S *DRAINED FROM | CARRYING IT.",
+      "speed": 1.115,
+      "gap": 0.35
+    },
+    {
+      "text": "Recovery rarely starts with motivation. It starts with one small thing.",
+      "caps": "RECOVERY RARELY STARTS WITH | MOTIVATION. IT STARTS WITH | ONE SMALL *THING.",
+      "speed": 1.115,
+      "gap": 0.35
+    },
+    {
+      "text": "Open the window. Answer one text.",
+      "caps": "OPEN THE WINDOW. | ANSWER ONE *TEXT.",
+      "speed": 0.989,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "She isn't lazy. She's tired in a way sleep doesn't fix.",
+      "caps": "SHE ISN'T LAZY. | SHE'S TIRED IN A | WAY *SLEEP DOESN'T FIX.",
+      "speed": 0.989,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

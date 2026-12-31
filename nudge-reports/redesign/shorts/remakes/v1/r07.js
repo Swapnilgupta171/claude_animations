@@ -1,0 +1,14 @@
+REELDEF(W=>{
+return[
+{at:'a',sheet:'s_burst2',hot:'two salesmen. knows less sells',hero:'less',note:'A STORY, NOT A REAL CASE',parts:[p(0,200,680,380,()=>at(0,0,1.1,0,()=>car())),sti(-300,470,'s06_1',440,{z:20}),sti(300,470,'s06_3',440,{z:20})]},
+{at:'b',sheet:'s_red',hot:'first everything.',hero:'everything',parts:[sti(0,320,'s06_1',720)]},
+{at:'c',sheet:'s_ink',hot:'horsepower. torque. fourteen speakers.',hero:'speakers',parts:[sti(-270,310,'s06_1',560),...[['460 HP',560,'c'],['TORQUE!',390,'c:1'],['14 SPEAKERS',220,'c:2']].map(([s,y,c],i)=>p(230,y,460,170,()=>bubble(s,460,120,{z:80,f:[CR,C.sky,C.yellow][i]}),{t:W(c),z:80+i}))],sfx:[[W('c'),'pop-medium-in',-13],[W('c:1'),'pop-medium-in',-13],[W('c:2'),'pop-medium-in',-12]]},
+{at:'d',sheet:'s_cream',hot:'ten minutes scariest words sales.',hero:'scariest',parts:[p(-230,360,400,400,t=>clock(3,go(t,W('d'),1.4)*10,170),{live:1}),sti(210,310,'s06_2',640)],sfx:[[W('d'),'time-clock-fast',-14]]},
+{at:'e',sheet:'s_night',hot:'"thanks, man."',hero:'man.',parts:[sti(170,310,'s06_2',640),p(-230,540,460,300,()=>bubble('THANKS,|MAN.',430,190,{side:1}),{z:90})],sfx:[[W('e:1'),'notification-failure-wobble',-11]]},
+{at:'f',sheet:'s_sky',hot:'second one question.',hero:'one',parts:[sti(-110,320,'s06_3',700,{flip:1}),p(290,540,280,300,()=>bubble('?',240,190,{z:170}),{t:W('f:4'),z:90})]},
+{at:'g',sheet:'s_skyb',hot:'happened old car?',hero:'old',parts:[sti(0,300,'s06_5',560,{mv:t=>({r:1.4*sin(t*7)})})]},
+{at:'h',turn:1,sheet:'s_red',hot:'baby two happened.',hero:'baby',parts:[sti(0,320,'s06_4',740)],sfx:[[W('h:1'),'shimmer-medium-bright',-11]]},
+{at:'i',sheet:'s_kraft',hot:"nobody's speakers. measuring seat.",hero:'seat',parts:[sti(0,330,'s06_6',660)],sfx:[[W('i:6'),'mechanical-slider-light',-12]]},
+{at:'j',sheet:'s_red',hot:'sold.',hero:'sold',parts:[p(0,250,720,380,()=>at(0,0,1.15,0,()=>car())),p(0,560,560,240,()=>stamp('SOLD',540,220),{r:-7,z:90})],sfx:[[W('j'),'impact-medium-hard',-7]]},
+{at:'k',sheet:'s_sky',hot:'described car.',hero:'car',parts:[p(0,320,900,560,()=>{box(-430,-260,860,500,12,C.navy);for(let i=1;i<8;i++){L(`M${-430+i*107},-255 V235`,3,C.sky)}for(let i=1;i<5;i++)L(`M-425,${-260+i*100} H425`,3,C.sky);at(0,20,1.15,0,()=>car({f:CR}))})]},
+{at:'l',turn:1,sheet:'s_burst2',hot:'other your tuesday.',hero:'tuesday',parts:[p(0,320,700,760,()=>{box(-320,-350,640,700,20,CR,12);R(-320,-350,640,150,20,C.red,12);text('TUESDAY',0,-272,110,CR,{lw:20});[['7:40','DAYCARE'],['8:15','CAR SEAT, AGAIN'],['5:30','GROCERIES'],['6:10','WHO SPILLED?']].forEach(([a,b],i)=>{const y=-120+i*118;text(a,-285,y,54,C.red,{align:'left'});ctx.font='900 46px Sign';const m=ctx.measureText(b).width;text(b,-130,y,Math.min(46,46*410/m),INK,{align:'left'});L(`M-285,${y+52} H285`,5,C.creamDD)})})],sfx:[[W('l:4')-.03,'impact-medium-firm',-8]]}]});

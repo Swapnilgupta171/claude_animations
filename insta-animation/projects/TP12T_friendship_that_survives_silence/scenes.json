@@ -1,0 +1,250 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "slate",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "months",
+          "do": "notify",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "7:30",
+          "from": "PM · Meher",
+          "in": [
+            "okay i miss you",
+            "coffee sunday??"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": ""
+        }
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "months",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "wide",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "months",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "cafe",
+      "cast": {
+        "me": "woman",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "meet",
+          "do": "smile",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "guilt",
+          "do": "smile",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "explaining",
+          "label": "WHERE WERE YOU?",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "circle",
+      "cast": {
+        "me": "woman",
+        "f1": "woman",
+        "f3": "girl"
+      },
+      "beats": [
+        {
+          "on": "friendships",
+          "do": "look_up",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "inner_window",
+      "cast": {
+        "me": "woman",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "closeness",
+          "do": "open"
+        },
+        {
+          "on": "trust",
+          "do": "thread_calm",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "safe",
+          "do": "eyes_close",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "scales",
+      "cast": {
+        "me": "woman",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "score",
+          "do": "level",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "umbrella",
+      "cast": {
+        "me": "woman",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "worst",
+          "do": "shelter_both",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "road",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "quiet",
+          "do": "sunrise",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "friend",
+          "do": "light_bright"
+        },
+        {
+          "on": "tonight",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "cocoa",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "housewithin",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "gentle",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "shouting",
+          "do": "house_loud2",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "gentle",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "handle",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "turns",
+          "do": "turn_slow",
+          "key": true
+        },
+        {
+          "on": "quieter",
+          "do": "open_slow"
+        },
+        {
+          "on": "louder",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "make",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "housewithin",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "deciding",
+          "do": "eyes_close",
+          "who": "me"
+        },
+        {
+          "on": "decides",
+          "do": "house_calm",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "Every",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "hin": 1
+      }
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "fact",
+      "scene": "headlights",
+      "cast": {
+        "me": {
+          "preset": "boy",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "hear",
+          "do": "car_in"
+        },
+        {
+          "on": "pull",
+          "do": "look_up",
+          "who": "me"
+        },
+        {
+          "on": "promise",
+          "do": "promise_light",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "promise",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "help",
+      "scene": "couch",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": "bob",
+        "kid": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "small",
+          "do": "blanket",
+          "key": true
+        },
+        {
+          "on": "things",
+          "do": "eyes_close",
+          "who": "kid"
+        },
+        {
+          "on": "sorry",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "means",
+          "do": "smile",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "seen",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "doorway",
+      "cast": {
+        "me": "bob",
+        "other": {
+          "preset": "man",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "someone",
+          "do": "cloud_ease",
+          "who": "me",
+          "key": true
+        },
+        {
+          "on": "walk",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "role": "warm",
+      "scene": "housewithin",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": "bob",
+        "kid": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "become",
+          "do": "boy_out",
+          "key": true
+        },
+        {
+          "on": "welcome",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "found",
+          "do": "smile",
+          "who": "other"
+        },
+        {
+          "on": "people",
+          "do": "smile",
+          "who": "kid"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "become",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "hcalm": 1,
+        "hin": 0
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

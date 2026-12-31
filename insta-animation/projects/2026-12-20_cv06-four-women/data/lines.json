@@ -1,0 +1,55 @@
+{
+ "duration": 36.155,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Every friend group has these four women.",
+   "start": 1.7,
+   "end": 3.81
+  },
+  {
+   "i": 1,
+   "text": "The Lantern. She lights everyone's way, and nobody checks on her.",
+   "start": 4.41,
+   "end": 8.132
+  },
+  {
+   "i": 2,
+   "text": "The Envelope. She says it properly, in long careful messages at 2 AM.",
+   "start": 8.732,
+   "end": 13.424
+  },
+  {
+   "i": 3,
+   "text": "The Sponge. She soaks up the room, and carries home feelings that aren't hers.",
+   "start": 14.024,
+   "end": 18.215
+  },
+  {
+   "i": 4,
+   "text": "The Curtain. She closes to rest, and people mistake it for cold.",
+   "start": 18.815,
+   "end": 22.662
+  },
+  {
+   "i": 5,
+   "text": "None of them is a flaw. Each one is a kind of care, with a price.",
+   "start": 23.462,
+   "end": 27.357
+  },
+  {
+   "i": 6,
+   "text": "Lantern, Envelope, Sponge or Curtain.",
+   "start": 27.957,
+   "end": 30.549
+  },
+  {
+   "i": 7,
+   "text": "Which one are you? Tell me below.",
+   "start": 31.149,
+   "end": 33.055
+  }
+ ]
+}

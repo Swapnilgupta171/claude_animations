@@ -1,0 +1,228 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "midnight",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "rose",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "bench",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "meets",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "office",
+      "cast": {
+        "me": "man",
+        "other": "bob"
+      },
+      "beats": [
+        {
+          "on": "gave",
+          "do": "pin",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "halfway",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "less",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "battery",
+          "on": "expect",
+          "to": 0.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "cafe",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "notices",
+          "do": "look_up",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "inner_window",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "overlooked",
+          "do": "open"
+        },
+        {
+          "on": "everything",
+          "do": "hearts",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "tea",
+          "do": "kettle_on",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "games",
+          "do": "smile",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "umbrella",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "almost",
+          "do": "shelter_both",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "road",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "lasts",
+          "do": "sunrise",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "waiting",
+          "do": "light_bright"
+        },
+        {
+          "on": "ready",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

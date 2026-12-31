@@ -1,0 +1,246 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "midnight",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "rose",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "stays",
+          "do": "look_up"
+        },
+        {
+          "on": "wanted",
+          "do": "straighten",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "find",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "find",
+          "label": "STILL SINGLE?"
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "wide",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "feel",
+          "do": "light_on",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "charm",
+          "do": "look_up"
+        },
+        {
+          "on": "questions",
+          "do": "turn_away",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "room",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "felt",
+          "do": "cloud_in"
+        },
+        {
+          "on": "cost",
+          "do": "slump",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "empty",
+          "do": "lamp_on",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "earned",
+          "do": "straighten",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "auditioning",
+          "label": "NOT ENOUGH"
+        },
+        {
+          "show": "tag",
+          "on": "earned",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "road",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "started",
+          "do": "walk"
+        },
+        {
+          "on": "life",
+          "do": "sunrise",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "standard",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "alone",
+          "do": "light_bright",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "behind",
+          "do": "eyes_close"
+        },
+        {
+          "on": "settling",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

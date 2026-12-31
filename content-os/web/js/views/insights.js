@@ -162,6 +162,43 @@ function testReadout(d) {
     <div class="tx-grid">${cols}</div></section>`;
 }
 
+// By lab and series (2026-12-20): the growth phase's four labs (felt-sense-growth/SERIES.md), each series judged by
+// its own "Good" line, plus the reels from before the labs for comparison. Same reels, age and filter as the board.
+const per1k = (v) => (v == null ? '–' : (v * 10).toFixed(1));
+function target(t) {
+  const [cls, mark] = t.met == null ? ['is-wait', '…'] : t.met ? ['is-met', '✓'] : ['is-miss', '✗'];
+  const tip = t.met == null ? 'Not enough numbers yet' : `${t.met ? 'Met' : 'Not met yet'}`;
+  return `<span class="lx-t ${cls}" data-tip="${esc(tip)}"><b aria-hidden="true">${mark}</b>${esc(t.words)}<span class="sr-only"> (${esc(tip)})</span></span>`;
+}
+function labs(d) {
+  if (!d.labs || !d.labs.length) return '';
+  const cards = d.labs.map((l) => {
+    const rows = l.series.map((s) => {
+      const sc = s.median_score;
+      const w = sc == null ? 0 : Math.max(2, Math.min(100, (sc / 2) * 100));
+      const m = s.m || {};
+      const state = s.n ? `${plural(s.n, 'reel')}${s.n < 3 ? ' · a hint, not a finding' : ''}`
+        : s.scripted ? `not posted yet · ${s.scripted} scripted` : 'not posted yet';
+      const best = s.best && getItem(s.best) ? `<button class="slot-title small" data-act="open-card" data-id="${esc(s.best)}">best: ${esc(titleOf(s.best))}</button>` : '';
+      return `<li class="lx-row ${s.n ? '' : 'is-empty'} ${s.n && s.n < 3 ? 'is-thin' : ''}">
+        <div class="lx-name"><b>${esc(s.name)}</b>${s.name !== s.code.replace(/_/g, ' ') ? ` <span class="faint small">${esc(s.code)}</span>` : ''}</div>
+        ${s.n ? `<span class="sbar ${sc != null && sc >= 1 ? 'is-up' : 'is-down'} is-mini"><span class="sbar-track"><i style="width:${w.toFixed(1)}%"></i><b class="sbar-one"></b></span><span class="sbar-n num">${sc == null ? '–' : sc.toFixed(2)}</span></span>` : '<span></span>'}
+        <span class="small faint lx-state">${esc(state)}</span>
+        ${s.n ? `<div class="lx-m small"><span>views <b class="num">${num(Math.round(m.views || 0))}</b></span><span>skip <b class="num">${fmtPct(m.skip)}</b></span>
+          <span>watched <b class="num">${m.avg_watch_s == null ? '–' : `${m.avg_watch_s}s`}</b></span><span>shares/1K <b class="num">${per1k(m.share)}</b></span>
+          <span>saves/1K <b class="num">${per1k(m.save)}</b></span><span>comments/1K <b class="num">${per1k(m.comment)}</b></span></div>` : ''}
+        ${s.targets.length ? `<div class="lx-ts">${s.targets.map(target).join('')}</div>` : ''}
+        ${best ? `<div class="lx-best">${best}</div>` : ''}</li>`;
+    }).join('');
+    const head = l.n ? `${plural(l.n, 'reel')} · median score <b class="num">${l.median_score == null ? '–' : l.median_score.toFixed(2)}</b> · ${l.beat} beat typical` : 'nothing posted yet';
+    return `<article class="lx-lab ${l.lab === 'before' ? 'is-before' : ''}"><header><h3>${esc(l.label)}</h3><span class="small muted">${head}</span></header>
+      <p class="small faint lx-job">${esc(l.job)}</p><ul>${rows}</ul></article>`;
+  }).join('');
+  return `<section class="block lx" aria-labelledby="lx-h"><div class="block-head"><h2 id="lx-h">${em('🗂️')}By lab and series</h2>
+    <span class="muted small">Each series has its own job, so it is checked against its own target from SERIES.md, besides the overall score (1.00 = a typical reel). Same reels, age and filter as the board below. ✓ met · ✗ not met yet · … not enough numbers.</span></div>
+    <div class="lx-grid">${cards}</div></section>`;
+}
+
 function concepts(d) {
   if (!d.concepts.length) return '';
   const t = d.thresholds || {};
@@ -201,7 +238,7 @@ export function render() {
   if (c.error) return `${head}<div class="empty-state"><h2>Insights could not load</h2><p>${esc(c.error)}</p><button class="btn btn-primary" data-act="in-retry">Try again</button></div>`;
   const d = c.data;
   if (!d) return `${head}<div class="empty-state"><h2>No numbers in sample mode</h2><p>Insights needs the real server.</p></div>`;
-  return `${head}${testReadout(d)}${baselineLine(d)}
+  return `${head}${testReadout(d)}${baselineLine(d)}${labs(d)}
     <div class="in-grid">
       <section class="in-board" aria-labelledby="lb-h"><h2 id="lb-h" class="in-h2">${em(EMOJI.best)}Best ${d.channel === 'next-word' ? 'videos' : 'reels'} ${d.age == null ? 'at their latest reading' : `at ${AGES.find((a) => a[0] === String(d.age))?.[1] || `${d.age} h`}`}</h2>${board(d)}</section>
       <aside class="in-side">${remake(d)}${working(d)}</aside>

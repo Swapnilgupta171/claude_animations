@@ -1,0 +1,39 @@
+{
+  "_source": "Dan Mace 02:45:22-02:46:55",
+  "match_sequence_settings": true,
+  "sequence": {
+    "fps": 23.976,
+    "resolution": "3840x2160",
+    "color_space": "Rec.709"
+  },
+  "format": "H.264",
+  "render_at_maximum_depth": true,
+  "use_maximum_render_quality": true,
+  "bitrate_mode": "VBR, 1 pass",
+  "target_bitrate_mbps": 40,
+  "outputs": [
+    "Final_Exports/4K_YouTube",
+    "Final_Exports/4K_No_Subtitles"
+  ],
+  "qc_after_export": [
+    "watch fully multiple times",
+    "black frames",
+    "export errors",
+    "media offline"
+  ],
+  "preset_name_on_screen": "4K YOUTUBE",
+  "performance": "Hardware Encoding",
+  "keyframe_distance": "72 (box unticked)",
+  "audio": {
+    "codec": "AAC",
+    "bitrate_kbps": 320,
+    "sample_rate_khz": 48,
+    "channels": "Stereo"
+  },
+  "example_output": {
+    "file": "NEPAL_FINAL_4K_YOUTUBE.mp4",
+    "duration": "00:10:03:14",
+    "estimated_size_mb": 3045
+  },
+  "_screen": "02:46:38"
+}

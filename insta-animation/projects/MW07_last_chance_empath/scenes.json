@@ -1,0 +1,284 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "dusk",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "rose",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "hourglass",
+      "cast": {
+        "me": "girl",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "last",
+          "do": "turn_glass",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "last",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "doorway",
+      "cast": {
+        "me": "girl",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "last",
+          "do": "door_close",
+          "key": true
+        },
+        {
+          "on": "sorry",
+          "do": "door_open"
+        },
+        {
+          "on": "voice",
+          "do": "look_up",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "bouquets",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "man",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "hopeful",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "cried",
+          "do": "bloom1"
+        },
+        {
+          "on": "never",
+          "do": "bloom2"
+        },
+        {
+          "on": "trying",
+          "do": "bloom3",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "cried",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "fact",
+      "scene": "hourglass",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "hard",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "fresh",
+          "do": "turn_glass"
+        },
+        {
+          "on": "hurt",
+          "do": "hurt_up",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "apology",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "waiting": true
+      }
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "supper",
+      "cast": {
+        "me": "girl",
+        "f1": "bob"
+      },
+      "beats": [
+        {
+          "on": "restarting",
+          "do": "turn_glass",
+          "key": true
+        },
+        {
+          "on": "stop",
+          "do": "forced_smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "keep",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "set": "restaurant",
+        "centre": "hourglass"
+      }
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "hope",
+          "do": "reflect_glow",
+          "key": true
+        },
+        {
+          "on": "person",
+          "do": "light_bright",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        11,
+        12
+      ],
+      "role": "warm",
+      "scene": "hourglass",
+      "cast": {
+        "me": "girl",
+        "f2": "bob",
+        "f3": "woman"
+      },
+      "beats": [
+        {
+          "on": "wait",
+          "do": "lay_glass",
+          "key": true
+        },
+        {
+          "on": "welcome",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "found",
+          "do": "pop_in",
+          "who": "f2"
+        },
+        {
+          "on": "people",
+          "do": "pop_in",
+          "who": "f3"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "still",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

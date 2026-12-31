@@ -1,0 +1,92 @@
+{
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "gap": 0.45,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "script_method": "flip",
+  "engine": "canvas",
+  "trial": "canvas-2026-12-20",
+  "status": "APPROVED by owner 2026-12-20",
+  "title": "Which One Are You?",
+  "pillar": "sort",
+  "series": "sr",
+  "outro": 2.5,
+  "reveal": 5,
+  "hook_card": "EVERY GROUP | HAS THESE *FOUR",
+  "hook_card_t": 1.5,
+  "sort": {
+    "table": [
+      "Lantern",
+      "Envelope",
+      "Sponge",
+      "Curtain"
+    ],
+    "return_to_table_line": 6
+  },
+  "viewer_state": "Evening scroll. She half-knows which one she is and wants to see it named.",
+  "sources": [
+    "felt-sense-growth/decisions.md (locked types); types/what-spreads.md (proud side + soft cost). No science claims."
+  ],
+  "lines": [
+    {
+      "text": "Every friend group has these four women.",
+      "caps": "EVERY FRIEND GROUP HAS | THESE *FOUR WOMEN.",
+      "speed": 1.0,
+      "gap": 0.6
+    },
+    {
+      "text": "The Lantern. She lights everyone's way, and nobody checks on her.",
+      "caps": "THE *LANTERN. | SHE LIGHTS EVERYONE'S WAY, | AND NOBODY CHECKS ON | HER.",
+      "speed": 0.95,
+      "gap": 0.6
+    },
+    {
+      "text": "The Envelope. She says it properly, in long careful messages at 2 AM.",
+      "caps": "THE *ENVELOPE. | SHE SAYS IT PROPERLY, | IN LONG CAREFUL MESSAGES | AT 2 AM.",
+      "speed": 0.95,
+      "gap": 0.6
+    },
+    {
+      "text": "The Sponge. She soaks up the room, and carries home feelings that aren't hers.",
+      "caps": "THE *SPONGE. | SHE SOAKS UP THE | ROOM, AND CARRIES HOME | FEELINGS THAT AREN'T HERS.",
+      "speed": 0.95,
+      "gap": 0.6
+    },
+    {
+      "text": "The Curtain. She closes to rest, and people mistake it for cold.",
+      "caps": "THE *CURTAIN. | SHE CLOSES TO REST, | AND PEOPLE MISTAKE IT | FOR COLD.",
+      "speed": 0.95,
+      "gap": 0.8
+    },
+    {
+      "text": "None of them is a flaw. Each one is a kind of care, with a price.",
+      "caps": "NONE OF THEM IS | A *FLAW. | EACH ONE IS A | KIND OF CARE, | WITH A PRICE.",
+      "speed": 0.88,
+      "gap": 0.6
+    },
+    {
+      "text": "Lantern, Envelope, Sponge or Curtain.",
+      "caps": "LANTERN, ENVELOPE, | SPONGE OR *CURTAIN.",
+      "speed": 0.9,
+      "gap": 0.6
+    },
+    {
+      "text": "Which one are you? Tell me below.",
+      "caps": "WHICH ONE ARE *YOU? | TELL ME BELOW.",
+      "speed": 0.86,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ],
+  "post": {
+    "caption": "Lantern, Envelope, Sponge or Curtain.\n\nWhich one are you? And who is the Lantern in your group?",
+    "hashtags": [
+      "friendship",
+      "empath",
+      "feltsense"
+    ]
+  }
+}

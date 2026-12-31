@@ -1,0 +1,74 @@
+{
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "gap": 0.45,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "script_method": "flip",
+  "engine": "canvas",
+  "trial": "canvas-2026-12-20",
+  "status": "APPROVED by owner 2026-12-20",
+  "title": "It Can Wait",
+  "pillar": "door",
+  "series": "dt",
+  "outro": 2.5,
+  "reveal": 3,
+  "hook_card": "SHE REPLIES | *TONIGHT",
+  "hook_card_t": 1.5,
+  "door": {
+    "card": "dt",
+    "lines": [
+      "Reply tomorrow, not tonight."
+    ],
+    "hold_after_line": 2,
+    "hold_s": 5.0
+  },
+  "viewer_state": "Late at night in bed, holding a message she feels she owes a reply to.",
+  "sources": [
+    "banks/do-this-tonight.md #2. No claims."
+  ],
+  "lines": [
+    {
+      "text": "She answers every message the night it arrives, even at midnight.",
+      "caps": "SHE ANSWERS EVERY MESSAGE | THE *NIGHT IT ARRIVES, | EVEN AT MIDNIGHT.",
+      "speed": 1.0,
+      "gap": 0.5
+    },
+    {
+      "text": "Tonight, there's one you're still holding.",
+      "caps": "TONIGHT, THERE'S ONE YOU'RE | STILL *HOLDING.",
+      "speed": 0.92,
+      "gap": 0.6
+    },
+    {
+      "text": "You could reply to it tomorrow instead.",
+      "caps": "YOU COULD REPLY TO | IT *TOMORROW INSTEAD.",
+      "speed": 0.88,
+      "gap": 5.0
+    },
+    {
+      "text": "Phone face down. The message will keep. Your rest won't.",
+      "caps": "PHONE FACE DOWN. | THE MESSAGE WILL *KEEP. | YOUR REST WON'T.",
+      "speed": 0.86,
+      "gap": 0.7,
+      "vol": 0.9
+    },
+    {
+      "text": "Save this for the next late message.",
+      "caps": "*SAVE THIS FOR THE | NEXT LATE MESSAGE.",
+      "speed": 0.85,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ],
+  "post": {
+    "caption": "The message will keep. Your rest won't.\n\nSave this for the next late message.",
+    "hashtags": [
+      "rest",
+      "peoplepleaser",
+      "feltsense"
+    ]
+  }
+}

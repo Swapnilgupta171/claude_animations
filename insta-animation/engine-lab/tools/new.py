@@ -20,7 +20,8 @@ if ex:
 else:
     (P / 'script.json').write_text(json.dumps({
         'title': 'Your Title Here', 'voice': 'af_heart', 'speed': 0.95, 'lead': 0.45, 'outro': 1.8, 'gap': 0.35, 'music': 'felt',
-        'lines': [{'text': 'Write the hook question here?', 'caps': 'WRITE THE | HOOK *QUESTION | HERE?'}],
+        'script_method': 'flip',   # verdict-flip rules, SCRIPT-RULES.md (2026-12-19)
+        'lines': [{'text': "There's a rare kind of person, the one who…", 'caps': "THERE'S A | RARE KIND | OF *PERSON, | THE ONE WHO…"}],
         'series': 'why_you',
         'sources': ['https://… (one source per fact)'],
         'post': {'caption': 'One warm sentence for the post.', 'hashtags': ['empath', 'highlysensitiveperson', 'intuition']}

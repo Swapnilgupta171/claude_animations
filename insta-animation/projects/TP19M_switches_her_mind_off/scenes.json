@@ -1,0 +1,220 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "sage",
+  "warm_turn": {
+    "from_line": 8,
+    "to": "peach",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "learn",
+          "do": "eyes_close",
+          "key": true
+        }
+      ],
+      "options": {
+        "night": true
+      }
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "pinboard",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "notices",
+          "do": "pin"
+        },
+        {
+          "on": "tone",
+          "do": "pin2"
+        },
+        {
+          "on": "pause",
+          "do": "pin3"
+        },
+        {
+          "on": "shift",
+          "do": "connect",
+          "key": true
+        }
+      ],
+      "options": {
+        "cards": [
+          "face",
+          "cloud",
+          "clock",
+          "crack"
+        ]
+      }
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "wide",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "everywhere",
+          "do": "slump",
+          "key": true
+        }
+      ],
+      "options": {
+        "frost": true
+      }
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "room",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "dinners",
+          "do": "cloud_heavy",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "mind",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "clock",
+          "on": "rests",
+          "to": 2
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "room",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "analysis",
+          "do": "phone_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "cafe",
+      "cast": {
+        "me": "woman",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "laughs",
+          "do": "laugh",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "carry",
+          "do": "light_on",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "switch",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "thinking",
+          "do": "light_bright"
+        },
+        {
+          "on": "play",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+day,order,scene,shot_type(match_cut|timelapse|front_follow|back_follow|insert|interview_front|interview_side|drone|iconography|to_camera|vertical),subject,lens_mm,fps,support(tripod|handheld|drone),light(morning|evening|any),direction_notes,must_have(y/n),done
+1,1,Hospital before/after,match_cut,Hospital facade,24,60,tripod,any,"lock off; same frame as old photo",y,
+1,2,Sanjay intro,front_follow,Sanjay walking,24-28,120,handheld,evening,"low angle + eye level; look up/down/around",y,

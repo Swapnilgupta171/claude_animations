@@ -1,0 +1,335 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "ink",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "lantern",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": {
+          "preset": "bob",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        }
+      },
+      "beats": [
+        {
+          "on": "happy",
+          "do": "lantern_up",
+          "key": true
+        },
+        {
+          "on": "pause",
+          "do": "smile",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "happy",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "cost",
+      "scene": "lantern",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "f1": "woman",
+        "f2": "bearded",
+        "f3": "elder"
+      },
+      "beats": [
+        {
+          "on": "lucky",
+          "do": "dull1"
+        },
+        {
+          "on": "careful",
+          "do": "dull2"
+        },
+        {
+          "on": "subject",
+          "do": "dull3",
+          "key": true
+        },
+        {
+          "on": "change",
+          "do": "turn_away",
+          "who": "f3"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ],
+      "start": {
+        "lit": 1
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "call",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": {
+          "preset": "bob",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        }
+      },
+      "beats": [
+        {
+          "on": "screams",
+          "do": "joy_burst",
+          "key": true
+        },
+        {
+          "on": "phone",
+          "do": "laugh",
+          "who": "other"
+        },
+        {
+          "on": "easy",
+          "do": "mess_show"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "screams",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "help",
+      "scene": "scales",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": {
+          "preset": "bob",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        }
+      },
+      "beats": [
+        {
+          "on": "saw",
+          "do": "weigh_mine"
+        },
+        {
+          "on": "taken",
+          "do": "level",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ],
+      "options": {
+        "left": "heart",
+        "right": "heart"
+      }
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "role": "fact",
+      "scene": "shine",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": {
+          "preset": "bob",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        }
+      },
+      "beats": [
+        {
+          "on": "hurting",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "different",
+          "do": "shine_up",
+          "key": true
+        },
+        {
+          "on": "shines",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "different",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "role": "help",
+      "scene": "lantern",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": {
+          "preset": "bob",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        }
+      },
+      "beats": [
+        {
+          "on": "don't",
+          "do": "lantern_free",
+          "key": true
+        },
+        {
+          "on": "smaller",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "make",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "lcover": 1,
+        "lit": 0.6
+      }
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "role": "warm",
+      "scene": "shine",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": {
+          "preset": "bob",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        },
+        "f2": "man",
+        "f3": "woman"
+      },
+      "beats": [
+        {
+          "on": "likes",
+          "do": "smile",
+          "who": "other"
+        },
+        {
+          "on": "happy",
+          "do": "sky_lights",
+          "key": true
+        },
+        {
+          "on": "found",
+          "do": "pop_in",
+          "who": "f2"
+        },
+        {
+          "on": "people",
+          "do": "pop_in",
+          "who": "f3"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "This",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "sky": true
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

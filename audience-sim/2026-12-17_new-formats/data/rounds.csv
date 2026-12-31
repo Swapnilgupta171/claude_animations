@@ -1,0 +1,26 @@
+round,viewer,mood,follow_reel,trust_wish,mood_effect
+1,amira,Calm,B,Explain unfamiliar words simply; avoid claiming others’ thoughts,Calm allows curiosity and patience
+1,jess,Irritated,none,Clearly distinguish page shorthand from psychology,Irritation speeds swipes; practical advice gets through
+1,meera,Just hurt,none,Offer possibilities and practical steps without certainty,Hurt makes dismissal feel personal
+1,nadia,Drained,?,Source psychology terms and allow other explanations,Exhaustion reduces patience for reveals and exercises
+1,zoya,Lonely 1 AM,D,Frame interpretations as possibilities,"Loneliness increases patience for slow, personal reels"
+2,amira,Irritated,B,Fewer universal claims and assumptions about intent,Irritation reduces patience for instructions
+2,jess,Just hurt,D,Make page-created labels clearly readable,Hurt increases attention to relationship content
+2,meera,Drained,none,Avoid claims to know the whole story or intent,Exhaustion makes exercises feel demanding
+2,nadia,Lonely 1 AM,D,Source psychology terms and distinguish interpretations from facts,Loneliness makes feeling seen more appealing
+2,zoya,Calm,none,Clarify invented names and avoid certainty about body feelings,Calm makes quiz entertaining and emotional reels less compelling
+3,amira,Just hurt,B,Allow multiple explanations for feelings and others’ actions,Hurt increases attention to kindness and quiet saves
+3,jess,Drained,?,Make established terms and page labels easy to distinguish,Exhaustion favors immediate practical help
+3,meera,Lonely 1 AM,E,Allow uncertainty about others’ motives,Loneliness increases patience for pauses and desire for company
+3,nadia,Calm,?,Source psychological terms and avoid absolutes,Calm encourages scrutiny of advice
+3,zoya,Irritated,none,Avoid absolutes and identify invented labels,Defensiveness speeds swipes and favors practical content
+4,amira,Drained,?,Simple words and longer-lasting captions,Exhaustion speeds swipes and makes English harder
+4,jess,Lonely 1 AM,?,Readable labels and less certainty about tightness,Loneliness increases patience and desire to feel understood
+4,meera,Calm,?,Allow context for others’ motives,Calm increases patience and enjoyment
+4,nadia,Irritated,none,Source terms and avoid treating interpretations as certainty,Irritation lowers tolerance for sweeping claims
+4,zoya,Just hurt,?,Admit advice varies by situation and identify invented labels,Hurt increases attention to relationship reels
+5,amira,Lonely 1 AM,B,Allow more than one feeling,Loneliness makes quiet kindness feel like company
+5,jess,Calm,?,Distinguish established terms from page phrases; allow alternatives,Calm increases patience and critical distance
+5,meera,Irritated,none,Use less certainty about motives and avoid diagnosing ordinary days,Irritation makes categories feel intrusive
+5,nadia,Just hurt,?,Source terms and qualify claims about sensations and behavior,Hurt increases desire for reassurance and careful qualifications
+5,zoya,Drained,none,Identify invented labels and avoid one explanation for feelings,Exhaustion speeds swipes even on liked reels

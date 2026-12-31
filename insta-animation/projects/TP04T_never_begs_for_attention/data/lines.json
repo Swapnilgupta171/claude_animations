@@ -1,0 +1,73 @@
+{
+ "duration": 41.678,
+ "voice": "af_bella",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The woman who never begs for attention isn't ignoring anyone. She's watching.",
+   "start": 0.15,
+   "end": 5.072
+  },
+  {
+   "i": 1,
+   "text": "She won't send three texts in a row.",
+   "start": 5.472,
+   "end": 7.3
+  },
+  {
+   "i": 2,
+   "text": "She won't check who has seen her story.",
+   "start": 7.6,
+   "end": 9.327
+  },
+  {
+   "i": 3,
+   "text": "She won't compete for a place in his day.",
+   "start": 9.627,
+   "end": 11.606
+  },
+  {
+   "i": 4,
+   "text": "It looks like pride. It's memory.",
+   "start": 11.906,
+   "end": 14.035
+  },
+  {
+   "i": 5,
+   "text": "Because women like this have usually begged before, and watched it change nothing.",
+   "start": 14.785,
+   "end": 20.048
+  },
+  {
+   "i": 6,
+   "text": "So now she gives her attention once, and then she watches what they do with it.",
+   "start": 20.498,
+   "end": 25.06
+  },
+  {
+   "i": 7,
+   "text": "If they meet her there, she gives them everything.",
+   "start": 25.41,
+   "end": 28.068
+  },
+  {
+   "i": 8,
+   "text": "If they don't, she leaves quietly.",
+   "start": 28.418,
+   "end": 30.506
+  },
+  {
+   "i": 9,
+   "text": "Love she has to beg for was never really hers.",
+   "start": 30.856,
+   "end": 34.384
+  },
+  {
+   "i": 10,
+   "text": "She isn't too proud. She's just done asking.",
+   "start": 34.984,
+   "end": 38.078
+  }
+ ]
+}

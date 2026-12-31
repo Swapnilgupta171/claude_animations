@@ -89,6 +89,7 @@ def scan(channel_id: str, channel_cfg: dict) -> tuple[dict, list[str]]:
             "channel": channel_id, "name": name, "dir": folder, "stage": stage_of(folder),
             "title": script.get("title") if isinstance(script.get("title"), str) else None,
             "series": script.get("series"), "script_method": script.get("script_method"),
+            "pillar": script.get("pillar") if isinstance(script.get("pillar"), str) else None,
             "variant": rl.get("variant"), "hook_type": rl.get("hook_type"), "mtime": round(mtime),
         }
     return out, []
@@ -132,9 +133,13 @@ def auto_tags(item: dict, config: dict) -> dict:
     script = _read_json(os.path.join(d, "script.json")) if d else None
     script = script or {}
     rl = script.get("reel_lab") if isinstance(script.get("reel_lab"), dict) else {}
+    # 2026-12-20: growth-phase scripts carry "pillar" (the lab: name_it | door | sort | lab) and "engine" (canvas)
+    # at the top level; older scripts kept a free-text pillar inside reel_lab.
     tags = {"series": script.get("series"), "script_method": script.get("script_method"),
-            "hook_type": rl.get("hook_type"), "variant": rl.get("variant"), "pillar": rl.get("pillar"),
-            "funnel": rl.get("funnel"), "target_action": rl.get("target_action"), "engine": engine_of(item, config)}
+            "hook_type": rl.get("hook_type"), "variant": rl.get("variant"),
+            "pillar": script.get("pillar") or rl.get("pillar"),
+            "funnel": rl.get("funnel"), "target_action": rl.get("target_action"),
+            "engine": script.get("engine") or engine_of(item, config)}
     return {k: v for k, v in tags.items() if isinstance(v, str) and v.strip()}
 
 

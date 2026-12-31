@@ -1,0 +1,116 @@
+{
+  "title": "Two People Who Were Almost Loved",
+  "voice": "af_kore",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "file:pixabay/strings-quartet.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Bookman Old Style",
+  "series": "none",
+  "reveal": 5,
+  "hook_card": "THEY WAITED | THE *LONGEST",
+  "hook_card_t": 1.3,
+  "cover": "They Waited the *Longest",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "aspiration",
+    "calm_from": 9
+  },
+  "sources": [
+    "Topic from @drewbthecreator, 8.1M views, 30x median: unappreciated meets never loved correctly (https://www.instagram.com/reel/DZ-PPv8R1j9/). Our own words; no lines copied.",
+    "competitor-intel/ 531-reel study (sheets/creator-funnels.xlsx)."
+  ],
+  "post": {
+    "caption": "Two people who were almost loved make the best home for each other.\n\nWhat small thing makes you feel truly appreciated?",
+    "hashtags": [
+      "empath",
+      "love",
+      "soulmate",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "TP18M",
+    "version": "main",
+    "look": "terracotta",
+    "source_reel": "DZ-PPv8R1j9",
+    "batch": "TOP20_remakes 2026-12-20",
+    "series": "none (owner: no series for now)"
+  },
+  "lines": [
+    {
+      "text": "The couple that looks quiet and simple is often the one that waited the longest.",
+      "caps": "THE COUPLE THAT LOOKS | QUIET AND SIMPLE IS | OFTEN THE ONE THAT | WAITED THE *LONGEST.",
+      "speed": 0.92,
+      "gap": 0.4
+    },
+    {
+      "text": "He gave and gave, and nobody said thank you.",
+      "caps": "HE GAVE AND GAVE, | AND NOBODY SAID *THANK | YOU.",
+      "speed": 0.948,
+      "gap": 0.3
+    },
+    {
+      "text": "She loved hard, and was loved halfway.",
+      "caps": "SHE LOVED HARD, | AND WAS LOVED *HALFWAY.",
+      "speed": 0.948,
+      "gap": 0.3
+    },
+    {
+      "text": "Both learned to expect less.",
+      "caps": "BOTH LEARNED TO EXPECT | *LESS.",
+      "speed": 0.948,
+      "gap": 0.3
+    },
+    {
+      "text": "Then they meet someone who notices.",
+      "caps": "THEN THEY MEET SOMEONE | WHO *NOTICES.",
+      "speed": 0.874,
+      "gap": 0.75
+    },
+    {
+      "text": "Because people who were overlooked tend to see everything the other one does.",
+      "caps": "BECAUSE PEOPLE WHO WERE | OVERLOOKED TEND TO SEE | *EVERYTHING THE OTHER ONE | DOES.",
+      "speed": 0.828,
+      "gap": 0.45
+    },
+    {
+      "text": "The tea made the way she likes. The thank you for small things.",
+      "caps": "THE TEA MADE THE | WAY SHE LIKES. | THE THANK YOU FOR | SMALL *THINGS.",
+      "speed": 0.892,
+      "gap": 0.35
+    },
+    {
+      "text": "No games, because neither of them has the energy left for them.",
+      "caps": "NO GAMES, | BECAUSE NEITHER OF THEM | HAS THE *ENERGY LEFT | FOR THEM.",
+      "speed": 0.892,
+      "gap": 0.35
+    },
+    {
+      "text": "It isn't luck. It's two people who stopped settling for almost.",
+      "caps": "IT ISN'T LUCK. | IT'S TWO PEOPLE WHO | STOPPED SETTLING FOR *ALMOST.",
+      "speed": 0.892,
+      "gap": 0.35
+    },
+    {
+      "text": "The love that waits is often the love that lasts.",
+      "caps": "THE LOVE THAT WAITS | IS OFTEN THE LOVE | THAT *LASTS.",
+      "speed": 0.791,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "If she's still waiting, she hasn't missed it. She's ready for it.",
+      "caps": "IF SHE'S STILL WAITING, | SHE HASN'T MISSED IT. | SHE'S *READY FOR IT.",
+      "speed": 0.791,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

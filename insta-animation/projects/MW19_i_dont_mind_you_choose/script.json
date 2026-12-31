@@ -1,0 +1,117 @@
+{
+  "title": "The One Who Says I Don't Mind, You Choose",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "none",
+  "sfx_soft": true,
+  "caption_font": "Fraunces",
+  "series": "none",
+  "reveal": 6,
+  "hook_card": "I DON'T MIND, | YOU *CHOOSE",
+  "hook_card_t": 1.3,
+  "cover": "I Don't Mind, You *Choose",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "validation",
+    "calm_from": 9
+  },
+  "sources": [
+    "Lived experience: https://www.instagram.com/reel/DeKmizhyOYd/",
+    "Lived experience: https://www.instagram.com/reel/DX8UP1St0nk/"
+  ],
+  "post": {
+    "caption": "They do have an answer. It shows for half a second.\n\nWho always says 'I don't mind, you choose'?",
+    "hashtags": [
+      "feltsense",
+      "peoplepleaser",
+      "empath"
+    ]
+  },
+  "reel_lab": {
+    "variant": "MW19",
+    "version": "main",
+    "look": "sage",
+    "batch": "MIRROR30 wave 2, 2026-12-24",
+    "topic": "M19"
+  },
+  "lines": [
+    {
+      "text": "There's a kind of person who always says, I don't mind, you choose.",
+      "caps": "THERE'S A KIND OF | PERSON WHO ALWAYS SAYS, | I DON'T MIND, | YOU *CHOOSE.",
+      "speed": 0.95,
+      "gap": 0.4
+    },
+    {
+      "text": "The restaurant. The film. The side of the bed.",
+      "caps": "THE RESTAURANT. | THE FILM. | THE SIDE OF THE | *BED.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "Everyone says they're so easy to be around.",
+      "caps": "EVERYONE SAYS THEY'RE SO | EASY TO BE *AROUND.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "They're not easygoing, they're quick at guessing what everyone else wants.",
+      "caps": "THEY'RE NOT EASYGOING, | THEY'RE QUICK AT GUESSING | WHAT EVERYONE ELSE *WANTS.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "They do have an answer. It shows for half a second, and then it goes.",
+      "caps": "THEY DO HAVE AN | ANSWER. IT SHOWS FOR | HALF A SECOND, | AND THEN IT *GOES.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "Are you sure? Yeah, honestly, anything's fine.",
+      "caps": "ARE YOU SURE? | YEAH, *HONESTLY, | ANYTHING'S FINE.",
+      "speed": 0.902,
+      "gap": 0.75
+    },
+    {
+      "text": "Because once, wanting something turned into a problem.",
+      "caps": "BECAUSE ONCE, | WANTING SOMETHING TURNED INTO | A *PROBLEM.",
+      "speed": 0.855,
+      "gap": 0.45
+    },
+    {
+      "text": "And now someone asks what you want, and your mind goes blank.",
+      "caps": "AND NOW SOMEONE ASKS | WHAT YOU WANT, | AND YOUR MIND GOES | *BLANK.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "It's not that you have no preference.",
+      "caps": "IT'S NOT THAT YOU | HAVE NO *PREFERENCE.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "It's just been a long time since anyone waited for it.",
+      "caps": "IT'S JUST BEEN A | LONG TIME SINCE ANYONE | *WAITED FOR IT.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "You were never hard to know. You were just never asked twice.",
+      "caps": "YOU WERE NEVER HARD | TO KNOW. | YOU WERE JUST NEVER | ASKED *TWICE.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "If this is you, welcome. You just found your people.",
+      "caps": "IF THIS IS YOU, | WELCOME. YOU JUST FOUND | YOUR *PEOPLE.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

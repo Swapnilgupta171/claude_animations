@@ -1,0 +1,367 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "fog",
+  "warm_turn": {
+    "from_line": 8,
+    "to": "rose",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "evidence",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "scarfColor": "leaf0",
+          "scarfDark": "leafFront"
+        },
+        "her": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "thinks",
+          "do": "exhibit1"
+        },
+        {
+          "on": "best",
+          "do": "exhibit2"
+        },
+        {
+          "on": "evidence",
+          "do": "exhibit3",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "friend",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "burst",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": {
+          "preset": "girl",
+          "scarfColor": "leaf0",
+          "scarfDark": "leafFront"
+        },
+        "f1": "man",
+        "f2": "woman"
+      },
+      "beats": [
+        {
+          "on": "worries",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "walks",
+          "do": "enter_right",
+          "who": "other"
+        },
+        {
+          "on": "public",
+          "do": "laugh",
+          "who": "me"
+        },
+        {
+          "on": "becomes",
+          "do": "burst_out",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "walks",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "evidence",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "scarfColor": "leaf0",
+          "scarfDark": "leafFront"
+        },
+        "her": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "careful",
+          "do": "look_up",
+          "who": "her"
+        },
+        {
+          "on": "must",
+          "do": "lock_note",
+          "key": true
+        },
+        {
+          "on": "found",
+          "do": "laugh",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "voice",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "exh": 3
+      }
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "burst",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": {
+          "preset": "girl",
+          "scarfColor": "leaf0",
+          "scarfDark": "leafFront"
+        },
+        "f1": "man",
+        "f2": "woman"
+      },
+      "beats": [
+        {
+          "on": "word",
+          "do": "word_pop",
+          "key": true
+        },
+        {
+          "on": "ruins",
+          "do": "laugh",
+          "who": "me"
+        },
+        {
+          "on": "both",
+          "do": "laugh",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "word",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "word": "SPOON"
+      }
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "role": "fact",
+      "scene": "lighthouse",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "ease",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "most",
+          "do": "look_up",
+          "who": "me"
+        },
+        {
+          "on": "checking",
+          "do": "look_down",
+          "who": "me",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "Because",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "role": "help",
+      "scene": "lighthouse",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": {
+          "preset": "girl",
+          "scarfColor": "leaf0",
+          "scarfDark": "leafFront"
+        }
+      },
+      "beats": [
+        {
+          "on": "don't",
+          "do": "beam_off",
+          "key": true
+        },
+        {
+          "on": "arrive",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "worst",
+          "do": "laugh",
+          "who": "other"
+        },
+        {
+          "on": "sequel",
+          "do": "laugh",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "check",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "crowd": 0
+      }
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "role": "warm",
+      "scene": "hanger",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": {
+          "preset": "girl",
+          "scarfColor": "leaf0",
+          "scarfDark": "leafFront"
+        }
+      },
+      "beats": [
+        {
+          "on": "manners",
+          "do": "hang_up",
+          "key": true
+        },
+        {
+          "on": "gets",
+          "do": "laugh",
+          "who": "me"
+        },
+        {
+          "on": "found",
+          "do": "laugh",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ],
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

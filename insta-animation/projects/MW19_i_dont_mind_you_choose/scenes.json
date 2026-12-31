@@ -1,0 +1,332 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "sage",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "rose",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "menu",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "mind",
+          "do": "menu_blank"
+        },
+        {
+          "on": "you",
+          "do": "menu_pass",
+          "key": true
+        },
+        {
+          "on": "choose",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "says",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "conveyor",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "f1": "man",
+        "f2": "bob"
+      },
+      "beats": [
+        {
+          "on": "restaurant",
+          "do": "belt_run",
+          "key": true
+        },
+        {
+          "on": "easy",
+          "do": "forced_smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "Everyone",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "circle",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "f1": "man",
+        "f3": "woman"
+      },
+      "beats": [
+        {
+          "on": "guessing",
+          "do": "thread_draw",
+          "key": true
+        },
+        {
+          "on": "wants",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        4,
+        5
+      ],
+      "role": "cost",
+      "scene": "spark",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        }
+      },
+      "beats": [
+        {
+          "on": "answer",
+          "do": "spark_on",
+          "key": true
+        },
+        {
+          "on": "goes",
+          "do": "spark_cover"
+        },
+        {
+          "on": "honestly",
+          "do": "forced_smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "half",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "spark",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "once",
+          "do": "spark_on"
+        },
+        {
+          "on": "problem",
+          "do": "spark_shout",
+          "key": true
+        },
+        {
+          "on": "turned",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "wanting",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "mirror",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        }
+      },
+      "beats": [
+        {
+          "on": "blank",
+          "do": "fog",
+          "key": true
+        },
+        {
+          "on": "preference",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "help",
+      "scene": "spark",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "waited",
+          "do": "spark_stay",
+          "key": true
+        },
+        {
+          "on": "never",
+          "do": "smile",
+          "who": "other"
+        },
+        {
+          "on": "twice",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "waited",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "covered": true
+      }
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "warm",
+      "scene": "conveyor",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "f1": "man",
+        "f2": "bob"
+      },
+      "beats": [
+        {
+          "on": "this",
+          "do": "pick_it",
+          "key": true
+        },
+        {
+          "on": "found",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "people",
+          "do": "smile",
+          "who": "f1"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "found",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

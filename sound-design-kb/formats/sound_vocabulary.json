@@ -1,0 +1,228 @@
+{
+  "_read_first": "One entry per sound type. 'placement' is relative to the anchor moment (cut, impact, reveal): builds END at the anchor, landings START at it, beds RUN THROUGH. 'measured' values are Earshot measurements on decoded tutorial audio (indicative; tags were hints, times/levels are measurements). Detail: kb/06_sfx_vocabulary_and_shapes.md.",
+  "sounds": [
+    {
+      "id": "whoosh",
+      "aliases": ["swish", "swoosh", "cymbal swell", "whip"],
+      "shape": "diamond: grows to a mid peak, tapers (v3 03:53-04:03)",
+      "job": "sweep through: movement, camera moves, transitions; soft blending",
+      "placement": "swell spans the move; on movement cuts starts +7 to +74 ms after the cut (heard v2)",
+      "key_sensitive": false,
+      "uses": [
+        {"use": "camera movement, whip pan, drone flyby", "src": "v4", "ts": "3:57-4:20"},
+        {"use": "character's quick movements and a camera move; levity in comedy", "src": "v1", "ts": "09:04-09:46"},
+        {"use": "trailer moments, YouTube videos, film scenes", "src": "v3", "ts": "04:03-04:26"},
+        {"use": "movement match cuts", "src": "v2", "ts": "0:01.65-1:47.43"}
+      ],
+      "character": "metal whooshes often too aggressive; medium, gentle or airy over organic music (v3 07:55-08:30)",
+      "layering": "long windy whoosh into a short simple one on a fast move; short 2-5 s whooshes staggered on tracks in busy passages (v4 4:02-4:22)",
+      "measured": [
+        {"src": "v1", "ts": "9:42.63-9:44.00", "length_ms": "178-293", "peak_dbfs": "-12 to -14"},
+        {"src": "v3", "ts": "3:55.39", "length_ms": 770, "peak_dbfs": -4.7},
+        {"src": "v4", "ts": "4:04.11", "note": "after a 1.1 s stop-down; centroid 755 Hz; ends in a sub drop 4:07.42"}
+      ],
+      "rules": ["SFX-02", "SFX-03", "SFX-18", "LAY-08", "TRN-05"]
+    },
+    {
+      "id": "hit",
+      "aliases": ["impact", "stab accent", "chord hit"],
+      "shape": "right-pointing triangle: instant attack, decaying tail (v3 04:30-04:45)",
+      "job": "land a specific moment; big stylised or subtle emphasis",
+      "placement": "starts on the anchor; tail rings out (heard tails 1-2 s)",
+      "key_sensitive": "tonal hits yes (e.g. 'Impact Delay (E)', piano chord); bass-only hits no",
+      "uses": [
+        {"use": "big stylised: several hits one per track on music beat markers", "src": "v3", "ts": "04:46-04:54"},
+        {"use": "subtle: one little bass hit gives a moment importance", "src": "v3", "ts": "04:56-05:10"},
+        {"use": "reverberating hit on a consequential prop (box on desk)", "src": "v1", "ts": "09:46-10:00"},
+        {"use": "impact on the first musical stab", "src": "v1", "ts": "10:17-10:25"},
+        {"use": "suspense under emphatic lines; scene changes", "src": "v4", "ts": "3:15-3:52"},
+        {"use": "single piano chord hit before a new song", "src": "v4", "ts": "25:06-25:35"}
+      ],
+      "layering": "two hits stacked + a different one later (v4 3:18-3:38); layered hit with three decaying layers (v3 04:56-05:10)",
+      "measured": [
+        {"src": "v3", "ts": "4:32.14", "length_ms": 1937, "peak_dbfs": -3.1, "note": "card preview"},
+        {"src": "v3", "ts": "4:48.77", "length_ms": 2000, "peak_dbfs": -4.4, "over_bed_db": 33.7, "note": "big stylised"},
+        {"src": "v3", "ts": "5:03.75", "length_ms": 2000, "peak_dbfs": -8.9, "over_bed_db": 13.5, "note": "subtle bass hit"},
+        {"src": "v1", "ts": "10:03.82", "length_ms": "1700-2000", "peak_dbfs": 0.7, "note": "box hit, clips"},
+        {"src": "v4", "ts": "3:27.90 + 3:28.37", "note": "stacked: 67 Hz +17.4 dB and 91 Hz +13.9 dB, 0.47 s apart"}
+      ],
+      "rules": ["SFX-04", "SFX-05", "SFX-06", "SFX-07", "SFX-08", "LAY-06", "TRN-09"]
+    },
+    {
+      "id": "boom",
+      "aliases": ["bass drop", "sub drop", "sub-bass hit", "deep cinematic boom"],
+      "shape": "hit with a long low tail",
+      "job": "land low: cuts, reveals, climaxes, riser peaks",
+      "placement": "starts on the anchor (bass drop 'starts right on the cut', v1 11:43)",
+      "key_sensitive": false,
+      "key_note": "bassy noise, any key (v4 16:14-16:22)",
+      "uses": [
+        {"use": "bass drop on a cut under a reverse cymbal", "src": "v1", "ts": "11:39-12:07"},
+        {"use": "boom with suckback at the climax", "src": "v1", "ts": "13:24-13:55"},
+        {"use": "boom on top of a riser; stack booms", "src": "v4", "ts": "16:14-16:41"},
+        {"use": "title reveal / graphic match cut", "src": "v2", "ts": "0:10.93"}
+      ],
+      "measured": [
+        {"src": "v4", "ts": "22:17.40", "over_bed_db": 39.9, "freq_hz": 44, "length_ms": 760, "note": "stacked booms, followed by +29.6 dB at 22:18.03"},
+        {"src": "v2", "ts": "0:10.93", "over_bed_db": 19.6, "tail_s": 2},
+        {"src": "v1", "ts": "13:50.70", "length_ms": 2000, "peak_dbfs": 0.8, "note": "climax, clips"}
+      ],
+      "rules": ["LAY-04", "LAY-07", "KEY-06", "TRN-06", "ACC-05"]
+    },
+    {
+      "id": "suckback",
+      "aliases": ["reverse", "reverse cymbal", "cymbal suck", "reverse impact", "reverse swell"],
+      "shape": "left-pointing triangle: soft start, peak, abrupt stop (v3 05:11-05:26)",
+      "job": "build quickly into a moment; anticipation",
+      "placement": "ends (peak + stop) exactly on the anchor; strong onset after a swell-carried cut can land 100-200 ms after (heard v2)",
+      "key_sensitive": false,
+      "uses": [
+        {"use": "lead into another sound, a cut or a visual moment", "src": "v3", "ts": "05:26-05:38"},
+        {"use": "reverse cymbal leading up to a cut (+ bass drop on it)", "src": "v1", "ts": "11:39-12:07"},
+        {"use": "cymbal suck alone as the subtle version of an over-loaded moment", "src": "v1", "ts": "13:10-13:25"},
+        {"use": "reverse impact to make a moment sinister", "src": "v1", "ts": "08:48"},
+        {"use": "reverse-cymbal swell into a cut / new chapter", "src": "v2", "ts": "2:32.96, 0:58.72"}
+      ],
+      "measured": [
+        {"src": "v3", "ts": "5:17.56", "length_ms": "about 400 (360 + 50)", "peak_dbfs": -5.9, "note": "then 0.35 s gap"},
+        {"src": "v1", "ts": "11:57.27", "length_ms": 2000, "peak_dbfs": -2.7, "note": "sundown"},
+        {"src": "v2", "ts": "2:32.96", "note": "1.33 s before the cut at 2:34.29"}
+      ],
+      "rules": ["SFX-09", "SFX-10", "LAY-04", "ACC-04", "TRN-04"]
+    },
+    {
+      "id": "rise",
+      "aliases": ["riser", "build", "uplifter", "swell", "ticking build", "piano riser"],
+      "shape": "long left-pointing triangle with a short tail (v3 05:40-06:06)",
+      "job": "build for a while toward a future moment",
+      "placement": "starts early, ends on the anchor (v3 combo: rise starts 4.24 s before the hit)",
+      "key_sensitive": "tonal risers yes (piano, cello, moog); noise/rumble risers no",
+      "uses": [
+        {"use": "lead into a tense or dramatic moment", "src": "v3", "ts": "05:58-06:06"},
+        {"use": "basic riser vs keyframed emotional riser; any sound faded in as a riser", "src": "v4", "ts": "2:44-3:10"},
+        {"use": "riser then hit, ramp ends at the hit", "src": "v4", "ts": "3:53-3:57"},
+        {"use": "own riser cut from a same-key song", "src": "v4", "ts": "9:55-11:09"},
+        {"use": "riser into a new song", "src": "v4", "ts": "26:18-26:26"}
+      ],
+      "measured": [
+        {"src": "v3", "ts": "5:41-5:46.5", "length_s": "about 6", "note": "card preview, ends into a stop-down"},
+        {"src": "v3", "ts": "5:59.9-6:03.7", "length_s": "about 4", "note": "The Strangers"},
+        {"src": "v4", "ts": "2:51.0-2:52.8", "note": "simple riser +5 dB in about 2 s"},
+        {"src": "v4", "ts": "2:56.0-2:58.8", "note": "emotional riser -36 to -22 dBFS in about 3 s"},
+        {"src": "v4", "ts": "22:32.3-22:44.1", "note": "piano riser, about 12 s, peak 22:44.1"},
+        {"src": "v4", "ts": "22:44.10-22:55.85", "note": "ticking build: ticks about every 1.5 s, peak on 22:56.2 downbeat"}
+      ],
+      "rules": ["SFX-11", "SFX-12", "LAY-05", "LAY-09", "MUS-09", "TRN-07"]
+    },
+    {
+      "id": "drone",
+      "aliases": ["tonal bed", "sub drone"],
+      "shape": "flat bar: no attack, peak or big level change (v3 06:06-06:24)",
+      "job": "constant mood / tension under a section",
+      "placement": "runs under the whole section; ignores the impact point; lead-in starts before the cue with a fade-in",
+      "key_sensitive": true,
+      "uses": [
+        {"use": "tension beneath a whole combo section", "src": "v3", "ts": "06:51-07:17"},
+        {"use": "precursor to the first musical cue under titles", "src": "v1", "ts": "08:30-08:49"},
+        {"use": "lead-in before a lyrical cue during dialogue, about 5 s fade-in, music enters about 4.4 s in", "src": "v3", "ts": "10:06-10:25"},
+        {"use": "match its key to the music (B vs D-flat demo)", "src": "v3", "ts": "10:27-11:24"}
+      ],
+      "measured": [
+        {"src": "v3", "ts": "10:29-10:33.85 / 11:07-11:11.75", "note": "drone alone -24.5 / -23.8 LUFS momentary mean; B1 61.6 Hz vs Db2 69.4 Hz"}
+      ],
+      "rules": ["SFX-13", "SFX-14", "KEY-01", "KEY-03", "MUS-17"]
+    },
+    {
+      "id": "pad",
+      "aliases": ["tonal pad", "ambient pad", "swell progression"],
+      "shape": "sustained swell with fade-in/out; can pulse (Sub Drone (Cm))",
+      "job": "emotional foundation: wonder or suspense under the story",
+      "placement": "ramps in from nothing under dialogue or before a score ends; stacks with overlapping fades",
+      "key_sensitive": true,
+      "said_level_db": [-20, -15],
+      "uses": [
+        {"use": "mood under a scene, never overpowering", "src": "v4", "ts": "1:34-2:22"},
+        {"use": "ramp in under BTS dialogue", "src": "v4", "ts": "1:57-2:07"},
+        {"use": "very subtle ominous pad under a suspense line", "src": "v4", "ts": "3:20-3:38"},
+        {"use": "stack 2-4 pads with overlaps", "src": "v4", "ts": "2:27-2:43"},
+        {"use": "same-key pad fading in before the score ends; swell progression as it ends", "src": "v4", "ts": "23:56-25:06"}
+      ],
+      "measured": [
+        {"src": "v4", "ts": "2:31.05-2:38.65", "lufs_short_term": -21, "note": "pad stack alone, 80-97 % energy < 200 Hz"},
+        {"src": "v4", "ts": "1:45.0", "note": "Boom & Brass (B) opens with a 40-55 Hz boom on the cut"}
+      ],
+      "rules": ["SFX-15", "SFX-16", "SFX-17", "KEY-08", "MIX-05"]
+    },
+    {
+      "id": "chimes",
+      "shape": "short tonal hits with ring",
+      "job": "wonder on a text reveal",
+      "placement": "on each text reveal",
+      "key_sensitive": "tonal (not discussed)",
+      "uses": [{"use": "opening credits with a drone", "src": "v1", "ts": "08:30-08:49"}],
+      "measured": [{"src": "v1", "ts": "8:44.82, 8:56.35-8:58.3", "note": "chime-like tonal events; tag is a hint"}],
+      "rules": ["SFX-14"]
+    },
+    {
+      "id": "tonal_one_shot",
+      "aliases": ["swoosh sonar hit", "piano swell", "cello trill", "vocal improv", "church bell", "digital air"],
+      "shape": "varies; named with a key",
+      "job": "musical accents and textures that sit with the score",
+      "placement": "anywhere that makes story sense when in key (v4 19:10-19:33); trill/ticking builds peak on the next downbeat",
+      "key_sensitive": true,
+      "library": "Chapters Collection by Multiply Sound (v4 16:50-17:04)",
+      "uses": [
+        {"use": "swoosh-sonar hit on the page change into full energy", "src": "v4", "ts": "22:28.8 heard"},
+        {"use": "cello trill to smooth an abrupt score change", "src": "v4", "ts": "18:04-18:30"},
+        {"use": "muted ticking build for suspense", "src": "v4", "ts": "18:38-18:57"},
+        {"use": "vocal improv very low in open space / under VO", "src": "v4", "ts": "21:29-21:52, 26:03"},
+        {"use": "church bell after riser + silence in the Peru intro", "src": "v4", "ts": "27:10"}
+      ],
+      "rules": ["SFX-20", "SFX-21", "KEY-07", "TRN-08"]
+    },
+    {
+      "id": "ambience",
+      "aliases": ["atmosphere", "room tone", "bed"],
+      "shape": "long loop, flat",
+      "job": "place; nothing is silent",
+      "placement": "under every location on its own track(s)",
+      "key_sensitive": false,
+      "uses": [
+        {"use": "AC hum for an empty office; wind for an exterior", "src": "v1", "ts": "05:20-05:40"},
+        {"use": "stacked wind/rumble/thunder/forest beds with keyframes", "src": "v4", "ts": "26:57"}
+      ],
+      "measured": [{"src": "v4", "ts": "4:29.3-4:41.5", "lufs_short_term": -26, "vs_voice_lufs": -14}],
+      "rules": ["AMB-01", "AMB-03", "AMB-04", "AMB-05"]
+    },
+    {
+      "id": "foley",
+      "shape": "short transients matching actions",
+      "job": "physical actions feel believable and close",
+      "placement": "apex on the contact frame",
+      "key_sensitive": false,
+      "uses": [
+        {"use": "every visible action, varied takes", "src": "v1", "ts": "06:00-06:47"},
+        {"use": "zips, steps, doors, knocks", "src": "v4", "ts": "5:09-5:27"}
+      ],
+      "measured": [{"src": "v4", "ts": "5:19.55-5:27", "lufs": -27, "gaps_s": "0.65-2.05", "band": "mostly 1-3 kHz"}],
+      "rules": ["FOL-01", "FOL-02", "FOL-03", "FOL-07", "SPC-02"]
+    },
+    {
+      "id": "silence",
+      "aliases": ["stop-down", "score silence"],
+      "shape": "gap",
+      "job": "contrast; attention to what comes next",
+      "placement": "score out before a key moment (diegetic sound stays); 0.3-2 s near-silence right before an entrance (heard)",
+      "uses": [
+        {"use": "let the scene breathe, new score coming in", "src": "v4", "ts": "4:41-5:08"},
+        {"use": "fade in, silence, atmosphere (Peru intro)", "src": "v4", "ts": "26:37-27:10"}
+      ],
+      "measured": [
+        {"src": "v4", "ts": "4:49.0-4:54.7", "note": "score out 5.7 s, near-silence 1.5 s, new score fades in about 10 s"},
+        {"src": "v3", "ts": "12:40.8", "note": "1.25 s at -65 LUFS before SD playback"}
+      ],
+      "rules": ["SIL-01", "SIL-02", "SIL-03", "SIL-04"]
+    }
+  ],
+  "unverified_terms": ["v3 'broms' (Whisper; possibly 'booms')", "stingers (v3 bin name only, not explained)"]
+}

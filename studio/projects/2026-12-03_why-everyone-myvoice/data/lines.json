@@ -1,0 +1,97 @@
+{
+ "duration": 46.102,
+ "voice": "clone:ref_A",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Why does everyone tell you their problems?",
+   "start": 0.45,
+   "end": 2.686
+  },
+  {
+   "i": 1,
+   "text": "Friends, coworkers, even strangers on the bus.",
+   "start": 3.086,
+   "end": 6.131
+  },
+  {
+   "i": 2,
+   "text": "Because people can feel it. You actually listen.",
+   "start": 6.581,
+   "end": 9.38
+  },
+  {
+   "i": 3,
+   "text": "You hear the pause before I'm fine,",
+   "start": 9.78,
+   "end": 11.672
+  },
+  {
+   "i": 4,
+   "text": "and you feel their sadness like it's your own.",
+   "start": 11.812,
+   "end": 14.307
+  },
+  {
+   "i": 5,
+   "text": "Psychologists call it emotional contagion,",
+   "start": 14.807,
+   "end": 17.226
+  },
+  {
+   "i": 6,
+   "text": "and sensitive people tend to feel it more deeply.",
+   "start": 17.366,
+   "end": 20.504
+  },
+  {
+   "i": 7,
+   "text": "But if you soak up everyone's storms,",
+   "start": 21.004,
+   "end": 23.191
+  },
+  {
+   "i": 8,
+   "text": "you end up heavy and empty at the same time.",
+   "start": 23.331,
+   "end": 26.312
+  },
+  {
+   "i": 9,
+   "text": "That's why empaths need strong boundaries.",
+   "start": 26.862,
+   "end": 29.519
+  },
+  {
+   "i": 10,
+   "text": "Not walls. Just one quiet question.",
+   "start": 29.969,
+   "end": 32.45
+  },
+  {
+   "i": 11,
+   "text": "Is this feeling mine, or did I pick it up?",
+   "start": 32.75,
+   "end": 35.319
+  },
+  {
+   "i": 12,
+   "text": "Rest after people. Say no without a speech.",
+   "start": 35.819,
+   "end": 38.811
+  },
+  {
+   "i": 13,
+   "text": "Because the kindest hearts",
+   "start": 39.311,
+   "end": 41.028
+  },
+  {
+   "i": 14,
+   "text": "need the strongest boundaries to stay kind.",
+   "start": 41.168,
+   "end": 43.952
+  }
+ ]
+}

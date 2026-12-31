@@ -1,0 +1,378 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "pine",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "oldhouse",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "collar": false,
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "kid": "boy"
+      },
+      "beats": [
+        {
+          "on": "gentler",
+          "do": "house_loud",
+          "key": true
+        },
+        {
+          "on": "home",
+          "do": "house_far"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "gentler",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "milk",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "collar": false,
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "kid": "boy"
+      },
+      "beats": [
+        {
+          "on": "spills",
+          "do": "spill",
+          "key": true
+        },
+        {
+          "on": "body",
+          "do": "held_breath"
+        },
+        {
+          "on": "okay",
+          "do": "towel"
+        },
+        {
+          "on": "towel",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "second",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "knock",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "collar": false,
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "kid": "boy"
+      },
+      "beats": [
+        {
+          "on": "nobody",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "knock",
+          "do": "knock_soft",
+          "key": true
+        },
+        {
+          "on": "come",
+          "do": "let_in"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "knock",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "help",
+      "scene": "eyelevel",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "collar": false,
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "kid": "boy"
+      },
+      "beats": [
+        {
+          "on": "sorry",
+          "do": "offer_sorry",
+          "key": true
+        },
+        {
+          "on": "four",
+          "do": "smile",
+          "who": "kid"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "someone",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "stairs",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "collar": false,
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": {
+          "preset": "child",
+          "beanie": false,
+          "hair": "bun",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "sit",
+          "do": "look_down",
+          "who": "me",
+          "key": true
+        },
+        {
+          "on": "afraid",
+          "do": "pop_in",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ],
+      "options": {
+        "quiet": true
+      },
+      "at": "scene"
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "fact",
+      "scene": "eyelevel",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "collar": false,
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "kid": "boy"
+      },
+      "beats": [
+        {
+          "on": "giving",
+          "do": "give_heart",
+          "key": true
+        },
+        {
+          "on": "given",
+          "do": "smile",
+          "who": "kid"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "something",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "hole": true
+      }
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "role": "help",
+      "scene": "blocks",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "collar": false,
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "kid": "boy"
+      },
+      "beats": [
+        {
+          "on": "wrong",
+          "do": "block_in",
+          "key": true
+        },
+        {
+          "on": "fluent",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "words",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "role": "warm",
+      "scene": "milk",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "collar": false,
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "kid": "boy",
+        "f2": "child"
+      },
+      "beats": [
+        {
+          "on": "ends",
+          "do": "noise_end",
+          "key": true
+        },
+        {
+          "on": "welcome",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "found",
+          "do": "smile",
+          "who": "kid"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "ends",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "hall": true
+      },
+      "start": {
+        "spill": 0
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

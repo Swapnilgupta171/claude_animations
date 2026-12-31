@@ -1,0 +1,73 @@
+{
+ "duration": 40.46,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "There's a rare kind of person: the one who says, text me when you get home.",
+   "start": 0.15,
+   "end": 4.024
+  },
+  {
+   "i": 1,
+   "text": "And then she actually waits for the text.",
+   "start": 4.424,
+   "end": 6.326
+  },
+  {
+   "i": 2,
+   "text": "It's not worry, it's how she says the big thing.",
+   "start": 6.626,
+   "end": 8.939
+  },
+  {
+   "i": 3,
+   "text": "Take my jacket. Did everyone eat? I saved the window seat.",
+   "start": 9.239,
+   "end": 12.755
+  },
+  {
+   "i": 4,
+   "text": "She lies awake until that one name lights up.",
+   "start": 13.055,
+   "end": 15.611
+  },
+  {
+   "i": 5,
+   "text": "Love was never said out loud where she grew up, so she learned to show it.",
+   "start": 16.361,
+   "end": 20.395
+  },
+  {
+   "i": 6,
+   "text": "So you became the one who makes sure everyone gets home safe.",
+   "start": 20.845,
+   "end": 24.105
+  },
+  {
+   "i": 7,
+   "text": "And maybe you wonder if anyone notices.",
+   "start": 24.455,
+   "end": 26.679
+  },
+  {
+   "i": 8,
+   "text": "They do, every time they unlock the door.",
+   "start": 27.029,
+   "end": 29.402
+  },
+  {
+   "i": 9,
+   "text": "Some people say I love you. You stay awake for it.",
+   "start": 29.752,
+   "end": 32.897
+  },
+  {
+   "i": 10,
+   "text": "If this is you, welcome. You just found your people.",
+   "start": 33.497,
+   "end": 36.86
+  }
+ ]
+}

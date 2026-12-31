@@ -15,12 +15,15 @@ const c = catalog();
 const LOOK_KEYS = ['eyes', 'blink', 'sad', 'tear', 'sob', 'laugh', 'smile', 'blush', 'wind', 'tilt'];   // S.look / S.pose  → person()
 const CLOUD_KEYS = ['away', 'stack', 'cloud', 'rain', 'clight'];                         // S.clouds
 const BODY_KEYS = ['fwd', 'lean', 'dy', 'grow', 'turn', 'slide'];                        // S.body (kit 3 bodies that move)
-const src = fs.readFileSync(path.join(ENG, 'scenes.js'), 'utf8');
+// scenes_mirror.js (2026-12-22) is scanned too; its v(S,'x') / who() / kid() / sit() helpers stand for S.v / S.look+clouds+body
+const src = fs.readFileSync(path.join(ENG, 'scenes.js'), 'utf8') + '\n' + fs.readFileSync(path.join(ENG, 'scenes_mirror.js'), 'utf8');
 const heads = [...src.matchAll(/^  (\w+): \{\s*$/gm)];
 heads.forEach((m, i) => {
   const name = m[1]; if (!c.scenes[name]) return;
-  const block = src.slice(m.index, i + 1 < heads.length ? heads[i + 1].index : src.length);
+  const block = src.slice(m.index, i + 1 < heads.length ? heads[i + 1].index : src.length).split('// MIRROR SCENES')[0];
   const keys = new Set([...block.matchAll(/S\.v\(\s*[^,()]+,\s*'(\w+)'/g)].map((x) => x[1]));
+  for (const x of block.matchAll(/\bv\(S,\s*'(\w+)'/g)) keys.add(x[1]);
+  if (/\b(who|kid|sit)\(S/.test(block)) [...LOOK_KEYS, ...CLOUD_KEYS, ...BODY_KEYS, 'light', 'scar', 'heal', 'in', 'halo'].forEach((k) => keys.add(k));
   if (/S\.(look|pose)\(/.test(block)) LOOK_KEYS.forEach((k) => keys.add(k));
   if (/S\.clouds\(/.test(block)) CLOUD_KEYS.forEach((k) => keys.add(k));
   if (/S\.body\(/.test(block)) BODY_KEYS.forEach((k) => keys.add(k));

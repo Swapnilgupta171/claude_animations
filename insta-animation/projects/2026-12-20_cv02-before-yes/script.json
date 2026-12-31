@@ -1,0 +1,75 @@
+{
+  "voice": "af_heart",
+  "speed": 0.95,
+  "gap": 0.45,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "script_method": "flip",
+  "engine": "canvas",
+  "trial": "canvas-2026-12-20",
+  "title": "Before the Next Yes",
+  "pillar": "door",
+  "series": "qa",
+  "reveal": 2,
+  "hook_card": "HER YES | COMES *FIRST",
+  "viewer_state": "10 PM. Someone asked her for something today and she said yes before thinking.",
+  "sources": [
+    "banks/questions.md Q97, Q93, Q99 (before saying yes). No claims."
+  ],
+  "post": {
+    "caption": "Three questions before the next yes.\n\nSave this for the next time someone asks.",
+    "hashtags": [
+      "peoplepleaser",
+      "boundaries",
+      "feltsense"
+    ]
+  },
+  "lines": [
+    {
+      "text": "Someone asks her for a favour, and her yes is out before she's even thought.",
+      "caps": "SOMEONE ASKS HER FOR | A FAVOUR, | AND HER *YES IS | OUT BEFORE SHE'S EVEN | THOUGHT.",
+      "speed": 1.0,
+      "gap": 0.5
+    },
+    {
+      "text": "Before the next yes, three quiet questions.",
+      "caps": "BEFORE THE NEXT YES, | THREE *QUIET QUESTIONS.",
+      "speed": 0.92,
+      "gap": 0.7
+    },
+    {
+      "text": "Is this a yes please, a fine, or a please no?",
+      "caps": "IS THIS A YES | *PLEASE, A FINE, | OR A PLEASE NO?",
+      "speed": 0.9,
+      "gap": 0.6
+    },
+    {
+      "text": "What would I be giving up to say yes?",
+      "caps": "WHAT WOULD I BE | *GIVING UP TO SAY | YES?",
+      "speed": 0.9,
+      "gap": 0.6
+    },
+    {
+      "text": "Do I have the energy, not just the time?",
+      "caps": "DO I HAVE THE | *ENERGY, NOT JUST THE | TIME?",
+      "speed": 0.88,
+      "gap": 5.0
+    },
+    {
+      "text": "Save this for the next time someone asks.",
+      "caps": "*SAVE THIS FOR THE | NEXT TIME SOMEONE ASKS.",
+      "speed": 0.86,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ],
+  "lead": 1.7,
+  "hook_card_t": 1.7,
+  "sfx": "earshot",
+  "publish_date": "2026-12-20",
+  "status": "Canvas build of approved CV02 (owner approved 2026-12-20; words unchanged)",
+  "outro": 2.5,
+  "format": "short",
+  "end_sound": false
+}

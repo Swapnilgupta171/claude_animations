@@ -4,6 +4,8 @@
 #   soft:  a warm, slow pad with a gentle sub. No rhythm.
 #   pluck: playful pizzicato in C major (C, Am, F, G), a bouncing bass, a woodblock on 2 and 4, a soft shaker. For light,
 #          "look at this" showcase moments (added in Skims v3 for the plinths).
+#   drive: four-on-the-floor + offbeat bass + 16th hats for explainer stretches (Skims loop 1). A section may set its own "bpm".
+#   Any section may set "tapestop": seconds at its end that slow to a stop (a deflating cut).
 # Each section is cut hard at its end unless fade_out is set, so the music can stop dead on a punchline.
 import json, sys, numpy as np
 SR = 48000
@@ -84,11 +86,40 @@ def pluck(dur, bpm):
         nz = rng.standard_normal(int(.04 * SR)); add(s, .03 * nz * np.exp(-np.arange(len(nz)) / SR / .012) * (1 if i % 2 else .5))
     return lp(out, 6000)
 
+def drive(dur, bpm):
+    # driving bed for explainer stretches: four-on-the-floor kick, offbeat bass, sixteenth hats, a quiet minor arp, light pump.
+    # Fast enough to keep attention, sparse enough in the mids to sit under narration.
+    n = int(dur * SR); beat = 60 / bpm; s16 = beat / 4; out = np.zeros(n); kick = np.zeros(n); pump = np.ones(n)
+    def add(buf, s, sig):
+        if s >= n: return
+        L = min(len(sig), n - s); buf[s:s + L] += sig[:L]
+    bars = [(38, [62, 65, 69, 74]), (34, [58, 62, 65, 70]), (41, [60, 65, 69, 72]), (36, [60, 64, 67, 72])]   # Dm, Bb, F, C
+    arp = [0, 1, 2, 3, 2, 1, 0, 2]
+    for k in range(int(dur / s16) + 1):
+        s = int(k * s16 * SR); i = k % 16; root, ch = bars[(k // 16) % 4]
+        if i % 4 == 0:   # kick
+            seg = np.arange(int(.22 * SR)) / SR; f = 50 + 90 * np.exp(-seg / .025)
+            add(kick, s, .7 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-seg / .1))
+            L = min(int(.18 * SR), n - s); pump[s:s + L] = np.minimum(pump[s:s + L], 1 - .45 * np.exp(-np.arange(L) / SR / .06))
+        if i in (4, 12):   # soft clap
+            nz = rng.standard_normal(int(.12 * SR)); add(out, s, .16 * hp(np.concatenate([nz, np.zeros(2048)]), 1400)[:len(nz)] * np.exp(-np.arange(len(nz)) / SR / .045))
+        nz = rng.standard_normal(int(.03 * SR)); add(out, s, .05 * nz * np.exp(-np.arange(len(nz)) / SR / (.012 if i % 2 else .006)) * (1 if i % 4 == 2 else .45))   # hats
+        if i % 4 == 2:   # offbeat bass
+            seg = np.arange(int(.2 * SR)) / SR; add(out, s, .28 * np.tanh(2 * saw(note(root + 12), seg)) * np.exp(-seg / .09) * np.minimum(1, seg / .004))
+        if i % 2 == 0:   # arp on eighths, quiet, alternating octave
+            m = ch[arp[(k // 2) % 8]] + (12 if (k // 32) % 2 else 0); seg = np.arange(int(.25 * SR)) / SR
+            add(out, s, .07 * (np.sin(2 * np.pi * note(m) * seg) + .3 * np.sin(4 * np.pi * note(m) * seg)) * np.exp(-seg / .07) * np.minimum(1, seg / .003))
+    out = lp(out, 7000) * pump + kick
+    return np.tanh(out * 1.3) / 1.3
+
 def main():
     plan = json.load(open(sys.argv[1])); dur = plan['duration']; bpm = plan.get('bpm', 96)
     mix = np.zeros((int(dur * SR) + SR, 2))
     for sec in plan['sections']:
-        d = sec['end'] - sec['start']; mono = {'tense': tense, 'soft': soft, 'pluck': pluck}[sec['style']](d, bpm)
+        d = sec['end'] - sec['start']; mono = {'tense': tense, 'soft': soft, 'pluck': pluck, 'drive': drive}[sec['style']](d, sec.get('bpm', bpm))
+        if sec.get('tapestop'):   # the last N seconds slow to a stop, like a tape machine losing power
+            N = int(sec['tapestop'] * SR); s0 = len(mono) - N; idx = s0 + np.cumsum(np.linspace(1, 0, N) ** 1.4)
+            mono = np.concatenate([mono[:s0], np.interp(idx, np.arange(len(mono)), mono) * np.linspace(1, .6, N)])
         L = len(mono); env = np.ones(L)
         fi, fo = int(sec.get('fade_in', .3) * SR), int(sec.get('fade_out', 0) * SR)
         if fi: env[:fi] = np.linspace(0, 1, fi)

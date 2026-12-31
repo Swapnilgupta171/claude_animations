@@ -1,0 +1,6 @@
+{"fps": 30, "duration": 3.0, "visemes": "vo/visemes.json",
+ "lines": [{"id": "p2", "at": 0.4}],
+ "keys": [{"t": 0.0, "pose": "front", "costume": "plain", "look": "viewer"},
+          {"t": 0.9, "pose": "neutral", "look": {"at": [1500, 400]}, "hands": {"R": "pointing"}},
+          {"t": 2.2, "pose": "aha", "costume": "detective", "look": "viewer", "brow": 0.6}],
+ "place": [600, 1040]}

@@ -1,0 +1,23 @@
+{
+ "store_scale": 2,
+ "size_units": 160,
+ "pivot": [
+  80.0,
+  72.0
+ ],
+ "shapes": [
+  "closed",
+  "mbp",
+  "small",
+  "wide",
+  "O",
+  "smile",
+  "frown",
+  "teeth",
+  "fv"
+ ],
+ "views": [
+  "3q",
+  "front"
+ ]
+}

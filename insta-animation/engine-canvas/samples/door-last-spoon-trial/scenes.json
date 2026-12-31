@@ -1,0 +1,68 @@
+{
+  "style": "canvas",
+  "palette": "teal",
+  "warm_turn": {
+    "from_line": 4,
+    "to": "amber"
+  },
+  "shots": [
+    {
+      "scene": "C17",
+      "lines": [
+        0,
+        1,
+        2
+      ],
+      "transition": "cut",
+      "options": {
+        "star": "tight",
+        "cameraStart": [
+          1,
+          540,
+          960
+        ],
+        "cameraEnd": [
+          1.28,
+          540,
+          895
+        ]
+      }
+    },
+    {
+      "scene": "D-QA",
+      "lines": [
+        3
+      ],
+      "transition": "cut",
+      "options": {
+        "cardText": [
+          "Would I still offer",
+          "if nobody noticed?"
+        ],
+        "holdSeconds": 4.6
+      }
+    },
+    {
+      "scene": "C16",
+      "lines": [
+        4,
+        5
+      ],
+      "transition": "cut",
+      "options": {
+        "star": "glow",
+        "cameraStart": [
+          1.19,
+          548,
+          860
+        ],
+        "cameraEnd": [
+          1,
+          540,
+          960
+        ]
+      },
+      "palette": "amber"
+    }
+  ]
+}

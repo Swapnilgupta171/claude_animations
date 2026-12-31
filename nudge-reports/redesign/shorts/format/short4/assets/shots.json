@@ -1,0 +1,436 @@
+{
+ "title": "Nobody Tells You It's an Ad",
+ "total": 44.86,
+ "shots": [
+  {
+   "id": "s01",
+   "t0": 0,
+   "d": 3.6333,
+   "voice": [
+    "a1",
+    "a2"
+   ],
+   "line": "About nine out of ten. That's how many didn't tell you.",
+   "shows": "Ten video thumbnails on a wall, each a creator holding up a product. On \"nine\" nine of them get a zip across the mouth; one waves an AD flag. 9/10 counter.",
+   "cues": {
+    "nine": 0.44,
+    "ten": 1.12,
+    "didnt": 2.44,
+    "tell": 2.96
+   },
+   "source": "PRINCETON STUDY (MATHUR ET AL.), 2018",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s02",
+   "t0": 3.6333,
+   "d": 3.2,
+   "voice": [
+    "b1"
+   ],
+   "line": "Princeton researchers went through half a million YouTube videos,",
+   "shows": "Two researchers in a night archive; a cart of video tapes rolls by, a counter climbs to 515,999 VIDEOS.",
+   "cues": {
+    "prin": 0.08,
+    "went": 0.92,
+    "half": 1.38,
+    "mil": 1.89,
+    "vids": 2.68
+   },
+   "source": "PRINCETON STUDY (MATHUR ET AL.), 2018",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s03",
+   "t0": 6.8333,
+   "d": 2.8334,
+   "voice": [
+    "b2",
+    "b3"
+   ],
+   "line": "looking for one thing. Affiliate links.",
+   "shows": "A big magnifier sweeps a sea of tiny tiles; under the lens chain links glow; 3,472 HAD LINKS tag drops.",
+   "cues": {
+    "look": 0.06,
+    "one": 0.55,
+    "aff": 1.8,
+    "links": 2.13
+   },
+   "source": "PRINCETON STUDY (MATHUR ET AL.), 2018",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s04",
+   "t0": 9.6667,
+   "d": 3.3333,
+   "voice": [
+    "b4"
+   ],
+   "line": "That's when you click, you buy, and the creator gets a cut.",
+   "shows": "The machine: a cursor clicks a link (click), a shopping bag drops (buy), a pie slides out a slice to the creator (cut).",
+   "cues": {
+    "when": 0.38,
+    "click": 0.76,
+    "buy": 1.2,
+    "creator": 2.01,
+    "cut": 2.64
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s05",
+   "t0": 13.0,
+   "d": 3.0667,
+   "voice": [
+    "c1",
+    "c2"
+   ],
+   "line": "Getting a cut is fine. You're just supposed to say so.",
+   "shows": "The creator happily eats the slice; FINE stamp. On \"say so\" he flips a sign: I GET A CUT. Small ghost, sarcastic.",
+   "cues": {
+    "cut": 0.43,
+    "fine": 0.74,
+    "just": 1.6,
+    "supposed": 1.71,
+    "say": 2.09
+   },
+   "source": "FTC, DISCLOSURES 101, 2019",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "key": "fine"
+   }
+  },
+  {
+   "id": "s06",
+   "t0": 16.0667,
+   "d": 3.8,
+   "voice": [
+    "d1",
+    "d2"
+   ],
+   "line": "So of the videos that had those links, how many said it in the description?",
+   "shows": "A generic video page: player on top, title bars, then the description box; page scrolls, a lamp swings to the description.",
+   "cues": {
+    "videos": 0.44,
+    "links": 1.35,
+    "many": 2.17,
+    "said": 2.29,
+    "desc": 2.92
+   },
+   "source": "PRINCETON STUDY (MATHUR ET AL.), 2018",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s07",
+   "t0": 19.8667,
+   "d": 1.5666,
+   "voice": [
+    "d3"
+   ],
+   "line": "About one in ten.",
+   "shows": "Ten creators in a row, nine with tape over their mouths, ONE raises an AD sign. 1 IN 10. Small ghost whispers.",
+   "cues": {
+    "one": 0.42,
+    "ten": 0.77
+   },
+   "source": "PRINCETON STUDY (MATHUR ET AL.), 2018",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "key": "whisp"
+   }
+  },
+  {
+   "id": "s08",
+   "t0": 21.4333,
+   "d": 2.1334,
+   "voice": [
+    "d4"
+   ],
+   "line": "On Pinterest, seven percent.",
+   "shows": "A cork pin board of 100 pinned cards; seven flip to yellow AD on \"seven\". 7% counter.",
+   "cues": {
+    "pin": 0.25,
+    "seven": 1.06,
+    "pct": 1.38
+   },
+   "source": "PRINCETON STUDY (MATHUR ET AL.), 2018",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s09",
+   "t0": 23.5667,
+   "d": 1.6,
+   "voice": [
+    "e1"
+   ],
+   "line": "Now, that's 2017 data.",
+   "shows": "A dusty file box stamped 2017 slides off a shelf; dust puffs; DATA: AUG-SEP 2017 tag.",
+   "cues": {
+    "now": 0.07,
+    "year": 0.48,
+    "data": 0.93
+   },
+   "source": "PRINCETON STUDY (MATHUR ET AL.), 2018",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s10",
+   "t0": 25.1667,
+   "d": 3.4,
+   "voice": [
+    "e2",
+    "e3"
+   ],
+   "line": "And they only read the text, so maybe some people said it out loud.",
+   "shows": "A reading scanner beam runs down description text (TEXT ONLY); on \"out loud\" the video above speaks with sound waves: ?",
+   "cues": {
+    "only": 0.35,
+    "read": 0.51,
+    "text": 0.87,
+    "maybe": 1.53,
+    "said": 2.4,
+    "loud": 2.82
+   },
+   "source": "PRINCETON STUDY (MATHUR ET AL.), 2018",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s11",
+   "t0": 28.5667,
+   "d": 1.7666,
+   "voice": [
+    "f1"
+   ],
+   "line": "But why would anyone leave it out?",
+   "shows": "Big ghost detective on the red spot, magnifier up, a blank description slip spins past.",
+   "cues": {
+    "why": 0.21,
+    "leave": 0.78,
+    "out": 1.34
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1610,
+    "size": 104
+   },
+   "mascot": {
+    "key": "why"
+   }
+  },
+  {
+   "id": "s12",
+   "t0": 30.3333,
+   "d": 2.7667,
+   "voice": [
+    "f2"
+   ],
+   "line": "Because \"I love this\" is a recommendation.",
+   "shows": "The creator hugs a blender, heart eyes, bubble I LOVE THIS; a RECOMMENDATION ribbon pins on.",
+   "cues": {
+    "because": 0.08,
+    "love": 0.76,
+    "rec": 1.76
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s13",
+   "t0": 33.1,
+   "d": 3.4667,
+   "voice": [
+    "f3"
+   ],
+   "line": "\"I love this, and I get paid if you buy it\" is a sales pitch.",
+   "shows": "Same creator, same blender: a price tag drops, cash register drawer slams, coins fly to him; SALES PITCH banner.",
+   "cues": {
+    "love": 0.14,
+    "paid": 1.19,
+    "buy": 1.64,
+    "sales": 2.46,
+    "pitch": 2.83
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s14",
+   "t0": 36.5667,
+   "d": 1.2333,
+   "voice": [
+    "f4"
+   ],
+   "line": "Same blender.",
+   "shows": "Two identical blenders side by side, an equals sign stamps between them; both whir.",
+   "cues": {
+    "same": 0.08,
+    "blender": 0.31
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s15",
+   "t0": 37.8,
+   "d": 2.1667,
+   "voice": [
+    "g1"
+   ],
+   "line": "So before you trust somebody's favorite blender,",
+   "shows": "A viewer in bed, phone light on the face; on the phone a creator with the blender and hearts; trust meter fills.",
+   "cues": {
+    "trust": 0.54,
+    "some": 0.74,
+    "fav": 1.2,
+    "blender": 1.53
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s16",
+   "t0": 39.9667,
+   "d": 2.1666,
+   "voice": [
+    "g2",
+    "g3"
+   ],
+   "line": "scroll down. Read the description.",
+   "shows": "A thumb drags the phone page down to the description; a highlighter marks a line with a link.",
+   "cues": {
+    "scroll": 0.08,
+    "down": 0.26,
+    "read": 0.87,
+    "desc": 1.36
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s17",
+   "t0": 42.1333,
+   "d": 2.7267,
+   "voice": [
+    "h1",
+    "h2"
+   ],
+   "line": "Yeah. Mine too.",
+   "shows": "Outro. Big ghost, caught: hides a blender behind his back on \"Yeah\", then points down at his own description on \"Mine too\", wink.",
+   "cues": {
+    "yeah": 0.09,
+    "mine": 0.67,
+    "too": 0.95
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1610,
+    "size": 104
+   },
+   "mascot": {
+    "key": "mine"
+   }
+  }
+ ]
+}

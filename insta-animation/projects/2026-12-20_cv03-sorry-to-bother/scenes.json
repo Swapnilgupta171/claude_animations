@@ -1,0 +1,67 @@
+{
+  "style": "canvas",
+  "palette": "teal",
+  "warm_turn": {
+    "from_line": 5,
+    "to": "amber"
+  },
+  "shots": [
+    {
+      "scene": "C13",
+      "lines": [
+        0,
+        1
+      ],
+      "transition": "cut",
+      "options": {
+        "star": "tight"
+      }
+    },
+    {
+      "scene": "C02",
+      "lines": [
+        2
+      ],
+      "transition": "cut",
+      "options": {
+        "star": "dim"
+      }
+    },
+    {
+      "scene": "D-ST",
+      "lines": [
+        3,
+        4
+      ],
+      "transition": "cut",
+      "options": {
+        "cardText": [
+          "Sorry to bother you.",
+          "Thanks for making time."
+        ],
+        "holdSeconds": 4.6
+      }
+    },
+    {
+      "scene": "C16",
+      "lines": [
+        5
+      ],
+      "transition": "soft",
+      "palette": "amber",
+      "options": {
+        "star": "glow",
+        "cameraStart": [
+          1.15,
+          540,
+          900
+        ],
+        "cameraEnd": [
+          1.0,
+          540,
+          960
+        ]
+      }
+    }
+  ]
+}

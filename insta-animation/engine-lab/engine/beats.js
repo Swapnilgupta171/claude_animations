@@ -4,6 +4,7 @@
 // scope 'scene' = applies to the whole shot. mode 'pulse' = rises and falls back (gusts, a wall that comes and goes).
 // To add a beat: add it here (+ a line in CUE_FOR), and make sure some template reads its value. Then: node tools/catalog.mjs
 
+import { MIRROR_EFFECTS, MIRROR_CUES } from './beats_mirror.js';   // 2026-12-22: MIRROR30 wave 1 (additive)
 export const EFFECTS = {
   mask_on:       { scope: 'scene', set: [['mask', 1, 2.6, 'io']], lead: 0.4, doc: 'monster (mask): she slowly lifts a calm paper mask over her face' },
   mask_crack:    { scope: 'scene', set: [['mcrack', 1, 2.0, 'io']], lead: 0.2, doc: 'monster (mask): the mask cracks in from the edges, dark through the cracks' },
@@ -182,3 +183,4 @@ export const CUE_FOR = {
 };
 export const CUE_EXTRA = { rewrite: ['tap', 0.3], add_sorry: ['snip', 0.35], sent: ['chime', 0.4], walk_door: ['swish', 0.3] };
 export const TRANSITION_CUE = { leaves: ['swish', 0.45], iris: ['whoosh', 0.4], sheet: ['swish', 0.4], through: ['whoosh', 0.35], travel: ['swish', 0.35] };
+Object.assign(EFFECTS, MIRROR_EFFECTS); Object.assign(CUE_FOR, MIRROR_CUES);

@@ -1,0 +1,257 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "lavender",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "cafe",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "watching",
+          "do": "look_up",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "row",
+          "do": "type_delete",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "9:12",
+          "from": "PM · Him",
+          "in": [
+            "seen",
+            ""
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "hey are you"
+        }
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "row",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "story",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "circle",
+      "cast": {
+        "me": "woman",
+        "f1": "woman",
+        "f3": "man",
+        "f4": "girl"
+      },
+      "beats": [
+        {
+          "on": "day",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "options": {
+        "alone": true
+      }
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "memory",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "pride",
+          "label": "PROUD"
+        },
+        {
+          "show": "tag",
+          "on": "memory",
+          "label": "TIRED"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "kidhome",
+      "cast": {
+        "me": "child",
+        "other": "woman"
+      },
+      "beats": [
+        {
+          "on": "before",
+          "do": "tear",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "scales",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "once",
+          "do": "weigh_mine",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "bench",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "meet",
+          "do": "thread_draw"
+        },
+        {
+          "on": "everything",
+          "do": "thread_calm",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "road",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "quietly",
+          "do": "walk",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "hers",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "proud",
+          "do": "light_bright"
+        },
+        {
+          "on": "done",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

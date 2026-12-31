@@ -110,6 +110,86 @@ export const PALETTES = {
     shadow: [70, 24, 32],
     eye: '#2A1619', blood: '#B03446', bloodLight: '#E26070',
     text: '#5A2430', textHi: '#A8344A', card: '#FBE8E2'
+  },
+  // added 2026-12-20 ("old 2D style, new set of visuals"): six more hue families on the same structure.
+  // Cool: sage, slate, midnight, lavender (brand-red accent, below). Warm: terracotta (its own teal scarf), peach (light dawn ending).
+  sage: {
+    name: 'sage',
+    wall: '#7E9A86', wallDeep: '#5F7D69', wallLight: '#8FAA96',
+    leaf: ['#3F5E4B', '#5F7D69', '#93B39C', '#C8DCC9'],
+    leafFront: '#344F3F',
+    cream: '#EEF3EA', skin: '#F2D8C4', blush: '#E08F86',
+    hair: '#2F3530', hairLight: '#5E675F',
+    coat: '#46504A', coatLight: '#5B665F', earth: '#A9B4A3',
+    scarf: '#C94C50', scarfDark: '#A52F38', scarfLight: '#D9585A',
+    shadow: [22, 40, 30],
+    eye: '#18201B', blood: '#B04A4A', bloodLight: '#E07A72',
+    text: '#22382B', textHi: '#3E6A4E', card: '#EEF3EA'
+  },
+  slate: {
+    name: 'slate',
+    wall: '#5D7186', wallDeep: '#465A70', wallLight: '#6E8296',
+    leaf: ['#33465A', '#4B6178', '#8499AE', '#BFCCD9'],
+    leafFront: '#2A3A4C',
+    cream: '#EBEFF3', skin: '#EED6C8', blush: '#DC8C8C',
+    hair: '#252A33', hairLight: '#566070',
+    coat: '#3C4550', coatLight: '#525C69', earth: '#9CA6B2',
+    scarf: '#C94C50', scarfDark: '#A52F38', scarfLight: '#D9585A',
+    shadow: [18, 26, 38],
+    eye: '#151A22', blood: '#AA4656', bloodLight: '#DA7684',
+    text: '#1F2B3A', textHi: '#3A5470', card: '#EBEFF3'
+  },
+  midnight: {
+    name: 'midnight',
+    wall: '#2E3558', wallDeep: '#1F2442', wallLight: '#3C4468',
+    leaf: ['#171C36', '#2B3258', '#5A6496', '#A3AAD2'],
+    leafFront: '#141830',
+    cream: '#E7E8F4', skin: '#EDD4C8', blush: '#D9878F',
+    hair: '#1C1C28', hairLight: '#4C4E66',
+    coat: '#3A3F58', coatLight: '#50557A', earth: '#8E92AE',
+    scarf: '#C94C50', scarfDark: '#A52F38', scarfLight: '#D9585A',
+    shadow: [8, 10, 28],
+    eye: '#11121C', blood: '#B04460', bloodLight: '#E0748E',
+    text: '#1A1E3A', textHi: '#3A4690', card: '#E7E8F4'
+  },
+  lavender: {
+    name: 'lavender',
+    wall: '#9C8DBE', wallDeep: '#7C6CA2', wallLight: '#AB9DCA',
+    leaf: ['#5A4A82', '#7C6CA2', '#B4A8D6', '#DCD4EE'],
+    leafFront: '#4A3C6E',
+    cream: '#F3EFF9', skin: '#F2D8CE', blush: '#DE8C9C',
+    hair: '#36304A', hairLight: '#665E7C',
+    coat: '#4A445A', coatLight: '#605A72', earth: '#ACA4BC',
+    scarf: '#C94C50', scarfDark: '#A52F38', scarfLight: '#D9585A',
+    shadow: [40, 30, 64],
+    eye: '#1E1A2A', blood: '#A8406A', bloodLight: '#D8709A',
+    text: '#3A2E5A', textHi: '#6A4E9A', card: '#F3EFF9'
+  },
+  terracotta: {
+    name: 'terracotta',
+    wall: '#B8664A', wallDeep: '#984C34', wallLight: '#C67A5E',
+    leaf: ['#7A3A24', '#A55638', '#D48C6C', '#EDBFA4'],
+    leafFront: '#66301E',
+    cream: '#F8E6D8', skin: '#F3D5BF', blush: '#E2806A',
+    hair: '#45301F', hairLight: '#76604C',
+    coat: '#56443A', coatLight: '#6C584C', earth: '#BFA08A',
+    scarf: '#3F6F66', scarfDark: '#2E5650', scarfLight: '#558A80',
+    shadow: [64, 26, 14],
+    eye: '#2A1810', blood: '#A8402E', bloodLight: '#DD705A',
+    text: '#4E2414', textHi: '#8E3A22', card: '#F8E6D8'
+  },
+  peach: {
+    name: 'peach',
+    wall: '#E3A086', wallDeep: '#C9806A', wallLight: '#EAB39C',
+    leaf: ['#A65E4A', '#CF846C', '#EDB4A0', '#F8D9CA'],
+    leafFront: '#8E4E3E',
+    cream: '#FDF0E8', skin: '#F5DAC8', blush: '#E58276',
+    hair: '#4C3430', hairLight: '#7C6660',
+    coat: '#5E4C48', coatLight: '#76625E', earth: '#C8A898',
+    scarf: '#C9555F', scarfDark: '#A3404C', scarfLight: '#DD7078',
+    shadow: [86, 40, 30],
+    eye: '#2C1A16', blood: '#B4403E', bloodLight: '#E27066',
+    text: '#5C2A22', textHi: '#B0403A', card: '#FDF0E8'
   }
 };
 
@@ -119,7 +199,42 @@ export const PALETTES = {
 //    Warm palettes (red, rose, amber) keep their own scarf; there the warm turn keeps the wall back (see warmTurn) instead.
 // 2. Value: coats are one step darker so the figure separates from a mid-value wall (the squint test).
 const ACCENT = { scarf: '#C94C50', scarfDark: '#A52F38', scarfLight: '#D9585A', textHi: '#B3263A' };
-for (const name of ['dusk', 'teal', 'ink', 'plum', 'olive']) Object.assign(PALETTES[name], ACCENT);
+for (const name of ['dusk', 'teal', 'ink', 'plum', 'olive', 'sage', 'slate', 'midnight', 'lavender']) Object.assign(PALETTES[name], ACCENT);
+// 2026-12-22 linen: warm oatmeal, the quietest page of the set (mirror reels, MW10)
+PALETTES.linen = {
+  name: 'linen',
+  wall: '#C2AF94', wallDeep: '#9C8870', wallLight: '#D0C0A8',
+  leaf: ['#6E645A', '#8E8274', '#B0A494', '#DAD0C2'], leafFront: '#5C534A',
+  cream: '#F7F1E7', skin: '#F3D8C6', blush: '#DE8878', hair: '#3F3530', hairLight: '#73665E',
+  coat: '#544A46', coatLight: '#6C605A', earth: '#A08C78',
+  scarf: '#C94C50', scarfDark: '#A52F38', scarfLight: '#D9585A', shadow: [58, 46, 36],
+  eye: '#231C1A', blood: '#A8463A', bloodLight: '#D9705E', text: '#3F3530', textHi: '#B3263A', card: '#F7F1E7'
+};
+// 2026-12-24 second mirror wave: fog (pale morning blue-grey), pine (deep green), cocoa (dark warm brown), heather (dusty mauve)
+PALETTES.fog = {
+  name: 'fog', wall: '#9DB1BB', wallDeep: '#7C929E', wallLight: '#B2C3CB',
+  leaf: ['#51697A', '#728A98', '#A9BDC6', '#D6E1E5'], leafFront: '#435866', cream: '#F5F6F2', skin: '#F3D9CA', blush: '#DE8878', hair: '#343A42', hairLight: '#69737C',
+  coat: '#48505A', coatLight: '#626C76', earth: '#A8A49C', scarf: '#C94C50', scarfDark: '#A52F38', scarfLight: '#D9585A', shadow: [36, 48, 58],
+  eye: '#1E1C20', blood: '#A8463A', bloodLight: '#D9705E', text: '#2C3A44', textHi: '#B3263A', card: '#F5F6F2'
+};
+PALETTES.pine = {
+  name: 'pine', wall: '#4E7667', wallDeep: '#385A4E', wallLight: '#5F8878',
+  leaf: ['#2C4A40', '#41695B', '#86A998', '#C3D6C8'], leafFront: '#24403A', cream: '#F2EFE2', skin: '#F3D8C4', blush: '#DE8878', hair: '#2E2C2A', hairLight: '#645F58',
+  coat: '#43413F', coatLight: '#5C5954', earth: '#AC977E', scarf: '#C94C50', scarfDark: '#A52F38', scarfLight: '#D9585A', shadow: [18, 38, 32],
+  eye: '#1E1C20', blood: '#A8463A', bloodLight: '#D9705E', text: '#23382F', textHi: '#B3263A', card: '#F2EFE2'
+};
+PALETTES.cocoa = {
+  name: 'cocoa', wall: '#806556', wallDeep: '#624A3E', wallLight: '#937767',
+  leaf: ['#4C3830', '#6C5246', '#AC9080', '#DCC8BA'], leafFront: '#40302A', cream: '#F6ECE0', skin: '#F3D6C2', blush: '#DE8878', hair: '#33261F', hairLight: '#6E5A4E',
+  coat: '#483A34', coatLight: '#64524A', earth: '#B79C82', scarf: '#C94C50', scarfDark: '#A52F38', scarfLight: '#D9585A', shadow: [40, 26, 20],
+  eye: '#1E1C20', blood: '#A8463A', bloodLight: '#D9705E', text: '#3E2C24', textHi: '#B3263A', card: '#F6ECE0'
+};
+PALETTES.heather = {
+  name: 'heather', wall: '#98819B', wallDeep: '#78627E', wallLight: '#A994AC',
+  leaf: ['#584660', '#79627F', '#B5A0B8', '#DDD0DF'], leafFront: '#483A50', cream: '#F6EFF4', skin: '#F3D8CE', blush: '#DE8878', hair: '#372E3A', hairLight: '#6B6070',
+  coat: '#4B424F', coatLight: '#645A68', earth: '#AE9C9E', scarf: '#C94C50', scarfDark: '#A52F38', scarfLight: '#D9585A', shadow: [44, 30, 48],
+  eye: '#1E1C20', blood: '#A8463A', bloodLight: '#D9705E', text: '#3C2E42', textHi: '#B3263A', card: '#F6EFF4'
+};
 for (const pal of Object.values(PALETTES)) { pal.coat = mix(pal.coat, '#0E0A10', 0.22); pal.coatLight = mix(pal.coatLight, '#0E0A10', 0.16); }
 /** The warm turn (2026-11-26): the ACCENT and skin warm fully, the ENVIRONMENT only part of the way (env 0..1, default 0.75),
  *  so the end is warmer without the whole frame turning one colour (which flattened Wren into the wall). */

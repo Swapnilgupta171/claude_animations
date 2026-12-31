@@ -1,0 +1,40 @@
+{
+ "duration": 43.624,
+ "cues": [
+  {
+   "t": 0.28,
+   "type": "tap",
+   "gain": 0.35
+  },
+  {
+   "t": 13.76,
+   "type": "tap",
+   "gain": 0.3
+  },
+  {
+   "t": 21.82,
+   "type": "swish",
+   "gain": 0.45
+  },
+  {
+   "t": 25.44,
+   "type": "chime",
+   "gain": 0.45
+  },
+  {
+   "t": 31.54,
+   "type": "chime",
+   "gain": 0.5
+  },
+  {
+   "t": 35.12,
+   "type": "chime",
+   "gain": 0.45
+  },
+  {
+   "t": 39.28,
+   "type": "chime",
+   "gain": 0.5
+  }
+ ]
+}

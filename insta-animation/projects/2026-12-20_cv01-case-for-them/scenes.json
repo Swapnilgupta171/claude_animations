@@ -1,0 +1,93 @@
+{
+  "style": "canvas",
+  "palette": "teal",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber"
+  },
+  "shots": [
+    {
+      "scene": "C09",
+      "lines": [
+        0,
+        1
+      ],
+      "transition": "cut",
+      "options": {
+        "star": "tight"
+      }
+    },
+    {
+      "scene": "C08",
+      "lines": [
+        2,
+        3
+      ],
+      "transition": "cut",
+      "options": {
+        "star": "dim"
+      }
+    },
+    {
+      "scene": "H41",
+      "lines": [
+        4,
+        5
+      ],
+      "transition": "cut",
+      "options": {
+        "cameraStart": [
+          1.0,
+          540,
+          960
+        ],
+        "cameraEnd": [
+          1.22,
+          560,
+          1010
+        ]
+      }
+    },
+    {
+      "scene": "C05",
+      "lines": [
+        6
+      ],
+      "transition": "cut"
+    },
+    {
+      "scene": "C04",
+      "lines": [
+        7,
+        8
+      ],
+      "transition": "cut",
+      "options": {
+        "star": "dim"
+      }
+    },
+    {
+      "scene": "C06",
+      "lines": [
+        9,
+        10
+      ],
+      "transition": "cut",
+      "palette": "amber",
+      "options": {
+        "star": "glow"
+      }
+    },
+    {
+      "scene": "TAG",
+      "lines": [
+        11
+      ],
+      "transition": "soft",
+      "palette": "amber",
+      "options": {
+        "star": "glow"
+      }
+    }
+  ]
+}

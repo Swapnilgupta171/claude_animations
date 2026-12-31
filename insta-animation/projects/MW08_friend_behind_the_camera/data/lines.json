@@ -1,0 +1,79 @@
+{
+ "duration": 43.743,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Every group has one friend who's never in the photos: the one taking them.",
+   "start": 0.15,
+   "end": 4.372
+  },
+  {
+   "i": 1,
+   "text": "Get closer. Okay, one more. Everybody looks so good.",
+   "start": 4.772,
+   "end": 8.074
+  },
+  {
+   "i": 2,
+   "text": "It's never cruel, it's just that nobody looks for her.",
+   "start": 8.374,
+   "end": 11.291
+  },
+  {
+   "i": 3,
+   "text": "She checks that everyone's eyes are open.",
+   "start": 11.591,
+   "end": 13.726
+  },
+  {
+   "i": 4,
+   "text": "She sends all the pictures before anyone gets home.",
+   "start": 14.026,
+   "end": 16.605
+  },
+  {
+   "i": 5,
+   "text": "And later, alone, she scrolls through the best night of the year,",
+   "start": 16.905,
+   "end": 20.425
+  },
+  {
+   "i": 6,
+   "text": "and there's no proof that she was there.",
+   "start": 20.895,
+   "end": 22.588
+  },
+  {
+   "i": 7,
+   "text": "She'd never say it out loud, because it sounds so small.",
+   "start": 23.038,
+   "end": 26.113
+  },
+  {
+   "i": 8,
+   "text": "But you've noticed. You've always noticed.",
+   "start": 26.463,
+   "end": 28.659
+  },
+  {
+   "i": 9,
+   "text": "You kept everyone's memories, and went missing from your own.",
+   "start": 29.009,
+   "end": 32.046
+  },
+  {
+   "i": 10,
+   "text": "You were never just behind the camera. You're why they were smiling.",
+   "start": 32.396,
+   "end": 36.179
+  },
+  {
+   "i": 11,
+   "text": "If this is you, welcome. You just found your people.",
+   "start": 36.779,
+   "end": 40.143
+  }
+ ]
+}

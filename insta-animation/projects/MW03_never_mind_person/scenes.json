@@ -1,0 +1,387 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "sage",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "supper",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark",
+          "mood": "happy"
+        },
+        "f1": {
+          "preset": "man",
+          "mood": "happy"
+        },
+        "f2": {
+          "preset": "woman",
+          "mood": "happy"
+        },
+        "f3": {
+          "preset": "bearded",
+          "mood": "happy"
+        }
+      },
+      "start": {
+        "story": 0.12
+      },
+      "beats": [
+        {
+          "on": "story",
+          "do": "story_open"
+        },
+        {
+          "on": "never",
+          "do": "story_fold",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "says",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "supper",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "f1": {
+          "preset": "man",
+          "mood": "happy"
+        },
+        "f2": {
+          "preset": "woman",
+          "mood": "happy"
+        },
+        "f3": {
+          "preset": "bearded",
+          "mood": "happy"
+        }
+      },
+      "start": {
+        "story": 1
+      },
+      "beats": [
+        {
+          "on": "phone",
+          "do": "phones",
+          "key": true
+        },
+        {
+          "on": "second",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "listening",
+          "do": "story_dim"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "phone",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "cost",
+      "scene": "keep",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "start": {
+        "story": 1,
+        "sdim": 0.6
+      },
+      "beats": [
+        {
+          "on": "shrink",
+          "do": "story_fold"
+        },
+        {
+          "on": "Anyway",
+          "do": "tuck_story"
+        },
+        {
+          "on": "smiling",
+          "do": "forced_smile",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "everyone",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "feel",
+      "scene": "ride",
+      "options": {
+        "kind": "bus"
+      },
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark",
+          "mood": "tired"
+        }
+      },
+      "start": {
+        "story": 0.2
+      },
+      "beats": [
+        {
+          "on": "important",
+          "do": "story_open",
+          "key": true
+        },
+        {
+          "on": "carried",
+          "do": "day_passes"
+        },
+        {
+          "on": "waiting",
+          "do": "look_down"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "carried",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "fact",
+      "scene": "talkover",
+      "cast": {
+        "sp": {
+          "preset": "child",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "l": "man",
+        "r": "woman"
+      },
+      "start": {
+        "speak": 0
+      },
+      "beats": [
+        {
+          "on": "born",
+          "do": "speak"
+        },
+        {
+          "on": "interrupted",
+          "do": "talk_over",
+          "key": true
+        },
+        {
+          "on": "normal",
+          "do": "sad",
+          "who": "sp"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "interrupted",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "role": "help",
+      "scene": "keep",
+      "options": {
+        "crowd": 4
+      },
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "start": {
+        "story": 0.6,
+        "sdim": 0.4
+      },
+      "beats": [
+        {
+          "on": "sentences",
+          "do": "story_fold"
+        },
+        {
+          "on": "boring",
+          "do": "story_open",
+          "key": true
+        },
+        {
+          "on": "wrong",
+          "do": "look_up"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "boring",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "role": "warm",
+      "scene": "supper",
+      "transition": "sheet",
+      "transition_from": "bottom",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "f1": {
+          "preset": "man",
+          "mood": "happy"
+        },
+        "f2": {
+          "preset": "woman",
+          "mood": "happy"
+        },
+        "f3": {
+          "preset": "bearded",
+          "mood": "happy"
+        }
+      },
+      "start": {
+        "story": 0.12,
+        "phones": 1
+      },
+      "beats": [
+        {
+          "on": "down",
+          "do": "phones_away"
+        },
+        {
+          "on": "tell",
+          "do": "story_open",
+          "key": true
+        },
+        {
+          "on": "welcome",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "found",
+          "do": "pop_in",
+          "who": "f2"
+        },
+        {
+          "on": "people",
+          "do": "pop_in",
+          "who": "f3"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "tell",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    }
+  ]
+}

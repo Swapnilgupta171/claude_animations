@@ -1,0 +1,79 @@
+{
+ "duration": 41.686,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "There's a rare kind of man: the gentle one who grew up around shouting.",
+   "start": 0.15,
+   "end": 4.007
+  },
+  {
+   "i": 1,
+   "text": "He turns the handle, so the door won't make a sound.",
+   "start": 4.407,
+   "end": 7.162
+  },
+  {
+   "i": 2,
+   "text": "He gets quieter when he's upset, not louder.",
+   "start": 7.462,
+   "end": 9.953
+  },
+  {
+   "i": 3,
+   "text": "He was never soft, he's been deciding.",
+   "start": 10.253,
+   "end": 12.375
+  },
+  {
+   "i": 4,
+   "text": "Every day, he decides not to sound like that house.",
+   "start": 12.675,
+   "end": 15.497
+  },
+  {
+   "i": 5,
+   "text": "He knows how it feels to hear a car pull in.",
+   "start": 15.797,
+   "end": 18.075
+  },
+  {
+   "i": 6,
+   "text": "So he made a promise that nobody else heard.",
+   "start": 18.825,
+   "end": 21.217
+  },
+  {
+   "i": 7,
+   "text": "If you love him, you've seen it in the small things.",
+   "start": 21.667,
+   "end": 24.376
+  },
+  {
+   "i": 8,
+   "text": "He says sorry first, and he means it.",
+   "start": 24.726,
+   "end": 26.872
+  },
+  {
+   "i": 9,
+   "text": "And if you're him, someone breathes easier when you walk in.",
+   "start": 27.222,
+   "end": 30.237
+  },
+  {
+   "i": 10,
+   "text": "Nobody showed him a gentle man. He had to become one.",
+   "start": 30.587,
+   "end": 34.123
+  },
+  {
+   "i": 11,
+   "text": "If this is you, welcome. You just found your people.",
+   "start": 34.723,
+   "end": 38.086
+  }
+ ]
+}

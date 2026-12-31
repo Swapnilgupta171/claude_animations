@@ -1,0 +1,60 @@
+/* B. Amazon called it "Iliad". Left column x~810, right column x~2390. */
+const REEL={dur:55.8,assets:'amzsign.jpg amzfull.jpg homer.png vase.png flax.jpg court1.jpg court47.jpg'};
+const BTN=[985,880];
+function setup(){CUT=5.8;END=48.6;
+ KA=[[0,700,735,1.06,-1.4],[3.0,705,742,1.02,-.4,eO],[5.2,700,748,1.05,-.2,eL],[CUT,BTN[0],BTN[1],5.3,0,eI]];
+ KB=[[CUT,2390,640,1.98,-20],[6.7,2390,880,1.0,0,eU],[7.95,2390,886,1.03,0,eL],[8.65,2390,2250,1.0,.8,eS],[10.55,2390,2260,1.045,.8,eL],[11.2,2390,3500,1.0,-.6,eS],[15.15,2390,3512,1.06,-.6,eL],[15.9,810,3860,1.0,1,eS],[18.35,810,3850,1.05,1,eL],[19.05,810,5080,1.0,-.8,eS],[21.5,810,5072,1.05,-.8,eL],
+ [22.25,2390,5330,1.0,.8,eS],[27.2,2390,5320,1.07,.8,eL],[27.95,2390,6680,1.0,-.5,eS],[34.9,2390,6672,1.04,-.5,eL],[35.7,2390,6790,1.13,-.3,eS],[37.15,2390,6790,1.15,-.3,eL],[37.95,810,6860,1.0,.8,eS],[44.2,810,6870,1.07,.8,eL],[44.95,810,8120,1.0,-.8,eS],[48.55,810,8112,1.05,-.8,eL],[50.1,1600,3330,.222,0,eM],[55.8,1600,3310,.234,0,eL]];
+ N=[[2390,320],[2390,1640],[2390,2890],[860,3290],[810,4420],[2390,4650],[2390,6130],[810,6200],[810,7630]];ST=[0,7.9,10.5,15.15,18.3,21.5,27.2,37.2,44.2];
+ CR=[[.3,4.9,'Photo: Tony Webster, 2019, CC BY 2.0'],[6.3,7.95,'FTC complaint, para. 128'],[8.6,10.6,'FTC v. Amazon, amended complaint, 2023'],[11.2,15.2,'FTC v. Amazon, complaint, para. 128'],[15.9,18.4,'Homer: Roman bust, British Museum'],[19.0,21.55,'Iliad: Flaxman, 1793; vase by Exekias'],[22.2,27.25,'FTC called it "labyrinthine", 2023'],[27.9,37.2,'Our redraw, from the court papers'],[37.9,44.25,'Photo: Tony Webster, 2019, CC BY 2.0'],[44.9,48.6,'FTC, Amazon refunds page']]}
+function build(){
+ imgS('amzsign',.72);imgS('amzfull',.7);imgS('homer',.56,{sb:22});imgS('vase',.52,{sb:22});imgS('flax',.68);imgS('court1',.8);
+ bake('head',935,330,()=>{const i=IM.court47;ctx.drawImage(i,0,0,1100,388,-467,-165,935,330)});
+ const btn=(n,r)=>bake(n,2*r+20,2*r+20,()=>{ctx.fillStyle='#F1ECDF';ctx.beginPath();ctx.arc(0,0,r+8,0,TAU);ctx.fill();ctx.fillStyle=C.redD;ctx.beginPath();ctx.arc(0,0,r,0,TAU);ctx.fill();ctx.fillStyle=C.red;ctx.beginPath();ctx.arc(0,-r*.035,r*.955,0,TAU);ctx.fill();tex(2*r+20,2*r+20,'tr0',.25);ctx.font=font(r*.86);ctx.fillStyle=C.cream;ctx.textAlign='center';ctx.textBaseline='alphabetic';ctx.fillText('JOIN',0,r*.29)});btn('b1',95);btn('b2',255);
+ bake('cur',150,200,()=>{const p=new Path2D('M-60-88 L-60 62 L-26 32 L0 88 L30 74 L5 20 L52 18 Z');ctx.lineJoin='round';ctx.strokeStyle=C.cream;ctx.lineWidth=20;ctx.stroke(p);ctx.fillStyle=C.ink;ctx.fill(p)});
+ label('h1','AMAZON IS',128);label('h2','TERRIBLE AT',150);label('h3','MAKING BUTTONS',138,{bg:C.red,blk:C.ink});
+ label('j1','1 OR 2',230);label('j2','CLICKS',178,{bg:C.red,blk:C.ink});
+ label('l1','BUT LEAVING?',172,{bg:C.cream,fg:C.ink,blk:C.ash});label('l2','THE U.S. GOVERNMENT',116);label('l3','COUNTED',180,{bg:C.red,blk:C.ink});
+ label('n1','4 PAGES',176);label('n2','6 CLICKS',176,{bg:C.red,blk:C.ink});label('n3','15 OPTIONS',156,{bg:C.cream,fg:C.ink,blk:C.ash});
+ label('i1',"AMAZON'S OWN NAME",116);label('i2','ILIAD',300,{bg:C.red,blk:C.ink});
+ label('w0','LIKE THE POEM',112,{bg:C.cream,fg:C.ink,blk:C.ash});label('w1','ABOUT A VERY LONG',112);label('w2','WAR',250,{bg:C.red,blk:C.ink});
+ label('d1','A DESIGN MISTAKE',132,{bg:C.cream,fg:C.ink,blk:C.ash});label('d2','THE CONFUSION WAS',118);label('d3','THE POINT',206,{bg:C.red,blk:C.ink});
+ // maze: a depth-first maze and its real solution, drawn once
+ const mw=17,mh=11,sz=50,cell=[...Array(mw*mh)].map(()=>[1,1]),seen=new Set([0]),stk=[0],par={};let sd=5;const nx=()=>rnd(sd++*1.7);while(stk.length){const c=stk[stk.length-1],x=c%mw,y=c/mw|0,o=[[x+1,y],[x-1,y],[x,y+1],[x,y-1]].filter(([a,b])=>a>=0&&b>=0&&a<mw&&b<mh&&!seen.has(b*mw+a));if(!o.length){stk.pop();continue}const[a,b]=o[nx()*o.length|0],d=b*mw+a;if(a>x)cell[c][0]=0;if(a<x)cell[d][0]=0;if(b>y)cell[c][1]=0;if(b<y)cell[d][1]=0;par[d]=c;seen.add(d);stk.push(d)}
+ const P2=c=>[(c%mw-mw/2+.5)*sz,((c/mw|0)-mh/2+.5)*sz];let c=mw*mh-1,way=[];while(c){way.push(P2(c));c=par[c]}way.push(P2(0));way.reverse();build.way=[];way.forEach((p,i)=>{if(!i){build.way.push(p);return}const a=way[i-1];for(let k=1;k<5;k++)build.way.push([lerp(a[0],p[0],k/4),lerp(a[1],p[1],k/4)])});
+ typed('maze',950,640,[]);const q=SP.maze.c.getContext('2d');q.save();q.scale(PQ,PQ);q.translate(515,360);q.strokeStyle=C.ink;q.lineWidth=6;q.lineCap='round';q.beginPath();const X=-mw*sz/2,Y=-mh*sz/2;q.moveTo(X,Y+sz);q.lineTo(X,-Y);q.moveTo(X,Y);q.lineTo(-X,Y);q.lineTo(-X,-Y-sz);cell.forEach(([r,b],i)=>{const x=X+(i%mw)*sz,y=Y+(i/mw|0)*sz;if(r&&i%mw<mw-1){q.moveTo(x+sz,y);q.lineTo(x+sz,y+sz)}if(b){q.moveTo(x,y+sz);q.lineTo(x+sz,y+sz)}});q.stroke();q.restore();
+ const page=(n,no,head,opts,hot)=>{const h=800;bake(n,900,h,()=>{ctx.fillStyle='#F6F1E4';ctx.fill(rough(900,h,no*9,2));tex(900,h,'tw'+(no&1),.32);ctx.fillStyle=C.ink;ctx.fillRect(-450,-h/2,900,100);ctx.font=font(74);ctx.fillStyle=C.cream;ctx.textAlign='left';ctx.fillText('CANCEL: PAGE '+no,-410,-h/2+75);ctx.fillStyle='#26221d';ctx.font='700 46px Georgia';head.forEach((s,i)=>ctx.fillText(s,-410,-h/2+175+i*58));
+  const H=opts.length>3?84:104,y0=h/2-34-opts.length*(H+14);opts.forEach((s,i)=>{const y=y0+i*(H+14);ctx.fillStyle=i==hot?'#e4dac4':'#e9e1cf';ctx.fillRect(-410,y,820,H);ctx.strokeStyle='#5e574c';ctx.lineWidth=3;ctx.strokeRect(-410,y,820,H);ctx.fillStyle='#26221d';ctx.font='700 40px Courier New';ctx.fillText(s,-380,y+H/2+13)})})};
+ page('p1',1,['\u201CTake a look back at your','journey with Prime\u201D'],['Remind Me Later','Continue to Cancel','Keep My Benefits'],1);page('p2',2,['Want a different plan?'],['Remind Me Later','Continue to Cancel','Keep My Membership'],1);page('p3',3,['Five choices'],['Remind Me Later','Keep My Membership','Pause on [date]','End on [date]','End Now'],4);
+ label('g1','PAGE ONE',150);label('g2','PAGE TWO',150);label('g3','PAGE THREE',150);label('g4','FIVE CHOICES',138,{bg:C.red,blk:C.ink});label('g5','ONLY THE LAST ONE',120);label('g6','ENDED IT ON THE SPOT',108,{bg:C.red,blk:C.ink});
+ label('s1','CHANGED IT IN 2023',126);label('s2','SETTLED IN 2025',150,{bg:C.red,blk:C.ink});typed('s3',900,250,[['Amazon admitted nothing.',0,-30,46,0,0,'center'],['It says it always followed the law.',0,48,40,0,0,'center']]);
+ bake('env',760,470,()=>{ctx.fillStyle='#EFE8D6';ctx.fill(rough(760,470,9,3));tex(760,470,'tw1',.45);ctx.strokeStyle='rgba(70,55,35,.4)';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(-376,-230);ctx.lineTo(0,30);ctx.lineTo(376,-230);ctx.stroke();ctx.fillStyle=C.red;ctx.fillRect(250,-200,92,112);ctx.strokeStyle=C.cream;ctx.lineWidth=5;ctx.setLineDash([9,7]);ctx.strokeRect(250,-200,92,112);ctx.setLineDash([]);ctx.fillStyle='#26221d';ctx.font='700 42px Courier New';ctx.textAlign='left';ctx.fillText('To: people who',-330,120);ctx.fillText('were charged',-330,172)});
+ label('r1','REFUNDS',210,{bg:C.red,blk:C.ink});label('r2','AUTOMATIC IN THE U.S.',112);label('r3','UNTIL APRIL 2027',124,{bg:C.cream,fg:C.ink,blk:C.ash});
+ label('z1','GETTING IN: A CLICK',118,{bg:C.cream,fg:C.ink,blk:C.ash});label('z2','GETTING OUT:',118);label('z3','GREEK LITERATURE',134,{bg:C.red,blk:C.ink});label('z4','NUDGE REPORTS',72)}
+const press=(t,k)=>{const u=(t-k)/.24;return u>0&&u<1?sin(u*PI):0};
+function beats(t){
+ grid(420,330,520,420,86,-8);grid(2820,1500,420,460,80,6);grid(2100,3250,560,300,80,-5);grid(330,3560,420,420,84,7);grid(2830,5080,460,300,78,-6);grid(380,5330,460,360,86,9);grid(2050,7300,420,520,84,-7);grid(1600,2350,420,560,90,4);grid(1580,6050,380,520,88,-3);grid(1500,7600,420,560,88,5);
+ // 1 hook
+ put('pr1',900,640,{r:-6});put('pk2',560,980,{r:5});put('amzsign',700,560,{d:16,r:1});rev('h1',500,875,t,wt(0,0),{r:-3,d:70});rev('h2',580,1030,t,wt(0,2),{r:-2,d:78});rev('h3',720,1190,t,wt(0,4),{r:-1.2,d:88});{const k=mv(t,wt(0,5)-.1,wt(0,5)+.25,eO);put('b1',BTN[0],BTN[1],{d:60,s:k*(1-.07*press(t,2.5)),a:clamp(k*3)})}
+ // 2 join
+ put('pk1',2540,1050,{r:-6});put('pw1',2260,520,{r:5});{const p=press(t,wt(2,5))+press(t,wt(2,7)+.05);put('b2',2390,640+10*p,{d:20,s:1-.06*p});const c=mv(t,6.2,6.75,eO);put('cur',2520+160*(1-c),800+190*(1-c)-26*p,{d:80,s:1.1-.1*p,a:clamp(c*4)})}rev('j1',2260,1090,t,wt(2,5),{r:-3,d:70});rev('j2',2480,1270,t,wt(2,8),{r:-1.5,d:84});
+ // 3 the government counted
+ put('pr2',2500,2050,{r:5});put('court1',2390,2500,{d:14,r:1});rev('l1',2350,1865,t,wt(3,0),{r:-3,d:80});at3(2390,2500,15,()=>{ctx.translate(-263,-129);marker(loop(178,40),mv(t,wt(4,1),wt(4,1)+.6,eM),10,C.blue)},1);rev('l2',2405,2610,t,wt(4,1)+.05,{r:-2,d:80});rev('l3',2480,2765,t,wt(4,3),{r:-1.2,d:90});
+ // 4 the count
+ put('pk1',2300,3500,{r:5});put('pw2',2500,3950,{r:-4});put('head',2390,3080,{d:16,r:-1});at3(2390,3080,17,()=>marker(line(-370,-20,262,-16,3),mv(t,10.95,11.7,eL),8,C.red),-1);
+ [['n1',0,3370,4],['n2',2,3590,6],['n3',4,3810,15]].forEach(([n,j,y,c],q)=>{const T=wt(5,j);rev(n,[2255,2265,2285][q],y,t,T,{r:[-2.5,-1.5,-2][q],d:80});for(let i=0;i<c;i++){const u=mv(t,T+.35+i*(q==2?.05:.09),T+.6+i*(q==2?.05:.09),eO);if(u<=0)continue;const cx=q==2?2668+(i%5)*44:q==0?2610+i*62:2620+(i%3)*78,cy=q==2?y-44+(i/5|0)*44:q==0?y:y-46+(i/3|0)*92;at3(cx,cy,60,()=>{ctx.globalAlpha=u;ctx.scale(.6+.4*u,.6+.4*u);if(q==0){ctx.fillStyle='#F6F1E4';ctx.strokeStyle=C.ink;ctx.lineWidth=4;ctx.fillRect(-23,-33,46,66);ctx.strokeRect(-23,-33,46,66);ctx.fillStyle='#8d8372';for(let k=0;k<4;k++)ctx.fillRect(-14,-20+k*12,28,4)}else if(q==1){ctx.scale(.36,.36);const p=new Path2D('M-60-88 L-60 62 L-26 32 L0 88 L30 74 L5 20 L52 18 Z');ctx.strokeStyle=C.cream;ctx.lineWidth=26;ctx.stroke(p);ctx.fillStyle=C.red;ctx.fill(p)}else{ctx.fillStyle='#F6F1E4';ctx.strokeStyle=C.ink;ctx.lineWidth=5;ctx.fillRect(-15,-15,30,30);ctx.strokeRect(-15,-15,30,30)}})}});
+ // 5 Iliad
+ put('pr1',900,3560,{r:-5});put('pk2',620,3950,{r:5});put('homer',830,3660,{d:44,r:-1.5});rev('i1',815,4040,t,wt(6,4),{r:-2,d:80});rev('i2',800,4262,t,wt(6,9),{r:-3,d:92});
+ // 6 the poem
+ put('pw1',760,5300,{r:4});put('pk1',900,5380,{r:-4});put('flax',820,4790,{d:14,r:1.2});put('vase',470,5215,{d:52,r:-2});rev('w0',900,5130,t,wt(7,2),{r:2,d:74});rev('w1',780,5455,t,wt(8,1),{r:-2,d:84});rev('w2',900,5625,t,wt(8,4),{r:-2.5,d:92});
+ // 7 maze
+ put('pr2',2300,5100,{r:-4});put('pk2',2480,5620,{r:4});put('maze',2390,5010,{d:16,r:.8});at3(2390,5010,17,()=>marker(build.way,mv(t,22.1,27.0,eL),11,C.red),.8);rev('d1',2390,5420,t,wt(9,7),{r:-1.5,d:70});at3(2364,5420,71,()=>marker(line(-370,16,375,-18),mv(t,wt(10,2),wt(10,2)+.5,eM),15,C.red,.95),-1.5);rev('d2',2405,5565,t,wt(10,3),{r:-2,d:80});rev('d3',2450,5730,t,wt(10,6),{r:-2.5,d:92});
+ // 8 three pages, one stack
+ put('pk1',2500,6900,{r:-5});put('pw2',2250,6250,{r:5});const F1=30.18,F2=32.3;put('p3',2390,6580,{d:14,r:.6});if(t<F2+1)fall('p2',2390,6580,t,F2,{d:18,r:-.8,dir:-1});if(t<F1+1)fall('p1',2390,6580,t,F1,{d:22,r:.9});
+ if(t<F1)rev('g1',2250,7075,t,wt(11,0),{r:-2.5,d:80});else if(t<F2)rev('g2',2250,7075,t,wt(12,0),{r:-2.5,d:80});else if(t<wt(14,0)-.1)rev('g3',2290,7075,t,wt(13,0),{r:-2.5,d:80});if(t<wt(14,0)-.1)rev('g4',2470,7215,t,wt(13,2),{r:-1.2,d:90});at3(2390,6580,15,()=>{ctx.translate(-292,322);marker(loop(140,56),mv(t,wt(14,3),wt(14,3)+.6,eM),13,C.blue)},.6);rev('g5',2375,7080,t,wt(14,0),{r:-2,d:80});rev('g6',2420,7205,t,wt(14,4),{r:-1.2,d:90});
+ // 9 both sides
+ put('pr1',860,6450,{r:4});put('pk2',700,7050,{r:-5});put('amzfull',810,6560,{d:16,r:-1.2});rev('s1',815,6915,t,wt(15,1),{r:-2,d:76});rev('s2',870,7060,t,wt(15,7),{r:-1.2,d:88});{const u=mv(t,wt(16,0)-.15,wt(16,0)+.4,eO);put('s3',810,7255+50*(1-u),{d:70,r:.8,a:clamp(u*3)})}
+ // 10 refunds
+ put('pk1',900,8250,{r:5});put('pr2',620,7750,{r:-5});put('env',820,7860,{d:30,r:-3});rev('r1',735,8200,t,wt(17,1),{r:-3,d:80});rev('r2',830,8370,t,wt(17,9),{r:-1.5,d:88});rev('r3',850,8495,t,wt(17,10),{r:-1.2,d:94});
+ strings(t);
+ over(t,49.0,()=>{const h=mv(t,50.9,51.7,eU);if(h>0)put('homer',-330,860+760*(1-h),{r:-5+3*sin(t*2),s:.95});rev('z1',0,-215,t,48.95,{r:-1.5,d:0});rev('z2',-150,-50,t,wt(19,0),{r:-2,d:0});rev('z3',0,110,t,wt(19,3),{r:-2,d:0});const k=hop(t,54.35);rev('z4',0,262+k[0],t,54.0,{r:k[1],d:0})})}

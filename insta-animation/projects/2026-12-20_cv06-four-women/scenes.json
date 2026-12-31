@@ -1,0 +1,114 @@
+{
+  "style": "canvas",
+  "palette": "teal",
+  "warm_turn": {
+    "from_line": 5,
+    "to": "amber"
+  },
+  "shots": [
+    {
+      "scene": "C11",
+      "lines": [
+        0
+      ],
+      "transition": "cut"
+    },
+    {
+      "scene": "T-Lantern",
+      "lines": [
+        1
+      ],
+      "transition": "cut",
+      "palette": "amber",
+      "options": {
+        "prop": "lantern",
+        "cameraStart": [
+          1.0,
+          540,
+          960
+        ],
+        "cameraEnd": [
+          1.2,
+          540,
+          880
+        ]
+      }
+    },
+    {
+      "scene": "T-Envelope",
+      "lines": [
+        2
+      ],
+      "transition": "cut",
+      "palette": "ink",
+      "options": {
+        "prop": "envelope"
+      }
+    },
+    {
+      "scene": "T-Sponge",
+      "lines": [
+        3
+      ],
+      "transition": "cut",
+      "palette": "teal",
+      "options": {
+        "prop": "sponge",
+        "cameraStart": [
+          1.0,
+          540,
+          960
+        ],
+        "cameraEnd": [
+          1.2,
+          540,
+          880
+        ]
+      }
+    },
+    {
+      "scene": "T-Curtain",
+      "lines": [
+        4
+      ],
+      "transition": "cut",
+      "palette": "plum",
+      "options": {
+        "prop": "curtain",
+        "cameraStart": [
+          1.0,
+          540,
+          960
+        ],
+        "cameraEnd": [
+          1.2,
+          540,
+          880
+        ]
+      }
+    },
+    {
+      "scene": "C06",
+      "lines": [
+        5
+      ],
+      "transition": "cut",
+      "palette": "amber",
+      "options": {
+        "star": "glow"
+      }
+    },
+    {
+      "scene": "T-Table",
+      "lines": [
+        6,
+        7
+      ],
+      "transition": "soft",
+      "palette": "amber",
+      "options": {
+        "prop": "table"
+      }
+    }
+  ]
+}

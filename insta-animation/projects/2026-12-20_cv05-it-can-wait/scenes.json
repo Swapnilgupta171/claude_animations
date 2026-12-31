@@ -1,0 +1,77 @@
+{
+  "style": "canvas",
+  "palette": "ink",
+  "warm_turn": {
+    "from_line": 3,
+    "to": "amber"
+  },
+  "shots": [
+    {
+      "scene": "H43",
+      "lines": [
+        0,
+        1
+      ],
+      "transition": "cut",
+      "options": {
+        "star": "tight"
+      }
+    },
+    {
+      "scene": "D-DT",
+      "lines": [
+        2
+      ],
+      "transition": "cut",
+      "options": {
+        "cardText": [
+          "Reply tomorrow,",
+          "not tonight."
+        ],
+        "holdSeconds": 4.6
+      }
+    },
+    {
+      "scene": "H44",
+      "lines": [
+        3
+      ],
+      "transition": "cut",
+      "palette": "amber",
+      "options": {
+        "star": "glow",
+        "cameraStart": [
+          1.0,
+          540,
+          960
+        ],
+        "cameraEnd": [
+          1.16,
+          540,
+          900
+        ]
+      }
+    },
+    {
+      "scene": "C16",
+      "lines": [
+        4
+      ],
+      "transition": "soft",
+      "palette": "amber",
+      "options": {
+        "star": "glow",
+        "cameraStart": [
+          1.15,
+          540,
+          900
+        ],
+        "cameraEnd": [
+          1.0,
+          540,
+          960
+        ]
+      }
+    }
+  ]
+}

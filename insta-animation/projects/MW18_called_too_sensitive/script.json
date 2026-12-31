@@ -1,0 +1,119 @@
+{
+  "title": "The One They Call Too Sensitive",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "none",
+  "sfx_soft": true,
+  "caption_font": "Fraunces",
+  "series": "none",
+  "reveal": 6,
+  "hook_card": "TOO *SENSITIVE",
+  "hook_card_t": 1.3,
+  "cover": "The One They Call Too *Sensitive",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "pain",
+    "calm_from": 9
+  },
+  "sources": [
+    "Lived experience: https://www.instagram.com/reel/DgpmFI8h1-M/",
+    "Lived experience: https://www.instagram.com/reel/DaK8XY8BRuO/",
+    "Lived experience: https://www.instagram.com/reel/DfvJkAvze-0/",
+    "Lived experience: https://www.instagram.com/reel/DcChBukP59f/"
+  ],
+  "post": {
+    "caption": "A child learned to say sorry for being accurate.\n\nWho in your family got called too sensitive?",
+    "hashtags": [
+      "feltsense",
+      "highlysensitiveperson",
+      "empath"
+    ]
+  },
+  "reel_lab": {
+    "variant": "MW18",
+    "version": "main",
+    "look": "slate",
+    "batch": "MIRROR30 wave 2, 2026-12-24",
+    "topic": "M18"
+  },
+  "lines": [
+    {
+      "text": "In every family, someone gets called too sensitive.",
+      "caps": "IN EVERY FAMILY, | SOMEONE GETS CALLED TOO | *SENSITIVE.",
+      "speed": 0.95,
+      "gap": 0.4
+    },
+    {
+      "text": "They cried at the film. They asked why Dad went quiet.",
+      "caps": "THEY CRIED AT THE | FILM. THEY ASKED WHY | DAD WENT *QUIET.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "And someone said, here we go, always so dramatic.",
+      "caps": "AND SOMEONE SAID, | HERE WE GO, | ALWAYS SO *DRAMATIC.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "It was never too much feeling, it's that they were the only one admitting it.",
+      "caps": "IT WAS NEVER TOO | MUCH FEELING, | IT'S THAT THEY WERE | THE ONLY ONE *ADMITTING | IT.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "They noticed the sadness in the room before anyone had a name for it.",
+      "caps": "THEY NOTICED THE SADNESS | IN THE ROOM BEFORE | ANYONE HAD A *NAME | FOR IT.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "And everyone laughed, because that was easier than looking.",
+      "caps": "AND EVERYONE LAUGHED, | BECAUSE THAT WAS EASIER | THAN *LOOKING.",
+      "speed": 0.902,
+      "gap": 0.75
+    },
+    {
+      "text": "So a child learned to say sorry for being accurate.",
+      "caps": "SO A CHILD LEARNED | TO SAY SORRY FOR | BEING *ACCURATE.",
+      "speed": 0.855,
+      "gap": 0.45
+    },
+    {
+      "text": "You've been saying sorry for it ever since.",
+      "caps": "YOU'VE BEEN SAYING SORRY | FOR IT EVER *SINCE.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "I know I'm being silly. Ignore me. It's stupid.",
+      "caps": "I KNOW I'M BEING | SILLY. IGNORE ME. | IT'S *STUPID.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "It wasn't stupid then, and it isn't now.",
+      "caps": "IT WASN'T STUPID THEN, | AND IT ISN'T *NOW.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "You were never too sensitive. You were early, and you were alone with it.",
+      "caps": "YOU WERE NEVER TOO | SENSITIVE. YOU WERE EARLY, | AND YOU WERE *ALONE | WITH IT.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "If this is you, welcome. You just found your people.",
+      "caps": "IF THIS IS YOU, | WELCOME. YOU JUST FOUND | YOUR *PEOPLE.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

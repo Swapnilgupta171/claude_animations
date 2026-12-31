@@ -1,0 +1,259 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "slate",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "loud",
+          "do": "laugh"
+        },
+        {
+          "on": "fake",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "cancelled",
+          "do": "type_clear",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "7:05",
+          "from": "PM · Zara",
+          "in": [
+            "raincheck tonight? 🥲",
+            ""
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "omg no worries"
+        }
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "cancelled",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "room",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "recover",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "battery",
+          "on": "quiet",
+          "to": 0.25
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "circle",
+      "cast": {
+        "me": "woman",
+        "f1": "girl",
+        "f3": "woman",
+        "f4": "man"
+      },
+      "beats": [
+        {
+          "on": "loud",
+          "do": "laugh"
+        },
+        {
+          "on": "new",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "wide",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "restless",
+          "do": "look_up",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "drained",
+          "do": "slump",
+          "key": true
+        }
+      ],
+      "options": {
+        "crowd": true
+      }
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "scales",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "middle",
+          "do": "level",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": "woman"
+      },
+      "beats": [
+        {
+          "on": "met",
+          "do": "look_up"
+        },
+        {
+          "on": "different",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "reads",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "both",
+          "do": "light_on",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "label",
+          "do": "light_bright"
+        },
+        {
+          "on": "meant",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

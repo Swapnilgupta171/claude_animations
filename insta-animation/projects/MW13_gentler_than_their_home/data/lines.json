@@ -1,0 +1,79 @@
+{
+ "duration": 42.75,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "There's a quiet kind of brave: the parent who's gentler than the home they came from.",
+   "start": 0.15,
+   "end": 4.444
+  },
+  {
+   "i": 1,
+   "text": "The milk spills, and for one second, their whole body waits.",
+   "start": 4.844,
+   "end": 8.08
+  },
+  {
+   "i": 2,
+   "text": "Then they say, it's okay, get a towel.",
+   "start": 8.38,
+   "end": 10.46
+  },
+  {
+   "i": 3,
+   "text": "It's never a small thing, because nobody ever said that to them.",
+   "start": 10.76,
+   "end": 14.103
+  },
+  {
+   "i": 4,
+   "text": "They knock before they come in.",
+   "start": 14.403,
+   "end": 15.866
+  },
+  {
+   "i": 5,
+   "text": "They say sorry to someone who's four.",
+   "start": 16.166,
+   "end": 17.987
+  },
+  {
+   "i": 6,
+   "text": "And some nights they sit on the stairs, afraid they got it all wrong.",
+   "start": 18.287,
+   "end": 21.793
+  },
+  {
+   "i": 7,
+   "text": "They're giving away something they were never given.",
+   "start": 22.543,
+   "end": 25.018
+  },
+  {
+   "i": 8,
+   "text": "You're learning a language while you teach it.",
+   "start": 25.468,
+   "end": 27.54
+  },
+  {
+   "i": 9,
+   "text": "You'll get some words wrong. Your kids will still grow up fluent.",
+   "start": 27.89,
+   "end": 31.253
+  },
+  {
+   "i": 10,
+   "text": "The shouting had a long history. It ends in your kitchen.",
+   "start": 31.603,
+   "end": 35.187
+  },
+  {
+   "i": 11,
+   "text": "If this is you, welcome. You just found your people.",
+   "start": 35.787,
+   "end": 39.15
+  }
+ ]
+}

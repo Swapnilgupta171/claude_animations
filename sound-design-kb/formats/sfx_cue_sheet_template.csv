@@ -1,0 +1,10 @@
+cue_id,anchor_tc,anchor_type,moment_description,intensity,layer_role,shape,file,key,track,start_rel_anchor_s,end_rel_anchor_s,fade_in_s,fade_out_s,level_db,meter,fx,purpose,rule_ids,status,notes
+C01,00:00:10:00,title_reveal,"Opening title word reveal",subtle,chimes,hit,<file>,<key or none>,SD1,0.0,,0,,,clip gain,,"mood under titles",SFX-14,todo,"on the text reveal"
+C01,00:00:10:00,title_reveal,"Opening title word reveal",subtle,drone,drone,<file>,<score key>,SD2,-5.0,,5.0,,,clip gain,,"precursor to first cue",SFX-13;KEY-01,todo,"starts before the first cue; v3 lead-in fade about 5 s"
+C02,00:00:24:00,cut,"Subtle cut (lighting change)",medium,reverse_cymbal,suckback,<file>,,SD1,-2.0,0.0,,0,,clip gain,,"build into the cut",LAY-04;SFX-09,todo,"swell ends at the cut; v1 sundown swell measured about 2 s"
+C02,00:00:24:00,cut,"Subtle cut (lighting change)",medium,bass_drop,hit,<file>,any,SD2,0.0,,0,,,clip gain,,"land on the cut",LAY-04;KEY-06,todo,"starts on the cut"
+C03,00:00:48:00,impact,"Climax impact",climax,rise,rise,<file>,<score key>,SD1,-4.2,0.0,,0,,clip gain,,"long anticipation",LAY-01,todo,"v3 measured rise start -4.24 s"
+C03,00:00:48:00,impact,"Climax impact",climax,whoosh,whoosh,<file>,,SD2,-3.4,0.0,,,,clip gain,,"movement into the moment",LAY-01,todo,"v3 measured whoosh start -3.36 s"
+C03,00:00:48:00,impact,"Climax impact",climax,suckback,suckback,<file>,,SD3,-0.4,0.0,,0,,clip gain,,"pull into the moment",LAY-01,todo,"v3 preview suckback about 0.4 s"
+C03,00:00:48:00,impact,"Climax impact",climax,hit,hit,<file>,any,SD4,0.0,2.0,0,,,clip gain,,"land the moment",LAY-01;ACC-05,todo,"check true peak after"
+C03,00:00:48:00,impact,"Climax impact",climax,drone,drone,<file>,<score key>,SD5,,,,,,clip gain,,"tension under the section",LAY-01;SFX-13,todo,"spans the whole section, ignores the impact point"

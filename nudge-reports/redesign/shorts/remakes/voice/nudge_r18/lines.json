@@ -1,0 +1,44 @@
+{
+ "lines": [
+  {
+   "id": "a",
+   "text": "Two burger stands. Last time, the expensive one won. So who wins this time?"
+  },
+  {
+   "id": "b",
+   "text": "Pick one."
+  },
+  {
+   "id": "c",
+   "text": "Stand one sells a three-dollar burger. Four hundred people show up."
+  },
+  {
+   "id": "d",
+   "text": "Stand two sells an eighteen-dollar burger. It has truffles. It has a tiny flag."
+  },
+  {
+   "id": "e",
+   "text": "It has fifty customers. And one of them is... Dave. Hi, Dave."
+  },
+  {
+   "id": "f",
+   "text": "Closing time. Stand two keeps eight dollars a burger. That's four hundred."
+  },
+  {
+   "id": "g",
+   "text": "Stand one keeps a dollar fifty. That's six hundred."
+  },
+  {
+   "id": "h",
+   "text": "So cheap wins? No. Cheap won today."
+  },
+  {
+   "id": "i",
+   "text": "It's never just the price. It's what you keep, times how many people come back."
+  },
+  {
+   "id": "j",
+   "text": "Dave's coming back."
+  }
+ ]
+}

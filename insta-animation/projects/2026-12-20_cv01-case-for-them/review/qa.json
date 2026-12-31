@@ -1,0 +1,10 @@
+{
+ "duration": 54.172,
+ "problems": [
+  {
+   "shot": "C3",
+   "issue": "the picture barely moves for 7.3 s (2.3% of the picture changes per half-second, 100% of the half-seconds nearly still)",
+   "fix": "add a beat (pop_in, light_on, smile, look_up, wind) on a word in this shot, or switch to a scene with more movement, or set \"move\": \"lean\" or \"punch\" (old videos: camera push_in)"
+  }
+ ]
+}

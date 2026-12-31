@@ -1,0 +1,228 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "sage",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "wide",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "pretending",
+          "do": "look_up",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "cafe",
+      "cast": {
+        "me": "woman",
+        "other": "woman"
+      },
+      "beats": [
+        {
+          "on": "enjoys",
+          "do": "smile",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "road",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "weekends",
+          "do": "walk",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "learned",
+          "do": "look_up",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": "woman"
+      },
+      "beats": [
+        {
+          "on": "alone",
+          "do": "look_up"
+        },
+        {
+          "on": "lonely",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "room",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "unseen",
+          "do": "cloud_in",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "circle",
+      "cast": {
+        "me": "woman",
+        "f1": "girl",
+        "f3": "woman",
+        "f4": "elder"
+      },
+      "beats": [
+        {
+          "on": "friends",
+          "do": "thread_draw"
+        },
+        {
+          "on": "herself",
+          "do": "thread_calm",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "bench",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "choose",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "scales",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "needs",
+          "do": "level",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "peace",
+          "do": "lamp_on"
+        },
+        {
+          "on": "home",
+          "do": "kettle_on",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "sadness",
+          "do": "light_bright"
+        },
+        {
+          "on": "full",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

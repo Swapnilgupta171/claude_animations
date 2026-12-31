@@ -34,7 +34,7 @@ DEFAULT_LAB = {  # lab.py's own defaults, used when the page has none
 MIN_LIVE = 8
 JUDGE_AGE = 72
 SCORED_PLATFORMS = ("instagram", "instagram_trial", "youtube")
-DIMS = [("hook_type", "Hook type"), ("script_method", "Script method"), ("lens", "Reel Lab lens"),
+DIMS = [("pillar", "Lab"), ("hook_type", "Hook type"), ("script_method", "Script method"), ("lens", "Reel Lab lens"),
         ("series", "Series"), ("length", "Length"), ("engine", "Engine"), ("platform", "Posted as"),
         ("slot", "Time posted"), ("mood", "Content mood"), ("source", "Reference or original")]
 # The test readout (2026-12-02): the owner posts the whole stock as trials for a few days from
@@ -44,7 +44,33 @@ DIMS = [("hook_type", "Hook type"), ("script_method", "Script method"), ("lens",
 TEST_DIMS = [("series", "Topic"), ("hook_type", "Hook"), ("slot", "Time posted"), ("mood", "Content mood"),
              ("source", "Reference or original")]
 TEST_AGE = 24
-EARLY_H = 20            # read younger than this = early, may still move
+# The growth phase's four labs and their series (felt-sense-growth/SERIES.md, 2026-12-19). Each series has its own
+# job, so each is judged by its own "Good" line there, not only by the overall score. A target is
+# (metric, ">" or "<", value in % of views, or "typical" = the screen's baseline, words shown to the owner).
+# "like" as a value means: beat this reel's own likes rate (QA: saves higher than likes).
+LABS = [
+    ("name_it", "Name It", "Reach and follows: she feels seen, gets a word for it, follows for the next number.", [
+        ("ni", "Name It", [("skip", "<", 40.0, "skip under 40%"), ("share", ">", 0.5, "over 5 shares per 1K views")]),
+    ]),
+    ("door", "The Door", "Save-worthy value at 10 PM: one small thing to use tonight.", [
+        ("qa", "Questions to Ask", [("save", ">", "like", "more saves than likes")]),
+        ("st", "Say This Instead", [("share", ">", "typical", "shares above a typical reel")]),
+        ("sc", "Star Check", [("comment", ">", "typical", "comments above a typical reel")]),
+        ("dt", "Do This Tonight", [("save", ">", "typical", "saves above a typical reel")]),
+    ]),
+    ("sort", "Sort", "Identity and tagging: \"I'm such a Sponge\", \"tag your Lantern\".", [
+        ("sr", "Sorting reel", [("comment", ">", "typical", "comments above a typical reel"),
+                                ("share", ">", "typical", "shares above a typical reel")]),
+        ("ty", "Type reels", [("comment", ">", "typical", "comments above a typical reel"),
+                              ("share", ">", "typical", "shares above a typical reel")]),
+    ]),
+    ("lab", "Lab pilots", "New formats tested cheaply for about 2 weeks each.", [
+        ("qc", "Question-card carousels", [("save", ">", "typical", "saves above a typical reel"),
+                                           ("share", ">", "typical", "sends above a typical reel")]),
+    ]),
+]
+SERIES_LAB = {code: lab for lab, _, _, ss in LABS for code, _, _ in ss}
+EARLY_H = 20           # read younger than this = early, may still move
 PLATFORM_WORD = {"instagram": "main reel", "instagram_trial": "trial", "youtube": "YouTube"}
 REMAKE_MIN_VIEWS = 1000
 REMAKE_MIN_SCORE = 1.05
@@ -86,6 +112,8 @@ def metrics(row: dict, duration_s: float | None) -> dict:
                         if row.get("avg_watch_s") is not None and duration_s else None)
     for src, dst in (("shares", "share"), ("saves", "save"), ("likes", "like")):
         out[dst] = round(row[src] / v * 100, 2) if v and row.get(src) is not None else None
+    if row.get("comments") is not None:   # only where fetched, so older readings keep their shape
+        out["comment"] = round(row["comments"] / v * 100, 2) if v else None
     return out
 
 
@@ -191,6 +219,8 @@ def posted_reels(config: dict, ledger: dict, channel: str, age: float | None, pl
             out.append({"item_id": item["id"], "platform": p, "story": item.get("story"), "posted_at": at,
                         "age_h": row.get("age_h"), "borrowed": row.get("borrowed") or [], "m": metrics(row, item.get("duration_s")),
                         "tags": {**{k: tags.get(k) for k in ("hook_type", "script_method", "series", "engine")},
+                                 "pillar": tags.get("pillar") if tags.get("pillar") in dict((l[0], 1) for l in LABS)
+                                 else SERIES_LAB.get(tags.get("series")),
                                  "length": _length_bucket(item.get("duration_s")), "platform": PLATFORM_WORD.get(p, p),
                                  "slot": _slot(at, config.get("display_tz", "Asia/Kolkata")),
                                  "mood": tags.get("daypart"), "source": _source(tags)},
@@ -200,7 +230,7 @@ def posted_reels(config: dict, ledger: dict, channel: str, age: float | None, pl
 
 def live_baseline(reels: list[dict]) -> dict:
     b = {"n": len(reels)}
-    for k in ("views", "skip", "watch_pct", "share", "save", "like"):
+    for k in ("views", "skip", "watch_pct", "share", "save", "like", "comment"):
         vals = [r["m"][k] for r in reels if r["m"].get(k) is not None]
         b[k] = round(median(vals), 2) if vals else None
     return b
@@ -312,12 +342,72 @@ def build(config: dict, ledger: dict, now: datetime, channel: str, age: float | 
 
     test = test_readout(config, ledger, channel, cfg)
     return {"channel": channel, "age": age, "platform": platform, "days": days, "test": test,
+            "labs": labs_readout(reels, base, ledger, channel),
             "baseline": {**base, "source": "live" if use_live else "reel_lab"} if use_live else
                         {**cfg["baseline"], "n": live["n"], "source": "reel_lab"},
             "page_baseline": cfg["baseline"], "hit_benchmark": cfg.get("hit_benchmark"),
             "thresholds": cfg["thresholds"], "weights": cfg["weights"], "reel_lab_page": page,
             "reels": reels, "not_read": missing, "groups": groups,
             "remake": remake_queue(ledger, reels, now), "concepts": concepts}
+
+
+def _med(rs: list[dict], k: str) -> float | None:
+    vals = [r["m"][k] for r in rs if r["m"].get(k) is not None]
+    return round(median(vals), 2) if vals else None
+
+
+def _series_row(rs: list[dict]) -> dict:
+    sc = [r["score"] for r in rs if r["score"] is not None]
+    return {"n": len(rs), "median_score": round(median(sc), 2) if sc else None,
+            "beat": sum(1 for x in sc if x >= 1),
+            "m": {k: _med(rs, k) for k in ("views", "skip", "avg_watch_s", "watch_pct", "share", "save", "like", "comment")},
+            "best": max(rs, key=lambda r: r["score"] or 0)["item_id"] if rs else None}
+
+
+def _check(m: dict, rs: list[dict], base: dict, target: tuple) -> dict:
+    """One series target: met True/False, or None when there is nothing to judge yet."""
+    k, op, ref, words = target
+    if ref == "like":   # judged per reel, then the share of reels that pass
+        pairs = [(r["m"].get(k), r["m"].get("like")) for r in rs]
+        pairs = [(a, b) for a, b in pairs if a is not None and b is not None]
+        met = (sum(1 for a, b in pairs if a > b) * 2 >= len(pairs)) if pairs else None
+        return {"words": words, "met": met, "value": m.get(k), "ref": m.get("like")}
+    goal = base.get(k) if ref == "typical" else ref
+    val = m.get(k)
+    met = None if val is None or goal is None else (val > goal if op == ">" else val < goal)
+    return {"words": words, "met": met, "value": val, "ref": goal}
+
+
+def labs_readout(reels: list[dict], base: dict, ledger: dict, channel: str) -> list[dict]:
+    """The four labs, each with its series, read from the same reels as the leaderboard (same age and filters).
+    Every lab and series is listed even with no posts, so the owner sees what is not tested yet. Reels from before
+    the labs (old series such as why_you) are grouped last for comparison. `scripted` counts the lab projects
+    that exist for the series but are not posted yet."""
+    scripted: dict = {}
+    for p in (ledger.get("projects") or {}).values():
+        if p.get("channel") == channel and not p.get("gone") and not p.get("item_id") and p.get("series") in SERIES_LAB:
+            scripted[p["series"]] = scripted.get(p["series"], 0) + 1
+    out = []
+    for lab, label, job, series in LABS:
+        lab_rs = [r for r in reels if r["tags"].get("pillar") == lab]
+        rows = []
+        for code, name, targets in series:
+            rs = [r for r in lab_rs if r["tags"].get("series") == code]
+            row = _series_row(rs)
+            row.update({"code": code, "name": name, "scripted": scripted.get(code, 0),
+                        "targets": [_check(row["m"], rs, base, t) for t in targets]})
+            rows.append(row)
+        out.append({"lab": lab, "label": label, "job": job, **_series_row(lab_rs), "series": rows})
+    old = [r for r in reels if not r["tags"].get("pillar")]
+    if old:
+        by: dict = {}
+        for r in old:
+            by.setdefault(str(r["tags"].get("series") or "untagged"), []).append(r)
+        rows = [{"code": k, "name": k.replace("_", " "), "scripted": 0, "targets": [], **_series_row(v)}
+                for k, v in sorted(by.items(), key=lambda kv: -len(kv[1]))]
+        out.append({"lab": "before", "label": "Before the labs", "job": "Reels made before 19 Dec 2026, for comparison.",
+                    **_series_row(old), "series": rows})
+    return out
 
 
 def test_readout(config: dict, ledger: dict, channel: str, cfg: dict) -> dict | None:

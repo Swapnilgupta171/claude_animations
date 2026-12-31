@@ -1,0 +1,315 @@
+{
+ "hands": {
+  "relaxed": {
+   "img": "hands/relaxed.png",
+   "size": [
+    222,
+    168
+   ],
+   "c": [
+    110.1,
+    96.0
+   ],
+   "tip": [
+    9.0,
+    124.0
+   ],
+   "grip": [
+    110.1,
+    96.0
+   ],
+   "src": "gen/D-hands/01-relaxed.png"
+  },
+  "presenting": {
+   "img": "hands/presenting.png",
+   "size": [
+    280,
+    177
+   ],
+   "c": [
+    128.6,
+    102.3
+   ],
+   "tip": [
+    271.0,
+    82.0
+   ],
+   "grip": [
+    128.6,
+    102.3
+   ],
+   "src": "gen/D-hands/02-presenting.png"
+  },
+  "pointing": {
+   "img": "hands/pointing.png",
+   "size": [
+    240,
+    296
+   ],
+   "c": [
+    117.7,
+    162.5
+   ],
+   "tip": [
+    222.0,
+    14.0
+   ],
+   "grip": [
+    117.7,
+    162.5
+   ],
+   "src": "gen/D-hands/03-pointing.png"
+  },
+  "fist": {
+   "img": "hands/fist.png",
+   "size": [
+    185,
+    176
+   ],
+   "c": [
+    92.8,
+    91.0
+   ],
+   "tip": [
+    137.0,
+    11.0
+   ],
+   "grip": [
+    92.8,
+    91.0
+   ],
+   "src": "gen/D-hands/04-fist.png"
+  },
+  "whisper": {
+   "img": "hands/whisper.png",
+   "size": [
+    199,
+    254
+   ],
+   "c": [
+    108.8,
+    128.8
+   ],
+   "tip": [
+    169.0,
+    10.0
+   ],
+   "grip": [
+    108.8,
+    128.8
+   ],
+   "src": "gen/D-hands/05-whispering.png"
+  },
+  "chin": {
+   "img": "hands/chin.png",
+   "size": [
+    210,
+    176
+   ],
+   "c": [
+    116.9,
+    78.9
+   ],
+   "tip": [
+    10.0,
+    31.0
+   ],
+   "grip": [
+    116.9,
+    78.9
+   ],
+   "src": "gen/D-hands/06-under-chin.png"
+  },
+  "shrug": {
+   "img": "hands/shrug.png",
+   "size": [
+    241,
+    168
+   ],
+   "c": [
+    109.6,
+    92.8
+   ],
+   "tip": [
+    232.0,
+    77.0
+   ],
+   "grip": [
+    109.6,
+    92.8
+   ],
+   "src": "gen/D-hands/07-shrug.png"
+  },
+  "grip": {
+   "img": "hands/grip.png",
+   "size": [
+    178,
+    187
+   ],
+   "c": [
+    93.4,
+    99.2
+   ],
+   "tip": [
+    148.0,
+    14.0
+   ],
+   "grip": [
+    114.0,
+    93.5
+   ],
+   "src": "gen/D-hands/08-gripping-stick.png"
+  }
+ },
+ "wardrobe": {
+  "fedora": {
+   "img": "wardrobe/fedora.png",
+   "size": [
+    796,
+    472
+   ],
+   "src": "gen/E-wardrobe/01-detective-fedora.png"
+  },
+  "beard": {
+   "img": "wardrobe/beard.png",
+   "size": [
+    440,
+    366
+   ],
+   "src": "gen/E-wardrobe/02-beard-and-moustache.png"
+  },
+  "sunglasses": {
+   "img": "wardrobe/sunglasses.png",
+   "size": [
+    542,
+    228
+   ],
+   "src": "gen/E-wardrobe/03-sunglasses.png"
+  },
+  "cap": {
+   "img": "wardrobe/cap.png",
+   "size": [
+    669,
+    587
+   ],
+   "src": "gen/E-wardrobe/04-baseball-cap.png"
+  },
+  "headphones": {
+   "img": "wardrobe/headphones.png",
+   "size": [
+    1037,
+    878
+   ],
+   "src": "gen/E-wardrobe/05-headphones.png"
+  },
+  "megaphone": {
+   "img": "wardrobe/megaphone.png",
+   "size": [
+    476,
+    436
+   ],
+   "src": "gen/E-wardrobe/06-megaphone.png"
+  },
+  "magnifier": {
+   "img": "wardrobe/magnifier.png",
+   "size": [
+    324,
+    545
+   ],
+   "src": "gen/E-wardrobe/07-magnifying-glass.png"
+  },
+  "tophat": {
+   "img": "wardrobe/tophat.png",
+   "size": [
+    686,
+    561
+   ],
+   "src": "gen/E-wardrobe/08-top-hat.png"
+  },
+  "wand": {
+   "img": "wardrobe/wand.png",
+   "size": [
+    430,
+    428
+   ],
+   "src": "gen/E-wardrobe/09-wand.png"
+  },
+  "bowtie": {
+   "img": "wardrobe/bowtie.png",
+   "size": [
+    269,
+    134
+   ],
+   "src": "gen/E-wardrobe/10-bow-tie.png"
+  },
+  "lei": {
+   "img": "wardrobe/lei.png",
+   "size": [
+    478,
+    317
+   ],
+   "src": "gen/E-wardrobe/11-lei.png",
+   "split_y": 163.0,
+   "hole": [
+    102,
+    102,
+    376,
+    224
+   ]
+  },
+  "swimring": {
+   "img": "wardrobe/swimring.png",
+   "size": [
+    642,
+    430
+   ],
+   "src": "gen/E-wardrobe/12-swim-ring.png",
+   "split_y": 208.0,
+   "hole": [
+    167,
+    131,
+    471,
+    285
+   ]
+  },
+  "sunhat": {
+   "img": "wardrobe/sunhat.png",
+   "size": [
+    922,
+    461
+   ],
+   "src": "gen/E-wardrobe/13-sun-hat.png"
+  },
+  "umbrella": {
+   "img": "wardrobe/umbrella.png",
+   "size": [
+    714,
+    766
+   ],
+   "src": "gen/E-wardrobe/14-beach-umbrella.png"
+  },
+  "scarf": {
+   "img": "wardrobe/scarf.png",
+   "size": [
+    446,
+    450
+   ],
+   "src": "gen/E-wardrobe/15-fan-scarf.png",
+   "split_y": 125.5,
+   "hole": [
+    110,
+    98,
+    337,
+    153
+   ]
+  },
+  "foamfinger": {
+   "img": "wardrobe/foamfinger.png",
+   "size": [
+    292,
+    460
+   ],
+   "src": "gen/E-wardrobe/16-foam-finger.png"
+  }
+ }
+}

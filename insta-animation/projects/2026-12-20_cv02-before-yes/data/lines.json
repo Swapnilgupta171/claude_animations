@@ -1,0 +1,43 @@
+{
+ "duration": 27.936,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Someone asks her for a favour, and her yes is out before she's even thought.",
+   "start": 1.7,
+   "end": 5.742
+  },
+  {
+   "i": 1,
+   "text": "Before the next yes, three quiet questions.",
+   "start": 6.242,
+   "end": 8.765
+  },
+  {
+   "i": 2,
+   "text": "Is this a yes please, a fine, or a please no?",
+   "start": 9.465,
+   "end": 12.272
+  },
+  {
+   "i": 3,
+   "text": "What would I be giving up to say yes?",
+   "start": 12.872,
+   "end": 14.734
+  },
+  {
+   "i": 4,
+   "text": "Do I have the energy, not just the time?",
+   "start": 15.334,
+   "end": 17.579
+  },
+  {
+   "i": 5,
+   "text": "Save this for the next time someone asks.",
+   "start": 22.579,
+   "end": 24.836
+  }
+ ]
+}

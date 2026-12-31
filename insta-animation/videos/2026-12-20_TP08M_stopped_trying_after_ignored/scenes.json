@@ -1,0 +1,223 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "terracotta",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "more",
+          "do": "type_delete",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "11:02",
+          "from": "PM · Him",
+          "in": [
+            "k",
+            ""
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "how was your day?"
+        }
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "more",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "texted",
+          "do": "msgs"
+        },
+        {
+          "on": "day",
+          "do": "reply",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "6:15",
+          "from": "PM · Him",
+          "in": [
+            "ya",
+            "busy"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "how did the meeting go?"
+        }
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "texted",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "reply",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "doorway",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "making",
+          "do": "door_close",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "quiet",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "road",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "chasing",
+          "do": "walk",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "love",
+          "do": "straighten",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "rent",
+          "label": "RENT"
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "give",
+          "do": "light_bright"
+        },
+        {
+          "on": "chose",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

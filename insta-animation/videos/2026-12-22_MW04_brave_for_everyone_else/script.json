@@ -1,0 +1,124 @@
+{
+  "title": "The Empath Who's Only Brave for Others",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "none",
+  "sfx_soft": true,
+  "caption_font": "Fraunces",
+  "series": "none",
+  "reveal": 6,
+  "hook_card": "BRAVE FOR | EVERYONE *ELSE",
+  "hook_card_t": 1.3,
+  "cover": "Only Brave for *Others",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "pain",
+    "calm_from": 9
+  },
+  "sources": [
+    "Lived experience: https://www.instagram.com/reel/DfaifJ0PjVk/",
+    "Lived experience: https://www.instagram.com/reel/DfcuKEWNP15/",
+    "Lived experience: https://www.instagram.com/reel/DdezEJsh98a/"
+  ],
+  "post": {
+    "caption": "She'll send your plate back and eat her own cold.\n\nWho's the friend who's only brave for you?",
+    "hashtags": [
+      "feltsense",
+      "empath",
+      "boundaries"
+    ]
+  },
+  "reel_lab": {
+    "variant": "MW04",
+    "version": "main",
+    "look": "ink",
+    "batch": "MIRROR30 wave 1, 2026-12-22",
+    "topic": "M04"
+  },
+  "lines": [
+    {
+      "text": "There's a rare kind of person: the empath who's only brave for other people.",
+      "caps": "THERE'S A RARE KIND | OF PERSON: THE EMPATH | WHO'S ONLY *BRAVE FOR | OTHER PEOPLE.",
+      "speed": 0.95,
+      "gap": 0.4
+    },
+    {
+      "text": "When a friend's food comes out wrong, she's already calling the waiter.",
+      "caps": "WHEN A FRIEND'S FOOD | COMES OUT WRONG, | SHE'S ALREADY CALLING THE | *WAITER.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "When her own comes out wrong, she quietly eats it.",
+      "caps": "WHEN HER OWN COMES | OUT WRONG, | SHE QUIETLY *EATS IT.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "It isn't shyness, because she does it for everyone else.",
+      "caps": "IT ISN'T SHYNESS, | BECAUSE SHE DOES IT | FOR EVERYONE *ELSE.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "She'll stop a whole table to say, let her finish.",
+      "caps": "SHE'LL STOP A WHOLE | TABLE TO SAY, | LET HER *FINISH.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "And when they talk over her, she just laughs.",
+      "caps": "AND WHEN THEY TALK | OVER HER, | SHE JUST *LAUGHS.",
+      "speed": 0.902,
+      "gap": 0.75
+    },
+    {
+      "text": "Somewhere, she learned that her own hurt wasn't worth the trouble.",
+      "caps": "SOMEWHERE, SHE LEARNED THAT | HER OWN HURT WASN'T | WORTH THE *TROUBLE.",
+      "speed": 0.855,
+      "gap": 0.45
+    },
+    {
+      "text": "So you fight for everyone you love,",
+      "caps": "SO YOU FIGHT FOR | EVERYONE YOU *LOVE,",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "and call it no big deal when it's you.",
+      "caps": "AND CALL IT NO | BIG DEAL WHEN IT'S | *YOU.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "Your courage was never missing.",
+      "caps": "YOUR COURAGE WAS NEVER | *MISSING.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "You just kept giving it away.",
+      "caps": "YOU JUST KEPT GIVING | IT *AWAY.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "You can be on everyone's side, and still be on your own.",
+      "caps": "YOU CAN BE ON | EVERYONE'S SIDE, | AND STILL BE ON | YOUR *OWN.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "If this is you, welcome. You just found your people.",
+      "caps": "IF THIS IS YOU, | WELCOME. YOU JUST FOUND | YOUR *PEOPLE.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+"""Short 2 script lines: id, exact script words (captions use these), respelling (unused with the ElevenLabs take), speed (unused).
+The voice is the owner's ElevenLabs take shorts/voice/02-oceanspray.mp3; retime.py reads L from here."""
+L = [
+ ('a1', "His car broke down.", None, 1),
+ ('a2', "So he took a skateboard, and a bottle of juice.", None, 1),
+ ('b1', "It's 2020.", None, 1),
+ ('b2', "Nathan Apodaca films himself rolling down the road,", None, 1),
+ ('b3', "drinking Ocean Spray, with Fleetwood Mac playing.", None, 1),
+ ('b4', "That's it.", None, 1),
+ ('b5', "That's the whole video.", None, 1),
+ ('c1', "And it goes everywhere.", None, 1),
+ ('c2', "In one week, that old song gets more than eight million streams in the US.", None, 1),
+ ('d1', "Now the brand shows up.", None, 1),
+ ('d2', "And they don't send a coupon.", None, 1),
+ ('d3', "They send a truck.", None, 1),
+ ('d4', "Brand new, with the back full of juice.", None, 1),
+ ('e1', "So why a truck?", None, 1),
+ ('e2', "Because a thank-you that big is another video.", None, 1),
+ ('e3', "The first one was his.", None, 1),
+ ('e4', "The second one has a hero, and the hero is a juice company.", None, 1),
+ ('f1', "Even their CEO joined in.", None, 1),
+ ('g1', "You can't plan the first video.", None, 1),
+ ('g2', "But you can be very, very fast with the second.", None, 1),
+ ('h1', "He got a truck.", None, 1),
+ ('h2', "They got me, saying Ocean Spray.", None, 1),
+ ('h3', "Twice.", None, 1),
+]

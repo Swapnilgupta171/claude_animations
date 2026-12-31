@@ -1,0 +1,79 @@
+{
+ "duration": 45.524,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "There's a kind of person who starts to tell a story, then says, never mind.",
+   "start": 0.15,
+   "end": 4.346
+  },
+  {
+   "i": 1,
+   "text": "Not because it didn't matter, but because someone looked at their phone.",
+   "start": 4.746,
+   "end": 8.19
+  },
+  {
+   "i": 2,
+   "text": "They notice the exact second a room stops listening.",
+   "start": 8.49,
+   "end": 11.384
+  },
+  {
+   "i": 3,
+   "text": "So they shrink it. It's nothing. Anyway, how are you?",
+   "start": 11.684,
+   "end": 14.667
+  },
+  {
+   "i": 4,
+   "text": "And everyone believes them, because they're smiling.",
+   "start": 14.967,
+   "end": 17.652
+  },
+  {
+   "i": 5,
+   "text": "But that story was the important one.",
+   "start": 17.952,
+   "end": 19.761
+  },
+  {
+   "i": 6,
+   "text": "They'd carried it all day, waiting for a quiet minute.",
+   "start": 20.061,
+   "end": 23.002
+  },
+  {
+   "i": 7,
+   "text": "They weren't born quiet. They were interrupted until it felt normal.",
+   "start": 23.752,
+   "end": 27.465
+  },
+  {
+   "i": 8,
+   "text": "So you end your own sentences, before anyone else can.",
+   "start": 27.915,
+   "end": 31.046
+  },
+  {
+   "i": 9,
+   "text": "You were never boring. You were telling it to the wrong room.",
+   "start": 31.396,
+   "end": 34.352
+  },
+  {
+   "i": 10,
+   "text": "The right person puts the phone down. No, tell me.",
+   "start": 34.702,
+   "end": 37.96
+  },
+  {
+   "i": 11,
+   "text": "If this is you, welcome. You just found your people.",
+   "start": 38.56,
+   "end": 41.924
+  }
+ ]
+}

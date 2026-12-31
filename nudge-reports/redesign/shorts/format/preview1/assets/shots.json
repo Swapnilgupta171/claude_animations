@@ -1,0 +1,773 @@
+{
+ "title": "Why IShowSpeed is everywhere you look",
+ "total": 47.7,
+ "shots": [
+  {
+   "id": "s01",
+   "n": 1,
+   "fn": "SH.s01(t, d)",
+   "file": "01-never-searched.png",
+   "voice": [
+    "a1"
+   ],
+   "line": "You never searched for IShowSpeed.",
+   "t0": 0,
+   "d": 2.5667,
+   "still": 0.97,
+   "cues": {
+    "type": 0.72,
+    "zero": 1.72
+   },
+   "caption": {
+    "words": [
+     "NEVER",
+     "searched"
+    ],
+    "key": 0,
+    "x": 500,
+    "y": 1150,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": true
+   },
+   "camera": "Medium, straight on",
+   "moves": "His name types itself into the search bar, then a red zero stamps in. The cat sleeps through it.",
+   "sound": "Key clicks, then a soft stamp on the zero",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "fn": "SH.s02(t, d)",
+   "file": "02-know-his-face.png",
+   "voice": [
+    "a2"
+   ],
+   "line": "So why do you know his face?",
+   "t0": 2.5667,
+   "d": 1.9,
+   "still": 0.75,
+   "cues": {
+    "face": 0.99
+   },
+   "caption": {
+    "words": [
+     "know",
+     "his",
+     "FACE"
+    ],
+    "key": 2,
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": false,
+    "key": "feed",
+    "where": "small, bottom left",
+    "x": 236,
+    "y": 1690,
+    "rig_scale": 0.42,
+    "pose": "skeptical",
+    "look": "up at the phone",
+    "costume": [],
+    "hands": "pose default",
+    "talks": true,
+    "note": ""
+   },
+   "camera": "Over the shoulder",
+   "moves": "The streamer bursts out of the phone waving like an old friend. The kid jolts back.",
+   "sound": "Pop on the burst",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "fn": "SH.s03(t, d)",
+   "file": "03-five-and-a-half-hours.png",
+   "voice": [
+    "b1"
+   ],
+   "line": "His Shanghai stream ran more than five and a half hours.",
+   "t0": 4.4667,
+   "d": 3.1666,
+   "still": 0.9,
+   "cues": {
+    "five": 1.68
+   },
+   "caption": {
+    "words": [
+     "five",
+     "and",
+     "a",
+     "HALF"
+    ],
+    "key": 3,
+    "x": 500,
+    "y": 1150,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": true
+   },
+   "camera": "Wide, outdoors at night",
+   "moves": "He jogs down a red road that is his own progress bar. The timer races to 5:39:54 and the hour signs pop up.",
+   "sound": "Fast clock ticking",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "fn": "SH.s04(t, d)",
+   "file": "04-you-didnt-sit.png",
+   "voice": [
+    "b2",
+    "b3"
+   ],
+   "line": "You didn't sit through that. You didn't have to.",
+   "t0": 7.6333,
+   "d": 3.1,
+   "still": 0.86,
+   "cues": {
+    "rip": 2.61
+   },
+   "caption": {
+    "words": [
+     "didn't",
+     "HAVE",
+     "to"
+    ],
+    "key": 1,
+    "x": 500,
+    "y": 1150,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": false,
+    "key": "cinema",
+    "where": "in the scene, left cinema seat",
+    "x": 234,
+    "y": 1052,
+    "rig_scale": 0.5,
+    "pose": "front",
+    "look": "bored, ahead",
+    "costume": [],
+    "hands": "none",
+    "talks": true,
+    "note": "popcorn is drawn over him"
+   },
+   "camera": "Medium, facing the seats",
+   "moves": "Your seat grows cobwebs while a skeleton keeps chewing popcorn. On the second sentence, your ticket tears in half.",
+   "sound": "Paper rip on \"have to\"",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "fn": "SH.s05(t, d)",
+   "file": "05-somebody-else.png",
+   "voice": [
+    "c1"
+   ],
+   "line": "Somebody else did.",
+   "t0": 10.7333,
+   "d": 1.7667,
+   "still": 0.6,
+   "cues": {},
+   "caption": {
+    "words": [
+     "somebody",
+     "ELSE"
+    ],
+    "key": 1,
+    "x": 540,
+    "y": 1590,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": false,
+    "key": "who",
+    "where": "BIG, centre",
+    "x": 480,
+    "y": 1476,
+    "rig_scale": 1.0,
+    "pose": "front",
+    "look": "at us",
+    "costume": [
+     "fedora",
+     "beard",
+     "magnifier"
+    ],
+    "hands": "R grip, L relaxed",
+    "talks": true,
+    "note": ""
+   },
+   "camera": "Big mascot, slow push in",
+   "moves": "The mascot is suddenly a detective. Scissors snip at the hanging film behind him.",
+   "sound": "Two scissor snips",
+   "transition": "Hard cut, music dips"
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "fn": "SH.s06(t, d)",
+   "file": "06-the-loudest-few.png",
+   "voice": [
+    "c2"
+   ],
+   "line": "They cut out a few seconds, the loudest few, and posted it.",
+   "t0": 12.5,
+   "d": 3.4,
+   "still": 0.72,
+   "cues": {
+    "loud": 1.6,
+    "post": 2.68
+   },
+   "caption": {
+    "words": [
+     "the",
+     "LOUDEST",
+     "few"
+    ],
+    "key": 1,
+    "x": 480,
+    "y": 1150,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": true
+   },
+   "camera": "Close, seen from inside his monitor",
+   "moves": "A sleepless clipper snips the one loud moment out of the film. On \"posted\" the clip shoots up and away.",
+   "sound": "Snip, then a whoosh on \"posted\"",
+   "transition": "The clip flies up, hard cut"
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "fn": "SH.s07(t, d)",
+   "file": "07-then-another.png",
+   "voice": [
+    "c3",
+    "c4"
+   ],
+   "line": "Then another account did it. Then another.",
+   "t0": 15.9,
+   "d": 2.6667,
+   "still": 0.96,
+   "cues": {
+    "one": 0.19,
+    "two": 1.81
+   },
+   "caption": {
+    "words": [
+     "then",
+     "ANOTHER"
+    ],
+    "key": 1,
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": true
+   },
+   "camera": "Camera pulls back twice",
+   "moves": "We pull out of one phone and find it inside another phone, and then another.",
+   "sound": "Two rising pops, one per pull",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "fn": "SH.s08(t, d)",
+   "file": "08-called-clippers.png",
+   "voice": [
+    "d1",
+    "d2"
+   ],
+   "line": "They're called clippers. And this can be a paid job.",
+   "t0": 18.5667,
+   "d": 2.9666,
+   "still": 0.84,
+   "cues": {
+    "card": 1.67
+   },
+   "caption": {
+    "words": [
+     "a",
+     "PAID",
+     "job"
+    ],
+    "key": 1,
+    "x": 500,
+    "y": 1150,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": false,
+    "key": "job",
+    "where": "small, bottom left",
+    "x": 210,
+    "y": 1700,
+    "rig_scale": 0.36,
+    "pose": "aha",
+    "look": "up at the clipper",
+    "costume": [
+     "fedora",
+     "beard"
+    ],
+    "hands": "R pointing, L relaxed",
+    "talks": true,
+    "note": ""
+   },
+   "camera": "Wide, full body",
+   "moves": "He strolls to the office with giant scissors and a tie over his hoodie. His staff card swings in on \"paid job\".",
+   "sound": "Card slap",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "fn": "SH.s09(t, d)",
+   "file": "09-one-to-five-dollars.png",
+   "voice": [
+    "d3"
+   ],
+   "line": "Digiday says marketers usually pay one to five dollars per thousand views.",
+   "t0": 21.5333,
+   "d": 4.3334,
+   "still": 0.93,
+   "cues": {
+    "one": 1.68,
+    "five": 2.18,
+    "per": 2.89
+   },
+   "caption": {
+    "words": [
+     "per",
+     "THOUSAND"
+    ],
+    "key": 1,
+    "x": 500,
+    "y": 1150,
+    "size": 104
+   },
+   "source": "DIGIDAY, MAY 2025",
+   "mascot": {
+    "absent": false,
+    "key": "pay",
+    "where": "small, bottom left",
+    "x": 210,
+    "y": 1704,
+    "rig_scale": 0.36,
+    "pose": "curious",
+    "look": "up at the scales",
+    "costume": [
+     "fedora",
+     "beard",
+     "magnifier"
+    ],
+    "hands": "R grip, L none",
+    "talks": true,
+    "note": ""
+   },
+   "camera": "Medium, shop counter",
+   "moves": "A marketer weighs a jar of a thousand eyeballs against dollar bills. The scale tips as the bills land.",
+   "sound": "Coin clink on each bill",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "fn": "SH.s10(t, d)",
+   "file": "10-more-than-a-thousand.png",
+   "voice": [
+    "e1",
+    "e2"
+   ],
+   "line": "MrBeast? Bloomberg says he has more than a thousand of them.",
+   "t0": 25.8667,
+   "d": 3.5666,
+   "still": 0.85,
+   "cues": {
+    "crowd": 1.37
+   },
+   "caption": {
+    "words": [
+     "more",
+     "than",
+     "a",
+     "THOUSAND"
+    ],
+    "key": 3,
+    "x": 500,
+    "y": 1150,
+    "size": 104
+   },
+   "source": "BLOOMBERG, OCT 2025",
+   "mascot": {
+    "absent": false,
+    "key": "crowd",
+    "where": "hidden in the front row of the crowd",
+    "x": 756,
+    "y": 1105,
+    "rig_scale": 0.29,
+    "pose": "front",
+    "look": "at us",
+    "costume": [
+     "fedora",
+     "beard"
+    ],
+    "hands": "none",
+    "talks": false,
+    "note": "joke for people who rewatch; needs no lip sync"
+   },
+   "camera": "From behind a director chair",
+   "moves": "The chair shows only a name. The camera drops back and the hill behind it fills with people waving scissors.",
+   "sound": "Crowd of snips building",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "fn": "SH.s11(t, d)",
+   "file": "11-founder-still-edits.png",
+   "voice": [
+    "e3"
+   ],
+   "line": "And the guy who runs one big clipping company still edits for Speed.",
+   "t0": 29.4333,
+   "d": 3.6,
+   "still": 0.93,
+   "cues": {
+    "still": 2.28,
+    "box": 2.52,
+    "speed": 3.03
+   },
+   "caption": {
+    "words": [
+     "still",
+     "EDITS"
+    ],
+    "key": 1,
+    "x": 500,
+    "y": 1150,
+    "size": 104
+   },
+   "source": "BLOOMBERG, OCT 2025",
+   "mascot": {
+    "absent": false,
+    "key": "peek",
+    "where": "small, peeking round the desk",
+    "x": 220,
+    "y": 1726,
+    "rig_scale": 0.37,
+    "pose": "surprised",
+    "look": "up at the desk",
+    "costume": [
+     "fedora",
+     "beard"
+    ],
+    "hands": "none",
+    "talks": true,
+    "note": ""
+   },
+   "camera": "Medium, corner office",
+   "moves": "The founder sits in the big chair, cutting film himself. A box marked SPEED slides in over the brass company plate.",
+   "sound": "Snips, then a box thud",
+   "transition": "Hard cut, music drops out at the end"
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "fn": "SH.s12(t, d)",
+   "file": "12-why-does-it-work.png",
+   "voice": [
+    "f1"
+   ],
+   "line": "So why does it work?",
+   "t0": 33.0333,
+   "d": 1.8,
+   "still": 0.7,
+   "cues": {
+    "lens": 0.38
+   },
+   "caption": {
+    "words": [
+     "WHY",
+     "does",
+     "it",
+     "work"
+    ],
+    "key": 0,
+    "x": 520,
+    "y": 1590,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": false,
+    "key": "close",
+    "where": "EXTREME CLOSE-UP, cropped by the frame",
+    "x": 270,
+    "y": 2050,
+    "rig_scale": 1.96,
+    "pose": "front",
+    "look": "at us",
+    "costume": [
+     "fedora",
+     "beard"
+    ],
+    "hands": "none",
+    "talks": true,
+    "note": "rig frame rendered at 1.75, drawn at 1.12. The eye inside the lens is drawn in code"
+   },
+   "camera": "Extreme close-up, the one big push",
+   "moves": "A magnifying glass slides over his good eye and it swells.",
+   "sound": "Silence, then a low boing",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "fn": "SH.s13(t, d)",
+   "file": "13-never-see-a-campaign.png",
+   "voice": [
+    "f2"
+   ],
+   "line": "Because you never see a campaign.",
+   "t0": 34.8333,
+   "d": 2.3334,
+   "still": 0.36,
+   "cues": {
+    "duck": 0.79
+   },
+   "caption": {
+    "words": [
+     "you",
+     "never",
+     "SEE"
+    ],
+    "key": 2,
+    "x": 500,
+    "y": 1150,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": false,
+    "key": "bench",
+    "where": "in the scene, on the bench",
+    "x": 330,
+    "y": 985,
+    "rig_scale": 0.41,
+    "pose": "skeptical",
+    "look": "side-eye at the bushes",
+    "costume": [],
+    "hands": "pose default",
+    "talks": true,
+    "note": "plain again: the disguise is off"
+   },
+   "camera": "Over the shoulders of two hiding marketers",
+   "moves": "Eyes peek from the hedge behind the kid. He looks up, and the big CAMPAIGN sign drops out of sight.",
+   "sound": "Leaf rustle",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "fn": "SH.s14(t, d)",
+   "file": "14-five-accounts-before-lunch.png",
+   "voice": [
+    "f3"
+   ],
+   "line": "You see one face, on five different accounts, before lunch.",
+   "t0": 37.1667,
+   "d": 3.2666,
+   "still": 0.93,
+   "cues": {
+    "p1": 0.28,
+    "p2": 0.61,
+    "p3": 1.29,
+    "p4": 1.51,
+    "p5": 1.87,
+    "lunch": 2.64
+   },
+   "caption": {
+    "words": [
+     "FIVE",
+     "accounts"
+    ],
+    "key": 0,
+    "x": 520,
+    "y": 1150,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": true
+   },
+   "camera": "Top down",
+   "moves": "Five strangers push phones over an untouched sandwich, one by one. Every screen shows the same face.",
+   "sound": "Five quick taps",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "fn": "SH.s15(t, d)",
+   "file": "15-your-brain-goes-huh.png",
+   "voice": [
+    "f4",
+    "f6"
+   ],
+   "line": "And your brain goes... huh. Everyone's watching this guy.",
+   "t0": 40.4333,
+   "d": 3.2667,
+   "still": 0.94,
+   "cues": {
+    "huh": 1.31,
+    "all": 1.79
+   },
+   "caption": {
+    "words": [
+     "HUH"
+    ],
+    "key": 0,
+    "x": 562,
+    "y": 1150,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": false,
+    "key": "brain",
+    "where": "small, bottom left",
+    "x": 218,
+    "y": 1720,
+    "rig_scale": 0.42,
+    "pose": "reveal",
+    "look": "up at the head",
+    "costume": [],
+    "hands": "pose default",
+    "talks": true,
+    "note": ""
+   },
+   "camera": "Close on the kid",
+   "moves": "His hair flips open like a lid. A tiny clerk counts five screens and writes \"= everyone\".",
+   "sound": "Lid creak, chalk ticks",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "fn": "SH.s16(t, d)",
+   "file": "16-you-didnt-find-him.png",
+   "voice": [
+    "g1"
+   ],
+   "line": "You didn't find him.",
+   "t0": 43.7,
+   "d": 1.4667,
+   "still": 0.85,
+   "cues": {
+    "pop": 0.61
+   },
+   "caption": {
+    "words": [
+     "didn't",
+     "FIND",
+     "him"
+    ],
+    "key": 1,
+    "x": 500,
+    "y": 1150,
+    "size": 104
+   },
+   "source": null,
+   "mascot": {
+    "absent": false,
+    "key": "sneak",
+    "where": "small, bottom left",
+    "x": 226,
+    "y": 1716,
+    "rig_scale": 0.36,
+    "pose": "whisper",
+    "look": "at us",
+    "costume": [
+     "cap"
+    ],
+    "hands": "pose default",
+    "talks": true,
+    "note": ""
+   },
+   "camera": "Medium, your front door",
+   "moves": "The kid searches the wrong way with binoculars while the streamer pops out of a parcel beside him.",
+   "sound": "Jack-in-the-box spring",
+   "transition": "Hard cut"
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "fn": "SH.s17(t, d)",
+   "file": "17-you-got-delivered.png",
+   "voice": [
+    "g2"
+   ],
+   "line": "You got delivered.",
+   "t0": 45.1667,
+   "d": 2.5333,
+   "still": 0.9,
+   "cues": {
+    "out": 0.45,
+    "label": 0.8
+   },
+   "caption": {
+    "words": [
+     "DELIVERED"
+    ],
+    "key": 0,
+    "x": 560,
+    "y": 800,
+    "size": 132
+   },
+   "source": null,
+   "mascot": {
+    "absent": false,
+    "key": "courier",
+    "where": "medium, left foreground",
+    "x": 216,
+    "y": 1730,
+    "rig_scale": 0.57,
+    "pose": "neutral",
+    "look": "at us",
+    "costume": [
+     "cap"
+    ],
+    "hands": "L relaxed, R fist",
+    "talks": true,
+    "note": ""
+   },
+   "camera": "Starts close, pulls back",
+   "moves": "We start on the kid in bed-pose from shot 1, then pull back: he is the parcel, at the streamer's door.",
+   "sound": "Doorbell",
+   "transition": "Loops back to shot 1",
+   "caption_early": {
+    "until": "cue out",
+    "x": 540,
+    "y": 1590,
+    "why": "the shot opens close on his face, so \"You got\" sits lower"
+   }
+  }
+ ]
+}

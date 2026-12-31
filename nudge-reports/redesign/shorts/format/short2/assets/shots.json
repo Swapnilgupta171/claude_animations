@@ -1,0 +1,472 @@
+{
+ "title": "He Drank Juice on a Skateboard... and Got a Truck",
+ "total": 48.05,
+ "shots": [
+  {
+   "id": "s01",
+   "t0": 0,
+   "d": 1.5667,
+   "voice": [
+    "a1"
+   ],
+   "line": "His car broke down.",
+   "shows": "Roadside: his little red car coughs, the hood pops, steam. He grabs his head.",
+   "cues": {
+    "broke": 0.59,
+    "down": 0.8
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s02",
+   "t0": 1.5667,
+   "d": 2.9,
+   "voice": [
+    "a2"
+   ],
+   "line": "So he took a skateboard, and a bottle of juice.",
+   "shows": "Yellow burst: he holds up a longboard, then a juice bottle. Grin grows.",
+   "cues": {
+    "board": 0.46,
+    "juice": 1.88,
+    "bottle": 1.48
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s03",
+   "t0": 4.4667,
+   "d": 3.8333,
+   "voice": [
+    "b1",
+    "b2"
+   ],
+   "line": "It's 2020. Nathan Apodaca films himself rolling down the road,",
+   "shows": "Open road: a 2020 road sign, then he rolls in on the board, filming himself.",
+   "cues": {
+    "year": 0.38,
+    "nate": 1.29,
+    "films": 2.05,
+    "roll": 2.66,
+    "road": 3.48
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s04",
+   "t0": 8.3,
+   "d": 2.8,
+   "voice": [
+    "b3"
+   ],
+   "line": "drinking Ocean Spray, with Fleetwood Mac playing.",
+   "shows": "Selfie screen: he sips the juice, eyes shut, music notes drift, head nods.",
+   "cues": {
+    "drink": 0.06,
+    "ocean": 0.42,
+    "music": 1.47,
+    "playing": 2.12
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s05",
+   "t0": 11.1,
+   "d": 2.1667,
+   "voice": [
+    "b4",
+    "b5"
+   ],
+   "line": "That's it. That's the whole video.",
+   "shows": "A tiny screen on a stand plays the clip, the bar runs out, replay. Ghost shrugs.",
+   "cues": {
+    "it": 0.49,
+    "whole": 1.29,
+    "video": 1.48
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "key": "shrug"
+   }
+  },
+  {
+   "id": "s06",
+   "t0": 13.2667,
+   "d": 1.6666,
+   "voice": [
+    "c1"
+   ],
+   "line": "And it goes everywhere.",
+   "shows": "Red burst: copies of the clip pop up on phones everywhere.",
+   "cues": {
+    "goes": 0.34,
+    "every": 0.65
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s07",
+   "t0": 14.9333,
+   "d": 4.3334,
+   "voice": [
+    "c2"
+   ],
+   "line": "In one week, that old song gets more than eight million streams in the US.",
+   "shows": "Record player: dust blows off the old record, a week ticks by, a stream counter runs up.",
+   "cues": {
+    "week": 0.43,
+    "old": 1.08,
+    "eight": 2.07,
+    "streams": 2.69,
+    "us": 3.66
+   },
+   "source": "BILLBOARD VIA ABC7, OCT 2020",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s08",
+   "t0": 19.2667,
+   "d": 2.8,
+   "voice": [
+    "d1",
+    "d2"
+   ],
+   "line": "Now the brand shows up. And they don't send a coupon.",
+   "shows": "His front door: knock knock, a coupon slides under the door and gets a big NO.",
+   "cues": {
+    "brand": 0.39,
+    "dont": 1.76,
+    "send": 2.03,
+    "coupon": 2.3
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s09",
+   "t0": 22.0667,
+   "d": 1.3333,
+   "voice": [
+    "d3"
+   ],
+   "line": "They send a truck.",
+   "shows": "Street: a pickup skids in, dust. He drops his jaw in the doorway.",
+   "cues": {
+    "truck": 0.47,
+    "send": 0.22
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s10",
+   "t0": 23.4,
+   "d": 2.5333,
+   "voice": [
+    "d4"
+   ],
+   "line": "Brand new, with the back full of juice.",
+   "shows": "Close on the truck: a bow pops on the hood, bottles fill the back.",
+   "cues": {
+    "new": 0.27,
+    "back": 1.09,
+    "full": 1.33,
+    "juice": 1.63
+   },
+   "source": "ABC7, OCT 2020",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s11",
+   "t0": 25.9333,
+   "d": 1.4334,
+   "voice": [
+    "e1"
+   ],
+   "line": "So why a truck?",
+   "shows": "Ghost detective on the yellow spot, a toy truck drives round a question mark.",
+   "cues": {
+    "why": 0.24,
+    "truck": 0.71
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1610,
+    "size": 104
+   },
+   "mascot": {
+    "key": "why"
+   }
+  },
+  {
+   "id": "s12",
+   "t0": 27.3667,
+   "d": 2.4333,
+   "voice": [
+    "e2"
+   ],
+   "line": "Because a thank-you that big is another video.",
+   "shows": "The truck with a giant thank-you card; pull back: it is inside a phone that is filming.",
+   "cues": {
+    "thanks": 0.45,
+    "big": 1.02,
+    "video": 1.74
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s13",
+   "t0": 29.8,
+   "d": 1.9,
+   "voice": [
+    "e3"
+   ],
+   "line": "The first one was his.",
+   "shows": "Phone labelled VIDEO 1 plays his skate clip; a HIS stamp lands.",
+   "cues": {
+    "first": 0.62,
+    "his": 1.18
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s14",
+   "t0": 31.7,
+   "d": 4.0,
+   "voice": [
+    "e4"
+   ],
+   "line": "The second one has a hero, and the hero is a juice company.",
+   "shows": "Phone labelled VIDEO 2: a spotlight, a caped juice bottle flexes on the truck.",
+   "cues": {
+    "second": 0.24,
+    "hero": 0.97,
+    "hero2": 2.0,
+    "juice": 2.8,
+    "company": 3.12
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s15",
+   "t0": 35.7,
+   "d": 2.0333,
+   "voice": [
+    "f1"
+   ],
+   "line": "Even their CEO joined in.",
+   "shows": "Office corridor: a man in a suit wobbles past on a skateboard with a bottle.",
+   "cues": {
+    "ceo": 0.63,
+    "joined": 0.89
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s16",
+   "t0": 37.7333,
+   "d": 1.7667,
+   "voice": [
+    "g1"
+   ],
+   "line": "You can't plan the first video.",
+   "shows": "Cork board: the pinned PLAN for video 1 tears off and flutters away. Ghost shrugs.",
+   "cues": {
+    "cant": 0.16,
+    "plan": 0.49,
+    "first": 0.89
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "key": "plan"
+   }
+  },
+  {
+   "id": "s17",
+   "t0": 39.5,
+   "d": 3.0333,
+   "voice": [
+    "g2"
+   ],
+   "line": "But you can be very, very fast with the second.",
+   "shows": "Stopwatch spins faster, very, very; the truck blasts through with a VIDEO 2 flag.",
+   "cues": {
+    "v1": 0.58,
+    "v2": 1.14,
+    "fast": 1.63,
+    "second": 2.36
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s18",
+   "t0": 42.5333,
+   "d": 1.2667,
+   "voice": [
+    "h1"
+   ],
+   "line": "He got a truck.",
+   "shows": "Sunset: he sits on the tailgate, sipping, board leaning on the wheel. Quiet.",
+   "cues": {
+    "got": 0.26,
+    "truck": 0.38
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s19",
+   "t0": 43.8,
+   "d": 4.25,
+   "voice": [
+    "h2",
+    "h3"
+   ],
+   "line": "They got me, saying Ocean Spray. Twice.",
+   "shows": "Big ghost detective holds the bottle; a chalk tally counts what he said; on \"Twice\" the bottle sprays him.",
+   "cues": {
+    "got": 0.28,
+    "me": 0.48,
+    "saying": 0.89,
+    "ocean": 1.19,
+    "spray": 1.64,
+    "twice": 2.16
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1610,
+    "size": 104
+   },
+   "mascot": {
+    "key": "who"
+   }
+  }
+ ]
+}

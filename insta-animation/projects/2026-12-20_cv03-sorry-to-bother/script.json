@@ -1,0 +1,75 @@
+{
+  "voice": "af_heart",
+  "speed": 0.95,
+  "gap": 0.45,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "script_method": "flip",
+  "engine": "canvas",
+  "trial": "canvas-2026-12-20",
+  "title": "Sorry to Bother You",
+  "pillar": "door",
+  "series": "st",
+  "reveal": 3,
+  "hook_card": "SHE SAYS *SORRY | FIRST",
+  "viewer_state": "Evening. She'll write a work message tomorrow and already knows it will start with sorry.",
+  "sources": [
+    "banks/say-this-instead.md #22. Optional context only (not on screen): Schumann & Ross 2010, fact-check #17."
+  ],
+  "post": {
+    "caption": "Same kindness, less shrinking.\n\nSave this for tomorrow's first email.",
+    "hashtags": [
+      "peoplepleaser",
+      "worklife",
+      "feltsense"
+    ]
+  },
+  "lines": [
+    {
+      "text": "She starts every work message with an apology.",
+      "caps": "SHE STARTS EVERY WORK | MESSAGE WITH AN *APOLOGY.",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "Sorry to bother you. Sorry, quick question.",
+      "caps": "SORRY TO *BOTHER YOU. | SORRY, QUICK QUESTION.",
+      "speed": 1.05,
+      "gap": 0.5
+    },
+    {
+      "text": "It sounds polite. It also makes her smaller before she's asked anything.",
+      "caps": "IT SOUNDS *POLITE. | IT ALSO MAKES HER | *SMALLER BEFORE SHE'S ASKED | ANYTHING.",
+      "speed": 0.95,
+      "gap": 0.7
+    },
+    {
+      "text": "You could try this instead.",
+      "caps": "YOU COULD TRY THIS | *INSTEAD.",
+      "speed": 0.9,
+      "gap": 0.6
+    },
+    {
+      "text": "Thanks for making time.",
+      "caps": "THANKS FOR MAKING *TIME.",
+      "speed": 0.88,
+      "gap": 5.0
+    },
+    {
+      "text": "Same kindness, less shrinking. Save this for tomorrow's first email.",
+      "caps": "SAME *KINDNESS, | LESS SHRINKING. | SAVE THIS FOR TOMORROW'S | FIRST EMAIL.",
+      "speed": 0.86,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ],
+  "lead": 1.7,
+  "hook_card_t": 1.7,
+  "sfx": "earshot",
+  "publish_date": "2026-12-20",
+  "status": "Canvas build of approved CV03 (owner approved 2026-12-20; words unchanged)",
+  "outro": 2.5,
+  "format": "short",
+  "end_sound": false
+}

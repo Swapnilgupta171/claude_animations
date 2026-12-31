@@ -1,0 +1,305 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "heather",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "yarn",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "reassures",
+          "do": "wind_some",
+          "key": true
+        },
+        {
+          "on": "ask",
+          "do": "look_up",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "reassures",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "couch",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "quiet",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "we're",
+          "do": "blanket",
+          "key": true
+        },
+        {
+          "on": "tired",
+          "do": "smile",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "okay",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "item": "mugs"
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "cost",
+      "scene": "endpage",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        }
+      },
+      "beats": [
+        {
+          "on": "reply",
+          "do": "write_ending",
+          "key": true
+        },
+        {
+          "on": "ending",
+          "do": "sad",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "short",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "help",
+      "scene": "jigsaw",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "laugh",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "hand",
+          "do": "piece_in",
+          "key": true
+        },
+        {
+          "on": "nothing",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "hand",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "fact",
+      "scene": "yarn",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "slowly",
+          "do": "wind_wool",
+          "key": true
+        },
+        {
+          "on": "stops",
+          "do": "eyes_close",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "something",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "wound": 0.45
+      }
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 0.35
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "rare",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "waiting",
+          "do": "light_bright",
+          "who": "me",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "much",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "role": "warm",
+      "scene": "yarn",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "softer",
+          "do": "nest_glow",
+          "key": true
+        },
+        {
+          "on": "welcome",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "found",
+          "do": "smile",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "softer",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "nest": true
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

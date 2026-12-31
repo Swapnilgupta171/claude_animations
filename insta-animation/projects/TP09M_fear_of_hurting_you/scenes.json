@@ -1,0 +1,190 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "sage",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "love",
+          "do": "look_up"
+        },
+        {
+          "on": "fear",
+          "do": "turn_away",
+          "who": "other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "umbrella",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "hurting",
+          "do": "shelter_me",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "okay",
+          "do": "notify"
+        },
+        {
+          "on": "is",
+          "do": "msgs",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "9:47",
+          "from": "PM · Him",
+          "in": [
+            "where are you",
+            "who are you with??"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": ""
+        }
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "okay",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "lens",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "gives",
+          "do": "lens_in",
+          "key": true
+        }
+      ],
+      "options": {
+        "inside": "child"
+      }
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "role": "cost",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "devotion",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "grip",
+          "label": "DEVOTED"
+        }
+      ]
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "role": "help",
+      "scene": "bench",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "without",
+          "do": "thread_calm",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "second",
+          "do": "light_bright"
+        },
+        {
+          "on": "first",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

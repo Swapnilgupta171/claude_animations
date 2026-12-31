@@ -1,0 +1,6 @@
+Real scanned paper for a collage kit. Generate each numbered image as its OWN separate image file, in this exact order. No text, no letters, no logos, no objects. Do not end your turn until all of them exist.
+1. A flat full-frame scan of plain warm beige-cream paper (about #cfc9ba), very subtle fibres, tiny specks and faint creases, evenly lit, no vignette, no edges visible. Vertical 9:16.
+2. TRANSPARENT background PNG: three separate torn pieces of crumpled OFF-WHITE paper, wide irregular shapes with rough fibrous torn edges, stacked vertically with clear empty gaps between them, not touching.
+3. TRANSPARENT background PNG: three separate torn pieces of crumpled BLACK paper with white fibrous torn edges and visible crease cracks, wide irregular shapes, stacked vertically with clear empty gaps between them, not touching.
+4. TRANSPARENT background PNG: three separate torn pieces of saturated RED paper (#e8232f), matte, with rough lighter torn edges and light wrinkles, wide irregular shapes, stacked vertically with clear empty gaps between them, not touching.
+5. A flat full-frame scan of old black photocopy paper: near black with white dust, scratches, crease lines and worn toner patches. Vertical 9:16.

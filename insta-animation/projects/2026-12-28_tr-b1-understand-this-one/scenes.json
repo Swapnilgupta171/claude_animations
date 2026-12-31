@@ -1,0 +1,159 @@
+{
+ "style": "canvas",
+ "palette": "rose",
+ "shots": [
+  {
+   "scene": "TR-BENCH",
+   "lines": [
+    0,
+    1
+   ],
+   "transition": "cut",
+   "options": {
+    "mode": "list",
+    "line": 1,
+    "cameraStart": [
+     1,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1.07,
+     540,
+     930
+    ],
+    "palette": "teal"
+   },
+   "palette": "teal"
+  },
+  {
+   "scene": "H41",
+   "lines": [
+    2
+   ],
+   "transition": "cut",
+   "options": {
+    "cameraStart": [
+     1,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1.3,
+     520,
+     1000
+    ]
+   }
+  },
+  {
+   "scene": "N4",
+   "lines": [
+    3
+   ],
+   "transition": "cut",
+   "options": {
+    "star": "dim",
+    "cameraStart": [
+     1,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1.26,
+     540,
+     860
+    ]
+   },
+   "palette": "ink"
+  },
+  {
+   "scene": "C04",
+   "lines": [
+    4
+   ],
+   "transition": "cut",
+   "options": {
+    "star": "dim"
+   },
+   "palette": "teal"
+  },
+  {
+   "scene": "TR-TEST",
+   "lines": [
+    5
+   ],
+   "transition": "cut",
+   "options": {
+    "mode": "fail",
+    "cameraStart": [
+     1,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1.07,
+     540,
+     930
+    ],
+    "palette": "dusk"
+   },
+   "palette": "dusk"
+  },
+  {
+   "scene": "TR-TEST",
+   "lines": [
+    6,
+    7
+   ],
+   "transition": "cut",
+   "options": {
+    "mode": "study",
+    "cameraStart": [
+     1.02,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1.14,
+     540,
+     880
+    ],
+    "palette": "amber"
+   },
+   "palette": "amber"
+  },
+  {
+   "scene": "TR-BENCH",
+   "lines": [
+    8,
+    9
+   ],
+   "transition": "soft",
+   "options": {
+    "mode": "close",
+    "cameraStart": [
+     1,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1.07,
+     540,
+     930
+    ],
+    "palette": "olive"
+   },
+   "palette": "olive"
+  },
+  {
+   "scene": "C16",
+   "lines": [
+    10,
+    11
+   ],
+   "transition": "soft",
+   "options": {},
+   "palette": "amber"
+  }
+ ]
+}

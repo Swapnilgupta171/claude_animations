@@ -1,0 +1,315 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "teal",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "pages",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": {
+          "preset": "bob",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        }
+      },
+      "beats": [
+        {
+          "on": "lost",
+          "do": "drift_off",
+          "key": true
+        },
+        {
+          "on": "explain",
+          "do": "look_up",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "tomorrow",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": {
+          "preset": "girl"
+        }
+      },
+      "beats": [
+        {
+          "on": "tea",
+          "do": "open"
+        },
+        {
+          "on": "cries",
+          "do": "open2",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ],
+      "options": {
+        "items": [
+          "mug",
+          "cloud"
+        ]
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "versions",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        },
+        "her": {
+          "preset": "girl"
+        }
+      },
+      "beats": [
+        {
+          "on": "version",
+          "do": "version1"
+        },
+        {
+          "on": "lost",
+          "do": "version2"
+        },
+        {
+          "on": "haircut",
+          "do": "version3",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "fact",
+      "scene": "versions",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        },
+        "her": {
+          "preset": "girl"
+        }
+      },
+      "beats": [
+        {
+          "on": "never",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "known",
+          "do": "keep_all",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "mid"
+        },
+        {
+          "on": "known",
+          "at": "scene",
+          "size": "wide",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "vers": 3
+      }
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "help",
+      "scene": "crowdfade",
+      "cast": {
+        "one": {
+          "preset": "bob",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        }
+      },
+      "beats": [
+        {
+          "on": "someone",
+          "do": "crowd_fade",
+          "key": true
+        },
+        {
+          "on": "there",
+          "do": "smile",
+          "who": "one"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "list",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "help",
+      "scene": "pages",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": {
+          "preset": "bob",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        }
+      },
+      "beats": [
+        {
+          "on": "knows",
+          "do": "gather_up"
+        },
+        {
+          "on": "luckier",
+          "do": "hand_back",
+          "key": true
+        },
+        {
+          "on": "think",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "luckier",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "drift": 1
+      }
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "warm",
+      "scene": "pages",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "other": {
+          "preset": "bob",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        },
+        "f2": "man",
+        "f3": "woman"
+      },
+      "beats": [
+        {
+          "on": "welcome",
+          "do": "book_glow",
+          "key": true
+        },
+        {
+          "on": "found",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "people",
+          "do": "smile",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "found",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "book": true
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

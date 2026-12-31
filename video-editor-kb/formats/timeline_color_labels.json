@@ -1,0 +1,11 @@
+{
+  "_source": "Dan Mace 02:40:48-02:41:35 - colour clips by character/role to read screen time and map timeline to script",
+  "labels": {
+    "narrator_vo": "orange",
+    "narrator_to_camera": "light_blue",
+    "supporting_lead": "green",
+    "animation": "yellow",
+    "filmmaker_sidekick": "dark_blue"
+  },
+  "example_mapping": {"Jimmy VO": "orange", "Jimmy to camera": "light_blue", "Darren": "green", "Animation": "yellow", "Dan": "dark_blue"}
+}

@@ -1,0 +1,328 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "slate",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "ride",
+      "cast": {
+        "me": "girl",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "mad",
+          "do": "look_up",
+          "who": "me",
+          "key": true
+        },
+        {
+          "on": "rarely",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "mad",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "kind": "car"
+      }
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "mobile",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "short",
+          "do": "sign1"
+        },
+        {
+          "on": "quiet",
+          "do": "sign2"
+        },
+        {
+          "on": "door",
+          "do": "sign3"
+        },
+        {
+          "on": "replaying",
+          "do": "replay",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "already",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "cost",
+      "scene": "forecast",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "listening",
+          "do": "look_up",
+          "who": "me"
+        },
+        {
+          "on": "change",
+          "do": "storm_in",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "Once",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "weatherfaces",
+      "cast": {
+        "me": "girl",
+        "f1": "woman",
+        "f2": "man",
+        "f3": "bearded"
+      },
+      "beats": [
+        {
+          "on": "check",
+          "do": "weather1"
+        },
+        {
+          "on": "weather",
+          "do": "weather2"
+        },
+        {
+          "on": "face",
+          "do": "weather3",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "weatherfaces",
+      "cast": {
+        "me": "girl",
+        "f1": "woman",
+        "f2": "man",
+        "f3": "bearded"
+      },
+      "beats": [
+        {
+          "on": "safe",
+          "do": "umbrella_down",
+          "key": true
+        },
+        {
+          "on": "relax",
+          "do": "eyes_close",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "mid"
+        }
+      ],
+      "start": {
+        "wx1": 1,
+        "wx2": 1,
+        "wx3": 1
+      }
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 0.4
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "swallowed",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "embarrassed",
+          "do": "blush",
+          "who": "me",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "embarrassed",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "night": true
+      }
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "umbrella",
+      "cast": {
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "early",
+          "do": "shelter_me",
+          "key": true
+        },
+        {
+          "on": "storm",
+          "do": "ease_all"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        10,
+        11
+      ],
+      "role": "warm",
+      "scene": "ride",
+      "cast": {
+        "me": "girl",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "right",
+          "do": "rain_stops"
+        },
+        {
+          "on": "answer",
+          "do": "turn_away",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "welcome",
+          "do": "smile",
+          "who": "other"
+        },
+        {
+          "on": "found",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "answer",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "kind": "car"
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

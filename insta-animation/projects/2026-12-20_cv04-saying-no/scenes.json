@@ -1,0 +1,89 @@
+{
+  "style": "canvas",
+  "palette": "dusk",
+  "warm_turn": {
+    "from_line": 5,
+    "to": "amber"
+  },
+  "shots": [
+    {
+      "scene": "C14",
+      "lines": [
+        0
+      ],
+      "transition": "cut",
+      "options": {
+        "star": "tight"
+      }
+    },
+    {
+      "scene": "C05",
+      "lines": [
+        1
+      ],
+      "transition": "cut"
+    },
+    {
+      "scene": "S-DIM",
+      "lines": [
+        2
+      ],
+      "transition": "cut",
+      "options": {
+        "cameraStart": [
+          1.0,
+          540,
+          960
+        ],
+        "cameraEnd": [
+          1.2,
+          540,
+          880
+        ]
+      }
+    },
+    {
+      "scene": "S-TIGHT",
+      "lines": [
+        3
+      ],
+      "transition": "cut"
+    },
+    {
+      "scene": "D-SC",
+      "lines": [
+        4
+      ],
+      "transition": "cut",
+      "options": {
+        "cardText": [
+          "Dim: tired of always saying yes",
+          "Tight: bracing for their reaction",
+          "Glow: a no might be what you need"
+        ],
+        "holdSeconds": 4.2
+      }
+    },
+    {
+      "scene": "H44",
+      "lines": [
+        5
+      ],
+      "transition": "soft",
+      "palette": "amber",
+      "options": {
+        "star": "glow",
+        "cameraStart": [
+          1.15,
+          540,
+          900
+        ],
+        "cameraEnd": [
+          1.0,
+          540,
+          960
+        ]
+      }
+    }
+  ]
+}

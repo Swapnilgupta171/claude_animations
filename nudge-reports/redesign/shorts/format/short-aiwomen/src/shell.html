@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,"><title>Short preview: She Isn't Real. She's a Hair Oil Ad.</title>
+<style>
+@font-face{font-family:Sign;src:url(assets/fonts/Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:Cap;src:url(assets/fonts/Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:Body;src:url(assets/fonts/Inter-ExtraBold.otf);font-weight:800}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#0b0c0e;color:#e8e6e3;font:13px "Segoe UI",sans-serif;overflow:hidden}
+#app{display:flex;flex-direction:column;height:100vh}
+#wrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;position:relative}
+#frame{position:relative;background:#000;box-shadow:0 0 0 1px #2a2d31,0 10px 40px rgba(0,0,0,.6);cursor:pointer}
+#frame canvas{width:100%;height:100%;display:block}
+#loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:600 16px "Segoe UI";color:#aaa}
+#ctl{flex:none;padding:6px 14px 10px;border-top:1px solid #222}
+#bar{position:relative;height:30px;background:#1b1d20;border-radius:4px;cursor:pointer;margin:6px 0;overflow:hidden}
+#fill{position:absolute;left:0;top:0;bottom:0;background:rgba(255,212,59,.28);pointer-events:none}
+.sec{position:absolute;top:0;bottom:0;border-left:2px solid #ffd43b;padding:2px 4px;font-size:11px;color:#ccc;white-space:nowrap;pointer-events:none}
+#row{display:flex;gap:10px;align-items:center}
+#row button{font:600 13px "Segoe UI";color:#fff;background:#272a2e;border:1px solid #46494f;border-radius:5px;padding:6px 12px;cursor:pointer}
+#time{font:600 13px Consolas,monospace;color:#ffd43b;min-width:110px}
+#note{color:#96999f;font-size:12px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#cc{color:#e8e6e3;font-size:14px;min-height:20px;margin-top:4px}
+</style></head><body>
+<div id="app">
+ <div id="wrap"><div id="frame"><canvas id="c" width="1080" height="1920"></canvas><div id="loading">loading…</div></div></div>
+ <div id="ctl">
+  <div id="bar"><div id="fill"></div></div>
+  <div id="row"><button id="pp">▶ Play</button><button id="ccb">Lines: on</button><span id="time">0.0</span><span id="note"></span></div>
+  <div id="cc"></div>
+ </div>
+</div>
+<script>/*DATA*/</script>
+<!--SCRIPTS-->
+</body></html>

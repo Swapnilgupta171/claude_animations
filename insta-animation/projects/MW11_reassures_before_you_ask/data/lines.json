@@ -1,0 +1,79 @@
+{
+ "duration": 42.43,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "There's a rare kind of person: the one who reassures her before she has to ask.",
+   "start": 0.15,
+   "end": 4.408
+  },
+  {
+   "i": 1,
+   "text": "She goes quiet, and they don't say, what now?",
+   "start": 4.808,
+   "end": 6.896
+  },
+  {
+   "i": 2,
+   "text": "They say, we're okay. I'm just tired. It's not you.",
+   "start": 7.196,
+   "end": 10.141
+  },
+  {
+   "i": 3,
+   "text": "It's never needy to them, because they've seen her mind run.",
+   "start": 10.441,
+   "end": 13.53
+  },
+  {
+   "i": 4,
+   "text": "One short reply, and she's written the ending.",
+   "start": 13.83,
+   "end": 16.2
+  },
+  {
+   "i": 5,
+   "text": "They don't laugh. They don't use it in a fight.",
+   "start": 16.5,
+   "end": 18.591
+  },
+  {
+   "i": 6,
+   "text": "They hand her the missing piece, as if it costs nothing.",
+   "start": 18.891,
+   "end": 21.786
+  },
+  {
+   "i": 7,
+   "text": "And slowly, something in her stops bracing.",
+   "start": 22.536,
+   "end": 25.219
+  },
+  {
+   "i": 8,
+   "text": "If someone does this for you, that's rare.",
+   "start": 25.669,
+   "end": 27.64
+  },
+  {
+   "i": 9,
+   "text": "You weren't too much. You were waiting for someone steady.",
+   "start": 27.99,
+   "end": 30.819
+  },
+  {
+   "i": 10,
+   "text": "They didn't fix your mind. They made it a softer place to live.",
+   "start": 31.169,
+   "end": 34.867
+  },
+  {
+   "i": 11,
+   "text": "If this is you, welcome. You just found your people.",
+   "start": 35.467,
+   "end": 38.83
+  }
+ ]
+}

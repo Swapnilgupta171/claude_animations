@@ -1,0 +1,118 @@
+{
+  "title": "The Self-Aware Empath",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "none",
+  "sfx_soft": true,
+  "caption_font": "Fraunces",
+  "series": "none",
+  "reveal": 6,
+  "hook_card": "SELF *AWARE",
+  "hook_card_t": 1.3,
+  "cover": "The Self-Aware *Empath",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "validation",
+    "calm_from": 9
+  },
+  "sources": [
+    "Lived experience: https://www.instagram.com/reel/DgTJExUTYYS/",
+    "Lived experience: https://www.instagram.com/reel/DfNtpVeSZhA/",
+    "Lived experience: https://www.instagram.com/reel/DeJ793nRWeM/"
+  ],
+  "post": {
+    "caption": "Knowing why it hurts was never the same as being held through it.\n\nWho always says 'I know, I know' and does it anyway?",
+    "hashtags": [
+      "feltsense",
+      "empath",
+      "selfawareness"
+    ]
+  },
+  "reel_lab": {
+    "variant": "MW10",
+    "version": "main",
+    "look": "linen",
+    "batch": "MIRROR30 wave 1, 2026-12-22",
+    "topic": "M10"
+  },
+  "lines": [
+    {
+      "text": "There's a rare kind of person: the self-aware empath.",
+      "caps": "THERE'S A RARE KIND | OF PERSON: THE *SELF-AWARE | EMPATH.",
+      "speed": 0.95,
+      "gap": 0.4
+    },
+    {
+      "text": "She can explain exactly why she does it, and then she does it again.",
+      "caps": "SHE CAN EXPLAIN EXACTLY | WHY SHE DOES IT, | AND THEN SHE DOES | IT *AGAIN.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "I know I'm overthinking. I know he's not worth it.",
+      "caps": "I KNOW I'M OVERTHINKING. | I KNOW HE'S NOT | *WORTH IT.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "She gives herself better advice than her friends do.",
+      "caps": "SHE GIVES HERSELF BETTER | ADVICE THAN HER *FRIENDS | DO.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "She's not in denial, she's watching it happen in full detail.",
+      "caps": "SHE'S NOT IN DENIAL, | SHE'S WATCHING IT HAPPEN | IN FULL *DETAIL.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "And that's a lonely place to stand.",
+      "caps": "AND THAT'S A LONELY | PLACE TO *STAND.",
+      "speed": 0.902,
+      "gap": 0.75
+    },
+    {
+      "text": "Because knowing why it hurts was never the same as being held through it.",
+      "caps": "BECAUSE KNOWING WHY IT | HURTS WAS NEVER THE | SAME AS BEING *HELD | THROUGH IT.",
+      "speed": 0.855,
+      "gap": 0.45
+    },
+    {
+      "text": "So you became your own therapist, your own patient, and your own judge.",
+      "caps": "SO YOU BECAME YOUR | OWN THERAPIST, | YOUR OWN PATIENT, | AND YOUR OWN *JUDGE.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "You explain pain so well that nobody thinks to comfort you.",
+      "caps": "YOU EXPLAIN PAIN SO | WELL THAT NOBODY THINKS | TO *COMFORT YOU.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "Your mind was never the problem.",
+      "caps": "YOUR MIND WAS NEVER | THE *PROBLEM.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "You understood the wound, and forgot to be gentle with it.",
+      "caps": "YOU UNDERSTOOD THE WOUND, | AND FORGOT TO BE | *GENTLE WITH IT.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "If this is you, welcome. You just found your people.",
+      "caps": "IF THIS IS YOU, | WELCOME. YOU JUST FOUND | YOUR *PEOPLE.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

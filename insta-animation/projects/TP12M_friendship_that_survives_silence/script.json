@@ -1,0 +1,116 @@
+{
+  "title": "The Friendship That Survives Silence",
+  "voice": "af_kore",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "file:pixabay/emotional-piano-1.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Candara",
+  "series": "none",
+  "reveal": 5,
+  "hook_card": "SHE NEVER | *DRIFTED",
+  "hook_card_t": 1.3,
+  "cover": "She Never *Drifted",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "validation",
+    "calm_from": 9
+  },
+  "sources": [
+    "Topic from @psykeeu, 1.5M views, 46x median: friendship surviving silence (https://www.instagram.com/reel/Dg9HdWOyxq1/). Our own words; no lines copied.",
+    "competitor-intel/ 531-reel study (sheets/creator-funnels.xlsx)."
+  ],
+  "post": {
+    "caption": "Some friendships don't need daily texts. They need trust.\n\nHow long has it been since you talked to that friend?",
+    "hashtags": [
+      "empath",
+      "friendship",
+      "bestfriend",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "TP12M",
+    "version": "main",
+    "look": "lavender",
+    "source_reel": "Dg9HdWOyxq1",
+    "batch": "TOP20_remakes 2026-12-20",
+    "series": "none (owner: no series for now)"
+  },
+  "lines": [
+    {
+      "text": "The friend she hasn't spoken to in months is rarely the one who drifted.",
+      "caps": "THE FRIEND SHE HASN'T | SPOKEN TO IN MONTHS | IS RARELY THE ONE | WHO *DRIFTED.",
+      "speed": 0.92,
+      "gap": 0.4
+    },
+    {
+      "text": "Months go by. No calls. No updates.",
+      "caps": "MONTHS GO BY. | NO CALLS. | NO *UPDATES.",
+      "speed": 0.948,
+      "gap": 0.3
+    },
+    {
+      "text": "Then they meet, and it's like no time passed.",
+      "caps": "THEN THEY MEET, | AND IT'S LIKE NO | TIME *PASSED.",
+      "speed": 0.948,
+      "gap": 0.3
+    },
+    {
+      "text": "No guilt. No awkward catch-up. No explaining where anyone went.",
+      "caps": "NO GUILT. | NO AWKWARD CATCH-UP. | NO *EXPLAINING WHERE ANYONE | WENT.",
+      "speed": 0.948,
+      "gap": 0.3
+    },
+    {
+      "text": "Most friendships need constant contact to survive. This one doesn't.",
+      "caps": "MOST FRIENDSHIPS NEED CONSTANT | *CONTACT TO SURVIVE. | THIS ONE DOESN'T.",
+      "speed": 0.874,
+      "gap": 0.75
+    },
+    {
+      "text": "Because closeness isn't built from how often people talk. It's built from trust.",
+      "caps": "BECAUSE CLOSENESS ISN'T BUILT | FROM HOW OFTEN PEOPLE | TALK. IT'S BUILT FROM | *TRUST.",
+      "speed": 0.828,
+      "gap": 0.45
+    },
+    {
+      "text": "When she feels safe with someone, silence doesn't feel like rejection.",
+      "caps": "WHEN SHE FEELS SAFE | WITH SOMEONE, | SILENCE DOESN'T FEEL LIKE | *REJECTION.",
+      "speed": 0.892,
+      "gap": 0.35
+    },
+    {
+      "text": "Nobody keeps score. Nobody needs proof.",
+      "caps": "NOBODY KEEPS SCORE. | NOBODY NEEDS *PROOF.",
+      "speed": 0.892,
+      "gap": 0.35
+    },
+    {
+      "text": "That kind of friend saw her at her worst, and stayed.",
+      "caps": "THAT KIND OF FRIEND | SAW HER AT HER | *WORST, AND STAYED.",
+      "speed": 0.892,
+      "gap": 0.35
+    },
+    {
+      "text": "Not every quiet friendship is dying. Some are just safe.",
+      "caps": "NOT EVERY QUIET FRIENDSHIP | IS *DYING. | SOME ARE JUST SAFE.",
+      "speed": 0.791,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "Anyone with one friend like this should hold on to them tonight.",
+      "caps": "ANYONE WITH ONE FRIEND | LIKE THIS SHOULD HOLD | ON TO THEM *TONIGHT.",
+      "speed": 0.791,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

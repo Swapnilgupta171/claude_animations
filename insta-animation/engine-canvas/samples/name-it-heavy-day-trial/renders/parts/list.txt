@@ -1,0 +1,7 @@
+file 'D:/cluade-animations/insta-animation/engine-canvas/samples/name-it-heavy-day-trial/renders/parts/part00.mp4'
+file 'D:/cluade-animations/insta-animation/engine-canvas/samples/name-it-heavy-day-trial/renders/parts/part01.mp4'
+file 'D:/cluade-animations/insta-animation/engine-canvas/samples/name-it-heavy-day-trial/renders/parts/part02.mp4'
+file 'D:/cluade-animations/insta-animation/engine-canvas/samples/name-it-heavy-day-trial/renders/parts/part03.mp4'
+file 'D:/cluade-animations/insta-animation/engine-canvas/samples/name-it-heavy-day-trial/renders/parts/part04.mp4'
+file 'D:/cluade-animations/insta-animation/engine-canvas/samples/name-it-heavy-day-trial/renders/parts/part05.mp4'
+file 'D:/cluade-animations/insta-animation/engine-canvas/samples/name-it-heavy-day-trial/renders/parts/part06.mp4'

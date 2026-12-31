@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Why the Algorithm Keeps Showing You IShowSpeed and GTA 6 · full video (preview)</title>
+<style>
+@font-face{font-family:Arch;src:url(assets/fonts/Archivo.ttf) format('truetype');font-weight:100 900;font-stretch:62% 125%}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#08080a;color:#ddd;font-family:Segoe UI,Arial,sans-serif;height:100%;overflow:hidden}
+#wrap{position:absolute;left:0;top:0;right:0;bottom:118px;display:flex;align-items:center;justify-content:center}
+#frame{position:relative;overflow:hidden;background:#000;box-shadow:0 0 0 1px #222}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;background:#000}
+#stage div,#stage img,#stage video,#stage canvas,#stage svg{position:absolute}
+.scene{left:0;top:0;width:1920px;height:1080px;overflow:hidden;display:none}
+#grain{left:0;top:0;width:1920px;height:1080px;pointer-events:none;opacity:.075;mix-blend-mode:overlay;z-index:50;
+ background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+#vig{left:0;top:0;width:1920px;height:1080px;pointer-events:none;z-index:49;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.38) 100%)}
+.cond{font-family:Arch,Arial Narrow,sans-serif;font-stretch:72%;font-weight:850;text-transform:uppercase;letter-spacing:-.005em;line-height:.9}
+.mono{font-family:Consolas,'Courier New',monospace}
+.serif{font-family:Georgia,serif}
+.tag{left:48px;bottom:44px;font:500 22px Consolas,monospace;color:#f2eadb;background:rgba(10,10,12,.72);padding:7px 14px;border-left:4px solid #ffd43b;white-space:nowrap;z-index:40}
+.paper{background:#f2eadb;color:#141414;box-shadow:0 18px 40px rgba(0,0,0,.45),0 2px 0 rgba(0,0,0,.2)}
+.shot{box-shadow:0 22px 50px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.15)}
+.ghost img{position:absolute;left:0;top:0;width:100%;height:100%}
+#ui{position:absolute;left:0;right:0;bottom:0;height:118px;background:#111;border-top:1px solid #222;padding:10px 18px;font-size:14px}
+#bar{position:relative;height:22px;background:#222;border-radius:3px;cursor:pointer;margin:4px 0 8px}
+#fill{position:absolute;left:0;top:0;bottom:0;background:#e8382e;border-radius:3px;pointer-events:none}
+.sec{position:absolute;top:0;bottom:0;border-left:1px solid #555;font-size:10px;color:#999;padding-left:3px;pointer-events:none;line-height:22px;white-space:nowrap;overflow:hidden}
+#row{display:flex;gap:14px;align-items:center}
+button{background:#e8382e;color:#fff;border:0;border-radius:3px;padding:7px 16px;font-weight:700;cursor:pointer}
+button.alt{background:#333}
+#time{font-family:Consolas,monospace;color:#ccc;min-width:120px}
+#note{color:#ffd43b;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#cc{color:#aaa;font-size:13px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;height:18px}
+#loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#888;font:16px Consolas,monospace;z-index:99;background:#08080a}
+</style></head>
+<body>
+<div id="wrap"><div id="frame"><div id="stage"><div id="vig"></div><div id="grain"></div></div></div></div>
+<div id="ui">
+ <div id="bar"><div id="fill"></div></div>
+ <div id="row"><button id="pp">▶ Play</button><button class="alt" id="ccb">Lines: on</button><span id="time">0:00.0 / 0:00</span><span id="note"></span></div>
+ <div id="cc"></div>
+</div>
+<div id="loading">loading the preview…</div>
+<script>/*DATA*/</script>
+<!--SCRIPTS-->
+</body></html>

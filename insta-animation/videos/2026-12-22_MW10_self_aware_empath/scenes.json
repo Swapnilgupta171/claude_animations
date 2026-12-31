@@ -1,0 +1,358 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "linen",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "rose",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "mirror",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "glasses": true
+        }
+      },
+      "beats": [
+        {
+          "on": "self",
+          "do": "unfog",
+          "key": true
+        },
+        {
+          "on": "empath",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ],
+      "start": {
+        "fog": 1
+      }
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "maze",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "glasses": true
+        }
+      },
+      "beats": [
+        {
+          "on": "explain",
+          "do": "route"
+        },
+        {
+          "on": "then",
+          "do": "walk_in",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "then",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        2,
+        3
+      ],
+      "role": "feel",
+      "scene": "cafe",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "glasses": true
+        },
+        "other": {
+          "preset": "girl",
+          "glasses": true,
+          "mood": "calm"
+        }
+      },
+      "beats": [
+        {
+          "on": "overthinking",
+          "do": "cloud_in",
+          "who": "me"
+        },
+        {
+          "on": "better",
+          "do": "thread_draw",
+          "key": true
+        },
+        {
+          "on": "friends",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "cost",
+      "scene": "stagewatch",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "glasses": true
+        },
+        "mini": {
+          "preset": "girl",
+          "glasses": true
+        }
+      },
+      "beats": [
+        {
+          "on": "watching",
+          "do": "curtain",
+          "key": true
+        },
+        {
+          "on": "detail",
+          "do": "detail"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "watching",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "fact",
+      "scene": "bench",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "glasses": true
+        }
+      },
+      "beats": [
+        {
+          "on": "lonely",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "held",
+          "do": "sad",
+          "who": "me",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "held",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "leaves": 3
+      }
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "selves",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "glasses": true
+        },
+        "p": {
+          "preset": "girl",
+          "glasses": true,
+          "coat": "leaf1",
+          "coatLight": "leaf2"
+        },
+        "j": {
+          "preset": "girl",
+          "glasses": true
+        }
+      },
+      "beats": [
+        {
+          "on": "patient",
+          "do": "pop_in",
+          "who": "p"
+        },
+        {
+          "on": "judge",
+          "do": "pop_in",
+          "who": "j",
+          "key": true
+        },
+        {
+          "on": "explain",
+          "do": "gavel"
+        },
+        {
+          "on": "comfort",
+          "do": "look_down",
+          "who": "p"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "own",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "glasses": true,
+          "start": {
+            "scar": 1,
+            "light": 0.3
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "mind",
+          "do": "light_on",
+          "who": "me"
+        },
+        {
+          "on": "gentle",
+          "do": "scar_heal",
+          "who": "me",
+          "key": true
+        },
+        {
+          "on": "with",
+          "do": "eyes_close",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "understood",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "warm",
+      "scene": "bench",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "glasses": true
+        },
+        "other": "bob"
+      },
+      "beats": [
+        {
+          "on": "this",
+          "do": "enter_right",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "found",
+          "do": "thread_draw"
+        },
+        {
+          "on": "people",
+          "do": "smile",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "found",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

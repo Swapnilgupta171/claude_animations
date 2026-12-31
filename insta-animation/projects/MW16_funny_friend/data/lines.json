@@ -1,0 +1,79 @@
+{
+ "duration": 42.01,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Every group has a funny one, and people rarely ask what the jokes are for.",
+   "start": 0.15,
+   "end": 4.374
+  },
+  {
+   "i": 1,
+   "text": "She can turn her worst week into a story.",
+   "start": 4.774,
+   "end": 6.813
+  },
+  {
+   "i": 2,
+   "text": "The whole table is laughing, and she's checking that it worked.",
+   "start": 7.113,
+   "end": 10.162
+  },
+  {
+   "i": 3,
+   "text": "She isn't hiding it, because she's saying it out loud.",
+   "start": 10.462,
+   "end": 13.11
+  },
+  {
+   "i": 4,
+   "text": "She just adds a punchline, so nobody feels awkward.",
+   "start": 13.41,
+   "end": 16.462
+  },
+  {
+   "i": 5,
+   "text": "If someone asks, are you okay, she does another bit.",
+   "start": 16.762,
+   "end": 19.633
+  },
+  {
+   "i": 6,
+   "text": "Because once, she skipped the joke, and the room went silent.",
+   "start": 20.383,
+   "end": 23.645
+  },
+  {
+   "i": 7,
+   "text": "So you learned to make it easy for them.",
+   "start": 24.095,
+   "end": 25.887
+  },
+  {
+   "i": 8,
+   "text": "You carry the mood, and the whole evening.",
+   "start": 26.237,
+   "end": 28.38
+  },
+  {
+   "i": 9,
+   "text": "You really are funny. That part was never fake.",
+   "start": 28.73,
+   "end": 31.421
+  },
+  {
+   "i": 10,
+   "text": "You can be the funny one, and still get asked.",
+   "start": 31.771,
+   "end": 34.447
+  },
+  {
+   "i": 11,
+   "text": "If this is you, welcome. You just found your people.",
+   "start": 35.047,
+   "end": 38.41
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "terracotta",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "woman",
+          "do": "look_up"
+        },
+        {
+          "on": "chose",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "harsh",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "calling",
+          "do": "fog",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "replies",
+          "do": "type_delete",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "11:44",
+          "from": "PM · Him",
+          "in": [
+            "ur overreacting",
+            ""
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "sorry, i didn't mean it"
+        }
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "replies",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "scales",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "loyal",
+          "do": "weigh_theirs",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "kidhome",
+      "cast": {
+        "me": "child",
+        "other": "bearded"
+      },
+      "beats": [
+        {
+          "on": "familiar",
+          "do": "door_shut",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "memory",
+      "cast": {
+        "me": "child",
+        "other": "bearded"
+      },
+      "beats": [
+        {
+          "on": "familiar",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "slowly",
+          "do": "straighten",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "card",
+          "on": "raises",
+          "label": "MORE"
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "bench",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "chooses",
+          "do": "thread_draw"
+        },
+        {
+          "on": "younger",
+          "do": "thread_calm",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "road",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "habits",
+          "do": "walk",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "stung",
+          "do": "light_bright"
+        },
+        {
+          "on": "more",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

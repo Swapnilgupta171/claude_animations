@@ -1,0 +1,380 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "plum",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "rose",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "quarrel",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": {
+          "preset": "girl",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        }
+      },
+      "beats": [
+        {
+          "on": "argument",
+          "do": "loud",
+          "key": true
+        },
+        {
+          "on": "care",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "argument",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "quarrel",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": {
+          "preset": "girl",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        }
+      },
+      "beats": [
+        {
+          "on": "voice",
+          "do": "voice_drop",
+          "key": true
+        },
+        {
+          "on": "eyes",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "Say",
+          "do": "lean_in",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "voice",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "loud": 0.8
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "cost",
+      "scene": "flood",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "words",
+          "do": "layer1"
+        },
+        {
+          "on": "tone",
+          "do": "layer2"
+        },
+        {
+          "on": "hurt",
+          "do": "layer3",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "hear",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "bed",
+      "cast": {
+        "me": "man"
+      },
+      "beats": [
+        {
+          "on": "ten",
+          "do": "answers"
+        },
+        {
+          "on": "midnight",
+          "do": "best_answer",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "right",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "above": "answers"
+      }
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "loudwalls",
+      "cast": {
+        "me": {
+          "preset": "boy",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "raised",
+          "do": "shadows_rise",
+          "key": true
+        },
+        {
+          "on": "bad",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "raised",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "frostglass",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "still",
+          "do": "freeze",
+          "key": true
+        },
+        {
+          "on": "silence",
+          "do": "thaw"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "sorry",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "help",
+      "scene": "quarrel",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": {
+          "preset": "girl",
+          "scarfColor": "leaf3",
+          "scarfDark": "leaf2"
+        }
+      },
+      "beats": [
+        {
+          "on": "One",
+          "do": "hush"
+        },
+        {
+          "on": "here",
+          "do": "soft_line",
+          "key": true
+        },
+        {
+          "on": "minute",
+          "do": "smile",
+          "who": "other"
+        },
+        {
+          "on": "break",
+          "do": "ease_all"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "here",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "drop": 1,
+        "loud": 0.4
+      }
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "warm",
+      "scene": "gather",
+      "cast": {
+        "me": {
+          "preset": "man",
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "welcome",
+          "do": "people_in",
+          "key": true
+        },
+        {
+          "on": "found",
+          "do": "glow"
+        },
+        {
+          "on": "people",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "found",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "set": "fire",
+        "people": [
+          "girl",
+          "bob",
+          "woman",
+          "elder",
+          "boy",
+          "bearded"
+        ]
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

@@ -15,12 +15,15 @@ Licence and star figures came from ChatGPT web research on 2026-12-04, not from 
 | Openverse API | [api.openverse.org](https://api.openverse.org/v1/) | per file (pick CC0) | Search 5M+ openly licensed audio; use Freesound + CC0 only | **on hold** | Fetcher `tools/openverse_fetch.py`; 20 test clips in `studio/sfx/openverse`. `category=sound_effect` returns 0, so leave it out. Files are MP3 previews; check each Freesound page. |
 | sfxwright | [m4bwav/sfxwright](https://github.com/m4bwav/sfxwright) | MIT | Shot list -> sound list, places and checks sync | **skip** | 6 stars; its sync claim couldn't be confirmed; may not be the tool the reel meant. |
 | Wyzowl SFX kit | [wyzowl/sfx-kit](https://github.com/wyzowl/sfx-kit) | CC0 | 320 WAVs with sync points | **in use** | `studio/sfx/wyzowl`; now the fallback (`"sfx": "wyzowl"`); still used by ytvideos mixers. |
+| genric7 SFX pack | [reel](https://www.instagram.com/reel/DhQHCN4BMnt/) (@genriccorpuz) | caption: "All free to use, client work included" | 7 talking-head sounds: shutter, pop, typing, click, paper, riser, hit | **installed** | `studio/sfx/genric7`, cut 2026-12-24 from the reel audio (AAC ~38 kbps), not the original pack (that needs a "SFX" comment on the reel). Earshot stays default; not wired into any mixer. |
+| Lucentride SFX | [lucentride-sound-effects](https://github.com/lucentride-studio/lucentride-sound-effects/releases/tag/v1.0.0) | source recordings CC0 (its credits file); **no licence stated for the finished pack** | 156 WAVs in 10 folders, 55.7 MB zip: real-object foley, impacts, transitions, typography | **testing** | Downloaded 2026-12-26 to `studio/sfx/lucentride` (checksum matched); usage notes for agents in `SOUND-GUIDE.md` + `sounds.json`; compare by ear in `LISTEN.html`. Fills gaps for Archive Wall: rubber stamp, typewriter, film projector, tape rewind. Confirm usage terms before monetised videos. |
 
 ## Voice
 
 | Tool | Link | Licence | What it does | Status | Notes |
 |---|---|---|---|---|---|
 | VoiceStudio | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | AGPL-3.0 (model weights vary) | Local ElevenLabs alternative: clone, design, dub, transcribe; API + MCP | **to try** | Next candidate: compare against Chatterbox (`studio/voiceclone/chatterbox`). "646 languages" depends on engine. |
+| VoxCPM2 | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Apache-2.0 (code and weights) | 2B TTS: voice cloning, voice design, 30 languages incl. Hindi, 48 kHz | **skip** | Too heavy for this laptop (owner, 2026-12-24): ~4.6 GB weights, asks ~8 GB VRAM, no GPU here. Download cancelled, never run. Chatterbox (`studio/voiceclone/chatterbox`) cloned the Nudge voice well instead. |
 
 ## Animation and motion
 
@@ -59,6 +62,16 @@ Licence and star figures came from ChatGPT web research on 2026-12-04, not from 
 | unslop | [heydamir/unslop](https://github.com/heydamir/unslop) | CC BY 4.0 | Audits AI-looking UIs | **reference** | Only a "likely" match; other projects share the name. |
 | Open Design | [nexu-io/open-design](https://github.com/nexu-io/open-design) | Apache-2.0 | Design workspace for motion, sites, slides | **reference** | |
 
+## Claude Code add-ons
+
+| Tool | Link | Licence | What it does | Status | Notes |
+|---|---|---|---|---|---|
+| claude-code-setup | `claude-code-setup@claude-plugins-official` | Anthropic marketplace | Read-only scan of a project, suggests hooks, skills, MCP servers, subagents | **to try** | Safe one-off check. |
+| Headroom | [chopratejas/headroom](https://github.com/chopratejas/headroom) | Apache-2.0 | Local proxy that compresses context before it reaches the model | **on hold** | Sits between Claude Code and the API; savings figures are the author's. |
+| claude-mem | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | not checked | Captures sessions and feeds memory back into new ones | **skip** | We already have file memory + project memory.md; adds tokens and background processes; telemetry on by default. Beware forks with crypto links. |
+| task-observer | [rebelytics/one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) | not checked | Skill that watches sessions and proposes edits to other skills | **skip** | Third party; our rule is no file changes without a yes. |
+| OmniRoute | [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | MIT (per listing) | Proxy that switches between many model providers | **skip** | All prompts and keys go through it to third parties; cookie/stealth access can get accounts restricted. |
+
 ## Reel log
 
 | Date | Reel | Creator | Tools in it |
@@ -69,5 +82,10 @@ Licence and star figures came from ChatGPT web research on 2026-12-04, not from 
 | 2026-12-04 | [DgfPiFKTSet](https://www.instagram.com/reel/DgfPiFKTSet/) | @bruno.ai.made.easy | Earshot, sfxwright, Openverse API, Pozy |
 | 2026-12-04 | [DgHcg1QRvpV](https://www.instagram.com/reel/DgHcg1QRvpV/) | @karandecodes.ai | VoiceStudio |
 | 2026-12-04 | [DgdWZQpy2d6](https://www.instagram.com/reel/DgdWZQpy2d6/) | @itsruiz.jr | no tools: editing craft (tonal risers, attention cues, silence before reveals) |
+| 2026-12-24 | [DhQHCN4BMnt](https://www.instagram.com/reel/DhQHCN4BMnt/) | @genriccorpuz | genric7 SFX pack |
+| 2026-12-24 | [DhStM3ZRU1v](https://www.instagram.com/reel/DhStM3ZRU1v/) | @mind.hustles2.0 | VoxCPM2 |
+| 2026-12-24 | [DhPiftrxyKl](https://www.instagram.com/reel/DhPiftrxyKl/) | @luucianmolinari | OmniRoute, claude-mem, Headroom, claude-code-setup, task-observer |
+| 2026-12-26 | [DhS3NX6CHEL](https://www.instagram.com/reel/DhS3NX6CHEL/) | @cookin.code | no tools: script method (Illusion of Novelty, by Kallaway) → `script-formulas/ILLUSION-OF-NOVELTY.md` |
+| 2026-12-26 | [Dd_dODBzpB6](https://www.instagram.com/reel/Dd_dODBzpB6/) | @tanmaythinks_ | no tools: page-growth method (top-10 lists, payoff at the end, shares) → `nudge-reports/redesign/shorts/TANMAY-METHOD.md` |
 
-Downloads, transcripts and frames for these reels: `reel-watch/2026-12-04/`.
+Downloads, transcripts and frames for these reels: `reel-watch/2026-12-04/` (2026-12-24 reels in `reel-watch/2026-12-24/`).

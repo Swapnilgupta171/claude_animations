@@ -1,0 +1,384 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "olive",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "grownshadow",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "beanie": false,
+          "hair": "bun",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "adult",
+          "do": "shadow_up",
+          "key": true
+        },
+        {
+          "on": "daughter",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "adult",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "memory",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "beanie": false,
+          "hair": "bun",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": "elder"
+      },
+      "beats": [
+        {
+          "on": "somebody",
+          "do": "sad",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "mature",
+          "label": "SO MATURE",
+          "at": "top"
+        },
+        {
+          "show": "tag",
+          "on": "never",
+          "cross": true,
+          "at": "top"
+        }
+      ],
+      "palette": "olive",
+      "capY": 1560
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "kidkitchen",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "beanie": false,
+          "hair": "bun",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "f1": "boy",
+        "f2": "child"
+      },
+      "beats": [
+        {
+          "on": "lunches",
+          "do": "lunches",
+          "key": true
+        },
+        {
+          "on": "shoes",
+          "do": "shoes"
+        },
+        {
+          "on": "quiet",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ],
+      "capY": 1570
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "cost",
+      "scene": "kidkitchen",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "beanie": false,
+          "hair": "bun",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "mood",
+          "do": "look_up",
+          "who": "me"
+        },
+        {
+          "on": "reach",
+          "do": "reach",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "before",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "lunch": 1,
+        "shoes": 1
+      }
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "feel",
+      "scene": "supper",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "collar": false,
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "f1": "man",
+        "f2": "bob",
+        "f3": "bearded"
+      },
+      "beats": [
+        {
+          "on": "counts",
+          "do": "count",
+          "key": true
+        },
+        {
+          "on": "rests",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "counts",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "set": "party",
+        "centre": "cake"
+      }
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "fact",
+      "scene": "shift",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "collar": false,
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "over",
+          "do": "light_dim",
+          "who": "me",
+          "key": true
+        },
+        {
+          "on": "fine",
+          "do": "forced_smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "nobody",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "help",
+      "scene": "grownshadow",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "collar": false,
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "kid": {
+          "preset": "child",
+          "beanie": false,
+          "hair": "bun",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "also",
+          "do": "shadow_up",
+          "key": true
+        },
+        {
+          "on": "child",
+          "do": "shadow_light"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "also",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "mode": "child"
+      }
+    },
+    {
+      "lines": [
+        11,
+        12
+      ],
+      "role": "warm",
+      "scene": "shift",
+      "cast": {
+        "me": {
+          "preset": "woman",
+          "collar": false,
+          "scarf": true,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "kid": {
+          "preset": "child",
+          "beanie": false,
+          "hair": "bun",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "put",
+          "do": "list_down",
+          "key": true
+        },
+        {
+          "on": "welcome",
+          "do": "clock_stop"
+        },
+        {
+          "on": "found",
+          "do": "pop_in",
+          "who": "kid"
+        },
+        {
+          "on": "people",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "put",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

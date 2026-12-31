@@ -1,0 +1,79 @@
+{
+ "duration": 42.819,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "If she lost her memory tomorrow, there's one person she'd want to explain her.",
+   "start": 0.15,
+   "end": 4.365
+  },
+  {
+   "i": 1,
+   "text": "Not the one with the photos, but the one with the stories.",
+   "start": 4.765,
+   "end": 7.671
+  },
+  {
+   "i": 2,
+   "text": "They know how she takes her tea, and what her voice does before she cries.",
+   "start": 7.971,
+   "end": 11.915
+  },
+  {
+   "i": 3,
+   "text": "They know which laugh is the polite one.",
+   "start": 12.215,
+   "end": 14.149
+  },
+  {
+   "i": 4,
+   "text": "They met every version. The loud one, the lost one, that haircut.",
+   "start": 14.449,
+   "end": 18.059
+  },
+  {
+   "i": 5,
+   "text": "And they never held any of them against her.",
+   "start": 18.359,
+   "end": 20.28
+  },
+  {
+   "i": 6,
+   "text": "Being liked is easy. Being known takes someone who stays.",
+   "start": 21.03,
+   "end": 24.481
+  },
+  {
+   "i": 7,
+   "text": "You just thought of someone.",
+   "start": 24.931,
+   "end": 26.174
+  },
+  {
+   "i": 8,
+   "text": "You didn't go through a list. Their face was simply there.",
+   "start": 26.524,
+   "end": 29.373
+  },
+  {
+   "i": 9,
+   "text": "Some people love who you are today. That one knows who you've been.",
+   "start": 29.723,
+   "end": 33.379
+  },
+  {
+   "i": 10,
+   "text": "You're luckier than you think.",
+   "start": 33.729,
+   "end": 35.256
+  },
+  {
+   "i": 11,
+   "text": "If this is you, welcome. You just found your people.",
+   "start": 35.856,
+   "end": 39.219
+  }
+ ]
+}

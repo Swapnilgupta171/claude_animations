@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Preview Desk</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23121012'/%3E%3Cpath d='M6 10h14M6 16h20M6 22h9' stroke='%23b9aca8' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='23' cy='10' r='4' fill='%23ff7a45'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/ui/tokens.css">
+<link rel="stylesheet" href="/ui/desk.css">
+</head>
+<body>
+<div id="app" class="idle">
+  <header id="top">
+    <button id="libBtn" class="btn ghost" aria-expanded="true" aria-controls="library" title="Show or hide the video list">Videos</button>
+    <div id="heading"><h1 id="title">Preview Desk</h1><span id="sub"></span></div>
+    <label class="pick" id="versionWrap" hidden><span>File</span><select id="version"></select></label>
+    <button id="beforeBtn" class="btn ghost" hidden title="Switch between the version you marked up and the newest one (B)">Show before</button>
+    <div class="seg" id="viewSeg" role="group" aria-label="What to look at" hidden>
+      <button data-view="video" aria-pressed="true" title="The rendered file, exactly as people will see it">Finished video</button>
+      <button data-view="live" aria-pressed="false" title="Drawn now from the project files, so layers can be hidden">Live layers</button>
+    </div>
+    <button id="helpBtn" class="btn ghost" title="Keyboard shortcuts (?)">Keys</button>
+    <button id="sendBtn" class="btn primary" disabled>Send changes</button>
+  </header>
+
+  <nav id="library" aria-label="Videos">
+    <input id="search" type="search" placeholder="Search videos" aria-label="Search videos">
+    <div id="filters" class="chips" role="group" aria-label="Channel"></div>
+    <div id="libList"></div>
+  </nav>
+
+  <main id="stage">
+    <div id="frame" hidden>
+      <video id="video" playsinline preload="auto"></video>
+      <iframe id="live" title="Live layers" hidden></iframe>
+      <canvas id="ink" aria-label="The picture. Click to point at something, drag to draw a box around it."></canvas>
+    </div>
+    <div id="empty"><h2>Pick a video</h2><p>Choose one from the list. You can watch it, open up its layers and mark what should change.</p></div>
+    <p id="stageNote" role="status"></p>
+  </main>
+
+  <aside id="side" aria-label="Changes">
+    <section id="selected" hidden></section>
+    <form id="composer" hidden></form>
+    <div id="notesHead"><h2>Changes</h2><div id="noteFilters" class="chips"></div></div>
+    <div id="notesList"></div>
+  </aside>
+
+  <div id="transport">
+    <button id="play" class="btn round" aria-label="Play">&#9654;</button>
+    <button class="btn ghost" id="stepB" title="One frame back (left arrow)">&#8249; frame</button>
+    <button class="btn ghost" id="stepF" title="One frame forward (right arrow)">frame &#8250;</button>
+    <span id="clock"><b id="now">0:00.00</b> <span id="total">/ 0:00.00</span></span>
+    <label class="pick"><span>Speed</span><select id="speed"><option>0.25</option><option>0.5</option><option selected value="1">1</option><option>1.5</option><option>2</option></select></label>
+    <button id="drawBtn" class="btn ghost" aria-pressed="false" title="Draw freely on the picture (D)">Draw</button>
+    <div id="rangeBox"><span id="rangeText"></span><button id="loopBtn" class="btn ghost" aria-pressed="false">Loop</button><button id="rangeClear" class="btn ghost">Clear</button></div>
+    <span id="hearing"></span>
+    <label class="pick" id="zoomWrap"><span>Zoom</span><input id="zoom" type="range" min="0" max="100" value="0" aria-label="Timeline zoom"></label>
+    <button id="changeBtn" class="btn outline" title="Ask for a change at this moment (C)">Ask for a change</button>
+  </div>
+
+  <div id="splitter" role="separator" aria-orientation="horizontal" title="Drag to resize"></div>
+  <section id="timeline" aria-label="Layers"><div id="heads"></div><div id="lanes"><div id="lanesIn"></div></div></section>
+</div>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="/ui/app.js"></script>
+</body>
+</html>

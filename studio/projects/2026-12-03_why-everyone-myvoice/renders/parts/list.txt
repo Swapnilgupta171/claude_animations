@@ -1,0 +1,8 @@
+file 'D:/cluade-animations/studio/projects/2026-12-03_why-everyone-myvoice/renders/parts/part00.mp4'
+file 'D:/cluade-animations/studio/projects/2026-12-03_why-everyone-myvoice/renders/parts/part01.mp4'
+file 'D:/cluade-animations/studio/projects/2026-12-03_why-everyone-myvoice/renders/parts/part02.mp4'
+file 'D:/cluade-animations/studio/projects/2026-12-03_why-everyone-myvoice/renders/parts/part03.mp4'
+file 'D:/cluade-animations/studio/projects/2026-12-03_why-everyone-myvoice/renders/parts/part04.mp4'
+file 'D:/cluade-animations/studio/projects/2026-12-03_why-everyone-myvoice/renders/parts/part05.mp4'
+file 'D:/cluade-animations/studio/projects/2026-12-03_why-everyone-myvoice/renders/parts/part06.mp4'
+file 'D:/cluade-animations/studio/projects/2026-12-03_why-everyone-myvoice/renders/parts/part07.mp4'

@@ -1,0 +1,25 @@
+"""Short 3, new script (owner approved 2026-12-24): id, exact words (captions use these), what the stand-in voice says, speed, pause after."""
+L4 = [
+ ('a1', 'IShowSpeed.', 'I show speed.', .98, .34),
+ ('a2', 'The most well-mannered streamer on earth.', 'The most well mannered streamer on earth.', .97, .6),
+ ('a3', 'Okay, nobody said that.', None, 1.02, .34),
+ ('b1', 'But Expedia did say they picked him for his "extreme curiosity" about other cultures.', 'But Expedia did say they picked him for his extreme curiosity about other cultures.', 1.05, .5),
+ ('b2', 'This guy.', None, .95, .42),
+ ('c1', 'So they make him their official travel partner,', None, 1.05, .08),
+ ('c2', 'and send him island hopping across the Caribbean,', None, 1.05, .1),
+ ('c3', 'live, for twelve hours.', None, 1.02, .22),
+ ('c4', 'With no script.', None, .96, .42),
+ ('d1', 'Were they worried?', None, 1.0, .32),
+ ('d2', 'Their communications boss said, quote, "We know who he is."', 'Their communications boss said, quote, we know who he is.', 1.03, .55),
+ ('e1', 'They also built a war room.', None, .98, .16),
+ ('e2', "That's their word.", None, 1.02, .2),
+ ('e3', 'People watching the stream, picking out the safest moments to post.', None, 1.05, .42),
+ ('f1', "Because the stream isn't the ad.", None, 1.0, .18),
+ ('f2', 'The stream is the mine.', None, .98, .18),
+ ('f3', 'The clips are the gold.', None, .98, .36),
+ ('g1', 'He gets to be chaos for twelve hours.', None, 1.04, .2),
+ ('g2', 'They only need the good bits.', None, 1.0, .46),
+ ('h1', 'So that clip of him on vacation?', None, 1.0, .6),
+ ('h2', 'That was the ad.', None, .94, 0),
+]
+L = [(a, b, c, d) for a, b, c, d, e in L4]

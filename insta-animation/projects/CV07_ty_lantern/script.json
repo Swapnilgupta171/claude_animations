@@ -1,0 +1,103 @@
+{
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "gap": 0.45,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "script_method": "flip",
+  "engine": "canvas",
+  "trial": "canvas-2026-12-20",
+  "status": "APPROVED by owner 2026-12-20",
+  "title": "The Lantern",
+  "pillar": "sort",
+  "series": "ty",
+  "outro": 2.5,
+  "reveal": 5,
+  "hook_card": "IF YOU PICKED | THE *LANTERN",
+  "hook_card_t": 1.5,
+  "sort": {
+    "type": "Lantern",
+    "door_line_line": 7
+  },
+  "door": {
+    "card": "st",
+    "lines": [
+      "I'm usually the one who asks.",
+      "Tonight, could you ask me?"
+    ],
+    "hold_after_line": 7,
+    "hold_s": 4.5
+  },
+  "viewer_state": "Evening. Everyone leaned on her today; nobody asked how she is.",
+  "sources": [
+    "decisions.md (Lantern: the strong one, nobody checks on her); types/what-spreads.md. No science claims."
+  ],
+  "lines": [
+    {
+      "text": "If you picked the Lantern, this one is yours.",
+      "caps": "IF YOU PICKED THE | *LANTERN, THIS ONE IS | YOURS.",
+      "speed": 1.0,
+      "gap": 0.5
+    },
+    {
+      "text": "The Lantern is the one everyone texts first when things go wrong.",
+      "caps": "THE LANTERN IS THE | ONE EVERYONE TEXTS *FIRST | WHEN THINGS GO WRONG.",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "She answers at eleven at night, with three options ready.",
+      "caps": "SHE ANSWERS AT ELEVEN | AT NIGHT, | WITH THREE OPTIONS READY.",
+      "speed": 1.0,
+      "gap": 0.5
+    },
+    {
+      "text": "People call her the strong one, as if strong means she needs nothing.",
+      "caps": "PEOPLE CALL HER THE | *STRONG ONE, | AS IF STRONG MEANS | SHE NEEDS NOTHING.",
+      "speed": 0.95,
+      "gap": 0.5
+    },
+    {
+      "text": "But the Lantern isn't strong because nothing hurts.",
+      "caps": "BUT THE LANTERN ISN'T | STRONG BECAUSE NOTHING *HURTS.",
+      "speed": 0.9,
+      "gap": 0.8
+    },
+    {
+      "text": "She's strong because she keeps shining, even when nobody checks her light.",
+      "caps": "SHE'S STRONG BECAUSE SHE | KEEPS *SHINING, | EVEN WHEN NOBODY CHECKS | HER LIGHT.",
+      "speed": 0.88,
+      "gap": 0.6
+    },
+    {
+      "text": "So here's one line for you, Lantern.",
+      "caps": "SO HERE'S ONE LINE | FOR YOU, *LANTERN.",
+      "speed": 0.9,
+      "gap": 0.6
+    },
+    {
+      "text": "I'm usually the one who asks. Tonight, could you ask me?",
+      "caps": "I'M USUALLY THE ONE | WHO ASKS. | TONIGHT, COULD YOU *ASK | ME?",
+      "speed": 0.86,
+      "gap": 4.5,
+      "vol": 0.9
+    },
+    {
+      "text": "Send this to your Lantern.",
+      "caps": "SEND THIS TO YOUR | *LANTERN.",
+      "speed": 0.85,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ],
+  "post": {
+    "caption": "Strong isn't the same as needing nothing.\n\nSend this to the Lantern in your life.",
+    "hashtags": [
+      "strongfriend",
+      "empath",
+      "feltsense"
+    ]
+  }
+}

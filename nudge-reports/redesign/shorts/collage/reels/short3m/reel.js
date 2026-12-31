@@ -1,0 +1,2 @@
+// Short 3, "most well-mannered streamer" script (2026-12-24). Story turns: the NOPE, the war room, the last line.
+Object.assign(REEL,{hero:{n01:'WELL',n02:'NOBODY',n03:'CURIOSITY',s07:'KNOW'},shots:{n01:{sheet:'s_red'},n02:{sheet:'s_burst2'},n03:{sheet:'s_sky'},n04:{sheet:'s_red'},n19:{sheet:'s_burst2'},s11:{panel:1},s18:{panel:1}},patch(){REEL.turns=['n02','s11','n19'].map(id=>LIST.find(s=>s.id===id).t0)}});

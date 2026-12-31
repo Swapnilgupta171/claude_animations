@@ -1,0 +1,79 @@
+{
+ "duration": 54.172,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "People call her too understanding, because she always finds the reason they hurt her.",
+   "start": 1.7,
+   "end": 6.164
+  },
+  {
+   "i": 1,
+   "text": "Someone snaps at her, and before her own hurt arrives, she's explaining them.",
+   "start": 6.664,
+   "end": 10.625
+  },
+  {
+   "i": 2,
+   "text": "He was tired. She had a hard week. His dad was the same.",
+   "start": 11.075,
+   "end": 14.169
+  },
+  {
+   "i": 3,
+   "text": "She isn't naive. Most people get this part wrong.",
+   "start": 14.669,
+   "end": 17.6
+  },
+  {
+   "i": 4,
+   "text": "She's building a careful case for them, the way a lawyer would.",
+   "start": 18.1,
+   "end": 21.429
+  },
+  {
+   "i": 5,
+   "text": "Every reason is fair. Every reason is kind.",
+   "start": 21.879,
+   "end": 24.604
+  },
+  {
+   "i": 6,
+   "text": "Because if she can explain it, it hurts a little less.",
+   "start": 25.404,
+   "end": 28.228
+  },
+  {
+   "i": 7,
+   "text": "So you write their defence, line by line, while your own feelings wait outside.",
+   "start": 28.828,
+   "end": 33.165
+  },
+  {
+   "i": 8,
+   "text": "But nobody ever builds the case for you.",
+   "start": 33.665,
+   "end": 35.922
+  },
+  {
+   "i": 9,
+   "text": "Your understanding was never the problem.",
+   "start": 36.522,
+   "end": 38.951
+  },
+  {
+   "i": 10,
+   "text": "You can understand why they did it, and still decide it wasn't okay.",
+   "start": 39.551,
+   "end": 43.592
+  },
+  {
+   "i": 11,
+   "text": "If you always build the case for them, you're not alone here.",
+   "start": 44.292,
+   "end": 47.372
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+  "style": "canvas",
+  "palette": "plum",
+  "warm_turn": {
+    "from_line": 5,
+    "to": "amber"
+  },
+  "shots": [
+    {
+      "scene": "C08",
+      "lines": [
+        0,
+        1
+      ],
+      "transition": "cut",
+      "options": {
+        "star": "tight"
+      }
+    },
+    {
+      "scene": "D-QA",
+      "lines": [
+        2,
+        3,
+        4
+      ],
+      "transition": "cut",
+      "options": {
+        "cardText": [
+          "A yes please, a fine, or a please no?",
+          "What would I be giving up?",
+          "Do I have the energy, not just the time?"
+        ],
+        "holdSeconds": 4.6
+      }
+    },
+    {
+      "scene": "H42",
+      "lines": [
+        5
+      ],
+      "transition": "soft",
+      "palette": "amber",
+      "options": {
+        "star": "glow",
+        "cameraStart": [
+          1.15,
+          540,
+          900
+        ],
+        "cameraEnd": [
+          1.0,
+          540,
+          960
+        ]
+      }
+    }
+  ]
+}

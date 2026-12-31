@@ -1,0 +1,28 @@
+"""Short 4 script lines: id, exact script words (captions use these), respelling (unused), speed (unused).
+The voice is the owner's ElevenLabs take shorts/voice/04-affiliate.mp3; retime.py reads L from here."""
+L = [
+ ('a1', "About nine out of ten.", None, 1),
+ ('a2', "That's how many didn't tell you.", None, 1),
+ ('b1', "Princeton researchers went through half a million YouTube videos,", None, 1),
+ ('b2', "looking for one thing.", None, 1),
+ ('b3', "Affiliate links.", None, 1),
+ ('b4', "That's when you click, you buy, and the creator gets a cut.", None, 1),
+ ('c1', "Getting a cut is fine.", None, 1),
+ ('c2', "You're just supposed to say so.", None, 1),
+ ('d1', "So of the videos that had those links,", None, 1),
+ ('d2', "how many said it in the description?", None, 1),
+ ('d3', "About one in ten.", None, 1),
+ ('d4', "On Pinterest, seven percent.", None, 1),
+ ('e1', "Now, that's 2017 data.", None, 1),
+ ('e2', "And they only read the text,", None, 1),
+ ('e3', "so maybe some people said it out loud.", None, 1),
+ ('f1', "But why would anyone leave it out?", None, 1),
+ ('f2', "Because \"I love this\" is a recommendation.", None, 1),
+ ('f3', "\"I love this, and I get paid if you buy it\" is a sales pitch.", None, 1),
+ ('f4', "Same blender.", None, 1),
+ ('g1', "So before you trust somebody's favorite blender,", None, 1),
+ ('g2', "scroll down.", None, 1),
+ ('g3', "Read the description.", None, 1),
+ ('h1', "Yeah.", None, 1),
+ ('h2', "Mine too.", None, 1),
+]

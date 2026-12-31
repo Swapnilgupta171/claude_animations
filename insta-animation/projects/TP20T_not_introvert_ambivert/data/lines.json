@@ -1,0 +1,73 @@
+{
+ "duration": 49.027,
+ "voice": "af_bella",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Some people get called introverts their whole life, and it never quite fits.",
+   "start": 0.15,
+   "end": 4.529
+  },
+  {
+   "i": 1,
+   "text": "She loves going out. She also loves when plans get cancelled.",
+   "start": 4.929,
+   "end": 8.554
+  },
+  {
+   "i": 2,
+   "text": "She talks easily to strangers, then needs a quiet day to recover.",
+   "start": 8.854,
+   "end": 12.855
+  },
+  {
+   "i": 3,
+   "text": "Loud with close friends. Quiet in a room of new people.",
+   "start": 13.155,
+   "end": 16.372
+  },
+  {
+   "i": 4,
+   "text": "Too long alone, she gets restless.",
+   "start": 16.672,
+   "end": 18.695
+  },
+  {
+   "i": 5,
+   "text": "Too long with people, she gets drained.",
+   "start": 18.995,
+   "end": 21.26
+  },
+  {
+   "i": 6,
+   "text": "Because most people sit somewhere between introvert and extrovert, and she lives in the middle.",
+   "start": 22.01,
+   "end": 27.567
+  },
+  {
+   "i": 7,
+   "text": "So people who met her once describe a different person than her friends do.",
+   "start": 28.017,
+   "end": 32.684
+  },
+  {
+   "i": 8,
+   "text": "She isn't inconsistent. She just reads the room.",
+   "start": 33.034,
+   "end": 36.094
+  },
+  {
+   "i": 9,
+   "text": "She was never too much or too little. She was both, on purpose.",
+   "start": 36.444,
+   "end": 40.78
+  },
+  {
+   "i": 10,
+   "text": "If she never fit either label, maybe she wasn't meant to.",
+   "start": 41.38,
+   "end": 45.427
+  }
+ ]
+}

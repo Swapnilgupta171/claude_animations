@@ -1,0 +1,269 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "midnight",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "rose",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "cold",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "cold",
+          "label": "COLD"
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "room",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "loves",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "replays",
+          "do": "scroll_back",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "11:40",
+          "from": "PM · Riya",
+          "in": [
+            "haha ok",
+            "anyway"
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "",
+          "old": {
+            "when": "TUE",
+            "text": "did i say something wrong?"
+          }
+        }
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "replays",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "circle",
+      "cast": {
+        "me": "woman",
+        "f1": "woman",
+        "f3": "bob",
+        "f4": "man"
+      },
+      "beats": [
+        {
+          "on": "reads",
+          "do": "look_up",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "doorway",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "trust",
+          "do": "door_try",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "care",
+          "do": "straighten",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "card",
+          "on": "four",
+          "label": "DISTANCE"
+        },
+        {
+          "show": "card",
+          "on": "care",
+          "label": "DISTANCE",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "memory",
+      "cast": {
+        "me": "child",
+        "other": "woman"
+      },
+      "beats": [
+        {
+          "on": "closeness",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "peace",
+          "do": "eyes_close"
+        },
+        {
+          "on": "paid",
+          "do": "light_on",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "bench",
+      "cast": {
+        "me": "woman",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "few",
+          "do": "thread_draw"
+        },
+        {
+          "on": "all",
+          "do": "thread_calm",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "fake",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "cold",
+          "do": "light_bright"
+        },
+        {
+          "on": "careful",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

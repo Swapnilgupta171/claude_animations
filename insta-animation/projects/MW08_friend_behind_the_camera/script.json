@@ -1,0 +1,118 @@
+{
+  "title": "The Friend Who's Never in the Photos",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "none",
+  "sfx_soft": true,
+  "caption_font": "Fraunces",
+  "series": "none",
+  "reveal": 6,
+  "hook_card": "NEVER IN | THE *PHOTOS",
+  "hook_card_t": 1.3,
+  "cover": "The Friend Who's Never in the *Photos",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "validation",
+    "calm_from": 9
+  },
+  "sources": [
+    "Lived experience: https://www.instagram.com/reel/DfaifJ0PjVk/",
+    "Lived experience: https://www.instagram.com/reel/DetunUCNILn/",
+    "Lived experience: https://www.instagram.com/reel/DdezEJsh98a/"
+  ],
+  "post": {
+    "caption": "There's no proof she was there. She took the proof.\n\nWho takes all the photos in your group?",
+    "hashtags": [
+      "feltsense",
+      "friendship",
+      "empath"
+    ]
+  },
+  "reel_lab": {
+    "variant": "MW08",
+    "version": "main",
+    "look": "lavender",
+    "batch": "MIRROR30 wave 1, 2026-12-22",
+    "topic": "M08"
+  },
+  "lines": [
+    {
+      "text": "Every group has one friend who's never in the photos: the one taking them.",
+      "caps": "EVERY GROUP HAS ONE | FRIEND WHO'S NEVER IN | THE PHOTOS: THE ONE | *TAKING THEM.",
+      "speed": 0.95,
+      "gap": 0.4
+    },
+    {
+      "text": "Get closer. Okay, one more. Everybody looks so good.",
+      "caps": "GET CLOSER. | OKAY, ONE MORE. | EVERYBODY LOOKS SO *GOOD.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "It's never cruel, it's just that nobody looks for her.",
+      "caps": "IT'S NEVER CRUEL, | IT'S JUST THAT NOBODY | *LOOKS FOR HER.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "She checks that everyone's eyes are open.",
+      "caps": "SHE CHECKS THAT EVERYONE'S | *EYES ARE OPEN.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "She sends all the pictures before anyone gets home.",
+      "caps": "SHE SENDS ALL THE | PICTURES BEFORE ANYONE GETS | *HOME.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "And later, alone, she scrolls through the best night of the year,",
+      "caps": "AND LATER, | ALONE, SHE SCROLLS THROUGH | THE BEST NIGHT OF | THE *YEAR,",
+      "speed": 0.902,
+      "gap": 0.75
+    },
+    {
+      "text": "and there's no proof that she was there.",
+      "caps": "AND THERE'S NO PROOF | THAT SHE WAS *THERE.",
+      "speed": 0.855,
+      "gap": 0.45
+    },
+    {
+      "text": "She'd never say it out loud, because it sounds so small.",
+      "caps": "SHE'D NEVER SAY IT | OUT LOUD, | BECAUSE IT SOUNDS SO | *SMALL.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "But you've noticed. You've always noticed.",
+      "caps": "BUT YOU'VE NOTICED. | YOU'VE *ALWAYS NOTICED.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "You kept everyone's memories, and went missing from your own.",
+      "caps": "YOU KEPT EVERYONE'S MEMORIES, | AND WENT MISSING FROM | YOUR *OWN.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "You were never just behind the camera. You're why they were smiling.",
+      "caps": "YOU WERE NEVER JUST | BEHIND THE CAMERA. | YOU'RE WHY THEY WERE | *SMILING.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "If this is you, welcome. You just found your people.",
+      "caps": "IF THIS IS YOU, | WELCOME. YOU JUST FOUND | YOUR *PEOPLE.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

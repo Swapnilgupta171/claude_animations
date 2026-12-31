@@ -1,0 +1,119 @@
+{
+  "title": "The Only One Who Knows That House",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "none",
+  "sfx_soft": true,
+  "caption_font": "Fraunces",
+  "series": "none",
+  "reveal": 6,
+  "hook_card": "THE SAME | *HOUSE",
+  "hook_card_t": 1.3,
+  "cover": "The Only One Who Knows That *House",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "pain",
+    "calm_from": 9
+  },
+  "sources": [
+    "Lived experience: https://www.instagram.com/reel/Ddw4y7LJ06A/",
+    "Lived experience: https://www.instagram.com/reel/DfF4pCGzLPa/",
+    "Lived experience: https://www.instagram.com/reel/DdhdXPmSJw3/",
+    "Lived experience: https://www.instagram.com/reel/DfvJkAvze-0/"
+  ],
+  "post": {
+    "caption": "You don't have to explain that house to them. They were there.\n\nWho sat on the stairs with you?",
+    "hashtags": [
+      "feltsense",
+      "siblings",
+      "childhood"
+    ]
+  },
+  "reel_lab": {
+    "variant": "MW02",
+    "version": "main",
+    "look": "teal",
+    "batch": "MIRROR30 wave 1, 2026-12-22",
+    "topic": "M02"
+  },
+  "lines": [
+    {
+      "text": "There's one person who really knows what that house sounded like: the sibling who shared it.",
+      "caps": "THERE'S ONE PERSON WHO | REALLY KNOWS WHAT THAT | HOUSE SOUNDED LIKE: THE | *SIBLING WHO SHARED IT.",
+      "speed": 0.95,
+      "gap": 0.4
+    },
+    {
+      "text": "They both knew the footsteps, and which door meant a bad night.",
+      "caps": "THEY BOTH KNEW THE | FOOTSTEPS, AND WHICH DOOR | MEANT A BAD *NIGHT.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "One turned the TV up. The other one listened.",
+      "caps": "ONE TURNED THE TV | UP. THE OTHER ONE | *LISTENED.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "They're not opposites, because they were hiding from the same thing.",
+      "caps": "THEY'RE NOT OPPOSITES, | BECAUSE THEY WERE *HIDING | FROM THE SAME THING.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "One became funny. One became careful. One look still says everything.",
+      "caps": "ONE BECAME FUNNY. | ONE BECAME CAREFUL. | ONE LOOK STILL SAYS | *EVERYTHING.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "They argue about small things, and never mention the big one.",
+      "caps": "THEY ARGUE ABOUT SMALL | THINGS, AND NEVER MENTION | THE *BIG ONE.",
+      "speed": 0.902,
+      "gap": 0.75
+    },
+    {
+      "text": "Because saying it aloud would make it real.",
+      "caps": "BECAUSE SAYING IT ALOUD | WOULD MAKE IT *REAL.",
+      "speed": 0.855,
+      "gap": 0.45
+    },
+    {
+      "text": "But you were never the only one on those stairs.",
+      "caps": "BUT YOU WERE NEVER | THE ONLY ONE ON | THOSE *STAIRS.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "Someone else small was sitting there too.",
+      "caps": "SOMEONE ELSE SMALL WAS | SITTING THERE *TOO.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "You don't have to explain it. They were there.",
+      "caps": "YOU DON'T HAVE TO | EXPLAIN IT. | THEY WERE *THERE.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "You were each other's witness, long before you were friends.",
+      "caps": "YOU WERE EACH OTHER'S | *WITNESS, LONG BEFORE YOU | WERE FRIENDS.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "If this is you, welcome. You just found your people.",
+      "caps": "IF THIS IS YOU, | WELCOME. YOU JUST FOUND | YOUR *PEOPLE.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

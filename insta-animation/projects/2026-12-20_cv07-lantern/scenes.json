@@ -1,0 +1,98 @@
+{
+  "style": "canvas",
+  "palette": "ink",
+  "warm_turn": {
+    "from_line": 6,
+    "to": "amber"
+  },
+  "shots": [
+    {
+      "scene": "T-Lantern",
+      "lines": [
+        0
+      ],
+      "transition": "cut",
+      "palette": "amber",
+      "options": {
+        "prop": "lantern",
+        "star": "glow"
+      }
+    },
+    {
+      "scene": "C14",
+      "lines": [
+        1,
+        2
+      ],
+      "transition": "cut",
+      "options": {
+        "star": "tight",
+        "cameraStart": [
+          1.0,
+          540,
+          960
+        ],
+        "cameraEnd": [
+          1.2,
+          540,
+          880
+        ]
+      }
+    },
+    {
+      "scene": "C02",
+      "lines": [
+        3
+      ],
+      "transition": "cut",
+      "options": {
+        "star": "dim"
+      }
+    },
+    {
+      "scene": "C05",
+      "lines": [
+        4,
+        5
+      ],
+      "transition": "cut"
+    },
+    {
+      "scene": "C10",
+      "lines": [
+        6,
+        7
+      ],
+      "transition": "cut",
+      "palette": "amber",
+      "options": {
+        "cardText": [
+          "I'm usually the one who asks.",
+          "Tonight, could you ask me?"
+        ],
+        "holdSeconds": 4.2
+      }
+    },
+    {
+      "scene": "H45",
+      "lines": [
+        8
+      ],
+      "transition": "soft",
+      "palette": "amber",
+      "options": {
+        "star": "glow",
+        "cameraStart": [
+          1.15,
+          540,
+          900
+        ],
+        "cameraEnd": [
+          1.0,
+          540,
+          960
+        ]
+      }
+    }
+  ]
+}

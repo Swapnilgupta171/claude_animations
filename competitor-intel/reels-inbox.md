@@ -16,3 +16,7 @@ Older PsyKee references: `studio/REFERENCE-REELS.md` (Stay Single, The Strong On
 - https://www.instagram.com/reel/DeoEmYPROCI/ → @hayleygracepoetry
 - https://www.instagram.com/reel/DeKPcOHvubs/ → @drewbthecreator
 - https://www.instagram.com/reel/DgMAuJvM5uI/ → @rochelle.okoye
+
+## 2026-12-18 · topics to recreate (owner: "people love and relate to")
+- https://www.instagram.com/reel/Dg26HbTtLj4/ → @jewellboi_, sad for no reason → `RECREATE-TOPICS.md` RT-02
+- https://www.instagram.com/reel/Dg-B24pzrz9/ → @chhayanktyagii, the intellectual empath → `RECREATE-TOPICS.md` RT-01

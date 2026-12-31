@@ -1,0 +1,84 @@
+{
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "gap": 0.45,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "script_method": "flip",
+  "engine": "canvas",
+  "trial": "canvas-2026-12-20",
+  "status": "APPROVED by owner 2026-12-20",
+  "title": "Picture Saying No",
+  "pillar": "door",
+  "series": "sc",
+  "outro": 2.5,
+  "reveal": 2,
+  "hook_card": "PICTURE SAYING | *NO",
+  "hook_card_t": 1.5,
+  "door": {
+    "card": "sc",
+    "lines": [
+      "Dim: tired of always saying yes",
+      "Tight: bracing for their reaction",
+      "Glow: a no might be what you need"
+    ],
+    "quiet_after_line": 1,
+    "quiet_s": 3.0,
+    "hold_after_line": 4,
+    "hold_s": 4.5,
+    "star": "dim/tight/glow"
+  },
+  "viewer_state": "10 PM. There is someone she keeps saying yes to and she hasn't let herself feel why.",
+  "sources": [
+    "banks/star-checks.md #1. Fact-check #10: never say a tight chest means fear; readings are offers, not findings."
+  ],
+  "lines": [
+    {
+      "text": "There's one question she can feel before she can answer it.",
+      "caps": "THERE'S ONE QUESTION SHE | CAN *FEEL BEFORE SHE | CAN ANSWER IT.",
+      "speed": 1.0,
+      "gap": 0.5
+    },
+    {
+      "text": "Picture saying no to them. Just once.",
+      "caps": "PICTURE SAYING *NO TO | THEM. JUST ONCE.",
+      "speed": 0.88,
+      "gap": 3.0
+    },
+    {
+      "text": "Did your star dim? You may be tired of always saying yes.",
+      "caps": "DID YOUR STAR *DIM? | YOU MAY BE TIRED | OF ALWAYS SAYING YES.",
+      "speed": 0.9,
+      "gap": 0.5
+    },
+    {
+      "text": "Tighten? You might be bracing for their reaction.",
+      "caps": "TIGHTEN? YOU MIGHT BE | BRACING FOR THEIR REACTION.",
+      "speed": 0.9,
+      "gap": 0.5
+    },
+    {
+      "text": "Glow? A no might be what you need.",
+      "caps": "*GLOW? A NO MIGHT | BE WHAT YOU NEED.",
+      "speed": 0.88,
+      "gap": 4.5
+    },
+    {
+      "text": "Whatever it did, just notice it. Save this, and check again next time.",
+      "caps": "WHATEVER IT DID, | JUST *NOTICE IT. | SAVE THIS, | AND CHECK AGAIN NEXT | TIME.",
+      "speed": 0.86,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ],
+  "post": {
+    "caption": "Did your star dim, tighten or glow? Tell me below.\n\nSave this and check again next time.",
+    "hashtags": [
+      "selfawareness",
+      "boundaries",
+      "feltsense"
+    ]
+  }
+}

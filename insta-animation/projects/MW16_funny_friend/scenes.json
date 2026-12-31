@@ -1,0 +1,380 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "plum",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "standup",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "funny",
+          "do": "crowd_laugh",
+          "key": true
+        },
+        {
+          "on": "jokes",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "people",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "wrap",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "worst",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "turn",
+          "do": "wrap_up",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "worst",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        2,
+        3
+      ],
+      "role": "feel",
+      "scene": "supper",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "f1": "man",
+        "f2": "woman",
+        "f3": "bearded"
+      },
+      "beats": [
+        {
+          "on": "laughing",
+          "do": "laugh",
+          "who": "f1",
+          "key": true
+        },
+        {
+          "on": "whole",
+          "do": "laugh",
+          "who": "f2"
+        },
+        {
+          "on": "checking",
+          "do": "look_up",
+          "who": "me"
+        },
+        {
+          "on": "loud",
+          "do": "laugh",
+          "who": "f3"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "checking",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "set": "party"
+      }
+    },
+    {
+      "lines": [
+        4,
+        5
+      ],
+      "role": "cost",
+      "scene": "wrap",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "adds",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "someone",
+          "do": "lean_in",
+          "who": "other"
+        },
+        {
+          "on": "bit",
+          "do": "laugh",
+          "who": "me",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "someone",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "wrapped": 1
+      }
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "standup",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "skipped",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "room",
+          "do": "crowd_silent",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "room",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "crowdl": 1
+      }
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "carry",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "carry",
+          "do": "load_up",
+          "key": true
+        },
+        {
+          "on": "evening",
+          "do": "forced_smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "carry",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "help",
+      "scene": "wrap",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": {
+          "preset": "girl",
+          "scarfColor": "leaf0",
+          "scarfDark": "leafFront"
+        }
+      },
+      "beats": [
+        {
+          "on": "never",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "fake",
+          "do": "unwrap",
+          "key": true
+        },
+        {
+          "on": "asked",
+          "do": "lean_in",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "still",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "wrapped": 1
+      }
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "warm",
+      "scene": "couch",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": {
+          "preset": "girl",
+          "scarfColor": "leaf0",
+          "scarfDark": "leafFront"
+        },
+        "f2": "man"
+      },
+      "beats": [
+        {
+          "on": "welcome",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "found",
+          "do": "blanket",
+          "key": true
+        },
+        {
+          "on": "people",
+          "do": "smile",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "found",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "item": "stone"
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

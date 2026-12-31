@@ -1,0 +1,61 @@
+{
+ "duration": 39.461,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "If you picked the Lantern, this one is yours.",
+   "start": 1.7,
+   "end": 3.982
+  },
+  {
+   "i": 1,
+   "text": "The Lantern is the one everyone texts first when things go wrong.",
+   "start": 4.482,
+   "end": 8.09
+  },
+  {
+   "i": 2,
+   "text": "She answers at eleven at night, with three options ready.",
+   "start": 8.54,
+   "end": 11.613
+  },
+  {
+   "i": 3,
+   "text": "People call her the strong one, as if strong means she needs nothing.",
+   "start": 12.113,
+   "end": 15.78
+  },
+  {
+   "i": 4,
+   "text": "But the Lantern isn't strong because nothing hurts.",
+   "start": 16.28,
+   "end": 18.957
+  },
+  {
+   "i": 5,
+   "text": "She's strong because she keeps shining, even when nobody checks her light.",
+   "start": 19.757,
+   "end": 23.78
+  },
+  {
+   "i": 6,
+   "text": "So here's one line for you, Lantern.",
+   "start": 24.38,
+   "end": 26.501
+  },
+  {
+   "i": 7,
+   "text": "I'm usually the one who asks. Tonight, could you ask me?",
+   "start": 27.101,
+   "end": 30.47
+  },
+  {
+   "i": 8,
+   "text": "Send this to your Lantern.",
+   "start": 34.97,
+   "end": 36.361
+  }
+ ]
+}

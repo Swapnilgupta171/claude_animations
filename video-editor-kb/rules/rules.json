@@ -1,0 +1,659 @@
+{
+ "source": {
+  "title": "How to Master the Art of Filmmaking",
+  "creator": "Dan Mace",
+  "youtube_id": "XlYWZRf_IKM",
+  "published": "2024-04-14",
+  "duration_s": 10168,
+  "fps": 23.976
+ },
+ "how_to_use": "Each rule: id, phase, rule (imperative), why, ts (hh:mm:ss in the source video), kb (file with detail). 'derived' = true means the agent-facing number is computed from what he said, not said directly.",
+ "rules": [
+  {
+   "id": "IDEA-01",
+   "phase": "idea",
+   "rule": "Start from what you already have (access, people, places, skills), not from a blank page.",
+   "why": "Ideas are born from what you know and can attain (Casey Neistat advice).",
+   "ts": "00:03:56",
+   "kb": "kb/01_idea_and_concept.md"
+  },
+  {
+   "id": "IDEA-02",
+   "phase": "idea",
+   "rule": "Run the 4-question filter: affordable? guerrilla option illegal/dangerous? realistic time? does anyone lose?",
+   "why": "Time is the biggest expense; never advance at someone else's expense.",
+   "ts": "00:05:26",
+   "kb": "kb/01_idea_and_concept.md"
+  },
+  {
+   "id": "IDEA-03",
+   "phase": "idea",
+   "rule": "Spend ~2 hours building a reference bank on the same subject matter: camera, editing, sound and music techniques; keep it in named folders.",
+   "why": "Many new ideas come from references; most filmmakers skip it.",
+   "ts": "00:06:35",
+   "kb": "kb/01_idea_and_concept.md"
+  },
+  {
+   "id": "LOG-01",
+   "phase": "logline",
+   "rule": "Write a logline: problem -> intention -> obstacle -> solution.",
+   "why": "A compass for unscripted shoots and edits.",
+   "ts": "00:09:17",
+   "kb": "kb/02_logline_title_thumbnail_hook.md"
+  },
+  {
+   "id": "LOG-02",
+   "phase": "logline",
+   "rule": "Always include a time constraint in the obstacle.",
+   "why": "Urgency makes the film more engaging.",
+   "ts": "00:10:27",
+   "kb": "kb/02_logline_title_thumbnail_hook.md"
+  },
+  {
+   "id": "LOG-03",
+   "phase": "logline",
+   "rule": "Make the solution inevitable yet surprising.",
+   "why": "Viewers clicked to see the outcome; surprises keep them watching.",
+   "ts": "00:10:50",
+   "kb": "kb/02_logline_title_thumbnail_hook.md"
+  },
+  {
+   "id": "LOG-04",
+   "phase": "logline",
+   "rule": "Reduce the logline to about 25 words.",
+   "why": "Art of reduction; carry it everywhere.",
+   "ts": "00:12:44",
+   "kb": "kb/02_logline_title_thumbnail_hook.md"
+  },
+  {
+   "id": "PKG-01",
+   "phase": "packaging",
+   "rule": "Decide title and thumbnail right after the logline; make them correlate with the film's first line.",
+   "why": "Together they drive CTR (10K vs 10M views).",
+   "ts": "00:13:09",
+   "kb": "kb/02_logline_title_thumbnail_hook.md"
+  },
+  {
+   "id": "PKG-02",
+   "phase": "packaging",
+   "rule": "Subtle clickbait is OK only if it emphasises what the video is really about.",
+   "why": "Misleading packaging angers viewers and loses subscribers.",
+   "ts": "00:13:32",
+   "kb": "kb/02_logline_title_thumbnail_hook.md"
+  },
+  {
+   "id": "HOOK-01",
+   "phase": "hook",
+   "rule": "Write a strong opening line before shooting, even in unscripted films.",
+   "why": "It anchors the shoot and the edit.",
+   "ts": "00:13:59",
+   "kb": "kb/02_logline_title_thumbnail_hook.md"
+  },
+  {
+   "id": "HOOK-02",
+   "phase": "hook",
+   "rule": "The opening line must assure viewers they got what the thumbnail promised AND pique curiosity.",
+   "why": "Reason to care immediately.",
+   "ts": "00:14:21",
+   "kb": "kb/02_logline_title_thumbnail_hook.md"
+  },
+  {
+   "id": "HOOK-03",
+   "phase": "hook",
+   "rule": "Use the before/after formula ('X ago, this looked like this') or problem -> new insight -> mission.",
+   "why": "Viewer wants to know what happened in between.",
+   "ts": "00:14:44",
+   "kb": "kb/02_logline_title_thumbnail_hook.md"
+  },
+  {
+   "id": "HOOK-04",
+   "phase": "hook",
+   "rule": "Avoid repeated numbers/words in the opening line (e.g. '10 days ... 10,000 ft'); round to a different number.",
+   "why": "Only audible on playback; sounds wrong.",
+   "ts": "01:30:33",
+   "kb": "kb/02_logline_title_thumbnail_hook.md"
+  },
+  {
+   "id": "STORY-01",
+   "phase": "story",
+   "rule": "Make sure the story has identifiable characters, a significant moment, authentic emotion and specific details.",
+   "why": "The four parts of a great story.",
+   "ts": "00:20:26",
+   "kb": "kb/03_story_and_scripting.md"
+  },
+  {
+   "id": "STORY-02",
+   "phase": "story",
+   "rule": "Structure in 3 acts: Impact (attention) -> Influence (communication) -> Persuasion (transformation).",
+   "why": "His hybrid YouTube structure.",
+   "ts": "00:21:13",
+   "kb": "kb/03_story_and_scripting.md"
+  },
+  {
+   "id": "STORY-03",
+   "phase": "story",
+   "rule": "Omit on purpose (Hemingway iceberg): simplify and leave room for interpretation.",
+   "why": "Reduction layers the story.",
+   "ts": "00:20:50",
+   "kb": "kb/03_story_and_scripting.md"
+  },
+  {
+   "id": "STORY-04",
+   "phase": "story",
+   "rule": "Do not let AI write the story; keep it human, even a little flawed. AI may help visuals.",
+   "why": "Human flaws make films human.",
+   "ts": "00:21:35",
+   "kb": "kb/03_story_and_scripting.md"
+  },
+  {
+   "id": "STORY-05",
+   "phase": "story",
+   "rule": "Pre-production script = a loose two-pager; finish the script in post.",
+   "why": "Non-fiction must adapt to what happens.",
+   "ts": "00:22:24",
+   "kb": "kb/03_story_and_scripting.md"
+  },
+  {
+   "id": "STORY-06",
+   "phase": "story",
+   "rule": "Show one individual's story before any big number; reveal the number afterwards.",
+   "why": "People connect with one person, not 10,000.",
+   "ts": "02:13:31",
+   "kb": "kb/03_story_and_scripting.md"
+  },
+  {
+   "id": "STORY-07",
+   "phase": "story",
+   "rule": "Follow a heavy emotional beat with an urgency line.",
+   "why": "'Darren knew we had to act fast' at ~1:26.",
+   "ts": "02:16:15",
+   "kb": "kb/03_story_and_scripting.md"
+  },
+  {
+   "id": "STORY-08",
+   "phase": "story",
+   "rule": "Insert comic relief after sustained heavy emotion, then reignite urgency.",
+   "why": "Prevents fatigue; tension resets.",
+   "ts": "02:26:50",
+   "kb": "kb/03_story_and_scripting.md"
+  },
+  {
+   "id": "STORY-09",
+   "phase": "story",
+   "rule": "Pepper 'honey pot' surprises through the film.",
+   "why": "They reignite the flame and train viewers to expect more.",
+   "ts": "02:32:53",
+   "kb": "kb/03_story_and_scripting.md"
+  },
+  {
+   "id": "STORY-10",
+   "phase": "story",
+   "rule": "End by bringing back the first emotional character (storybook ending).",
+   "why": "Cover-to-cover closure.",
+   "ts": "02:36:29",
+   "kb": "kb/03_story_and_scripting.md"
+  },
+  {
+   "id": "STORY-11",
+   "phase": "story",
+   "rule": "Place a final surprise after the ad read.",
+   "why": "Keeps AVD through the brand read to the end.",
+   "ts": "02:38:04",
+   "kb": "kb/03_story_and_scripting.md"
+  },
+  {
+   "id": "STORY-12",
+   "phase": "story",
+   "rule": "Cut scenes that don't serve the logline, however much you love them.",
+   "why": "Sacrifice is part of every edit.",
+   "ts": "01:50:32",
+   "kb": "kb/03_story_and_scripting.md"
+  },
+  {
+   "id": "PRE-01",
+   "phase": "preproduction",
+   "rule": "Know the exact budget; don't equate big budget with a better film.",
+   "why": "Budget sets the creative parameters; big budgets add pressure and noise.",
+   "ts": "00:23:12",
+   "kb": "kb/04_preproduction_planning.md"
+  },
+  {
+   "id": "PRE-02",
+   "phase": "preproduction",
+   "rule": "Hire a local fixer; research culture and laws; get release forms from everyone on screen.",
+   "why": "Respect, access, safety, legality.",
+   "ts": "00:25:38",
+   "kb": "kb/04_preproduction_planning.md"
+  },
+  {
+   "id": "PRE-03",
+   "phase": "preproduction",
+   "rule": "Schedule 3 shooting days + 1 contingency day.",
+   "why": "Flexible shot list; spare day for culture, music, raw sound.",
+   "ts": "00:26:47",
+   "kb": "kb/04_preproduction_planning.md"
+  },
+  {
+   "id": "MUS-01",
+   "phase": "music",
+   "rule": "Treat music as ~40% of the film; test different tracks on the same scene.",
+   "why": "The wrong track kills a scene.",
+   "ts": "00:27:55",
+   "kb": "kb/05_music.md"
+  },
+  {
+   "id": "MUS-02",
+   "phase": "music",
+   "rule": "Pick stock music only in post, never before the shoot.",
+   "why": "Stock tracks bend how you shoot.",
+   "ts": "00:30:17",
+   "kb": "kb/05_music.md"
+  },
+  {
+   "id": "MUS-03",
+   "phase": "music",
+   "rule": "Use one central motif: tease it early, return to it at unsettling or character moments, resolve at the climax.",
+   "why": "Tells viewers how to feel before they feel it.",
+   "ts": "00:33:04",
+   "kb": "kb/05_music.md"
+  },
+  {
+   "id": "MUS-04",
+   "phase": "music",
+   "rule": "Hold the build long before the crescendo.",
+   "why": "A short build makes the drop hit weaker.",
+   "ts": "02:34:00",
+   "kb": "kb/05_music.md"
+  },
+  {
+   "id": "MUS-05",
+   "phase": "music",
+   "rule": "Edit with ~5 stems per track, laid in from the first frame; order melodic -> percussion -> rest; cymbals to wean down.",
+   "why": "Control and sync.",
+   "ts": "01:40:29",
+   "kb": "kb/05_music.md"
+  },
+  {
+   "id": "MUS-06",
+   "phase": "music",
+   "rule": "Don't let the music or edit draw attention to itself.",
+   "why": "If people compliment the edit, you pulled them out of the story.",
+   "ts": "01:39:19",
+   "kb": "kb/05_music.md"
+  },
+  {
+   "id": "MUS-07",
+   "phase": "music",
+   "rule": "Record location instruments and diegetic sounds to build the score from.",
+   "why": "Audience feels they were there.",
+   "ts": "00:31:51",
+   "kb": "kb/05_music.md"
+  },
+  {
+   "id": "CAM-01",
+   "phase": "camera",
+   "rule": "Shoot 60 fps by default, 120 fps when a slow-motion moment may be needed.",
+   "why": "Joy/sadness moments get slowed in post.",
+   "ts": "00:41:42",
+   "kb": "kb/06_camera_settings_and_data.md"
+  },
+  {
+   "id": "CAM-02",
+   "phase": "camera",
+   "rule": "Shoot log (S-Log3), shutter = 2x frame rate, native ISO, consistent white balance across cameras.",
+   "why": "Grading latitude and easy matching.",
+   "ts": "00:42:05",
+   "kb": "kb/06_camera_settings_and_data.md"
+  },
+  {
+   "id": "CAM-03",
+   "phase": "camera",
+   "rule": "Use the shallowest depth of field possible; ND to stay wide open in daylight; variable ND max ~3 stops.",
+   "why": "Cinematic look; avoid cross-hatching.",
+   "ts": "00:42:28",
+   "kb": "kb/06_camera_settings_and_data.md"
+  },
+  {
+   "id": "CAM-04",
+   "phase": "camera",
+   "rule": "Name files with date + sequence number; offload to 3 drives with Hedge; store the drives in 3 bags.",
+   "why": "No duplicates, no lost footage.",
+   "ts": "00:42:28",
+   "kb": "kb/06_camera_settings_and_data.md"
+  },
+  {
+   "id": "SHOT-01",
+   "phase": "camera",
+   "rule": "Interview subjects look at an X next to the lens, never into it; only narrators look into the lens.",
+   "why": "Reads as a conversation.",
+   "ts": "00:46:59",
+   "kb": "kb/07_camera_position_coverage_and_movement.md"
+  },
+  {
+   "id": "SHOT-02",
+   "phase": "camera",
+   "rule": "Interviews: front + side angles, lav + camera audio, one clap to sync, then shoot hands/eyes inserts.",
+   "why": "Cover stumbles and ums.",
+   "ts": "00:47:21",
+   "kb": "kb/07_camera_position_coverage_and_movement.md"
+  },
+  {
+   "id": "SHOT-03",
+   "phase": "camera",
+   "rule": "Shoot match cuts on a tripod with identical framing.",
+   "why": "Wobbly match cuts are unfixable in post.",
+   "ts": "00:48:53",
+   "kb": "kb/07_camera_position_coverage_and_movement.md"
+  },
+  {
+   "id": "SHOT-04",
+   "phase": "camera",
+   "rule": "For every character: front follow + back follow at 24-28 mm, morning/evening light, low and eye level, high frame rate; directed looks in every direction.",
+   "why": "Character in context; options for an unscripted edit.",
+   "ts": "00:49:38",
+   "kb": "kb/07_camera_position_coverage_and_movement.md"
+  },
+  {
+   "id": "SHOT-05",
+   "phase": "camera",
+   "rule": "Use time-lapses to jump time and show scale; drones sparingly for mise-en-scene.",
+   "why": "Merge time and space.",
+   "ts": "00:49:16",
+   "kb": "kb/07_camera_position_coverage_and_movement.md"
+  },
+  {
+   "id": "SHOT-06",
+   "phase": "camera",
+   "rule": "No gimbal for action: run beside the subject handheld.",
+   "why": "You should feel the movement; honest for non-fiction.",
+   "ts": "00:51:34",
+   "kb": "kb/07_camera_position_coverage_and_movement.md"
+  },
+  {
+   "id": "SHOT-07",
+   "phase": "camera",
+   "rule": "Show harsh realities with iconography (one drop from a tap) or animation, not graphic imagery.",
+   "why": "Consider the audience; don't cross the line.",
+   "ts": "00:50:46",
+   "kb": "kb/07_camera_position_coverage_and_movement.md"
+  },
+  {
+   "id": "SHOT-08",
+   "phase": "camera",
+   "rule": "In conversations, frame the speaker, then pan to the listener.",
+   "why": "Predict who speaks next.",
+   "ts": "01:02:43",
+   "kb": "kb/07_camera_position_coverage_and_movement.md"
+  },
+  {
+   "id": "SHOT-09",
+   "phase": "camera",
+   "rule": "Keep a small second camera (even a phone) ready; story beats beat cinematic matching.",
+   "why": "If it advances the story, that's all that matters.",
+   "ts": "00:54:59",
+   "kb": "kb/07_camera_position_coverage_and_movement.md"
+  },
+  {
+   "id": "SHOT-10",
+   "phase": "camera",
+   "rule": "Never film anyone without their knowledge.",
+   "why": "Respect and trust.",
+   "ts": "00:55:23",
+   "kb": "kb/07_camera_position_coverage_and_movement.md"
+  },
+  {
+   "id": "DIR-01",
+   "phase": "directing",
+   "rule": "With a presenter: shoot their b-roll first with relaxed off-camera chat, then lines to camera; direct cadence with variants (shorter, turned down, happy/sad/neutral).",
+   "why": "Relaxed delivery; options in the edit.",
+   "ts": "00:58:04",
+   "kb": "kb/07_camera_position_coverage_and_movement.md"
+  },
+  {
+   "id": "DIR-02",
+   "phase": "directing",
+   "rule": "Ask interview questions that invite reflection and make the subject feel they're talking to you.",
+   "why": "Authentic emotional answers.",
+   "ts": "01:04:16",
+   "kb": "kb/07_camera_position_coverage_and_movement.md"
+  },
+  {
+   "id": "FIELD-01",
+   "phase": "production",
+   "rule": "Keep a daily edit log of key moments and file names.",
+   "why": "Post-production navigation.",
+   "ts": "00:45:51",
+   "kb": "kb/08_field_production_and_logging.md"
+  },
+  {
+   "id": "EDIT-01",
+   "phase": "edit",
+   "rule": "Set up drive folders and bins before importing anything.",
+   "why": "No media offline; fast navigation.",
+   "ts": "01:10:38",
+   "kb": "kb/09_edit_project_setup_and_workflow.md"
+  },
+  {
+   "id": "EDIT-02",
+   "phase": "edit",
+   "rule": "Sequences at 23.976 fps, 4K, Rec.709.",
+   "why": "Works for PAL and NTSC sources.",
+   "ts": "01:15:37",
+   "kb": "kb/09_edit_project_setup_and_workflow.md"
+  },
+  {
+   "id": "EDIT-03",
+   "phase": "edit",
+   "rule": "Process each interview Synced -> Cut -> Selected before using it.",
+   "why": "Story starts to form from selects.",
+   "ts": "01:17:55",
+   "kb": "kb/09_edit_project_setup_and_workflow.md"
+  },
+  {
+   "id": "EDIT-04",
+   "phase": "edit",
+   "rule": "Selects by shot type/scene/theme -> string-out scenes -> reduce repeatedly (e.g. 10 min -> 2 min) -> master.",
+   "why": "Scenes become rearrangeable puzzle pieces.",
+   "ts": "01:16:47",
+   "kb": "kb/09_edit_project_setup_and_workflow.md"
+  },
+  {
+   "id": "EDIT-05",
+   "phase": "edit",
+   "rule": "Build the master chronologically; write the script while cutting; fill gaps with scratch VO.",
+   "why": "Bridges and missing lines become visible.",
+   "ts": "01:28:14",
+   "kb": "kb/09_edit_project_setup_and_workflow.md"
+  },
+  {
+   "id": "EDIT-06",
+   "phase": "edit",
+   "rule": "Lock the first 1:30 before anything else: 0-7 s impact, 7-30 s hook, 30 s-1:30 establishing.",
+   "why": "Once over that hill, the film flows.",
+   "ts": "01:33:41",
+   "kb": "kb/10_edit_structure_pacing_and_cuts.md"
+  },
+  {
+   "id": "EDIT-07",
+   "phase": "edit",
+   "rule": "Make sure the viewer is hooked before 1:00.",
+   "why": "Retention.",
+   "ts": "02:11:29",
+   "kb": "kb/10_edit_structure_pacing_and_cuts.md"
+  },
+  {
+   "id": "EDIT-08",
+   "phase": "edit",
+   "rule": "Alternate fast and space: fast montage, then a breathing moment.",
+   "why": "Rhythm keeps attention.",
+   "ts": "02:22:06",
+   "kb": "kb/10_edit_structure_pacing_and_cuts.md"
+  },
+  {
+   "id": "EDIT-09",
+   "phase": "edit",
+   "rule": "Make process footage a short (15-20 s) montage with a percussive track and synced SFX.",
+   "why": "Nobody wants to watch building.",
+   "ts": "02:20:55",
+   "kb": "kb/10_edit_structure_pacing_and_cuts.md"
+  },
+  {
+   "id": "EDIT-10",
+   "phase": "edit",
+   "rule": "Look for unexpected visual match cuts (fire for light -> doctor's torch).",
+   "why": "'Aha' moments blend scenes seamlessly.",
+   "ts": "02:04:43",
+   "kb": "kb/10_edit_structure_pacing_and_cuts.md"
+  },
+  {
+   "id": "EDIT-11",
+   "phase": "edit",
+   "rule": "Keep raw 'behind the camera' moments (off-camera voice, vulnerability) when they prove it's real.",
+   "why": "Breaks the fourth wall; authenticity.",
+   "ts": "01:45:23",
+   "kb": "kb/10_edit_structure_pacing_and_cuts.md"
+  },
+  {
+   "id": "EDIT-12",
+   "phase": "edit",
+   "rule": "Colour-code timeline clips by character/role.",
+   "why": "See screen time; map to the script.",
+   "ts": "02:40:48",
+   "kb": "kb/09_edit_project_setup_and_workflow.md"
+  },
+  {
+   "id": "EDIT-13",
+   "phase": "edit",
+   "rule": "Restart a section from scratch if it doesn't land on a fresh watch.",
+   "why": "Distance reveals weak openings.",
+   "ts": "01:35:38",
+   "kb": "kb/09_edit_project_setup_and_workflow.md"
+  },
+  {
+   "id": "EDIT-14",
+   "phase": "edit",
+   "rule": "Monitor on wired headphones.",
+   "why": "Bluetooth lag breaks music/VO sync.",
+   "ts": "01:30:08",
+   "kb": "kb/09_edit_project_setup_and_workflow.md"
+  },
+  {
+   "id": "ANIM-01",
+   "phase": "animation",
+   "rule": "Use paper-textured, imperfect animatics; bleed in/out of live footage with alpha; once used twice, a third fits.",
+   "why": "Matches documentary realism; consistency.",
+   "ts": "02:05:54",
+   "kb": "kb/13_animation_graphics_export_upload.md"
+  },
+  {
+   "id": "ANIM-02",
+   "phase": "animation",
+   "rule": "Animate what you can't or shouldn't film, or to summarise a process; don't reveal the ending.",
+   "why": "Covers missing footage and gruesome subjects.",
+   "ts": "02:19:44",
+   "kb": "kb/13_animation_graphics_export_upload.md"
+  },
+  {
+   "id": "MIX-01",
+   "phase": "sound",
+   "rule": "Mix vocals first (Dialogue, Enhance, Vocal Enhancer High Tone, about -9 to -12 dB), then music (Smooth Vocal Ducking against dialogue, sensitivity 4, duck -24 dB, clip level about -20 dB, raised at the crescendo), then SFX (raised at time-lapses and day transitions).",
+   "why": "Dialogue must always be heard.",
+   "ts": "02:42:43",
+   "kb": "kb/11_sound_design_and_mix.md"
+  },
+  {
+   "id": "MIX-02",
+   "phase": "sound",
+   "rule": "Put an impact hit + ambience under big reveals.",
+   "why": "Emphasis.",
+   "ts": "02:01:06",
+   "kb": "kb/11_sound_design_and_mix.md"
+  },
+  {
+   "id": "GRADE-01",
+   "phase": "grade",
+   "rule": "Log -> Rec.709 conversion LUT -> add contrast and saturation on every clip; aim for colours that pop.",
+   "why": "Audience reacts best to a palette that pops.",
+   "ts": "02:41:58",
+   "kb": "kb/12_color_grade.md"
+  },
+  {
+   "id": "OUT-01",
+   "phase": "export",
+   "rule": "Export H.264, match source (3840x2160, 23.976), hardware encoding, max depth + max render quality, VBR 1-pass target 40 Mbps, AAC 320 kbps 48 kHz stereo; one YouTube master and one clean no-subtitle master.",
+   "why": "Best YouTube quality; clean master for dubbing.",
+   "ts": "02:45:45",
+   "kb": "kb/13_animation_graphics_export_upload.md"
+  },
+  {
+   "id": "OUT-02",
+   "phase": "export",
+   "rule": "QC the export several times for black frames, export errors and offline media.",
+   "why": "Errors slip through.",
+   "ts": "02:46:32",
+   "kb": "kb/13_animation_graphics_export_upload.md"
+  },
+  {
+   "id": "VIS-01",
+   "phase": "edit",
+   "rule": "Cut montages and climaxes at about 1 cut per second (median 0.75-0.92 s), mostly handheld: details, faces, then a wide and a hero wide to close.",
+   "why": "Measured in the final film's construction montage and climax.",
+   "ts": "02:21:34",
+   "kb": "kb/14_visual_analysis_of_this_video.md",
+   "derived": true
+  },
+  {
+   "id": "VIS-02",
+   "phase": "edit",
+   "rule": "Talking-head explanation: 2-5 s shots, cut between a frontal and a three-quarter angle plus punch-ins.",
+   "why": "Measured/seen pattern of the presenter sections.",
+   "ts": "01:17:30",
+   "kb": "kb/14_visual_analysis_of_this_video.md",
+   "derived": true
+  },
+  {
+   "id": "VIS-03",
+   "phase": "edit",
+   "rule": "Enter or leave animation and dark scenes with a 0.3-0.5 s white flash.",
+   "why": "Seen at 02:01:49 and 02:02:01.",
+   "ts": "02:01:49",
+   "kb": "kb/14_visual_analysis_of_this_video.md",
+   "derived": true
+  },
+  {
+   "id": "VIS-04",
+   "phase": "graphics",
+   "rule": "Show screenshots, documents and vertical clips as paper cut-outs with white borders on a textured background; titles in bold condensed type on dark grunge.",
+   "why": "House graphic style of the video.",
+   "ts": "01:13:40",
+   "kb": "kb/14_visual_analysis_of_this_video.md",
+   "derived": true
+  },
+  {
+   "id": "VIS-05",
+   "phase": "edit",
+   "rule": "Day-to-night jump: time-lapse chain sunset -> dusk -> night sky -> the location at night.",
+   "why": "Seen before the lighting ceremony.",
+   "ts": "02:32:53",
+   "kb": "kb/14_visual_analysis_of_this_video.md",
+   "derived": true
+  },
+  {
+   "id": "VIS-06",
+   "phase": "camera",
+   "rule": "Frame interviews medium/medium-wide, seated, off-centre with the meaningful location behind; burn in subtitles for non-English speakers.",
+   "why": "Environmental interviews in the final film.",
+   "ts": "02:32:15",
+   "kb": "kb/14_visual_analysis_of_this_video.md",
+   "derived": true
+  },
+  {
+   "id": "VIS-07",
+   "phase": "grade",
+   "rule": "Put the conversion LUT on adjustment layers (BASE REC709) on a top video track over the whole locked timeline; grade on a '_FOR GRADE AND SOUND' duplicate.",
+   "why": "Seen on the master timeline.",
+   "ts": "02:00:00",
+   "kb": "kb/12_color_grade.md"
+  }
+ ]
+}

@@ -1,0 +1,517 @@
+{
+ "title": "How To Make An Ad That Doesn't Look Like One",
+ "total": 49.51,
+ "shots": [
+  {
+   "id": "s01",
+   "t0": 0,
+   "d": 2.8667,
+   "voice": [
+    "a1"
+   ],
+   "line": "Want to make an ad that doesn't look like an ad?",
+   "shows": "Our AD character (a red box with legs, megaphone, BUY NOW) yells; on \"doesn't\" a disguise drops on him (cap, glasses, moustache) and the loud red world turns calm; \"hey guys :)\".",
+   "cues": {
+    "make": 0.57,
+    "ad": 0.83,
+    "doesnt": 1.32,
+    "look": 1.84,
+    "ad2": 2.25
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1330,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s02",
+   "t0": 2.8667,
+   "d": 1.4,
+   "voice": [
+    "a2"
+   ],
+   "line": "There are instructions.",
+   "shows": "A sketched INSTRUCTIONS booklet slams onto a desk under a lamp, pages flutter.",
+   "cues": {
+    "inst": 0.43
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1330,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s03",
+   "t0": 4.2667,
+   "d": 1.4,
+   "voice": [
+    "a3"
+   ],
+   "line": "They're in a lawsuit.",
+   "shows": "The booklet is clipped onto a tall tied stack of legal paper marked LAWSUIT. Small ghost pops up, surprised.",
+   "cues": {
+    "law": 0.36
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1290,
+    "size": 104
+   },
+   "mascot": {
+    "key": "law"
+   }
+  },
+  {
+   "id": "s04",
+   "t0": 5.6667,
+   "d": 1.8666,
+   "voice": [
+    "b1"
+   ],
+   "line": "June 2026.",
+   "shows": "A wall calendar: months flip, JUNE lands, 2026 stamps.",
+   "cues": {
+    "june": 0.08,
+    "yr": 0.47
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1330,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s05",
+   "t0": 7.5333,
+   "d": 3.0334,
+   "voice": [
+    "b2"
+   ],
+   "line": "A consumer group sues the betting site Polymarket.",
+   "shows": "A generic consumer group marches with a banner and a rolled filing; on \"sues\" it flies right; on \"betting site\" cut to a generic betting-site screen (dice, chips, arrows; no brand) that the filing slaps onto.",
+   "cues": {
+    "cons": 0.16,
+    "sues": 0.84,
+    "bet": 1.3,
+    "poly": 1.87
+   },
+   "source": "THE COMPLAINT (CONSUMER GROUP), JUNE 2026",
+   "caption": {
+    "x": 540,
+    "y": 1330,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s06",
+   "t0": 10.5667,
+   "d": 3.9,
+   "voice": [
+    "b3"
+   ],
+   "line": "It claims people were paid a dollar per thousand views to post clips.",
+   "shows": "ALLEGED board (dashed colourless sketch): a poster films a clip, $1 coin, view counter to 1,000, clips fly out.",
+   "cues": {
+    "claims": 0.09,
+    "paid": 0.85,
+    "dollar": 1.21,
+    "thou": 1.76,
+    "views": 2.23,
+    "post": 2.76,
+    "clips": 2.95
+   },
+   "source": "THE COMPLAINT (CONSUMER GROUP), JUNE 2026",
+   "caption": {
+    "x": 540,
+    "y": 1200,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s07",
+   "t0": 14.4667,
+   "d": 2.2333,
+   "voice": [
+    "b4"
+   ],
+   "line": "And it claims they got a guide.",
+   "shows": "ALLEGED board: a sleeve hands the poster a GUIDE booklet; it opens.",
+   "cues": {
+    "claims": 0.37,
+    "got": 0.92,
+    "guide": 1.15
+   },
+   "source": "THE COMPLAINT (CONSUMER GROUP), JUNE 2026",
+   "caption": {
+    "x": 540,
+    "y": 1200,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s08",
+   "t0": 16.7,
+   "d": 1.0,
+   "voice": [
+    "c1"
+   ],
+   "line": "Rule one.",
+   "shows": "A sketched page RULE 1 slaps onto the cork board under ALLEGED tape.",
+   "cues": {
+    "one": 0.12
+   },
+   "source": "THE COMPLAINT (CONSUMER GROUP), JUNE 2026",
+   "caption": {
+    "x": 540,
+    "y": 1200,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s09",
+   "t0": 17.7,
+   "d": 3.9333,
+   "voice": [
+    "c2"
+   ],
+   "line": "Make a profile that feels, quote, \"authentic and trustworthy.\"",
+   "shows": "ALLEGED board: a sketched phone builds a profile; on \"quote\" the exact words card: \"authentic and trustworthy\".",
+   "cues": {
+    "profile": 0.43,
+    "feels": 0.9,
+    "quote": 1.41,
+    "auth": 2.08,
+    "trust": 2.63
+   },
+   "source": "THE COMPLAINT (CONSUMER GROUP), JUNE 2026",
+   "caption": {
+    "x": 540,
+    "y": 1200,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s10",
+   "t0": 21.6333,
+   "d": 1.0334,
+   "voice": [
+    "d1"
+   ],
+   "line": "Rule two.",
+   "shows": "RULE 2 page slaps in from the other side.",
+   "cues": {
+    "two": 0.13
+   },
+   "source": "THE COMPLAINT (CONSUMER GROUP), JUNE 2026",
+   "caption": {
+    "x": 540,
+    "y": 1200,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s11",
+   "t0": 22.6667,
+   "d": 3.2666,
+   "voice": [
+    "d2"
+   ],
+   "line": "Warm it up for three days, so it looks like a normal person.",
+   "shows": "ALLEGED board: a phone with a thermometer warming up, DAY 1-2-3 ticks; on \"looks\" zoom to a feed of ordinary posts.",
+   "cues": {
+    "warm": 0.06,
+    "three": 0.59,
+    "days": 0.8,
+    "looks": 1.66,
+    "normal": 2.05
+   },
+   "source": "THE COMPLAINT (CONSUMER GROUP), JUNE 2026",
+   "caption": {
+    "x": 540,
+    "y": 1200,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s12",
+   "t0": 25.9333,
+   "d": 0.9334,
+   "voice": [
+    "e1"
+   ],
+   "line": "Rule three.",
+   "shows": "RULE 3 page drops from above.",
+   "cues": {
+    "three": 0.19
+   },
+   "source": "THE COMPLAINT (CONSUMER GROUP), JUNE 2026",
+   "caption": {
+    "x": 540,
+    "y": 1200,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s13",
+   "t0": 26.8667,
+   "d": 4.6,
+   "voice": [
+    "e2",
+    "e3"
+   ],
+   "line": "Quote. \"Do NOT make the videos feel like ads or promotions.\"",
+   "shows": "\"Quote.\" the guide opens, giant quote marks. From \"Do\" the exact-words card, words land as said; small ghost whispers.",
+   "cues": {
+    "quote": 0.06,
+    "do": 0.81,
+    "no": 1.15,
+    "videos": 1.91,
+    "feel": 2.41,
+    "ads": 2.85,
+    "promo": 3.34
+   },
+   "source": "THE COMPLAINT (CONSUMER GROUP), JUNE 2026",
+   "caption": {
+    "x": 540,
+    "y": 1200,
+    "size": 104
+   },
+   "mascot": {
+    "key": "wsp"
+   }
+  },
+  {
+   "id": "s14",
+   "t0": 31.4667,
+   "d": 1.7333,
+   "voice": [
+    "f1"
+   ],
+   "line": "Now, those are allegations.",
+   "shows": "Ghost unrolls a long ALLEGED tape across the three pinned sketch rules.",
+   "cues": {
+    "now": 0.08,
+    "alleg": 0.83
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1000,
+    "size": 104
+   },
+   "mascot": {
+    "key": "alg"
+   }
+  },
+  {
+   "id": "s15",
+   "t0": 33.2,
+   "d": 1.6,
+   "voice": [
+    "f2"
+   ],
+   "line": "Nothing's been proven in court.",
+   "shows": "Generic balance scales wobble level; NOT PROVEN stamp slams (no court named).",
+   "cues": {
+    "nothing": 0.06,
+    "proven": 0.42,
+    "court": 0.85
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1330,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s16",
+   "t0": 34.8,
+   "d": 3.0333,
+   "voice": [
+    "f3"
+   ],
+   "line": "Polymarket says it's auditing its promotional content.",
+   "shows": "The same generic betting-site screen; a big magnifier labelled AUDIT sweeps a row of promo clips.",
+   "cues": {
+    "poly": 0.08,
+    "says": 0.4,
+    "audit": 1.0,
+    "content": 2.01
+   },
+   "source": "FRONT OFFICE SPORTS, 26 JUN 2026",
+   "caption": {
+    "x": 540,
+    "y": 1330,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s17",
+   "t0": 37.8333,
+   "d": 2.5,
+   "voice": [
+    "g1"
+   ],
+   "line": "But why would anyone bother with all that?",
+   "shows": "Big ghost detective on the red spot; the profile, the DAY 1-3 calendar and the guide orbit him.",
+   "cues": {
+    "why": 0.11,
+    "bother": 0.92,
+    "that": 1.63
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1640,
+    "size": 104
+   },
+   "mascot": {
+    "key": "why"
+   }
+  },
+  {
+   "id": "s18",
+   "t0": 40.3333,
+   "d": 1.9334,
+   "voice": [
+    "g2"
+   ],
+   "line": "Because you've got a guard up for ads.",
+   "shows": "A viewer on the couch; the loud AD character marches in; a shield pops up on \"guard\" and he bonks off it on \"up\".",
+   "cues": {
+    "because": 0.06,
+    "guard": 0.53,
+    "up": 0.95,
+    "ads": 1.14
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1330,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s19",
+   "t0": 42.2667,
+   "d": 2.9333,
+   "voice": [
+    "g3"
+   ],
+   "line": "You don't have one for some random guy on your feed.",
+   "shows": "The shield drops; cut to the phone feed: a random guy with cereal waves, hearts, the thumb taps like.",
+   "cues": {
+    "dont": 0.11,
+    "random": 1.03,
+    "guy": 1.33,
+    "feed": 2.01
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1330,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s20",
+   "t0": 45.2,
+   "d": 1.3,
+   "voice": [
+    "h1"
+   ],
+   "line": "You skip ads.",
+   "shows": "Phone: the AD character yells; a thumb taps SKIP and he is flung out of the screen.",
+   "cues": {
+    "skip": 0.26,
+    "ads": 0.45
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1330,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s21",
+   "t0": 46.5,
+   "d": 3.01,
+   "voice": [
+    "h2"
+   ],
+   "line": "Nobody skips a normal person.",
+   "shows": "Outro: big ghost, mischievous; the disguised AD character strolls in waving; ghost points at him on \"person\", smug to camera.",
+   "cues": {
+    "nobody": 0.08,
+    "skips": 0.5,
+    "normal": 0.88,
+    "person": 1.23
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1660,
+    "size": 104
+   },
+   "mascot": {
+    "key": "out"
+   }
+  }
+ ]
+}

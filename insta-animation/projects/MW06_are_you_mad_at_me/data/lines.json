@@ -1,0 +1,79 @@
+{
+ "duration": 44.946,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "The person who keeps asking, are you mad at me, is rarely asking about today.",
+   "start": 0.15,
+   "end": 4.674
+  },
+  {
+   "i": 1,
+   "text": "A short reply. A quiet car ride. A door closed a little hard.",
+   "start": 5.074,
+   "end": 8.947
+  },
+  {
+   "i": 2,
+   "text": "And she's already replaying everything she said.",
+   "start": 9.247,
+   "end": 11.434
+  },
+  {
+   "i": 3,
+   "text": "It's not neediness, it's an old kind of listening.",
+   "start": 11.734,
+   "end": 14.321
+  },
+  {
+   "i": 4,
+   "text": "Once, someone she loved could change without warning.",
+   "start": 14.621,
+   "end": 17.245
+  },
+  {
+   "i": 5,
+   "text": "So she learned to check the weather in every face.",
+   "start": 17.545,
+   "end": 19.942
+  },
+  {
+   "i": 6,
+   "text": "She isn't asking for proof of love. She's asking if it's safe to relax.",
+   "start": 20.692,
+   "end": 25.133
+  },
+  {
+   "i": 7,
+   "text": "You've swallowed that question more times than you've asked it.",
+   "start": 25.583,
+   "end": 28.409
+  },
+  {
+   "i": 8,
+   "text": "And felt embarrassed either way.",
+   "start": 28.759,
+   "end": 30.452
+  },
+  {
+   "i": 9,
+   "text": "You were never needy. You were early to every storm.",
+   "start": 30.802,
+   "end": 33.542
+  },
+  {
+   "i": 10,
+   "text": "The right people won't sigh when you ask. They'll just answer.",
+   "start": 33.892,
+   "end": 37.382
+  },
+  {
+   "i": 11,
+   "text": "If this is you, welcome. You just found your people.",
+   "start": 37.982,
+   "end": 41.346
+  }
+ ]
+}

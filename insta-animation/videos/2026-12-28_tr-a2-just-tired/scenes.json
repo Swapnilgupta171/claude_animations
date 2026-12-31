@@ -1,0 +1,137 @@
+{
+ "style": "canvas",
+ "palette": "dusk",
+ "shots": [
+  {
+   "scene": "TR-TIRED",
+   "lines": [
+    0,
+    1
+   ],
+   "transition": "cut",
+   "options": {
+    "mode": "ask",
+    "cameraStart": [
+     1.1,
+     540,
+     900
+    ],
+    "cameraEnd": [
+     1.17,
+     540,
+     880
+    ],
+    "palette": "dusk"
+   },
+   "palette": "dusk"
+  },
+  {
+   "scene": "TR-TIRED",
+   "lines": [
+    2,
+    3
+   ],
+   "transition": "cut",
+   "options": {
+    "mode": "word",
+    "cameraStart": [
+     1.17,
+     540,
+     930
+    ],
+    "cameraEnd": [
+     1.3,
+     540,
+     940
+    ],
+    "palette": "dusk"
+   },
+   "palette": "dusk"
+  },
+  {
+   "scene": "TR-FILM",
+   "lines": [
+    4
+   ],
+   "transition": "cut",
+   "options": {
+    "cameraStart": [
+     1,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1.07,
+     540,
+     930
+    ],
+    "palette": "ink"
+   },
+   "palette": "ink"
+  },
+  {
+   "scene": "S-TIGHT",
+   "lines": [
+    5
+   ],
+   "transition": "cut",
+   "options": {}
+  },
+  {
+   "scene": "C04",
+   "lines": [
+    6,
+    7
+   ],
+   "transition": "cut",
+   "options": {
+    "star": "dim"
+   },
+   "palette": "teal"
+  },
+  {
+   "scene": "TR-TIRED",
+   "lines": [
+    8
+   ],
+   "transition": "cut",
+   "options": {
+    "mode": "under",
+    "line": 8,
+    "cameraStart": [
+     1.06,
+     540,
+     980
+    ],
+    "cameraEnd": [
+     1.12,
+     540,
+     1010
+    ],
+    "palette": "plum"
+   },
+   "palette": "plum"
+  },
+  {
+   "scene": "C06",
+   "lines": [
+    9
+   ],
+   "transition": "soft",
+   "options": {
+    "star": "glow"
+   },
+   "palette": "amber"
+  },
+  {
+   "scene": "C16",
+   "lines": [
+    10,
+    11
+   ],
+   "transition": "soft",
+   "options": {},
+   "palette": "amber"
+  }
+ ]
+}

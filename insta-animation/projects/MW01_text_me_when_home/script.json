@@ -1,0 +1,112 @@
+{
+  "title": "The One Who Says Text Me When You're Home",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "none",
+  "sfx_soft": true,
+  "caption_font": "Fraunces",
+  "series": "none",
+  "reveal": 5,
+  "hook_card": "TEXT ME WHEN | YOU'RE *HOME",
+  "hook_card_t": 1.3,
+  "cover": "Text Me When You're *Home",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "validation",
+    "calm_from": 8
+  },
+  "sources": [
+    "Lived experience: https://www.instagram.com/reel/DaJMndjSG26/",
+    "Lived experience: https://www.instagram.com/reel/DaQAuDEBTst/",
+    "Lived experience: https://www.instagram.com/reel/DdezEJsh98a/"
+  ],
+  "post": {
+    "caption": "Some people say I love you. Some people stay awake until you're home.\n\nWho always asks you to text when you get home?",
+    "hashtags": [
+      "feltsense",
+      "empath",
+      "friendship"
+    ]
+  },
+  "reel_lab": {
+    "variant": "MW01",
+    "version": "main",
+    "look": "midnight",
+    "batch": "MIRROR30 wave 1, 2026-12-22",
+    "topic": "M01"
+  },
+  "lines": [
+    {
+      "text": "There's a rare kind of person: the one who says, text me when you get home.",
+      "caps": "THERE'S A RARE KIND | OF PERSON: THE ONE | WHO SAYS, | TEXT ME WHEN YOU | GET *HOME.",
+      "speed": 0.95,
+      "gap": 0.4
+    },
+    {
+      "text": "And then she actually waits for the text.",
+      "caps": "AND THEN SHE ACTUALLY | *WAITS FOR THE TEXT.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "It's not worry, it's how she says the big thing.",
+      "caps": "IT'S NOT WORRY, | IT'S HOW SHE SAYS | THE *BIG THING.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "Take my jacket. Did everyone eat? I saved the window seat.",
+      "caps": "TAKE MY JACKET. | DID EVERYONE EAT? | I SAVED THE WINDOW | *SEAT.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "She lies awake until that one name lights up.",
+      "caps": "SHE LIES AWAKE UNTIL | THAT ONE NAME LIGHTS | *UP.",
+      "speed": 0.902,
+      "gap": 0.75
+    },
+    {
+      "text": "Love was never said out loud where she grew up, so she learned to show it.",
+      "caps": "LOVE WAS NEVER SAID | OUT LOUD WHERE SHE | GREW UP, | SO SHE LEARNED TO | *SHOW IT.",
+      "speed": 0.855,
+      "gap": 0.45
+    },
+    {
+      "text": "So you became the one who makes sure everyone gets home safe.",
+      "caps": "SO YOU BECAME THE | ONE WHO MAKES SURE | EVERYONE GETS HOME *SAFE.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "And maybe you wonder if anyone notices.",
+      "caps": "AND MAYBE YOU WONDER | IF ANYONE *NOTICES.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "They do, every time they unlock the door.",
+      "caps": "THEY DO, | EVERY TIME THEY UNLOCK | THE *DOOR.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "Some people say I love you. You stay awake for it.",
+      "caps": "SOME PEOPLE SAY I | LOVE YOU. | YOU STAY *AWAKE FOR | IT.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "If this is you, welcome. You just found your people.",
+      "caps": "IF THIS IS YOU, | WELCOME. YOU JUST FOUND | YOUR *PEOPLE.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

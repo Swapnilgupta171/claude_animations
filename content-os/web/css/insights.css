@@ -100,3 +100,28 @@ button.lab-var:hover { border-color: var(--accent); }
 .tx-row.is-thin { opacity: .55; }
 .tx-v { font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tx-wait { margin: 6px 0 0; color: var(--st-ready); }
+
+/* By lab and series (2026-12-20) */
+.lx .block-head .muted { flex-basis: 100%; line-height: 1.5; }
+.lx-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 10px; }
+.lx-lab { padding: 14px 16px; border-radius: var(--r-xl); background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-sm); }
+.lx-lab.is-before { background: transparent; border-style: dashed; box-shadow: none; }
+.lx-lab header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.lx-lab h3 { font: 700 16px/1.25 var(--font-display); }
+.lx-job { margin: 2px 0 10px; line-height: 1.45; }
+.lx-lab ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.lx-row { display: grid; grid-template-columns: minmax(120px, 1fr) minmax(90px, 140px); gap: 4px 10px; align-items: center; font-size: 13px; padding-top: 10px; border-top: 1px solid var(--line); }
+.lx-row:first-child { border-top: 0; padding-top: 0; }
+.lx-row .sbar { width: 100%; }
+.lx-state, .lx-m, .lx-ts, .lx-best { grid-column: 1 / -1; }
+.lx-row.is-empty .lx-name b { color: var(--muted); }
+.lx-row.is-thin .sbar, .lx-row.is-thin .lx-m { opacity: .6; }
+.lx-m { display: flex; flex-wrap: wrap; gap: 2px 12px; color: var(--muted); }
+.lx-m b { color: var(--text, inherit); font-weight: 650; }
+.lx-ts { display: flex; flex-wrap: wrap; gap: 6px; }
+.lx-t { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: 999px; font-size: 12px; border: 1px solid var(--line); }
+.lx-t b { font-weight: 800; }
+.lx-t.is-met { border-color: var(--st-posted, #3a8a5c); color: var(--st-posted, #3a8a5c); }
+.lx-t.is-miss { border-color: var(--danger); color: var(--danger); }
+.lx-t.is-wait { color: var(--muted); }
+.lx .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

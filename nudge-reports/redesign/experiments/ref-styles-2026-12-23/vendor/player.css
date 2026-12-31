@@ -1,0 +1,11 @@
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#0c0c0d;overflow:hidden;font:600 13px Inter,"Segoe UI",sans-serif;color:#eee}
+#fit{position:absolute;inset:0 0 58px 0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#stage{position:absolute;width:1080px;height:1920px;overflow:hidden;background:#000;transform-origin:50% 50%}
+#stage canvas{position:absolute;inset:0;width:1080px;height:1920px;display:block}
+#bar{position:absolute;left:0;right:0;bottom:0;height:58px;display:flex;gap:12px;align-items:center;padding:0 16px;background:#151517;border-top:1px solid #2b2b2e}
+#bar button{font:inherit;color:#fff;background:#2a2a2e;border:1px solid #47474d;border-radius:6px;padding:9px 14px;cursor:pointer;min-width:74px}
+#bar button:focus-visible,#seek:focus-visible{outline:2px solid #ffd43b}
+#seek{flex:1;accent-color:#e8382e;min-width:60px}#time{font-variant-numeric:tabular-nums;color:#aaa;white-space:nowrap}
+#big{position:absolute;inset:0 0 58px 0;margin:auto;width:112px;height:112px;border-radius:50%;border:0;background:#e8382e;color:#fff;font-size:40px;cursor:pointer;padding-left:10px;box-shadow:0 8px 40px #000a}
+body.bare #bar,body.bare #big{display:none}body.bare #fit{inset:0}
+#err{position:absolute;left:16px;top:12px;color:#ff8;white-space:pre-wrap;max-width:80vw}

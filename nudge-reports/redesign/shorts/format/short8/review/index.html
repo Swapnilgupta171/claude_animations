@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Review: Short preview</title><link rel="stylesheet" href="review-panel.css">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#0b0c0e;color:#e8e6e3;font:13px "Segoe UI",sans-serif}
+.layout{display:flex;height:100vh}.left{flex:1;min-width:0;display:flex;flex-direction:column}
+.tools{display:flex;gap:8px;align-items:center;padding:8px 12px;border-bottom:1px solid #2a2d31}
+.tools button{font:600 13px "Segoe UI";color:#fff;background:#272a2e;border:1px solid #46494f;border-radius:5px;padding:7px 12px;cursor:pointer}
+.tools button.main{background:#ff5a1f;border-color:#ff5a1f}.tools button[aria-pressed=true]{background:#ffd43b;color:#111;border-color:#ffd43b}
+.tools span{color:#96999f;font-size:12px}
+.view{position:relative;flex:1;min-height:0}.view iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#draw{position:absolute;display:none;cursor:crosshair;z-index:3;outline:2px dashed #ffd43b}
+#marks{position:absolute;z-index:2;pointer-events:none;overflow:hidden}
+.mk{position:absolute;border:3px solid #ffd43b;border-radius:4px;box-shadow:0 0 0 1px #000}
+.mk b{position:absolute;left:-3px;top:-22px;background:#ffd43b;color:#111;font-size:11px;padding:2px 6px;white-space:nowrap}
+.side{height:100%;width:340px;flex:none}.side .rp{width:100%}
+.tools{flex-wrap:wrap}.tools button{white-space:nowrap}
+@media(max-width:1000px){.layout{flex-direction:column}.left{flex:none;height:56%}.side{width:100%;height:44%}.side .rp{border-left:0;border-top:1px solid #34373c}.tools span{display:none}.rp-header,.rp-timeline,.rp-timebar{display:none}.rp .rp-new{margin:8px 16px}}
+</style></head><body>
+<div class="layout">
+ <div class="left">
+  <div class="tools">
+   <button id="play">Play / Pause</button><button id="back">−2 s</button><button id="fwd">+2 s</button>
+   <button id="add" class="main">Add note here</button><button id="mark" aria-pressed="false">Mark on frame</button>
+   <span>Keys: Space play · N note · M mark</span>
+  </div>
+  <div class="view"><iframe id="player" src="../preview.html"></iframe><div id="marks"></div><div id="draw"></div></div>
+ </div>
+ <div class="side" id="panel"></div>
+</div>
+<script src="review-panel.js"></script>
+<script>
+const $ = id => document.getElementById(id), frameEl = $('player');
+let W, panel, pending = null;
+const run = code => W.eval(code);
+const time = () => run('audio.currentTime');
+const pause = () => run('audio.pause()');
+const seek = t => W.__seek(Math.max(0, Math.min(run('TOTAL') - .05, t)));
+const toggle = () => W.document.getElementById('pp').click();
+function frameRect() {                       // where the picture sits, in .view coordinates
+  const r = W.document.getElementById('frame').getBoundingClientRect();
+  return { left: r.left, top: r.top, width: r.width, height: r.height };
+}
+function place(el) { const r = frameRect(); Object.assign(el.style, { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px' }); }
+function box(m, label) {
+  const d = document.createElement('div'); d.className = 'mk';
+  Object.assign(d.style, { left: m.x * 100 + '%', top: m.y * 100 + '%', width: m.w * 100 + '%', height: m.h * 100 + '%' });
+  if (label) { const b = document.createElement('b'); b.textContent = label; d.append(b); }
+  return d;
+}
+function paint() {
+  const layer = $('marks'); place(layer); if ($('draw').style.display === 'block') place($('draw'));
+  const t = time(), list = panel.getNotes().filter(n => n.mark && n.status !== 'done' && Math.abs(n.t - t) < .6).map(n => box(n.mark, n.tag));
+  if (pending) list.push(box(pending, 'new'));
+  layer.replaceChildren(...list);
+}
+function markMode(on) {
+  $('draw').style.display = on ? 'block' : 'none'; $('mark').setAttribute('aria-pressed', String(on));
+  if (on) { pause(); place($('draw')); }
+}
+function addNote() { document.querySelector('.rp-new').click(); }
+let from = null;
+const point = e => { const r = $('draw').getBoundingClientRect(); return [Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)), Math.max(0, Math.min(1, (e.clientY - r.top) / r.height))]; };
+$('draw').addEventListener('pointerdown', e => { from = point(e); $('draw').setPointerCapture(e.pointerId); });
+$('draw').addEventListener('pointermove', e => { if (!from) return; const [x, y] = point(e); pending = { x: Math.min(x, from[0]), y: Math.min(y, from[1]), w: Math.abs(x - from[0]), h: Math.abs(y - from[1]) }; });
+$('draw').addEventListener('pointerup', () => {
+  if (!from) return; const [x, y] = from; from = null;
+  if (!pending || pending.w < .01) pending = { x: Math.max(0, x - .04), y: Math.max(0, y - .06), w: .08, h: .12 };   // a plain click marks a spot
+  const keep = pending; markMode(false); addNote(); pending = keep;
+});
+function keys(e) {
+  if (e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
+  const k = e.key.toLowerCase();
+  if (k === 'm') { e.preventDefault(); markMode($('draw').style.display !== 'block'); }
+}
+function ready() {
+  W = frameEl.contentWindow;
+  if (!W.__ready) return setTimeout(ready, 200);
+  const slim = W.document.createElement('style'); slim.textContent = '@media(max-width:1100px){.sec{font-size:0}#note{display:none}}'; W.document.head.append(slim);
+  const chapters = W.CHAPTERS;
+  const total = run('TOTAL'), chapterAt = t => chapters.filter(c => t >= c[0] - .01).pop()[1];
+  const elements = [
+    ...chapters.map((c, i) => ({ id: 'sec-' + i, t0: c[0], t1: i + 1 < chapters.length ? chapters[i + 1][0] : total, kind: 'section', section: c[1], label: c[1], detail: '' })),
+    ...run('SHOTS.map(s => ({ i: s.i, t0: s.t0, d: s.d, note: s.note || "", src: s.src || "" }))').map(s => ({ id: 'shot-' + (s.i + 1), t0: s.t0, t1: s.t0 + s.d, kind: 'clip', section: chapterAt(s.t0), label: 'Shot ' + (s.i + 1) + ': ' + s.note, detail: s.src ? 'source label: ' + s.src : '' })),
+    ...run('TL.lines.map(l => ({ id: l.id, t0: l.t0, t1: l.t0 + l.dur, text: SCRIPT[l.id] || l.id }))').map(l => ({ id: 'line-' + l.id, t0: l.t0, t1: l.t1, kind: 'vo', section: chapterAt(l.t0), label: l.text, detail: '' })),
+    ...run('SFXLIST.map(q => ({ at: q.at, id: q.id }))').map((q, i) => ({ id: 'sfx-' + i, t0: q.at, t1: q.at + .4, kind: 'sfx', section: chapterAt(q.at), label: q.id, detail: '' }))];
+  const folder = location.pathname.replace(/^\//, '').replace(/review\/(index\.html)?$/, ''), name = folder.split('/').filter(Boolean).pop();
+  const file = folder + 'review/notes/notes-' + name + '.json';
+  panel = ReviewPanel.mount($('panel'), { version: run('SHORT.title') + ' (preview 1)', storageKey: 'review-' + name + '-1', elements, getTime: time, pause, seek,
+    saveUrl: '/save-notes?file=' + file, loadUrl: '/' + file, getMark: () => pending, clearMark: () => { pending = null; } });
+  $('play').onclick = toggle; $('back').onclick = () => seek(time() - 2); $('fwd').onclick = () => seek(time() + 2);
+  $('add').onclick = addNote; $('mark').onclick = () => markMode($('draw').style.display !== 'block');
+  document.addEventListener('keydown', e => { keys(e); if (e.code === 'Space' && !/^(INPUT|TEXTAREA|SELECT|BUTTON)$/.test(e.target.tagName)) { e.preventDefault(); toggle(); } });
+  W.addEventListener('keydown', e => { keys(e); if (e.key.toLowerCase() === 'n') { e.preventDefault(); addNote(); } });
+  (function loop() { panel.update(time(), false); paint(); requestAnimationFrame(loop); })();
+  window.__review = true;
+}
+frameEl.addEventListener('load', ready);
+</script></body></html>

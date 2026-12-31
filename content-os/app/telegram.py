@@ -120,11 +120,12 @@ class Telegram:
     def _send_file(self, method: str, field: str, path: Path, fields: dict, timeout: int = 600) -> dict:
         d = self._load()
         boundary = uuid.uuid4().hex
+        content_type = "video/mp4" if field == "video" else "application/octet-stream"
         parts = []
         for k, v in fields.items():
             parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
         parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{field}"; filename="{path.name}"\r\n'
-                     f'Content-Type: video/mp4\r\n\r\n'.encode())
+                     f'Content-Type: {content_type}\r\n\r\n'.encode())
         parts.append(path.read_bytes())
         parts.append(f"\r\n--{boundary}--\r\n".encode())
         r = self.http(f"{API}/bot{d.get('token')}/{method}", b"".join(parts),

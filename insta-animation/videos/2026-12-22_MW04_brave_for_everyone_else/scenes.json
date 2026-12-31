@@ -1,0 +1,366 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "ink",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "rose",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "shield",
+      "cast": {
+        "me": "girl",
+        "other": {
+          "preset": "bob",
+          "mood": "sad"
+        }
+      },
+      "beats": [
+        {
+          "on": "brave",
+          "do": "shield_up",
+          "key": true
+        },
+        {
+          "on": "other",
+          "do": "darts_stick"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "brave",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "supper",
+      "options": {
+        "set": "restaurant"
+      },
+      "cast": {
+        "me": "girl",
+        "f1": "bob",
+        "w": "man"
+      },
+      "beats": [
+        {
+          "on": "wrong",
+          "do": "wrong_theirs"
+        },
+        {
+          "on": "calling",
+          "do": "wave",
+          "key": true
+        },
+        {
+          "on": "waiter",
+          "do": "pop_in",
+          "who": "w"
+        },
+        {
+          "on": "wrong",
+          "do": "wrong_mine",
+          "nth": 2
+        },
+        {
+          "on": "own",
+          "do": "exit_right",
+          "who": "w"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "own",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "talkover",
+      "options": {
+        "hand": "l"
+      },
+      "cast": {
+        "sp": "bob",
+        "l": "girl",
+        "r": "man"
+      },
+      "start": {
+        "over": 1
+      },
+      "beats": [
+        {
+          "on": "let",
+          "do": "hush",
+          "key": true
+        },
+        {
+          "on": "finish",
+          "do": "smile",
+          "who": "sp"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "stop",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "cost",
+      "scene": "talkover",
+      "cast": {
+        "sp": "girl",
+        "l": "man",
+        "r": "woman"
+      },
+      "beats": [
+        {
+          "on": "talk",
+          "do": "talk_over",
+          "key": true
+        },
+        {
+          "on": "laughs",
+          "do": "forced_smile",
+          "who": "sp"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "talk",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "kidhome",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": {
+          "preset": "woman",
+          "mood": "tired"
+        }
+      },
+      "beats": [
+        {
+          "on": "hurt",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "trouble",
+          "do": "door_shut",
+          "key": true
+        }
+      ],
+      "palette": "ink",
+      "capY": 1560,
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "shield",
+      "cast": {
+        "me": "girl",
+        "other": "bob",
+        "f2": "man"
+      },
+      "start": {
+        "sup": 1
+      },
+      "beats": [
+        {
+          "on": "call",
+          "do": "darts_stick"
+        },
+        {
+          "on": "deal",
+          "do": "scar",
+          "who": "me",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "call",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "options": {
+        "night": true
+      },
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 0.25
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "courage",
+          "do": "light_bright",
+          "who": "me",
+          "key": true
+        },
+        {
+          "on": "giving",
+          "do": "thread_out"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "courage",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        11,
+        12
+      ],
+      "role": "warm",
+      "scene": "shield",
+      "transition": "sheet",
+      "transition_from": "bottom",
+      "cast": {
+        "me": "girl",
+        "other": "bob",
+        "f2": "man",
+        "f3": "woman"
+      },
+      "start": {
+        "sup": 1,
+        "stick": 3
+      },
+      "beats": [
+        {
+          "on": "still",
+          "do": "shield_both",
+          "key": true
+        },
+        {
+          "on": "welcome",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "found",
+          "do": "pop_in",
+          "who": "f2"
+        },
+        {
+          "on": "people",
+          "do": "pop_in",
+          "who": "f3"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "still",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        },
+        {
+          "on": "found",
+          "at": "scene",
+          "size": "wide",
+          "dur": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "title": "The Overthinker Who Learned to Switch Off",
+  "voice": "bf_emma",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "file:pixabay/sad-piano-rain.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Candara",
+  "series": "none",
+  "reveal": 5,
+  "hook_card": "SMART, NOT | *SERIOUS",
+  "hook_card_t": 1.3,
+  "cover": "Smart. And *Silly.",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "validation",
+    "calm_from": 8
+  },
+  "sources": [
+    "Topic from @psykeeu, 984K views, 30x median: switching intelligence off (https://www.instagram.com/reel/DgkH1ECBAYO/). Our own words; no lines copied.",
+    "competitor-intel/ 531-reel study (sheets/creator-funnels.xlsx)."
+  ],
+  "post": {
+    "caption": "Seeing everything doesn't mean you have to carry everything.\n\nWhat helps you switch your mind off?",
+    "hashtags": [
+      "empath",
+      "overthinking",
+      "hsp",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "TP19T",
+    "version": "trial",
+    "look": "lavender",
+    "source_reel": "DgkH1ECBAYO",
+    "batch": "TOP20_remakes 2026-12-20",
+    "series": "none (owner: no series for now)"
+  },
+  "lines": [
+    {
+      "text": "The smartest woman in the room is often the one acting silly.",
+      "caps": "THE SMARTEST WOMAN IN | THE ROOM IS OFTEN | THE ONE ACTING *SILLY.",
+      "speed": 0.95,
+      "gap": 0.4
+    },
+    {
+      "text": "She notices everything. Every tone, every pause, every shift.",
+      "caps": "SHE NOTICES EVERYTHING. | EVERY TONE, | EVERY PAUSE, | EVERY *SHIFT.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "And for years, she carried all of it everywhere.",
+      "caps": "AND FOR YEARS, | SHE CARRIED ALL OF | IT *EVERYWHERE.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "Into dinners, into friendships, into bed at night.",
+      "caps": "INTO DINNERS, | INTO FRIENDSHIPS, | INTO *BED AT NIGHT.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "Because a mind that never rests doesn't feel smart. It feels heavy.",
+      "caps": "BECAUSE A MIND THAT | NEVER RESTS DOESN'T FEEL | *SMART. IT FEELS HEAVY.",
+      "speed": 0.902,
+      "gap": 0.75
+    },
+    {
+      "text": "So one day she puts the analysis down.",
+      "caps": "SO ONE DAY SHE | PUTS THE *ANALYSIS DOWN.",
+      "speed": 0.855,
+      "gap": 0.45
+    },
+    {
+      "text": "She laughs at the dumb joke. She lets the moment be.",
+      "caps": "SHE LAUGHS AT THE | DUMB JOKE. | SHE LETS THE *MOMENT | BE.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "She still sees it all. She just doesn't carry it all.",
+      "caps": "SHE STILL SEES IT | ALL. SHE JUST DOESN'T | *CARRY IT ALL.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "Real intelligence knows when to switch off.",
+      "caps": "REAL INTELLIGENCE KNOWS WHEN | TO *SWITCH OFF.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "A mind that's always thinking is allowed to just play.",
+      "caps": "A MIND THAT'S ALWAYS | THINKING IS ALLOWED TO | JUST *PLAY.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

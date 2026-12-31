@@ -1,0 +1,116 @@
+{
+  "title": "Single, But Never Lonely",
+  "voice": "bf_isabella",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "file:pixabay/hopeful-warm.mp3",
+  "music_norm": "rms",
+  "music_db": -5,
+  "music_duck": 0.3,
+  "sfx_soft": true,
+  "caption_font": "Fraunces",
+  "series": "none",
+  "reveal": 6,
+  "hook_card": "THE SINGLE WOMAN | THEY *FEAR",
+  "hook_card_t": 1.3,
+  "cover": "The Single Woman They *Fear",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "pain",
+    "calm_from": 9
+  },
+  "sources": [
+    "Topic from @psykeeu, 1.7M views, 52x median: single but never lonely (https://www.instagram.com/reel/Dfq7EaWtp-b/). Our own words; no lines copied.",
+    "competitor-intel/ 531-reel study (sheets/creator-funnels.xlsx)."
+  ],
+  "post": {
+    "caption": "Alone and lonely are different words for a reason.\n\nWhat's your favourite thing to do completely alone?",
+    "hashtags": [
+      "empath",
+      "singlelife",
+      "selflove",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "TP11M",
+    "version": "main",
+    "look": "midnight",
+    "source_reel": "Dfq7EaWtp-b",
+    "batch": "TOP20_remakes 2026-12-20",
+    "series": "none (owner: no series for now)"
+  },
+  "lines": [
+    {
+      "text": "There's one kind of single woman that makes people in relationships nervous.",
+      "caps": "THERE'S ONE KIND OF | SINGLE WOMAN THAT MAKES | PEOPLE IN RELATIONSHIPS *NERVOUS.",
+      "speed": 1.0,
+      "gap": 0.4
+    },
+    {
+      "text": "She takes herself to dinner, and enjoys it.",
+      "caps": "SHE TAKES HERSELF TO | DINNER, AND *ENJOYS IT.",
+      "speed": 1.03,
+      "gap": 0.3
+    },
+    {
+      "text": "Her weekends aren't empty. They're just not shared with a partner.",
+      "caps": "HER WEEKENDS AREN'T EMPTY. | THEY'RE JUST NOT *SHARED | WITH A PARTNER.",
+      "speed": 1.03,
+      "gap": 0.3
+    },
+    {
+      "text": "She learned something most people never do.",
+      "caps": "SHE LEARNED SOMETHING MOST | PEOPLE NEVER *DO.",
+      "speed": 1.03,
+      "gap": 0.3
+    },
+    {
+      "text": "Being alone and feeling lonely are two different things.",
+      "caps": "BEING ALONE AND FEELING | LONELY ARE TWO DIFFERENT | *THINGS.",
+      "speed": 1.03,
+      "gap": 0.3
+    },
+    {
+      "text": "Psychologists often describe loneliness as feeling unseen, not as an empty chair.",
+      "caps": "PSYCHOLOGISTS OFTEN DESCRIBE LONELINESS | AS FEELING *UNSEEN, | NOT AS AN EMPTY | CHAIR.",
+      "speed": 0.95,
+      "gap": 0.75
+    },
+    {
+      "text": "Because she's close to her friends, her work, and herself.",
+      "caps": "BECAUSE SHE'S CLOSE TO | HER FRIENDS, | HER WORK, | AND *HERSELF.",
+      "speed": 0.9,
+      "gap": 0.45
+    },
+    {
+      "text": "So she doesn't need someone to complete her life. She'd choose them.",
+      "caps": "SO SHE DOESN'T NEED | SOMEONE TO COMPLETE HER | LIFE. SHE'D *CHOOSE THEM.",
+      "speed": 0.97,
+      "gap": 0.35
+    },
+    {
+      "text": "And someone who chooses is safer to love than someone who needs.",
+      "caps": "AND SOMEONE WHO CHOOSES | IS SAFER TO LOVE | THAN SOMEONE WHO *NEEDS.",
+      "speed": 0.97,
+      "gap": 0.35
+    },
+    {
+      "text": "Her peace isn't a waiting room. It's a home.",
+      "caps": "HER PEACE ISN'T A | WAITING ROOM. | IT'S A *HOME.",
+      "speed": 0.86,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "She isn't hiding sadness. She's full.",
+      "caps": "SHE ISN'T HIDING SADNESS. | SHE'S *FULL.",
+      "speed": 0.86,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

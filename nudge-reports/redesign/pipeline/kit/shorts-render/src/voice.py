@@ -1,0 +1,26 @@
+"""Short 5 script lines: id, exact script words (captions use these), respelling (unused), speed (unused).
+The voice is the owner's ElevenLabs take shorts/voice/05-polymarket.mp3; retime.py reads L from here."""
+L = [
+ ('a1', "Want to make an ad that doesn't look like an ad?", None, 1),
+ ('a2', "There are instructions.", None, 1),
+ ('a3', "They're in a lawsuit.", None, 1),
+ ('b1', "June 2026.", None, 1),
+ ('b2', "A consumer group sues the betting site Polymarket.", None, 1),
+ ('b3', "It claims people were paid a dollar per thousand views to post clips.", None, 1),
+ ('b4', "And it claims they got a guide.", None, 1),
+ ('c1', "Rule one.", None, 1),
+ ('c2', "Make a profile that feels, quote, \"authentic and trustworthy.\"", None, 1),
+ ('d1', "Rule two.", None, 1),
+ ('d2', "Warm it up for three days, so it looks like a normal person.", None, 1),
+ ('e1', "Rule three.", None, 1),
+ ('e2', "Quote.", None, 1),
+ ('e3', "\"Do NOT make the videos feel like ads or promotions.\"", None, 1),
+ ('f1', "Now, those are allegations.", None, 1),
+ ('f2', "Nothing's been proven in court.", None, 1),
+ ('f3', "Polymarket says it's auditing its promotional content.", None, 1),
+ ('g1', "But why would anyone bother with all that?", None, 1),
+ ('g2', "Because you've got a guard up for ads.", None, 1),
+ ('g3', "You don't have one for some random guy on your feed.", None, 1),
+ ('h1', "You skip ads.", None, 1),
+ ('h2', "Nobody skips a normal person.", None, 1),
+]

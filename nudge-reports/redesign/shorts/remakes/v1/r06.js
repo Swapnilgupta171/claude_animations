@@ -1,0 +1,12 @@
+REELDEF(W=>{const rocket=(t,s=1)=>at(0,0,s,0,()=>{for(const x of[-170,0,170])at(x,150+4*sin(t*3+x),[1.1,1.3],180,()=>flame(t));car({sport:1,fly:1})});
+const guard=()=>person({x:0,y:-60,s:1.1,legs:false,...FOLK[7],top:INK,topD:C.grey,mouth:'flat',lid:.4,brow:-1,armL:[-60,120,50,'none'],armR:[60,120,50,'none'],held:k=>k==='front'&&(box(-90,90,180,130,10,C.brown),R(-70,106,140,100,4,CR,6))});
+return[
+{at:'a',sheet:'s_night',hot:'flying car cannot buy.',hero:'cannot',src:'OCT 2026 REVEAL: TECHNOLOGY.ORG',lim:520,wy:-230,parts:[sti(0,360,'s05_1',380,{mv:t=>({y:16*sin(t*1.7)})})],sfx:[[.15,'whoosh-medium-soft',-11]]},
+{at:'b',sheet:'s_red',hot:'point',hero:'point',parts:[p(0,330,460,640,()=>nud('reveal',600))]},
+{at:'c',sheet:'s_kraft',hot:'rocket invite only. no price.',hero:'invite',src:'TECHNOLOGY.ORG, OCT 2026',lim:470,wy:-250,parts:[sti(-170,430,'s05_1',250,{mv:t=>({y:14*sin(t*1.8)})}),sti(290,320,'s05_3',620,{z:80}),p(-210,170,520,260,()=>at(0,10,.9,0,()=>rope(480)),{z:90})],sfx:[[W('c:7'),'impact-light-firm',-12]]},
+{at:'d',sheet:'s_sky',hot:'$250,000 reserve.',hero:'$250,000',src:'RESERVATION, NOT THE FULL PRICE',lim:470,wy:-250,parts:[sti(0,240,'s05_2',300,{}),p(90,560,620,240,()=>tag('$250,000',{w:600,h:210,f:C.red,c:CR}),{t:W('d:4'),r:-5,z:90})],sfx:[[W('d:4'),'money-coin-drop',-9]]},
+{at:'e',sheet:'s_burst2',hot:'drives? fifty thousand line.',hero:'fifty',src:'RESERVATION, NOT THE FULL PRICE',lim:470,wy:-250,parts:[sti(0,520,'s05_2',270,{}),sti(0,200,'s01_5',420,{t:W('e:6'),z:90})],sfx:[[W('e:6'),'impact-light-firm',-12]]},
+{at:'f',turn:1,sheet:'s_red',hot:'number own. fifty thousand spot line.',hero:'fifty',parts:[p(0,340,900,440,()=>tag('$50,000',{w:880,h:390}),{r:-3})],sfx:[[W('f:6'),'impact-medium-hard',-8]]},
+{at:'g',sheet:'s_skyb',hot:'next flies.',hero:'flies',parts:[p(-190,240,560,300,t=>{const k=1-.42*soft(t,W('g:4'),1.2);at(0,0,k,0,()=>tag('$50,000',{w:540,h:240}))},{live:1}),sti(110,540,'s05_1',330,{mv:t=>({y:260*(1-soft(t,W('g:4')-.1,1))+10*sin(t*2)}),t:W('g:3')})],sfx:[[W('g:4'),'riser-1s-soft',-13]]},
+{at:'h',sheet:'s_cream',hot:'smaller, right?',hero:'smaller',parts:[p(-130,330,430,620,()=>nud('skeptical',600)),p(270,300,280,150,()=>tag('$50,000',{w:260,h:120}),{r:-5})]},
+{at:'i',turn:1,sheet:'s_ink',hot:"rocket doesn't buyer. audience.",hero:'audience',parts:[sti(0,560,'s05_1',300,{mv:t=>({y:14*sin(t*1.8)})}),sti(0,190,'s05_4',430,{t:W('i:6'),z:90})],sfx:[[W('i:9')-.03,'impact-medium-hard',-7]]}]});

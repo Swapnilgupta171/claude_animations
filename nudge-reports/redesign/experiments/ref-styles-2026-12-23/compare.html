@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Original style and Style C, side by side</title><style>
+@font-face{font-family:Archivo;src:url(fonts/Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{background:#131314;color:#f2eadb;font:16px/1.4 Archivo,"Segoe UI",sans-serif;display:flex;flex-direction:column}
+#two{flex:1;min-height:0;display:flex;justify-content:center;align-items:center;gap:12px;padding:12px;container-type:size}
+figure{margin:0;width:min(calc(50cqw - 6px),calc((100cqh - 34px)*.5625))}figcaption{height:34px;font-weight:750;font-size:17px}
+.f{position:relative;aspect-ratio:9/16;background:#000;overflow:hidden;border-radius:6px}.f>*{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}#cover{background:none;cursor:pointer;padding:0}
+#bar{display:flex;gap:12px;align-items:center;padding:10px 14px;background:#1d1d1f}button.b{font:inherit;font-weight:700;color:#131314;background:#ffd43b;border:0;border-radius:6px;padding:9px 16px;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #4cbcfc;outline-offset:2px}input{flex:1;min-width:0;accent-color:#ffd43b}#tm{font-variant-numeric:tabular-nums;white-space:nowrap}
+</style></head><body><div id="two">
+<figure><figcaption>Original style</figcaption><div class="f"><video id="v" muted playsinline preload="auto"></video></div></figure>
+<figure><figcaption>Style C</figcaption><div class="f"><iframe id="c" title="Style C preview" src="style-c-comic-collage/preview.html?bare&lite" tabindex="-1"></iframe><button id="cover" type="button" aria-label="Play or pause" tabindex="-1"></button></div></figure></div>
+<div id="bar"><button class="b" id="pp" type="button" disabled>Loading</button><span id="tm">0.0 s</span><input id="sk" type="range" min="0" max="35.1" step="0.01" value="0" aria-label="Seek"></div>
+<script>
+// Style C is a cut-down, so the original skips the lines it leaves out: same words on both sides at every moment
+const v=document.getElementById('v'),f=document.getElementById('c'),$=i=>document.getElementById(i),src=t=>t<21.5333?t:t<28.9333?t+11.5:Math.min(47.6,t+14.7667);let a,w,k=0;
+const go=()=>{if(!a)return;if(a.paused){if(a.currentTime>35)jump(0);a.play()}else a.pause()},jump=t=>{w.__seek(t);v.currentTime=src(t);show()},show=()=>{$('sk').value=a.currentTime;$('tm').textContent=a.currentTime.toFixed(1)+' / 35.1 s'};
+(async()=>{v.src=URL.createObjectURL(await(await fetch('compare-original-small.mp4')).blob());
+ while(!(f.contentWindow.__ready&&f.contentWindow.audio&&v.readyState>1))await new Promise(r=>setTimeout(r,100));w=f.contentWindow;a=w.audio;
+ a.addEventListener('play',()=>{v.currentTime=src(a.currentTime);v.play();$('pp').textContent='Pause'});a.addEventListener('pause',()=>{v.pause();$('pp').textContent='Play'});
+ $('pp').disabled=false;$('pp').textContent='Play';jump(0);
+ (function loop(){if(!a.paused){const d=src(a.currentTime)-v.currentTime;if(Math.abs(d)>.25)v.currentTime=src(a.currentTime);else{const want=Math.abs(d)>.08?(d>0?1.06:.94):Math.abs(d)<.02?1:v.playbackRate;if(want!==v.playbackRate)v.playbackRate=want}if(++k%6===0)show()}requestAnimationFrame(loop)})();window.ready2=true})();
+$('pp').onclick=$('cover').onclick=v.onclick=go;$('sk').oninput=()=>jump(+$('sk').value);
+addEventListener('keydown',e=>{if(!a)return;if(e.code==='Space'&&e.target.id!=='pp'&&e.target.id!=='cover'){e.preventDefault();go()}if(e.target.id!=='sk'){if(e.code==='ArrowRight')jump(Math.min(35,a.currentTime+1));if(e.code==='ArrowLeft')jump(Math.max(0,a.currentTime-1))}});
+</script></body></html>

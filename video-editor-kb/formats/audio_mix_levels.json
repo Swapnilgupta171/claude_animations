@@ -1,0 +1,48 @@
+{
+  "_source": "Dan Mace 02:42:43-02:45:22 (Premiere Essential Sound)",
+  "priority": [
+    "vocals",
+    "music",
+    "sfx_ambience"
+  ],
+  "vocals": {
+    "essential_sound_type": "Dialogue",
+    "steps": [
+      "Enhance",
+      "Vocal Enhancer on",
+      "adjust gain"
+    ],
+    "level_db_range": [
+      -12,
+      -9
+    ],
+    "note": "should never peak",
+    "vocal_enhancer_type": "High Tone",
+    "creative_reverb": false
+  },
+  "music": {
+    "essential_sound_type": "Music",
+    "ducking": {
+      "enabled": true,
+      "preset": "Smooth Vocal Ducking",
+      "duck_against": "Dialogue",
+      "sensitivity": 4.0,
+      "duck_amount_db": -24
+    },
+    "clip_level_db": -20,
+    "raise_at": [
+      "crescendo",
+      "climax"
+    ],
+    "_note": "-20 dB from Whisper transcript (YouTube subs misheard -2); ducking values read off screen at 02:44:10"
+  },
+  "sfx_ambience": {
+    "role": "support only",
+    "raise_at": [
+      "time-lapses",
+      "day-to-day transitions",
+      "big reveals (impact hit)"
+    ]
+  },
+  "monitoring": "wired headphones (no Bluetooth lag)"
+}

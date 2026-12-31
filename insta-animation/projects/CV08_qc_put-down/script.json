@@ -1,0 +1,53 @@
+{
+  "title": "What Am I Allowed to Put Down?",
+  "pillar": "lab",
+  "series": "qc",
+  "engine": "canvas",
+  "trial": "canvas-2026-12-20",
+  "status": "APPROVED by owner 2026-12-20",
+  "format": "carousel 6 x 1080x1350, not a reel",
+  "sources": [
+    "banks/questions.md Q61, Q65, Q69, Q74 (with yourself). No claims."
+  ],
+  "slides": [
+    {
+      "n": 1,
+      "role": "cover",
+      "text": "For the nights you feel *empty | and can't say why"
+    },
+    {
+      "n": 2,
+      "role": "question",
+      "text": "What do I need right now | that I'm not giving *myself?"
+    },
+    {
+      "n": 3,
+      "role": "question",
+      "text": "What am I *tired | of explaining?"
+    },
+    {
+      "n": 4,
+      "role": "question",
+      "text": "What am I pretending | not to *know?"
+    },
+    {
+      "n": 5,
+      "role": "question",
+      "text": "What am I *allowed | to put down tonight?"
+    },
+    {
+      "n": 6,
+      "role": "save",
+      "text": "Save this. | Send it to the one | who needs it.",
+      "mark": "FELT SENSE"
+    }
+  ],
+  "post": {
+    "caption": "Four quiet questions for tonight.\n\nSave this. Send it to the one who needs it.",
+    "hashtags": [
+      "selfcare",
+      "empath",
+      "feltsense"
+    ]
+  }
+}

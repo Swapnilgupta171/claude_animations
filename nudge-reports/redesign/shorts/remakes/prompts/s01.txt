@@ -1,0 +1,3 @@
+Generate ONE image, landscape 3:2 (1536x1024), sheet of exactly 6 objects, 3 columns x 2 rows:
+row 1: (1) a chubby pizza cook in white chef hat and red apron, waist up, front view, happy, both arms raised holding a pizza; (2) a calm fancy pizza cook with a curled moustache, black apron, waist up, arms folded, smiling; (3) a whole round pepperoni pizza seen from above.
+row 2: (4) a small market pizza stand with red-and-white striped awning, empty counter, front view; (5) a small elegant pizza stand with a dark navy awning, brick oven glowing behind, empty counter, front view; (6) a stack of six closed cardboard pizza boxes.

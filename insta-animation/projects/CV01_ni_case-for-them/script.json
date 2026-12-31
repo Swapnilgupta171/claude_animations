@@ -1,0 +1,114 @@
+{
+  "voice": "af_heart",
+  "speed": 0.95,
+  "lead": 0.15,
+  "gap": 0.45,
+  "music": "sad",
+  "music_db": -17,
+  "music_duck": 0.45,
+  "script_method": "flip",
+  "engine": "canvas",
+  "trial": "canvas-2026-12-20",
+  "status": "APPROVED by owner 2026-12-20",
+  "title": "The Case for Them",
+  "pillar": "name_it",
+  "series": "ni",
+  "outro": 3.0,
+  "reveal": 6,
+  "hook_card": "THE TOO-*UNDERSTANDING | WOMAN",
+  "hook_card_t": 1.5,
+  "tag": {
+    "number": "#01",
+    "name": "THE CASE FOR THEM",
+    "chip": "OUR NAME FOR IT"
+  },
+  "end_sound": true,
+  "viewer_state": "Late evening. She has just defended someone who hurt her, again, and feels foolish for it.",
+  "sources": [
+    "OUR NAME FOR IT (banks/names.md O3). No science claimed on screen. Theme proof: RT-01 'intellectual empath', 35.6K likes (competitor-intel/RECREATE-TOPICS.md)."
+  ],
+  "lines": [
+    {
+      "text": "People call her too understanding, because she always finds the reason they hurt her.",
+      "caps": "PEOPLE CALL HER TOO | *UNDERSTANDING, BECAUSE SHE ALWAYS | FINDS THE REASON THEY | HURT HER.",
+      "speed": 1.0,
+      "gap": 0.5
+    },
+    {
+      "text": "Someone snaps at her, and before her own hurt arrives, she's explaining them.",
+      "caps": "SOMEONE SNAPS AT HER, | AND BEFORE HER OWN | HURT ARRIVES, | SHE'S *EXPLAINING THEM.",
+      "speed": 1.0,
+      "gap": 0.45
+    },
+    {
+      "text": "He was tired. She had a hard week. His dad was the same.",
+      "caps": "HE WAS *TIRED. | SHE HAD A HARD | WEEK. HIS DAD WAS | THE SAME.",
+      "speed": 1.05,
+      "gap": 0.5
+    },
+    {
+      "text": "She isn't naive. Most people get this part wrong.",
+      "caps": "SHE ISN'T *NAIVE. | MOST PEOPLE GET THIS | PART WRONG.",
+      "speed": 0.92,
+      "gap": 0.5
+    },
+    {
+      "text": "She's building a careful case for them, the way a lawyer would.",
+      "caps": "SHE'S BUILDING A CAREFUL | *CASE FOR THEM, | THE WAY A LAWYER | WOULD.",
+      "speed": 0.92,
+      "gap": 0.45
+    },
+    {
+      "text": "Every reason is fair. Every reason is kind.",
+      "caps": "EVERY REASON IS *FAIR. | EVERY REASON IS KIND.",
+      "speed": 0.95,
+      "gap": 0.8
+    },
+    {
+      "text": "Because if she can explain it, it hurts a little less.",
+      "caps": "BECAUSE IF SHE CAN | *EXPLAIN IT, | IT HURTS A LITTLE | LESS.",
+      "speed": 0.88,
+      "gap": 0.6
+    },
+    {
+      "text": "So you write their defence, line by line, while your own feelings wait outside.",
+      "caps": "SO YOU WRITE THEIR | *DEFENCE, LINE BY LINE, | WHILE YOUR OWN FEELINGS | WAIT OUTSIDE.",
+      "speed": 0.92,
+      "gap": 0.5
+    },
+    {
+      "text": "But nobody ever builds the case for you.",
+      "caps": "BUT NOBODY EVER BUILDS | THE CASE FOR *YOU.",
+      "speed": 0.9,
+      "gap": 0.6
+    },
+    {
+      "text": "Your understanding was never the problem.",
+      "caps": "YOUR *UNDERSTANDING WAS NEVER | THE PROBLEM.",
+      "speed": 0.88,
+      "gap": 0.6
+    },
+    {
+      "text": "You can understand why they did it, and still decide it wasn't okay.",
+      "caps": "YOU CAN *UNDERSTAND WHY | THEY DID IT, | AND STILL DECIDE IT | WASN'T *OKAY.",
+      "speed": 0.86,
+      "gap": 0.7,
+      "vol": 0.9
+    },
+    {
+      "text": "If you always build the case for them, you're not alone here.",
+      "caps": "IF YOU ALWAYS BUILD | THE CASE FOR THEM, | YOU'RE NOT *ALONE HERE.",
+      "speed": 0.85,
+      "gap": 0.8,
+      "vol": 0.9
+    }
+  ],
+  "post": {
+    "caption": "She isn't naive. She's just very good at building the case for them.\n\nWho do you always find the reason for? Save this for the next time.",
+    "hashtags": [
+      "empath",
+      "peoplepleaser",
+      "feltsense"
+    ]
+  }
+}

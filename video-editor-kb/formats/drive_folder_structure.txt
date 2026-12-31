@@ -1,0 +1,32 @@
+# Drive folder structure — EXACT names as shown on screen (01:15:50), Nepal drive. Same on all 3 drives.
+# What he says in the voiceover (01:11:00-01:15:37) is noted after each "#".
+NEPAL/
+├── 1_FOOTAGE/            # Archival (from the organisation), <Name>_Images_CutTo, Day_01..Day_05, Freelancer, iPhone
+├── 2_MUSIC/              # full mixes + stems; <Project>_Tracks_Raw (ideas) -> <Project> Tracks STEMS V1, V2, V3...
+├── 3_SOUND/
+│   ├── FROM SHOOT/       # lav recordings per day
+│   └── SFX/
+│       ├── Cymbal Crashes/
+│       ├── Down Risers-Booms/
+│       ├── Impacts/
+│       ├── Risers/
+│       ├── Slowmotion/
+│       ├── Timelapses/
+│       └── Transitions/
+├── 4_ADDITIONALS/        # anything sourced during the edit, one sub-folder per date
+├── 5_EXPORTS/            # review exports (brand, exec, talent) — never the drive root
+├── 6_ANIMATION/          # delivered 4K animations with alpha
+├── 7_GFX/
+├── 8_SOUND MIX/
+├── 9_PICKUPS/
+├── 10_STOCK OFFLINE/
+├── 11_STOCK ONLINE/
+├── 12_EDIT LOGS/
+├── 13_FINAL SOUND MIX/
+├── 14_FINAL GRADE/
+├── 15_FINAL EXPORTS/     # 4K FOR YOUTUBE/ + 4K NO SUBTITLES/
+├── 16_LOCAL PROJECTS/
+├── 17_PHOTOS/
+├── 18_ABOUT THE PROJECT/
+└── 19_VERTICALS ALL/
+# The voiceover also names a Music_Diegetic folder (location instruments) inside the music area.

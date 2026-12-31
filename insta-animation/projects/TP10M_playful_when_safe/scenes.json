@@ -1,0 +1,145 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "slate",
+  "warm_turn": {
+    "from_line": 8,
+    "to": "amber",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "cafe",
+      "cast": {
+        "me": "woman",
+        "other": "woman"
+      },
+      "beats": [
+        {
+          "on": "quiet",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "circle",
+      "cast": {
+        "me": "woman",
+        "f1": "woman",
+        "f3": "man",
+        "f4": "bob"
+      },
+      "beats": [
+        {
+          "on": "watches",
+          "do": "look_up",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "kidhome",
+      "cast": {
+        "me": "child",
+        "other": "bearded"
+      },
+      "beats": [
+        {
+          "on": "moods",
+          "do": "stone_add",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "bench",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "calm",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "role": "cost",
+      "scene": "umbrella",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "earn",
+          "do": "shelter_both",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "personality",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "laughs",
+          "do": "light_bright"
+        },
+        {
+          "on": "home",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

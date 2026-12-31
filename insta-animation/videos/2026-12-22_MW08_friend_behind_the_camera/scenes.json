@@ -1,0 +1,368 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "lavender",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "groupshot",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "f1": {
+          "preset": "man",
+          "mood": "happy"
+        },
+        "f2": {
+          "preset": "woman",
+          "mood": "happy"
+        },
+        "f3": {
+          "preset": "bearded",
+          "mood": "happy"
+        }
+      },
+      "beats": [
+        {
+          "on": "taking",
+          "do": "shutter",
+          "key": true
+        },
+        {
+          "on": "photos",
+          "do": "smile",
+          "who": "f2"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "photos",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "groupshot",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "f1": {
+          "preset": "man",
+          "mood": "happy"
+        },
+        "f2": {
+          "preset": "woman",
+          "mood": "happy"
+        },
+        "f3": {
+          "preset": "bearded",
+          "mood": "happy"
+        }
+      },
+      "beats": [
+        {
+          "on": "closer",
+          "do": "closer"
+        },
+        {
+          "on": "more",
+          "do": "shutter",
+          "key": true
+        },
+        {
+          "on": "nobody",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "mid"
+        },
+        {
+          "on": "nobody",
+          "at": "scene",
+          "size": "wide",
+          "dur": 3
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "photos",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "checks",
+          "do": "eyes_check"
+        },
+        {
+          "on": "sends",
+          "do": "send_all",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "checks",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "people": [
+          "man",
+          "woman",
+          "bearded"
+        ]
+      }
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "fact",
+      "scene": "bed",
+      "cast": {
+        "me": {
+          "preset": "bob"
+        }
+      },
+      "beats": [
+        {
+          "on": "best",
+          "do": "look_up",
+          "who": "me"
+        },
+        {
+          "on": "proof",
+          "do": "gap_show",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "proof",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "above": "photos",
+        "people": [
+          "man",
+          "woman",
+          "bearded"
+        ]
+      }
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark",
+          "start": {
+            "light": 0.3
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "small",
+          "do": "look_down",
+          "who": "me",
+          "key": true
+        },
+        {
+          "on": "always",
+          "do": "look_up",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "small",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "night": true
+      }
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "help",
+      "scene": "photos",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "missing",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "why",
+          "do": "gap_fill",
+          "key": true
+        },
+        {
+          "on": "smiling",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "never",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "gap": 1
+      },
+      "options": {
+        "people": [
+          "man",
+          "woman",
+          "bearded"
+        ]
+      }
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "warm",
+      "scene": "groupshot",
+      "cast": {
+        "me": {
+          "preset": "bob",
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "f1": {
+          "preset": "man",
+          "mood": "happy"
+        },
+        "f2": {
+          "preset": "woman",
+          "mood": "happy"
+        },
+        "f3": {
+          "preset": "bearded",
+          "mood": "happy"
+        }
+      },
+      "beats": [
+        {
+          "on": "welcome",
+          "do": "shutter",
+          "key": true
+        },
+        {
+          "on": "found",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "people",
+          "do": "light_bright",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "found",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "turned": true
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

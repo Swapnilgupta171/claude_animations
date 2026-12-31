@@ -1,0 +1,23 @@
+// 14 The moon billboard (SCRIPTS-batch2.md). A player from behind, no likeness, no team, no logo.
+REELDEF(W=>{const S='LOS ANGELES, NOV 2025';
+const night=(t,k,o={})=>{const q=R(-440,-390,880,780,10,C.night,12);clip(q,()=>{dots(-440,-390,880,780,20,'rgba(80,130,220,.25)',(u,v)=>v);for(let i=0;i<22;i++)E(-420+rnd(i)*840,-370+rnd(i+40)*380,3+rnd(i+9)*4,3+rnd(i+9)*4,CR,0);
+ at(o.mx??96,lerp(330,-262,k),1,0,()=>moon(86));R(-440,300,880,110,0,'#0E1A2B',0);for(let i=0;i<9;i++)R(-440+i*104,230-rnd(i+3)*110,92,300,0,'#16263d',0);
+ at(0,110,1,0,()=>{bill(620,330,C.yellow,()=>{dots(-310,-165,620,330,18,C.yellowD,(u,v)=>v)});});at(o.px??0,12,1,0,()=>art('s13_3',470))})};
+const crowdT='s05_4';
+return[
+{at:'a',sheet:'s_sky',hot:'billboard three nights.',hero:'three',src:S,parts:[p(0,350,920,800,()=>night(0,1)),p(300,30,360,150,()=>sign('3 NIGHTS',340,120,{f:C.red}),{t:W('a:5')-.05,z:92,r:4})],sfx:[[W('a:5'),'impact-light-firm',-11]]},
+{at:'b',sheet:'s_burst2',hot:'steph curry, los angeles, arm up.',hero:'curry',src:S,lim:520,wy:-240,parts:[p(0,350,880,640,()=>at(0,60,1.2,0,()=>{bill(680,380,C.yellow,()=>dots(-340,-190,680,380,18,C.yellowD,(u,v)=>v));at(0,-80,1,0,()=>art('s13_3',500))}))]},
+{at:'c',sheet:'s_ink',hot:'moon up, hand.',hero:'moon',src:S,parts:[p(0,350,920,800,t=>night(t,go(t,W('c:2')-.2,W('c:8')-W('c:2')+.4)),{live:1})],sfx:[[W('c:2'),'shimmer-medium-bright',-11]]},
+{at:'c:9',sheet:'s_red',hot:"shooting moon.",hero:'shooting',src:S,parts:[p(0,340,560,860,()=>{at(0,140,1,0,()=>art('s13_3',580));}),p(110,600,280,280,()=>moon(115),{z:80,mv:t=>({y:60*soft(t,W('c:12')-.1,.7),x:0})})],sfx:[[W('c:12'),'pop-medium-in',-10]]},
+{at:'d',sheet:'s_burst',hot:'luckiest ad ever',hero:'luckiest',parts:[sti(0,320,'s05_5',680)]},
+{at:'e',turn:1,sheet:'s_night',hot:"wasn't luck.",hero:"wasn't",src:'HEAVY, 2025',parts:[p(-130,310,480,660,()=>nud('reveal',620)),p(260,560,380,200,()=>stamp('LUCK',340,170),{z:80,r:6}),p(260,560,420,220,()=>{for(const[w,c]of[[50,INK],[30,C.red]])L('M-180,70 L180,-70',w,c)},{b:0,z:84,t:W('e:1')})],sfx:[[W('e:1'),'impact-light-firm',-10]]},
+{at:'e:3',sheet:'s_sky',hot:'astrophysicist work out moon',hero:'astrophysicist',src:'HEAVY, 2025',lim:520,wy:-240,parts:[sti(-110,290,'s13_4',560),p(280,580,460,340,t=>{const k=go(t,W('e:7'),2);ctx.save();ctx.setLineDash([16,14]);L('M-190,110 Q-60,-150 170,-100',7,INK);ctx.restore();const x=lerp(lerp(-190,-60,k),lerp(-60,170,k),k),y=lerp(lerp(110,-150,k),lerp(-150,-100,k),k);at(x,y,1,0,()=>moon(52))},{live:1,b:0,z:85})],sfx:[[W('e:7'),'data-countup-medium',-14]]},
+{at:'f',sheet:'s_kraft',hot:'sell book.',hero:'book',src:S,parts:[p(60,330,480,580,()=>book('SHOT|READY','THE BOOK'),{r:5}),p(-320,170,320,430,()=>nud('surprised',410),{z:90})],sfx:[[W('f:5')-.03,'impact-light-firm',-10]]},
+{at:'g',turn:1,sheet:'s_cream',hot:'people stopped.',hero:'stopped',parts:[sti(0,320,'s13_5',760)],sfx:[[W('g:7'),'foley-card-touch',-12]]},
+{at:'g:8',sheet:'s_sky',hot:'took phones.',hero:'phones',parts:[p(0,650,240,240,()=>moon(100),{z:20}),sti(0,300,'s05_4',520,{z:60})],sfx:[[W('g:12'),'mechanical-switch-heavy',-12],[W('g:12')+.25,'mechanical-switch-heavy',-14]]},
+{at:'h',sheet:'s_red',hot:'last photo billboard?',hero:'when',parts:[p(60,440,780,560,()=>at(0,0,.95,0,()=>bill(700,330,C.sky,()=>{fit('MATTRESS',0,-60,120,600,CR,{lw:14});text('SALE!',0,70,130,C.yellow,{lw:14})}))),sti(-250,180,'s13_6',560,{z:80})]},
+{at:'i',turn:1,sheet:'s_night',hot:"tomorrow gone.",hero:'gone',parts:[p(0,350,920,800,t=>night(t,1-go(t,W('i:4')-.1,1.3)),{live:1})],sfx:[[W('i:4'),'faller-1s-soft',-11]]},
+{at:'j',sheet:'s_kraft',hot:"always there, later.",hero:'later',lim:520,wy:-240,parts:[p(0,340,620,680,()=>{box(-290,-320,580,640,10,CR);text('TO DO',0,-240,96,C.red);['MUSEUM','THE LAKE','CALL MOM'].forEach((s,i)=>{R(-240,-140+i*150-34,68,68,10,null,8);text(s,-140,-140+i*150+2,64,INK,{align:'left'});text('LATER',220,-140+i*150+56,40,C.red,{align:'right'})})},{r:-3})]},
+{at:'j:9',sheet:'s_ink',hot:'later never.',hero:'never',parts:[p(0,540,560,230,()=>sign('LATER',540,210,{f:C.sky,c:INK})),p(0,410,120,110,()=>{for(const y of[-20,20])box(-46,y-11,92,22,4,CR,7)},{b:0,z:80}),p(0,260,560,230,()=>sign('NEVER',540,210,{f:C.red}),{t:W('j:12')-.05,z:90})],sfx:[[W('j:12'),'impact-medium-hard',-9]]},
+{at:'k',sheet:'s_night',hot:"didn't move moon.",hero:"didn't",parts:[p(190,520,420,420,()=>moon(190)),p(-240,230,380,520,()=>nud('confused',480,1),{z:80}),p(-20,440,360,220,()=>{L('M-150,70 Q-20,60 140,-40',22);L('M-150,70 Q-20,60 140,-40',10,C.yellow)},{b:0,z:85})]},
+{at:'l',turn:1,sheet:'s_burst2',hot:'knew where stand.',hero:'where',src:S,parts:[p(0,350,920,800,()=>night(0,1))],sfx:[[W('l:3')-.03,'impact-medium-firm',-8]]}]});

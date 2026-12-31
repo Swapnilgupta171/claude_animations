@@ -1,0 +1,5 @@
+file 'D:/cluade-animations/insta-animation/projects/2026-12-20_cv05-it-can-wait/renders/parts/part00.mp4'
+file 'D:/cluade-animations/insta-animation/projects/2026-12-20_cv05-it-can-wait/renders/parts/part01.mp4'
+file 'D:/cluade-animations/insta-animation/projects/2026-12-20_cv05-it-can-wait/renders/parts/part02.mp4'
+file 'D:/cluade-animations/insta-animation/projects/2026-12-20_cv05-it-can-wait/renders/parts/part03.mp4'
+file 'D:/cluade-animations/insta-animation/projects/2026-12-20_cv05-it-can-wait/renders/parts/part04.mp4'

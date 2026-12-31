@@ -7,6 +7,47 @@ Add one entry for every change to how reels are written, drawn, voiced, posted o
 
 ---
 
+## 2026-12-20 · 30-day trial: canvas source replaces engine-lab for new reels
+*Why:* The owner chose the updated Codex design set, with Wren, connected arm joints, camera direction, Dim/Tight/Glow and the Door/Sort cards. It is used for the next 30 days.
+
+*What changed:*
+- Every new reel is built in a private copy of `Direction\08-Canvas-source.zip`, one folder per reel under `D:\Felt-Sense-Designs\Batches\YYYY-MM-DD\Rnn\`.
+- Opus plans the day and Sonnet builds each reel (prompts are in `Production\Prompts.md`).
+- The owner's three end melodies were added to `felt-sense-growth/end-sound/melodies-2026-12-20/`. The owner picked **Refined Piano Hall** as the locked end sound. It is always loaded from `end-sound/felt-sense-end.wav`, and the G2 placeholder is retired.
+- Script method (verdict flip), the series and locked decisions are unchanged.
+- Week-1 scripts, one per series, are in `insta-animation/projects/CV01`–`CV08` (ni, qa, st, sc, dt, sr, ty, qc carousel). Each carries `pillar`, `series`, `engine: canvas` and `trial`. The owner approved all eight on 2026-12-20. Name It #01 is now taken by The Case for Them.
+- Content OS Insights has a new **By lab and series** section. It shows each lab (Name It, The Door, Sort, Lab pilots) with its series under it, each checked against its own target from SERIES.md, and the reels made before the labs for comparison.
+
+*Kept:* engine-lab and studio are untouched and are used for revivals. The library is read-only.
+
+*Where:* `felt-sense-growth/decisions.md` (Production engine and End sound rows), `insta-animation/AGENTS.md` banner, and `D:\Felt-Sense-Designs\2026-12-19\outputs\Production\`.
+
+*Judge it:* on 2027-01-19, compare the trial reels with the engine-lab reels in Content OS Insights (skip, average watch, shares and saves per 1,000 views) and decide whether to keep the canvas source.
+
+## 2026-12-19 · Script method switched: open-loop → verdict flip
+*Why:*
+- The open-loop reels (29 Nov–18 Dec, 36 reels) did worse than the classic ones (13–28 Nov, 34 reels) on every number: typical views 1,633 vs 2,507, skip 44.8 % vs 41.9 %, average watch 10.4 s vs 11.9 s, shares per 1,000 views 3.9 vs 5.1, saves per 1,000 views 10.3 vs 13.0.
+- A study of 531 competitor reels found that openings about another person beat 3x twice as often as openings that speak to "you".
+- The winners turn the verdict early instead of holding it back.
+- Our own 225K reel already had this shape.
+
+*What changed:*
+- Line 0 names a person in the third person, plus the thing she is judged for.
+- The verdict turns in the first ~40 % of the lines: "not because X, because Y".
+- The middle gives proof: three short parallel lines and tiny moments, then the hidden why.
+- The script turns to "you" only in the second half. `reveal` sits at 40–75 % of the lines.
+- It closes on a quotable line with two mirrored halves, then the calm "seen" line.
+- No orders, lectures, accusing the viewer, or series labels. Claims are worded as "psychologists think…".
+
+*Kept:* viewer state first, highlights and voice rules, the silence and riser before the reveal, the calm ending.
+
+*Where:*
+- New rules, with the history and a progress table: `insta-animation/SCRIPT-RULES.md`.
+- Old rules: `insta-animation/archive/SCRIPT-RULES.open-loop_2026-11-29_to_2026-12-18.md`.
+- Checker: `lint_flip` in `engine-lab/tools/lint.py`, used when `"script_method": "flip"`; `new.py` defaults to flip. Backups are `*.backup-2026-12-19.py`.
+
+*Judge it:* after ~10 flip trial reels, in Content OS Insights → Script method. Flip must reach skip under 40 % and shares over 5 per 1,000 views. PK01–08 were written before the switch, so they count as open_loop.
+
 ## 2026-12-13 · Every trial reel unique from the first frame
 *Why:* Instagram refused to share a trial reel because it had "already been shared". The three "texting first" versions differed only in their first two lines; everything else (pictures, voice, music) was identical.
 - **Rule:** versions of one script must not look or sound alike. Each one gets its own opening scene, palette, voice (or the same voice at a clearly different pace), music, caption font, finish look and middle pictures. The words may stay the same.

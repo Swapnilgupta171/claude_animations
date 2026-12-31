@@ -1,0 +1,273 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "lavender",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "person",
+          "do": "notify",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "2:07",
+          "from": "AM · ",
+          "in": [
+            "",
+            ""
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "are you awake"
+        },
+        "dark": true
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "person",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "phone",
+          "do": "phone_flip",
+          "key": true
+        }
+      ],
+      "options": {
+        "dark": true
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "thoughts",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "bubble",
+          "on": "thoughts",
+          "label": "IT'S NOTHING"
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "inner_window",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "people",
+          "do": "open"
+        },
+        {
+          "on": "body",
+          "do": "thread_tangle",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "pinboard",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "research",
+          "do": "pin"
+        },
+        {
+          "on": "brain",
+          "do": "pin2"
+        },
+        {
+          "on": "pain",
+          "do": "connect",
+          "key": true
+        }
+      ],
+      "options": {
+        "cards": [
+          "crack",
+          "cloud",
+          "face",
+          "clock"
+        ]
+      }
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "memory",
+      "cast": {
+        "me": "child",
+        "other": "woman"
+      },
+      "beats": [
+        {
+          "on": "safety",
+          "do": "thread_draw",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "hurt",
+          "do": "tear",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "wide",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "weakness",
+          "do": "look_up",
+          "key": true
+        }
+      ],
+      "options": {
+        "frost": true
+      }
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "stream",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "quiet",
+          "do": "dawn",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "whole",
+          "do": "reflect_glow",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "gentle",
+          "do": "light_bright"
+        },
+        {
+          "on": "tonight",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

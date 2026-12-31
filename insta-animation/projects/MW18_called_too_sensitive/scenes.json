@@ -1,0 +1,407 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "slate",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "familycloud",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "f1": "woman",
+        "f2": "man",
+        "f3": "bearded"
+      },
+      "beats": [
+        {
+          "on": "someone",
+          "do": "look_up",
+          "who": "me",
+          "key": true
+        },
+        {
+          "on": "called",
+          "do": "laugh",
+          "who": "f2"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "someone",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "couch",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": "man",
+        "f2": "elder"
+      },
+      "beats": [
+        {
+          "on": "cried",
+          "do": "tear",
+          "who": "me",
+          "key": true
+        },
+        {
+          "on": "Dad",
+          "do": "look_down",
+          "who": "other"
+        },
+        {
+          "on": "dramatic",
+          "do": "laugh",
+          "who": "f2"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "cried",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "tv": true
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "help",
+      "scene": "barometer",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "admitting",
+          "do": "look_up",
+          "who": "me"
+        },
+        {
+          "on": "noticed",
+          "do": "needle_storm",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "noticed",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "cost",
+      "scene": "familycloud",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "f1": "woman",
+        "f2": "man",
+        "f3": "bearded"
+      },
+      "beats": [
+        {
+          "on": "laughed",
+          "do": "cloud_grow",
+          "key": true
+        },
+        {
+          "on": "everyone",
+          "do": "laugh",
+          "who": "f2"
+        },
+        {
+          "on": "easier",
+          "do": "laugh",
+          "who": "f3"
+        },
+        {
+          "on": "looking",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "easier",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "cloudcoat",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "learned",
+          "do": "tuck_cloud",
+          "key": true
+        },
+        {
+          "on": "accurate",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "sorry",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "cloudcoat",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        }
+      },
+      "beats": [
+        {
+          "on": "silly",
+          "do": "forced_smile",
+          "who": "me",
+          "key": true
+        },
+        {
+          "on": "stupid",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "Ignore",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "ctuck": 1
+      }
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "cast": {
+        "me": {
+          "preset": "girl",
+          "start": {
+            "light": 0.3
+          }
+        }
+      },
+      "beats": [
+        {
+          "on": "then",
+          "do": "look_up",
+          "who": "me"
+        },
+        {
+          "on": "now",
+          "do": "light_bright",
+          "who": "me",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "help",
+      "scene": "barometer",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        }
+      },
+      "beats": [
+        {
+          "on": "early",
+          "do": "needle_gold",
+          "key": true
+        },
+        {
+          "on": "alone",
+          "do": "light_bright",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "never",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "needle": 1
+      }
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "warm",
+      "scene": "familycloud",
+      "cast": {
+        "me": {
+          "preset": "girl"
+        },
+        "f1": "bob",
+        "f2": "man",
+        "f3": "woman"
+      },
+      "beats": [
+        {
+          "on": "welcome",
+          "do": "look_up_all",
+          "key": true
+        },
+        {
+          "on": "found",
+          "do": "smile",
+          "who": "me"
+        },
+        {
+          "on": "people",
+          "do": "smile",
+          "who": "f1"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "found",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "size": 1,
+        "toward": true
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

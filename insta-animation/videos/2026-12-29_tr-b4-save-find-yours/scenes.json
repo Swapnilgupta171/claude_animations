@@ -1,0 +1,181 @@
+{
+ "style": "canvas",
+ "palette": "plum",
+ "shots": [
+  {
+   "scene": "TR-PROOF",
+   "lines": [
+    0,
+    1
+   ],
+   "transition": "cut",
+   "options": {
+    "image": "proof",
+    "cameraStart": [
+     1,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1.07,
+     540,
+     930
+    ],
+    "palette": "ink"
+   },
+   "palette": "ink"
+  },
+  {
+   "scene": "C08",
+   "lines": [
+    2
+   ],
+   "transition": "cut",
+   "options": {},
+   "palette": "plum"
+  },
+  {
+   "scene": "TR-DOOR",
+   "lines": [
+    3
+   ],
+   "transition": "cut",
+   "options": {
+    "mode": "open",
+    "cameraStart": [
+     1,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1.07,
+     540,
+     930
+    ],
+    "palette": "teal"
+   },
+   "palette": "teal"
+  },
+  {
+   "scene": "H41",
+   "lines": [
+    4,
+    5
+   ],
+   "transition": "cut",
+   "options": {
+    "cameraStart": [
+     1,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1.34,
+     520,
+     1000
+    ]
+   }
+  },
+  {
+   "scene": "TR-YEAR",
+   "lines": [
+    6
+   ],
+   "transition": "cut",
+   "options": {
+    "mode": "calendar",
+    "cameraStart": [
+     1,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1.24,
+     540,
+     900
+    ],
+    "palette": "dusk"
+   },
+   "palette": "dusk"
+  },
+  {
+   "scene": "TR-YEAR",
+   "lines": [
+    7
+   ],
+   "transition": "cut",
+   "options": {
+    "mode": "start",
+    "cameraStart": [
+     1,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1.07,
+     540,
+     930
+    ],
+    "palette": "olive"
+   },
+   "palette": "olive"
+  },
+  {
+   "scene": "C13",
+   "lines": [
+    8
+   ],
+   "transition": "cut",
+   "options": {
+    "star": "dim"
+   },
+   "palette": "ink"
+  },
+  {
+   "scene": "H43",
+   "lines": [
+    9
+   ],
+   "transition": "cut",
+   "options": {},
+   "palette": "dusk"
+  },
+  {
+   "scene": "TR-DOOR",
+   "lines": [
+    10
+   ],
+   "transition": "cut",
+   "options": {
+    "mode": "fit",
+    "cameraStart": [
+     1,
+     540,
+     960
+    ],
+    "cameraEnd": [
+     1,
+     540,
+     960
+    ],
+    "palette": "amber"
+   },
+   "palette": "amber"
+  },
+  {
+   "scene": "C06",
+   "lines": [
+    11,
+    12
+   ],
+   "transition": "soft",
+   "options": {
+    "star": "glow"
+   },
+   "palette": "amber"
+  }
+ ],
+ "images": {
+  "proof": "/img/proof.png"
+ }
+}

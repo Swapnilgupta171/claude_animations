@@ -20,9 +20,11 @@ def tx(video, out):
 
 for h in sys.argv[1:]:
     grid = json.load(open(os.path.join(R, h, 'grid.json')))
+    rev = bool(os.environ.get('REV'))  # REV=1: second worker, walks the grid from the end so it never races the first
+    if rev: grid = grid[::-1]
     td, top = os.path.join(R, h, 'tx'), os.path.join(R, h, 'top')
     os.makedirs(td, exist_ok=True)
-    tmp = os.path.join(R, h, '_tmp'); os.makedirs(tmp, exist_ok=True)
+    tmp = os.path.join(R, h, '_tmp_rev' if rev else '_tmp'); os.makedirs(tmp, exist_ok=True)
     retries, fails, done = 0, 0, 0
     ydl = yt_dlp.YoutubeDL({'quiet': True, 'no_warnings': True, 'outtmpl': os.path.join(tmp, '%(id)s.%(ext)s'), 'format': 'mp4/best'})
     i = 0

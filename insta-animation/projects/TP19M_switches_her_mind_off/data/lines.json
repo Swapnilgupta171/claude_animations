@@ -1,0 +1,67 @@
+{
+ "duration": 38.163,
+ "voice": "bf_emma",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "People think deep thinkers can't switch off. The wise ones learn to.",
+   "start": 0.15,
+   "end": 4.101
+  },
+  {
+   "i": 1,
+   "text": "She notices everything. Every tone, every pause, every shift.",
+   "start": 4.501,
+   "end": 8.326
+  },
+  {
+   "i": 2,
+   "text": "And for years, she carried all of it everywhere.",
+   "start": 8.626,
+   "end": 10.901
+  },
+  {
+   "i": 3,
+   "text": "Into dinners, into friendships, into bed at night.",
+   "start": 11.201,
+   "end": 13.797
+  },
+  {
+   "i": 4,
+   "text": "Because a mind that never rests doesn't feel smart. It feels heavy.",
+   "start": 14.097,
+   "end": 17.931
+  },
+  {
+   "i": 5,
+   "text": "So one day she puts the analysis down.",
+   "start": 18.681,
+   "end": 21.227
+  },
+  {
+   "i": 6,
+   "text": "She laughs at the dumb joke. She lets the moment be.",
+   "start": 21.677,
+   "end": 24.583
+  },
+  {
+   "i": 7,
+   "text": "She still sees it all. She just doesn't carry it all.",
+   "start": 24.933,
+   "end": 27.702
+  },
+  {
+   "i": 8,
+   "text": "Real intelligence knows when to switch off.",
+   "start": 28.052,
+   "end": 30.835
+  },
+  {
+   "i": 9,
+   "text": "A mind that's always thinking is allowed to just play.",
+   "start": 31.435,
+   "end": 34.563
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "duration": 36.155,
+ "problems": [
+  {
+   "shot": "C2",
+   "issue": "the picture barely moves for 4.3 s (4.7% of the picture changes per half-second, 75% of the half-seconds nearly still)",
+   "fix": "add a beat (pop_in, light_on, smile, look_up, wind) on a word in this shot, or switch to a scene with more movement, or set \"move\": \"lean\" or \"punch\" (old videos: camera push_in)"
+  },
+  {
+   "shot": "C4",
+   "issue": "the picture barely moves for 4.8 s (12.1% of the picture changes per half-second, 75% of the half-seconds nearly still)",
+   "fix": "add a beat (pop_in, light_on, smile, look_up, wind) on a word in this shot, or switch to a scene with more movement, or set \"move\": \"lean\" or \"punch\" (old videos: camera push_in)"
+  },
+  {
+   "shot": "C5",
+   "issue": "the picture barely moves for 4.6 s (11.5% of the picture changes per half-second, 75% of the half-seconds nearly still)",
+   "fix": "add a beat (pop_in, light_on, smile, look_up, wind) on a word in this shot, or switch to a scene with more movement, or set \"move\": \"lean\" or \"punch\" (old videos: camera push_in)"
+  },
+  {
+   "shot": "C7",
+   "issue": "the picture barely moves for 8.5 s (12.7% of the picture changes per half-second, 88% of the half-seconds nearly still)",
+   "fix": "add a beat (pop_in, light_on, smile, look_up, wind) on a word in this shot, or switch to a scene with more movement, or set \"move\": \"lean\" or \"punch\" (old videos: camera push_in)"
+  }
+ ]
+}

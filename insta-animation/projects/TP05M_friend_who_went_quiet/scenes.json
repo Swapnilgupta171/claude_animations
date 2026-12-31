@@ -1,0 +1,264 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "slate",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "circle",
+      "cast": {
+        "me": "woman",
+        "f1": "woman",
+        "f3": "girl",
+        "f4": "bob"
+      },
+      "beats": [
+        {
+          "on": "doesn't",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "texted",
+          "do": "msgs"
+        },
+        {
+          "on": "birthdays",
+          "do": "type_delete",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "7:55",
+          "from": "PM · Nia",
+          "in": [
+            "omg thank youu",
+            ""
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "happy birthday love"
+        }
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "texted",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "umbrella",
+      "cast": {
+        "me": "woman",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "apart",
+          "do": "shelter_other",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "good",
+          "do": "look_up"
+        },
+        {
+          "on": "silence",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "room",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "stopped",
+          "do": "phone_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "wide",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "did",
+          "do": "slump",
+          "key": true
+        }
+      ],
+      "options": {
+        "frost": true
+      }
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "scales",
+      "cast": {
+        "me": "woman",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "effort",
+          "do": "weigh_theirs",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "down",
+          "do": "straighten",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "thread",
+          "on": "friends"
+        },
+        {
+          "show": "thread",
+          "on": "down",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "tired",
+          "do": "eyes_close",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "bench",
+      "cast": {
+        "me": "woman",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "miss",
+          "do": "thread_draw"
+        },
+        {
+          "on": "went",
+          "do": "thread_calm",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "caring",
+          "do": "light_bright"
+        },
+        {
+          "on": "alone",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

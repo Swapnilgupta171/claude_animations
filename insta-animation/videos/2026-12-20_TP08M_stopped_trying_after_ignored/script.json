@@ -1,0 +1,113 @@
+{
+  "title": "Why She Stopped Trying",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "none",
+  "sfx_soft": true,
+  "caption_font": "Bookman Old Style",
+  "series": "none",
+  "reveal": 6,
+  "hook_card": "SHE LIKED YOU | *MORE",
+  "hook_card_t": 1.3,
+  "cover": "She Liked You *More",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "aspiration",
+    "calm_from": 9
+  },
+  "sources": [
+    "Topic from @psykeeu, 2.0M views, 61x median: losing interest after being ignored (https://www.instagram.com/reel/DfZmsMUNQZC/). Our own words; no lines copied.",
+    "competitor-intel/ 531-reel study (sheets/creator-funnels.xlsx)."
+  ],
+  "post": {
+    "caption": "Pulling back after being ignored isn't a game. It's the last thing left to protect.\n\nWhat finally made you stop texting first?",
+    "hashtags": [
+      "empath",
+      "texting",
+      "selfrespect",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "TP08M",
+    "version": "main",
+    "look": "terracotta",
+    "source_reel": "DfZmsMUNQZC",
+    "batch": "TOP20_remakes 2026-12-20",
+    "series": "none (owner: no series for now)"
+  },
+  "lines": [
+    {
+      "text": "The one who stops texting after being ignored usually liked him more.",
+      "caps": "THE ONE WHO STOPS | TEXTING AFTER BEING IGNORED | USUALLY LIKED HIM *MORE.",
+      "speed": 0.95,
+      "gap": 0.4
+    },
+    {
+      "text": "She texted first. She asked about his day.",
+      "caps": "SHE TEXTED FIRST. | SHE ASKED ABOUT HIS | *DAY.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "She made the plans and remembered the details.",
+      "caps": "SHE MADE THE PLANS | AND REMEMBERED THE *DETAILS.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "And every reply came back slower. Shorter.",
+      "caps": "AND EVERY REPLY CAME | BACK SLOWER. *SHORTER.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "She didn't need constant attention. She needed to feel she mattered.",
+      "caps": "SHE DIDN'T NEED CONSTANT | ATTENTION. SHE NEEDED TO | FEEL SHE *MATTERED.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "So she stopped earning a place no one was making for her.",
+      "caps": "SO SHE STOPPED EARNING | A PLACE NO ONE | WAS *MAKING FOR HER.",
+      "speed": 0.902,
+      "gap": 0.75
+    },
+    {
+      "text": "Because that kind of quiet isn't ego. It's self-respect finally speaking.",
+      "caps": "BECAUSE THAT KIND OF | QUIET ISN'T EGO. | IT'S *SELF-RESPECT FINALLY SPEAKING.",
+      "speed": 0.855,
+      "gap": 0.45
+    },
+    {
+      "text": "She didn't stop liking him. She stopped chasing someone who wasn't choosing her.",
+      "caps": "SHE DIDN'T STOP LIKING | HIM. SHE STOPPED *CHASING | SOMEONE WHO WASN'T CHOOSING | HER.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "It hurts more than it looks. It always does.",
+      "caps": "IT HURTS MORE THAN | IT LOOKS. | IT ALWAYS *DOES.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "Love she has to earn every day is rent, not a home.",
+      "caps": "LOVE SHE HAS TO | EARN EVERY DAY IS | *RENT, NOT A HOME.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "She didn't give up. She finally chose herself.",
+      "caps": "SHE DIDN'T GIVE UP. | SHE FINALLY *CHOSE HERSELF.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

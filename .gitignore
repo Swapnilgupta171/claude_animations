@@ -8,6 +8,9 @@ content-os/data/instagram/felt-sense.json
 *.pem
 *.key
 
+# --- shortcut to studio/sfx inside the Nudge Reports workspace ---
+/nudge-reports/sfx
+
 # --- link to the separate ytvideos project ---
 /ytvideos
 
@@ -48,3 +51,56 @@ research/Scrapling/
 studio/research-skills/scrapling-agent-reach/Agent-Reach/
 studio/research-skills/scrapling-agent-reach/Scrapling/
 studio/skills/lemo-opuscar/
+
+# --- models, runtimes, browser temp profiles ---
+tools/models/
+**/.cache/
+**/.runtime/
+**/.chrome-tmp/
+**/hf/
+*.npy
+*.safetensors
+*.zip
+
+# --- downloaded third-party material (not ours to publish) ---
+competitor-intel/reels/
+competitor-intel/faceless-biz-*/
+nudge-reports/competitors/
+nudge-reports/research/
+nudge-reports/redesign/research/
+nudge-reports/redesign/**/media/
+sound-design-kb/analysis/
+sound-design-kb/source/
+video-editor-kb/analysis/
+video-editor-kb/source/
+reel-watch/
+studio/sfx/
+
+# --- generated output, local backups ---
+night-queue/results/
+night-queue/video-edit/
+*.backup-*
+
+# --- images are renders or third-party photos; `git add -f` the ones worth keeping ---
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+**/frames/
+tmp/
+*.bin
+*.f32
+*.mbtree
+*.dll
+*.pdf
+*.out
+[Pp][Rr][Ee][Vv][Ii][Ee][Ww]*.html
+
+# --- personal / account data: this repo is PUBLIC ---
+content-os/data/instagram/
+content-os/data/telegram/
+ig-sheet/snapshots/
+harada-2027/
+year-capsule/
+second-brain/

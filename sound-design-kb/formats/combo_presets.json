@@ -1,0 +1,267 @@
+{
+ "_read_first": "Ready-to-place stacks taken from the sources. Offsets are seconds relative to the anchor (0.0 = cut / impact). Negative start = before the anchor. Offsets marked 'measured' come from Earshot on the tutorial audio; 'said'/'shown' ones have no exact number in the source, so the offset field is null and the rule ('ends at anchor', 'starts on anchor') is what to apply. Check true peak after placing any of these (several source versions clip).",
+ "presets": [
+  {
+   "id": "v3_full_combo",
+   "use": "one important visual moment in a stylised edit",
+   "src": "v3 06:51-07:29 (said + shown); offsets measured 7:21.92-7:26.16",
+   "layers": [
+    {
+     "role": "drone",
+     "start": null,
+     "end": null,
+     "rule": "runs under the whole section"
+    },
+    {
+     "role": "rise",
+     "start": -4.24,
+     "end": 0.0,
+     "ev": "measured",
+     "note": "starts very quiet (-30.4 dBFS)"
+    },
+    {
+     "role": "whoosh",
+     "start": -3.36,
+     "end": 0.0,
+     "ev": "measured",
+     "note": "swell ending around the anchor"
+    },
+    {
+     "role": "suckback",
+     "start": null,
+     "end": 0.0,
+     "ev": "shown",
+     "note": "short; not separately detected"
+    },
+    {
+     "role": "hit",
+     "start": 0.0,
+     "end": null,
+     "ev": "measured",
+     "note": "-3.1 dBFS peak, sub tail"
+    }
+   ],
+   "pre_roll": {
+    "stop_down_s": 0.9,
+    "ev": "measured 7:21.65"
+   },
+   "true_peak_seen_dbtp": 0.2
+  },
+  {
+   "id": "v1_subtle_cut_accent",
+   "use": "a subtle moment found by a lighting change / movement (sundown cut)",
+   "src": "v1 11:39-12:07 (said); heard 11:57.27-11:57.40",
+   "layers": [
+    {
+     "role": "reverse_cymbal",
+     "start": -2.0,
+     "end": 0.0,
+     "ev": "measured length about 2 s",
+     "rule": "leading up to the cut"
+    },
+    {
+     "role": "bass_drop",
+     "start": 0.0,
+     "end": null,
+     "ev": "said",
+     "rule": "starts right on the cut"
+    }
+   ],
+   "sync_seen": "71 % of 7 cuts within 1 frame, median 24 ms"
+  },
+  {
+   "id": "v1_soft_moment",
+   "use": "a soft, non-climax moment (overloaded version rejected)",
+   "src": "v1 12:19-13:25",
+   "layers": [
+    {
+     "role": "cymbal_suck",
+     "start": null,
+     "end": 0.0,
+     "ev": "said",
+     "rule": "hits and bass drop turned off"
+    }
+   ],
+   "measured_vs_overload": "events +13 to +26 dB at -4 to -6 dBFS vs +51 dB at 0.0 dBFS; short-term max -14.1 vs -11.4 LUFS"
+  },
+  {
+   "id": "v1_climax",
+   "use": "the scene's climax",
+   "src": "v1 13:24-13:55 (said); heard 13:50.67-13:51.75",
+   "layers": [
+    {
+     "role": "score",
+     "rule": "already lined up, swell at the moment"
+    },
+    {
+     "role": "suckback",
+     "start": -2.0,
+     "end": 0.0,
+     "ev": "measured swell about 2 s"
+    },
+    {
+     "role": "boom",
+     "start": 0.0,
+     "end": 2.0,
+     "ev": "measured 2 s"
+    }
+   ],
+   "true_peak_seen_dbtp": 0.8,
+   "warning": "this version clips; leave headroom"
+  },
+  {
+   "id": "v1_prop_hit",
+   "use": "an object landing that should feel consequential",
+   "src": "v1 09:46-10:00 (said); heard 10:02.97-10:05.39",
+   "layers": [
+    {
+     "role": "foley",
+     "start": 0.0,
+     "note": "box on desk"
+    },
+    {
+     "role": "riser",
+     "start": -0.85,
+     "end": 0.0,
+     "ev": "measured (uplifter 10:02.97, 1 s)"
+    },
+    {
+     "role": "reverberating_low_hit",
+     "start": 0.0,
+     "end": 2.0,
+     "ev": "measured 1.7-2 s"
+    }
+   ],
+   "true_peak_seen_dbtp": 1.0
+  },
+  {
+   "id": "v4_riser_hit",
+   "use": "emphasis or scene change",
+   "src": "v4 3:53-3:57 (shown)",
+   "layers": [
+    {
+     "role": "riser",
+     "start": null,
+     "end": 0.0,
+     "note": "ramp ends on the playhead"
+    },
+    {
+     "role": "hit",
+     "start": 0.0,
+     "note": "starts at the playhead"
+    }
+   ]
+  },
+  {
+   "id": "v4_riser_stacked_booms",
+   "use": "top of an own-made riser into the score climax",
+   "src": "v4 16:14-16:41 (said); heard 22:13.18-22:18.03",
+   "layers": [
+    {
+     "role": "own_riser_from_same_key_song",
+     "start": -6.3,
+     "end": -0.1,
+     "ev": "shown clip 22:10.9-22:17.1; heard rise 22:13.18-22:17"
+    },
+    {
+     "role": "boom_1",
+     "start": -1.0,
+     "ev": "shown (Boom Sweep 1 from 22:16.2)"
+    },
+    {
+     "role": "boom_2",
+     "start": 0.0,
+     "ev": "shown (Boom TRex from 22:17.2)"
+    }
+   ],
+   "measured": "hit 22:17.40 +39.9 dB over bed, 44 Hz; second 22:18.03 +29.6 dB",
+   "anchor": "22:17.2 (Boom TRex start); measured hit 22:17.40"
+  },
+  {
+   "id": "v4_score_change_build",
+   "use": "transition from one score section to the next",
+   "src": "v4 heard 22:32.3-22:56.21, clip positions shown",
+   "anchor": "downbeat of the new section (22:56.2)",
+   "layers": [
+    {
+     "role": "piano_riser",
+     "start": -23.9,
+     "end": -8.5,
+     "peak": -12.1,
+     "note": "clip 22:32.3-22:47.7, peaks 22:44.1, carries over the end of score 1"
+    },
+    {
+     "role": "second_score_enters",
+     "start": -13.2,
+     "note": "22:43.0, blends under the riser"
+    },
+    {
+     "role": "ticking_build",
+     "start": -6.2,
+     "end": 4.1,
+     "peak": -0.1,
+     "note": "clip shown 22:50.0-23:00.3 with fade-in peaking 22:56.1; heard ticks about every 1.5 s already from 22:44.1 (notes do not reconcile the two)"
+    },
+    {
+     "role": "cello_trill",
+     "start": -5.2,
+     "end": 4.8,
+     "peak": -0.3,
+     "note": "clip 22:51.0-23:01.0, peak 22:55.9"
+    },
+    {
+     "role": "boom",
+     "start": 0.0,
+     "note": "22:56.21, +18.5 dB, new Orion section starts"
+    }
+   ]
+  },
+  {
+   "id": "v4_two_hits",
+   "use": "suspense under an emphatic line",
+   "src": "v4 3:18-3:38 (shown); heard 3:27.90 / 3:28.37",
+   "layers": [
+    {
+     "role": "ominous_pad",
+     "note": "very subtle, under the whole line"
+    },
+    {
+     "role": "hit_1",
+     "start": 0.0,
+     "note": "Impact Delay (E); heard 67 Hz sub drop"
+    },
+    {
+     "role": "hit_2",
+     "start": 0.47,
+     "ev": "measured",
+     "note": "Definitive Hit; heard 91 Hz thud"
+    },
+    {
+     "role": "another_hit",
+     "start": "about +9",
+     "ev": "derived from strip positions",
+     "note": "piano chord, quiet"
+    }
+   ]
+  },
+  {
+   "id": "v1_titles",
+   "use": "opening credits / title cards",
+   "src": "v1 08:30-08:49 (said)",
+   "layers": [
+    {
+     "role": "drone",
+     "rule": "starts before the first musical cue"
+    },
+    {
+     "role": "chimes",
+     "rule": "on each text reveal"
+    },
+    {
+     "role": "impact",
+     "rule": "on the first musical stab (added later, 10:17-10:25)"
+    }
+   ]
+  }
+ ]
+}

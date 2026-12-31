@@ -1,0 +1,300 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "teal",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2,
+    "env": 0.92
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "stairs",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": "boy"
+      },
+      "beats": [
+        {
+          "on": "sounded",
+          "do": "noise",
+          "key": true
+        },
+        {
+          "on": "sibling",
+          "do": "look_down",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "sounded",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "noise": 0.25
+      }
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "tworooms",
+      "cast": {
+        "me": "boy",
+        "other": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        }
+      },
+      "beats": [
+        {
+          "on": "footsteps",
+          "do": "footsteps"
+        },
+        {
+          "on": "TV",
+          "do": "tv_up",
+          "key": true
+        },
+        {
+          "on": "listened",
+          "do": "listen"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "One",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "man",
+        "other": "girl"
+      },
+      "beats": [
+        {
+          "on": "funny",
+          "do": "laugh",
+          "who": "me",
+          "key": true
+        },
+        {
+          "on": "careful",
+          "do": "look_down",
+          "who": "other"
+        },
+        {
+          "on": "look",
+          "do": "look_up",
+          "who": "other"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        5,
+        6
+      ],
+      "role": "fact",
+      "scene": "supper",
+      "cast": {
+        "me": "girl",
+        "f1": "man"
+      },
+      "beats": [
+        {
+          "on": "argue",
+          "do": "lean_in",
+          "who": "f1"
+        },
+        {
+          "on": "never",
+          "do": "look_down",
+          "who": "me"
+        },
+        {
+          "on": "aloud",
+          "do": "reveal_centre",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "never",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "centre": "house"
+      }
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "stairs",
+      "cast": {
+        "me": {
+          "preset": "child",
+          "hair": "long",
+          "beanie": false,
+          "scarfColor": "scarf",
+          "scarfDark": "scarfDark"
+        },
+        "other": "boy"
+      },
+      "beats": [
+        {
+          "on": "small",
+          "do": "pop_in",
+          "who": "other",
+          "key": true
+        },
+        {
+          "on": "too",
+          "do": "thread_draw"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "small",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "start": {
+        "noise": 0.5
+      }
+    },
+    {
+      "lines": [
+        9,
+        10
+      ],
+      "role": "help",
+      "scene": "shadow",
+      "cast": {
+        "other": "man",
+        "me": "girl"
+      },
+      "beats": [
+        {
+          "on": "there",
+          "do": "shadow_child"
+        },
+        {
+          "on": "witness",
+          "do": "shadow_hold",
+          "key": true
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        }
+      ]
+    },
+    {
+      "lines": [
+        11
+      ],
+      "role": "warm",
+      "scene": "stairs",
+      "cast": {
+        "me": "girl",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "welcome",
+          "do": "house_warm",
+          "key": true
+        },
+        {
+          "on": "found",
+          "do": "thread_draw"
+        },
+        {
+          "on": "people",
+          "do": "smile",
+          "who": "me"
+        }
+      ],
+      "path": [
+        {
+          "at": "scene",
+          "size": "wide"
+        },
+        {
+          "on": "found",
+          "at": "scene",
+          "size": "mid",
+          "dur": 3.2
+        }
+      ],
+      "options": {
+        "quiet": true
+      },
+      "transition": "sheet",
+      "transition_from": "bottom"
+    }
+  ]
+}

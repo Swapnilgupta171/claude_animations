@@ -1,0 +1,113 @@
+{
+  "title": "He Moved On in Weeks",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "lead": 0.15,
+  "outro": 3.0,
+  "gap": 0.4,
+  "music": "none",
+  "sfx_soft": true,
+  "caption_font": "Georgia",
+  "series": "none",
+  "reveal": 5,
+  "hook_card": "HEALED THAT | *FAST?",
+  "hook_card_t": 1.3,
+  "cover": "Replaced in *Weeks?",
+  "cover_t": 2.0,
+  "script_method": "flip",
+  "finish": {
+    "look": "aspiration",
+    "calm_from": 9
+  },
+  "sources": [
+    "Topic from @rochelle.okoye, 461K views, 73x median: rebound within weeks (https://www.instagram.com/reel/DeIonLzvuq7/). Our own words; no lines copied.",
+    "competitor-intel/ 531-reel study (sheets/creator-funnels.xlsx)."
+  ],
+  "post": {
+    "caption": "Moving on fast and healing are not the same thing.\n\nWhat helped you most while you were still grieving it?",
+    "hashtags": [
+      "empath",
+      "breakup",
+      "healing",
+      "feltsense"
+    ]
+  },
+  "reel_lab": {
+    "variant": "TP06T",
+    "version": "trial",
+    "look": "sage",
+    "source_reel": "DeIonLzvuq7",
+    "batch": "TOP20_remakes 2026-12-20",
+    "series": "none (owner: no series for now)"
+  },
+  "lines": [
+    {
+      "text": "When a man replaces her within weeks, it looks like he healed fast.",
+      "caps": "WHEN A MAN REPLACES | HER WITHIN WEEKS, | IT LOOKS LIKE HE | HEALED *FAST.",
+      "speed": 0.95,
+      "gap": 0.4
+    },
+    {
+      "text": "New photos. New person. The same smile he used to give her.",
+      "caps": "NEW PHOTOS. | NEW PERSON. | THE SAME *SMILE HE | USED TO GIVE HER.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "And she wonders what was wrong with her.",
+      "caps": "AND SHE WONDERS WHAT | WAS WRONG WITH *HER.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "Nothing. Running into someone new is often a way of not feeling.",
+      "caps": "NOTHING. RUNNING INTO SOMEONE | NEW IS OFTEN A | WAY OF NOT *FEELING.",
+      "speed": 0.978,
+      "gap": 0.3
+    },
+    {
+      "text": "Some people can't sit alone with an ending, so they fill the silence.",
+      "caps": "SOME PEOPLE CAN'T SIT | ALONE WITH AN ENDING, | SO THEY FILL THE | *SILENCE.",
+      "speed": 0.902,
+      "gap": 0.75
+    },
+    {
+      "text": "Because the quiet after a breakup would make them face what they ran from.",
+      "caps": "BECAUSE THE QUIET AFTER | A BREAKUP WOULD MAKE | THEM FACE WHAT THEY | *RAN FROM.",
+      "speed": 0.855,
+      "gap": 0.45
+    },
+    {
+      "text": "She isn't slower. She's just honest about the hurt.",
+      "caps": "SHE ISN'T SLOWER. | SHE'S JUST *HONEST ABOUT | THE HURT.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "She lets it hurt, so one day it can stop.",
+      "caps": "SHE LETS IT HURT, | SO ONE DAY IT | CAN *STOP.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "His speed was never a verdict on her worth.",
+      "caps": "HIS SPEED WAS NEVER | A *VERDICT ON HER | WORTH.",
+      "speed": 0.921,
+      "gap": 0.35
+    },
+    {
+      "text": "Healing that looks slow is usually the kind that lasts.",
+      "caps": "HEALING THAT LOOKS SLOW | IS USUALLY THE KIND | THAT *LASTS.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    },
+    {
+      "text": "If she's still grieving it, she isn't behind. She's real.",
+      "caps": "IF SHE'S STILL GRIEVING | IT, SHE ISN'T BEHIND. | SHE'S *REAL.",
+      "speed": 0.817,
+      "gap": 0.6,
+      "vol": 0.9
+    }
+  ]
+}

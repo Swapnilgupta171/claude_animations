@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felt Sense Studio · Growth phase system map</title>
+<style>
+:root{
+  --paper:#f6efe4; --card:#fffaf2; --ink:#2b2622; --soft:#6b6058; --line:#d9cbb8;
+  --ni:#c8553d; --door:#5f8f4a; --sort:#6d597a; --lab:#c99a1a; --ops:#3d6f8f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 Georgia,"Times New Roman",serif}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 20px 80px}
+h1{font-size:34px;margin:0 0 4px}
+h2{font-size:24px;margin:52px 0 6px;border-bottom:2px solid var(--ink);padding-bottom:6px}
+h3{margin:0 0 6px;font-size:19px}
+.sub{color:var(--soft);margin:0 0 14px}
+.note{background:#fff3d6;border-left:4px solid var(--lab);padding:10px 14px;margin:14px 0;font-size:15px}
+.sans{font-family:system-ui,Segoe UI,Arial,sans-serif}
+nav{position:sticky;top:0;background:var(--paper);padding:8px 0;border-bottom:1px solid var(--line);z-index:5;font-family:system-ui,Segoe UI,Arial,sans-serif;font-size:14px}
+nav a{color:var(--ink);text-decoration:none;margin-right:14px;white-space:nowrap}
+nav a:hover{text-decoration:underline}
+.pill{display:inline-block;font:600 12px/1 system-ui,Segoe UI,Arial,sans-serif;color:#fff;border-radius:20px;padding:5px 10px;margin:2px 4px 2px 0}
+.ni{background:var(--ni)} .door{background:var(--door)} .sort{background:var(--sort)} .lab{background:var(--lab)} .ops{background:var(--ops)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(max-width:900px){.grid4,.grid3{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid4,.grid3,.grid2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;box-shadow:0 2px 0 rgba(0,0,0,.04)}
+.lab-card{border-top:8px solid var(--c)}
+.lab-card dl{margin:8px 0 0;font-size:14.5px}
+.lab-card dt{font:700 12px system-ui,Segoe UI,Arial,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--soft);margin-top:10px}
+.lab-card dd{margin:2px 0 0}
+.big{font:700 30px system-ui,Segoe UI,Arial,sans-serif}
+.stat{text-align:center}
+.stat small{display:block;color:var(--soft);font:13px system-ui,Segoe UI,Arial,sans-serif}
+table{border-collapse:collapse;width:100%;font:14px system-ui,Segoe UI,Arial,sans-serif;background:var(--card)}
+th,td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{background:#efe4d3}
+.cal td{text-align:center;color:#fff;font-weight:600;font-size:12.5px;line-height:1.25}
+.cal td.t{background:#efe4d3;color:var(--ink);text-align:left;font-weight:700;white-space:nowrap}
+.cal td.ni{background:var(--ni)} .cal td.door{background:var(--door)} .cal td.sort{background:var(--sort)} .cal td.lab{background:var(--lab)}
+.cal td.main{outline:3px solid var(--ink);outline-offset:-3px}
+.scroll{overflow-x:auto}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:0;margin:10px 0}
+.step{flex:1 1 140px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;position:relative;margin:6px 22px 6px 0;font-size:14px}
+.step b{display:block;font:700 13px system-ui,Segoe UI,Arial,sans-serif;margin-bottom:3px}
+.step:not(:last-child)::after{content:"➜";position:absolute;right:-19px;top:50%;transform:translateY(-50%);font-size:16px;color:var(--soft)}
+.timeline{position:relative;margin:18px 0 0;padding-left:26px;border-left:3px solid var(--ink)}
+.tl{position:relative;margin:0 0 16px}
+.tl::before{content:"";position:absolute;left:-35px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--ink)}
+.tl.gate::before{background:var(--ni);border-color:var(--ni)}
+.tl .d{font:700 13px system-ui,Segoe UI,Arial,sans-serif;color:var(--soft)}
+.bar{display:flex;height:34px;border-radius:6px;overflow:hidden;font:600 12px system-ui,Segoe UI,Arial,sans-serif;color:#fff}
+.bar div{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden}
+svg text{font-family:system-ui,Segoe UI,Arial,sans-serif}
+.legend{font:13px system-ui,Segoe UI,Arial,sans-serif;color:var(--soft)}
+ul.tight{margin:6px 0;padding-left:20px} ul.tight li{margin:3px 0}
+.dec td:first-child{font-weight:700}
+footer{margin-top:50px;color:var(--soft);font-size:13px}
+</style>
+</head>
+<body>
+<nav><div class="wrap" style="padding:0 20px">
+<a href="#map">1 · System map</a><a href="#labs">2 · The 4 labs</a><a href="#week">3 · The week</a><a href="#reel">4 · Life of a reel</a><a href="#tests">5 · How each lab is tested</a><a href="#phase">6 · Phase &amp; gates</a><a href="#time">7 · Your time</a><a href="#decide">8 · Decisions</a>
+</div></nav>
+<div class="wrap">
+
+<h1>Felt Sense Studio · Growth phase 1</h1>
+<p class="sub">A system view of what runs, how often, how it's tested and when we decide. Proposal from 19 Dec 2026, built from the pillars debate, the audience simulation, the 531-reel competitor study and our own Instagram numbers.</p>
+<p class="note sans"><b>The proposal starts at 5 reels a day:</b> 2 main posts plus 3 trials. That is 28 new builds a week. We go up to 8 a day only if the day-28 check passes. Every number below is a proposal you can change. Section 8 lists the open choices.</p>
+
+<div class="grid4" style="margin-top:18px">
+  <div class="card stat"><div class="big">2,105</div><small>followers today (1,168 on 21 Nov)</small></div>
+  <div class="card stat"><div class="big">≈4</div><small>follows per 1,000 views (Dec, whole account)</small></div>
+  <div class="card stat"><div class="big">44.8%</div><small>skip rate, open-loop reels</small></div>
+  <div class="card stat"><div class="big">3.9 / 10.3</div><small>shares / saves per 1,000 views</small></div>
+</div>
+
+<!-- 1 MAP -->
+<h2 id="map">1 · The system on one page</h2>
+<p class="sub">Topics go in at the left. Four labs turn them into reels, the slots post them, and Content OS measures them. Reviews feed back into the next week's topics. The loop never stops; only the gates change what runs inside it.</p>
+<div class="card scroll" style="padding:8px">
+<svg viewBox="0 0 1080 560" width="100%" style="min-width:820px">
+ <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2b2622"/></marker></defs>
+ <!-- inputs -->
+ <rect x="10" y="40" width="170" height="250" rx="10" fill="#fffaf2" stroke="#2b2622"/>
+ <text x="95" y="65" text-anchor="middle" font-weight="700" font-size="15">INPUTS</text>
+ <text x="22" y="95" font-size="12.5">• Topic bank (winning themes)</text>
+ <text x="22" y="117" font-size="12.5">• Competitor study, 531 reels</text>
+ <text x="22" y="139" font-size="12.5">• RECREATE-TOPICS (RT-01…)</text>
+ <text x="22" y="161" font-size="12.5">• Our past winners (vault)</text>
+ <text x="22" y="183" font-size="12.5">• Comments / DMs</text>
+ <text x="22" y="205" font-size="12.5">• Last week's review</text>
+ <rect x="22" y="225" width="146" height="50" rx="6" fill="#2b2622"/>
+ <text x="95" y="246" text-anchor="middle" fill="#fff" font-size="12.5" font-weight="700">Script rules: verdict flip</text>
+ <text x="95" y="263" text-anchor="middle" fill="#fff" font-size="11.5">SCRIPT-RULES.md · lint</text>
+ <!-- labs -->
+ <text x="365" y="28" text-anchor="middle" font-weight="700" font-size="15">THE 4 LABS (what gets made)</text>
+ <g font-size="12.5" fill="#fff">
+  <rect x="230" y="40" width="270" height="56" rx="8" fill="#c8553d"/><text x="244" y="63" font-weight="700" font-size="14">1 · NAME IT (canon)</text><text x="244" y="83">FELT SENSE #NN · the named pattern</text>
+  <rect x="230" y="104" width="270" height="56" rx="8" fill="#5f8f4a"/><text x="244" y="127" font-weight="700" font-size="14">2 · THE DOOR (use tonight)</text><text x="244" y="147">Say This Instead · Star Check</text>
+  <rect x="230" y="168" width="270" height="56" rx="8" fill="#6d597a"/><text x="244" y="191" font-weight="700" font-size="14">3 · SORT YOURSELF (pilot)</text><text x="244" y="211">Which One Are You? · If You're the ___</text>
+  <rect x="230" y="232" width="270" height="56" rx="8" fill="#c99a1a"/><text x="244" y="255" font-weight="700" font-size="14">4 · LAB (pilots &amp; revivals)</text><text x="244" y="275">one pilot at a time · vault revivals</text>
+ </g>
+ <line x1="180" y1="165" x2="226" y2="165" stroke="#2b2622" stroke-width="2" marker-end="url(#a)"/>
+ <!-- shared assets -->
+ <rect x="230" y="305" width="270" height="62" rx="8" fill="#fffaf2" stroke="#2b2622" stroke-dasharray="5 4"/>
+ <text x="365" y="327" text-anchor="middle" font-size="12.5" font-weight="700">FIXED ASSETS in every reel</text>
+ <text x="365" y="347" text-anchor="middle" font-size="12">Felt tag · Wren's star moment · end sound</text>
+ <text x="365" y="362" text-anchor="middle" font-size="11.5" fill="#6b6058">locked for the 28-day phase</text>
+ <!-- slots -->
+ <text x="680" y="28" text-anchor="middle" font-weight="700" font-size="15">SLOTS (where it goes)</text>
+ <rect x="560" y="40" width="240" height="74" rx="8" fill="#fffaf2" stroke="#2b2622"/>
+ <text x="680" y="63" text-anchor="middle" font-weight="700" font-size="13.5">3 TRIALS a day</text>
+ <text x="680" y="82" text-anchor="middle" font-size="12">6:00 · 7:20 · 8:40 PM</text>
+ <text x="680" y="100" text-anchor="middle" font-size="11.5" fill="#6b6058">to non-followers · they test hooks</text>
+ <rect x="560" y="150" width="240" height="62" rx="8" fill="#2b2622"/>
+ <text x="680" y="175" text-anchor="middle" font-weight="700" font-size="13.5" fill="#fff">MAIN 1 · 7 PM</text>
+ <text x="680" y="195" text-anchor="middle" font-size="12" fill="#fff">Name It winner from 2 days ago</text>
+ <rect x="560" y="226" width="240" height="62" rx="8" fill="#2b2622"/>
+ <text x="680" y="251" text-anchor="middle" font-weight="700" font-size="13.5" fill="#fff">MAIN 2 · 10 PM</text>
+ <text x="680" y="271" text-anchor="middle" font-size="12" fill="#fff">follower reel: Door / Sort / Lab</text>
+ <path d="M500,68 L556,77" stroke="#2b2622" stroke-width="2" marker-end="url(#a)"/>
+ <path d="M500,260 L556,77" stroke="#c99a1a" stroke-width="1.6" marker-end="url(#a)"/>
+ <path d="M500,196 L556,77" stroke="#6d597a" stroke-width="1.6" marker-end="url(#a)"/>
+ <path d="M500,132 L556,252" stroke="#5f8f4a" stroke-width="2" marker-end="url(#a)"/>
+ <path d="M500,196 L556,256" stroke="#6d597a" stroke-width="1.6" marker-end="url(#a)"/>
+ <path d="M500,264 L556,262" stroke="#c99a1a" stroke-width="1.6" marker-end="url(#a)"/>
+ <path d="M680,114 L680,146" stroke="#c8553d" stroke-width="3" marker-end="url(#a)"/>
+ <text x="690" y="134" font-size="11" fill="#c8553d" font-weight="700">winner, 48 h</text>
+ <!-- measure -->
+ <rect x="860" y="40" width="210" height="150" rx="10" fill="#3d6f8f"/>
+ <text x="965" y="64" text-anchor="middle" fill="#fff" font-weight="700" font-size="14">MEASURE · Content OS</text>
+ <text x="874" y="90" fill="#fff" font-size="12">Each reel: skip · watch · shares</text>
+ <text x="874" y="108" fill="#fff" font-size="12">  · saves (per 1,000 views)</text>
+ <text x="874" y="130" fill="#fff" font-size="12">Account: follows per 1,000</text>
+ <text x="874" y="148" fill="#fff" font-size="12">  views, per week</text>
+ <text x="874" y="172" fill="#fff" font-size="11.5">tags: pillar · series · flip</text>
+ <path d="M800,77 L856,100" stroke="#2b2622" stroke-width="2" marker-end="url(#a)"/>
+ <path d="M800,181 L856,120" stroke="#2b2622" stroke-width="2" marker-end="url(#a)"/>
+ <path d="M800,257 L856,140" stroke="#2b2622" stroke-width="2" marker-end="url(#a)"/>
+ <!-- reviews -->
+ <rect x="860" y="226" width="210" height="140" rx="10" fill="#fffaf2" stroke="#2b2622"/>
+ <text x="965" y="250" text-anchor="middle" font-weight="700" font-size="14">REVIEWS</text>
+ <text x="874" y="274" font-size="12">Daily · pick winners (10 min)</text>
+ <text x="874" y="296" font-size="12">Sunday · scoreboard + topics</text>
+ <text x="874" y="318" font-size="12">Day 14 · first check</text>
+ <text x="874" y="340" font-size="12">Day 21 · pilots decided</text>
+ <text x="874" y="358" font-size="12" font-weight="700" fill="#c8553d">Day 28 · scale or change</text>
+ <path d="M965,190 L965,222" stroke="#2b2622" stroke-width="2" marker-end="url(#a)"/>
+ <!-- feedback loop -->
+ <path d="M965,366 L965,470 L95,470 L95,294" fill="none" stroke="#c8553d" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#a)"/>
+ <text x="530" y="492" text-anchor="middle" font-size="13" fill="#c8553d" font-weight="700">FEEDBACK LOOP: what won picks next week's topics, hooks and the next pilot</text>
+ <text x="530" y="514" text-anchor="middle" font-size="12" fill="#6b6058">A losing trial is never promoted. A losing pilot frees its slots for the strongest lab.</text>
+ <path d="M800,206 C830,206 830,420 600,430 L180,430 L120,296" fill="none" stroke="#6b6058" stroke-width="1.4" stroke-dasharray="3 4"/>
+ <text x="420" y="424" text-anchor="middle" font-size="11.5" fill="#6b6058">mains older than 30–60 days return to the vault for revival</text>
+</svg>
+</div>
+
+<!-- 2 LABS -->
+<h2 id="labs">2 · The four labs and their series</h2>
+<p class="sub">Each lab has one job in her head, one or more series, a fixed number of chances a week, and its own test.</p>
+<div class="grid4">
+ <div class="card lab-card" style="--c:var(--ni)">
+  <span class="pill ni">LAB 1</span><h3>Name It</h3>
+  <p style="margin:0;font-size:14.5px">The canon. Every reel names one pattern (her own, or a move someone makes on her) and ends on <b>FELT SENSE #NN · NAME</b>.</p>
+  <dl><dt>Series</dt><dd><b>NI · FELT SENSE #NN</b> (moves capped at half)</dd>
+  <dt>Job</dt><dd>Reach + memory: a name she repeats</dd>
+  <dt>Chances / week</dt><dd>12 trials (4 topics × 3 hooks) → 7 mains at 7 PM (the winners)</dd>
+  <dt>Share of new builds</dt><dd>43%</dd>
+  <dt>Written with</dt><dd>Verdict-flip rules</dd></dl>
+ </div>
+ <div class="card lab-card" style="--c:var(--door)">
+  <span class="pill door">LAB 2</span><h3>The Door</h3>
+  <p style="margin:0;font-size:14.5px">Something she can do tonight. Practical, short, for followers.</p>
+  <dl><dt>Series</dt><dd><b>SI · Say This Instead</b> (one line to use)<br><b>SC · Star Check</b> (a 3-second body check, with "or just watch Wren")</dd>
+  <dt>Job</dt><dd>Saves + trust for followers</dd>
+  <dt>Chances / week</dt><dd>3 mains at 10 PM (Mon SI, Wed SC, Fri SI)</dd>
+  <dt>Share of new builds</dt><dd>11%</dd>
+  <dt>Week 1</dt><dd>also takes Sort's Tue/Sat 10 PM slots</dd></dl>
+ </div>
+ <div class="card lab-card" style="--c:var(--sort)">
+  <span class="pill sort">LAB 3</span><h3>Sort Yourself</h3>
+  <p style="margin:0;font-size:14.5px">Four paper types: <b>Lantern, Envelope, Teacup, Closed Door</b>. A <b>pilot</b> first, not a locked pillar, because the simulation found the quiz got shared but made nobody follow.</p>
+  <dl><dt>Series</dt><dd><b>TS · Which One Are You?</b> (pinned)<br><b>TY · If You're the ___</b> (one per type)</dd>
+  <dt>Job</dt><dd>Shares (quiz) → follows (type reels)</dd>
+  <dt>Chances / week</dt><dd>3 trials + 2 mains at 10 PM (Tue, Sat), from week 2</dd>
+  <dt>Share of new builds</dt><dd>18%</dd></dl>
+ </div>
+ <div class="card lab-card" style="--c:var(--lab)">
+  <span class="pill lab">LAB 4</span><h3>Lab · pilots</h3>
+  <p style="margin:0;font-size:14.5px">The test bench. <b>One pilot at a time</b>, 2 weeks each. A pilot that passes earns a seat in a lab or becomes the "6th series".</p>
+  <dl><dt>Queue</dt><dd>1 · Send It<br>2 · Your Words (reply reels from real comments)<br>3 · Dark ending (Guilt Flip batch)<br>4 · Inside Wren (later)<br>+ vault revivals (e.g. Self-Sabotaging Empath)</dd>
+  <dt>Chances / week</dt><dd>6 trials + 2 mains at 10 PM (Thu, Sun)</dd>
+  <dt>Share of new builds</dt><dd>29%</dd></dl>
+ </div>
+</div>
+
+<h3 style="margin-top:22px">Where the week's 28 new reels go</h3>
+<div class="bar" style="margin-top:6px">
+ <div class="ni" style="width:43%">Name It · 12</div>
+ <div class="door" style="width:11%">Door · 3</div>
+ <div class="sort" style="width:18%">Sort · 5</div>
+ <div class="lab" style="width:28%">Lab · 8</div>
+</div>
+<p class="legend">Plus 7 Name It mains at 7 PM. These are re-shared trial winners, so they cost no new build. In total: 21 trials and 14 main posts a week.</p>
+
+<!-- 3 WEEK -->
+<h2 id="week">3 · One week, slot by slot</h2>
+<p class="sub">Every cell is one reel. Black-framed cells are main posts on the profile; the rest are trials to non-followers. The same template repeats every week.</p>
+<div class="scroll">
+<table class="cal">
+ <tr><th style="width:110px">Time (IST)</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr>
+ <tr><td class="t">6:00 PM trial</td><td class="ni">NI</td><td class="ni">NI</td><td class="ni">NI</td><td class="ni">NI</td><td class="ni">NI</td><td class="ni">NI</td><td class="ni">NI</td></tr>
+ <tr><td class="t">7:00 PM MAIN 1</td><td class="ni main">#NN winner</td><td class="ni main">#NN winner</td><td class="ni main">#NN winner</td><td class="ni main">#NN winner</td><td class="ni main">#NN winner</td><td class="ni main">#NN winner</td><td class="ni main">vault revival</td></tr>
+ <tr><td class="t">7:20 PM trial</td><td class="ni">NI</td><td class="ni">NI</td><td class="sort">Sort</td><td class="ni">NI</td><td class="sort">Sort</td><td class="ni">NI</td><td class="ni">NI</td></tr>
+ <tr><td class="t">8:40 PM trial</td><td class="lab">Lab</td><td class="lab">Lab</td><td class="lab">Lab</td><td class="lab">Lab</td><td class="lab">Lab</td><td class="lab">Lab</td><td class="sort">Sort</td></tr>
+ <tr><td class="t">10:00 PM MAIN 2</td><td class="door main">Say This</td><td class="sort main">If You're the ___</td><td class="door main">Star Check</td><td class="lab main">Pilot / Your Words</td><td class="door main">Say This</td><td class="sort main">If You're the ___</td><td class="lab main">Pilot / revival</td></tr>
+</table>
+</div>
+<p class="legend"><span class="pill ni">Name It</span><span class="pill door">The Door</span><span class="pill sort">Sort Yourself</span><span class="pill lab">Lab</span>
+ Week 1, before the Sort pilot starts: Sort's 3 trials go to Name It, and its two 10 PM slots go to The Door.</p>
+
+<div class="grid2" style="margin-top:14px">
+ <div class="card"><h3>Chances per lab, each week</h3>
+ <table><tr><th>Lab</th><th>Trials</th><th>Mains</th><th>New builds</th></tr>
+ <tr><td><span class="pill ni">Name It</span></td><td>12</td><td>7 (7 PM)</td><td>12</td></tr>
+ <tr><td><span class="pill door">The Door</span></td><td>0</td><td>3 (10 PM)</td><td>3</td></tr>
+ <tr><td><span class="pill sort">Sort</span></td><td>3</td><td>2 (10 PM)</td><td>5</td></tr>
+ <tr><td><span class="pill lab">Lab</span></td><td>6</td><td>2 (10 PM)</td><td>8</td></tr>
+ <tr><th>Total</th><th>21</th><th>14</th><th>28</th></tr></table></div>
+ <div class="card"><h3>Why this shape</h3>
+ <ul class="tight" style="font-size:14.5px">
+  <li><b>7 PM = proven reach.</b> Only a trial winner goes on the grid, so the profile only shows our best.</li>
+  <li><b>10 PM = company for followers.</b> The simulated follows came late, when viewers felt lonely or hurt, and our followers are online 6 PM–midnight.</li>
+  <li><b>Most trials go to Name It</b> because it's the canon: every topic gets 3 hooks to find its winner.</li>
+  <li><b>Only one Lab pilot at a time,</b> so the result is clear.</li>
+ </ul></div>
+</div>
+
+<!-- 4 LIFE OF A REEL -->
+<h2 id="reel">4 · The life of one reel</h2>
+<p class="sub">A Name It topic from idea to the vault. The other labs follow the same path, but their 10 PM reels go straight to followers with no trial.</p>
+<div class="flow">
+ <div class="step"><b>1 · Pick topic</b>Sunday review chooses 4 topics from the bank</div>
+ <div class="step"><b>2 · Write</b>verdict-flip script, lint passes, you approve</div>
+ <div class="step"><b>3 · Build ×3</b>same script, 3 different hooks / first 3 s / music</div>
+ <div class="step"><b>4 · Trial</b>3 trials to non-followers across the evening</div>
+ <div class="step"><b>5 · Read</b>24 h: skip, watch<br>48 h: shares, reach</div>
+ <div class="step" style="border-color:var(--ni);border-width:2px"><b>6 · Promote</b>winner → 7 PM main, 2 days after</div>
+ <div class="step"><b>7 · Vault</b>after 30–60 days: re-post with a new hook and cover</div>
+</div>
+<div class="card" style="margin-top:8px;font-size:14.5px"><b>The winner rule (from the pillars debate):</b> at least 1,000 reach, skip under 50% and the lowest of its siblings, shares at or above the page median. <b>No winner?</b> Post a banked winner or a vault revival. <b>Never promote a loser.</b></div>
+
+<!-- 5 TESTS -->
+<h2 id="tests">5 · How each lab is tested, and for how long</h2>
+<div class="scroll"><table>
+ <tr><th>Lab</th><th>Unit of test</th><th>Read when</th><th>Main number</th><th>Pass mark</th><th>Runs for</th><th>If it fails</th></tr>
+ <tr><td><span class="pill ni">Name It</span></td><td>1 topic × 3 hooks</td><td>24 h + 48 h per trial; whole lab each Sunday</td><td>Skip, shares/1K, then account follows/1K</td><td>Skip &lt; 40%, shares &gt; 5/1K, follows/1K ≥ 6 by day 14, ≥ 8 by day 28</td><td>The whole phase (28 days). Tag, star and sound stay locked.</td><td>Change one thing per fortnight, hooks first. The tag stays.</td></tr>
+ <tr><td><span class="pill door">The Door</span></td><td>Each 10 PM reel; Say This vs Star Check</td><td>48 h</td><td>Saves per 1,000 views</td><td>Saves &gt; 15/1K (classic was 13)</td><td>14 days, then keep the stronger series</td><td>Merge it into Name It as the last line of every script</td></tr>
+ <tr><td><span class="pill sort">Sort</span></td><td>1 sorting reel + 4 type reels</td><td>48 h each; decided on day 21</td><td>Sorting reel: shares. Type reels: follows on that night</td><td>Sorting reel: shares above the page median. Type nights: follows above the weekday average</td><td>Weeks 2–3 (pilot)</td><td>Retire it; its slots go to Name It and The Door</td></tr>
+ <tr><td><span class="pill lab">Lab</span></td><td>One pilot: 2 topics × 3 trials a week + 2 mains</td><td>48 h; decided after 2 weeks</td><td>Skip + shares vs the page median</td><td>Beats the median on both</td><td>2 weeks per pilot</td><td>Kill it; the next pilot in the queue starts</td></tr>
+</table></div>
+<p class="note sans"><b>How we track it:</b> every script.json gets <code>"pillar"</code> (name_it / door / sort / lab), <code>"series"</code> (NI, SI, SC, TS, TY or the pilot's code) and <code>"script_method": "flip"</code>. Content OS already splits Insights by these fields. Follows only exist per account, so the weekly scoreboard divides the week's new followers by the week's views.</p>
+
+<!-- 6 PHASE -->
+<h2 id="phase">6 · The 28-day phase and its gates</h2>
+<p class="sub">Proposed dates. Red dots are decision gates.</p>
+<div class="timeline">
+ <div class="tl"><div class="d">Sun 20 – Wed 23 Dec · PREP</div>Build the tag, the star states and the Door card. Write the first 8 Name It scripts (including RT-01 intellectual empath and RT-02 sad for no reason). Bank 3 proven winners. Add the new fields to script.json.</div>
+ <div class="tl"><div class="d">Thu 24 Dec · DAY 1</div>The new week template starts. Baseline locked: follows/1K ≈ 4, skip 44.8%, shares 3.9/1K, saves 10.3/1K.</div>
+ <div class="tl"><div class="d">Week 1 · 24–30 Dec</div>Name It + The Door + Lab pilot 1 (Send It). Sort's slots are lent to Name It and The Door.</div>
+ <div class="tl"><div class="d">Week 2 · 31 Dec – 6 Jan</div>Sort pilot starts: Which One Are You? is pinned, then If You're the ___ on Tue and Sat.</div>
+ <div class="tl gate"><div class="d">Wed 6 Jan · DAY 14 CHECK</div>Follows/1K ≥ 6? Skip &lt; 40%? Shares &gt; 5/1K? Pick Say This vs Star Check. Lab pilot 1: keep or kill.</div>
+ <div class="tl"><div class="d">Week 3 · 7–13 Jan</div>Lab pilot 2 (Your Words). Sort type reels continue.</div>
+ <div class="tl gate"><div class="d">Wed 13 Jan · DAY 21</div>Sort pilot decided: it becomes a regular lab, or retires.</div>
+ <div class="tl"><div class="d">Week 4 · 14–20 Jan</div>Run the winning mix.</div>
+ <div class="tl gate"><div class="d">Wed 20 Jan · DAY 28 DECISION</div><b>Pass (follows/1K ≥ 8):</b> scale to 6 trials + 2 mains a day and start phase 2. <b>Fail:</b> write it in SCRIPT-RULES-style history (what, numbers, why), then change one thing.</div>
+</div>
+
+<!-- 7 TIME -->
+<h2 id="time">7 · Your time: what this asks of you</h2>
+<p class="sub">Estimates. Time one real day in week 1 and correct them. Claude and the engine do the writing drafts, builds and number pulls; you approve, post and decide.</p>
+<div class="grid3">
+ <div class="card"><h3>Every day · ~45 min</h3>
+ <ul class="tight" style="font-size:14.5px">
+  <li><b>10 min, morning:</b> read the numbers (Telegram / Content OS)</li>
+  <li><b>10 min:</b> pick the trial winner, set the 7 PM post</li>
+  <li><b>20 min, evening:</b> post 3 trials + the 10 PM main</li>
+  <li><b>5 min:</b> note anything odd (refused, flop, comment)</li>
+ </ul></div>
+ <div class="card"><h3>Every week · ~3 h</h3>
+ <ul class="tight" style="font-size:14.5px">
+  <li><b>Sun, 45 min:</b> scoreboard + choose 4 topics + next pilot</li>
+  <li><b>Sun + Wed, 2 × 30 min:</b> approve scripts (14 per batch)</li>
+  <li><b>Sun + Wed, 2 × 30 min:</b> watch drafts, flag fixes</li>
+  <li><b>15 min:</b> profile, pins, highlights</li>
+ </ul></div>
+ <div class="card"><h3>Gate days · +1 h</h3>
+ <ul class="tight" style="font-size:14.5px">
+  <li>Day 14, 21, 28: read the check, decide keep / kill / scale</li>
+  <li>Record the result in the history</li>
+ </ul></div>
+</div>
+<h3 style="margin-top:20px">A week of your hours, by brand (example)</h3>
+<div class="bar">
+ <div style="width:22%;background:var(--ni)">Felt Sense ≈ 8 h</div>
+ <div style="width:33%;background:var(--ops)">Next Word / Night Atlas</div>
+ <div style="width:20%;background:var(--sort)">Brand channel</div>
+ <div style="width:25%;background:#8a7f75">Other work / study</div>
+</div>
+<p class="legend">Felt Sense comes to about 5 h 15 min of daily posting plus 3 h of weekly batches. The other shares are placeholders: tell me your real weekly hours and I'll fit them.</p>
+
+<!-- 8 DECISIONS -->
+<h2 id="decide">8 · Open decisions (the page uses these defaults)</h2>
+<table class="dec">
+ <tr><th>Decision</th><th>Default in this page</th><th>Other option</th></tr>
+ <tr><td>Daily volume</td><td>5 a day (3 trials + 2 mains) → 8 after day 28</td><td>8 a day from day 1 (needs ~42 builds/week)</td></tr>
+ <tr><td>Sort Yourself</td><td>Pilot in weeks 2–3</td><td>Full lab from day 1, locked 90 days</td></tr>
+ <tr><td>Second main at 10 PM</td><td>Yes, for followers</td><td>One main a day only</td></tr>
+ <tr><td>Tag style</td><td>FELT SENSE #07 · FAWNING</td><td>Your wording</td></tr>
+ <tr><td>Honesty labels</td><td>"OUR NAME FOR IT" / "A PSYCHOLOGY TERM" on screen</td><td>Caption only</td></tr>
+ <tr><td>Later ideas</td><td>Inside Wren, "I" narration: Lab queue, not now</td><td>Pilot one sooner</td></tr>
+</table>
+
+<footer>Sources: felt-sense-brainstorm/2026-12-17_pillars-debate (SUMMARY, operator-final) · felt-sense-brainstorm/2026-12-17_marketing-personas.md · audience-sim/2026-12-17_new-formats/FINDINGS.md (AI role-play: ideas, not data) · competitor-intel (531 reels) · Content OS snapshots to 19 Dec 2026 · insta-animation/SCRIPT-RULES.md (verdict flip).</footer>
+</div>
+</body>
+</html>

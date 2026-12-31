@@ -1,0 +1,194 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "sage",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "replaces",
+          "do": "notify"
+        },
+        {
+          "on": "fast",
+          "do": "show_photo",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "10:21",
+          "from": "PM · Insta",
+          "in": [
+            "new post",
+            ""
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": ""
+        }
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "replaces",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "details",
+      "cast": {
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "photos",
+          "do": "open"
+        },
+        {
+          "on": "smile",
+          "do": "open2",
+          "key": true
+        }
+      ],
+      "options": {
+        "items": [
+          "phone_down",
+          "grip_cup"
+        ]
+      }
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "road",
+      "cast": {
+        "me": "man"
+      },
+      "beats": [
+        {
+          "on": "running",
+          "do": "walk",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "fact",
+      "scene": "shadow",
+      "cast": {
+        "me": "woman",
+        "other": "man"
+      },
+      "beats": [
+        {
+          "on": "ran",
+          "do": "shadow_child",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6,
+        7
+      ],
+      "role": "cost",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "honest",
+          "do": "look_up",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        8,
+        9
+      ],
+      "role": "help",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "verdict",
+          "do": "straighten",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "tag",
+          "on": "speed",
+          "label": "REPLACEABLE"
+        },
+        {
+          "show": "tag",
+          "on": "verdict",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "grieving",
+          "do": "light_bright"
+        },
+        {
+          "on": "real",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

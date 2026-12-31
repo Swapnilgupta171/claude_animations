@@ -1,0 +1,176 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "lavender",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "peach",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "left",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "options": {
+        "crowd": true
+      }
+    },
+    {
+      "lines": [
+        1,
+        2
+      ],
+      "role": "feel",
+      "scene": "cafe",
+      "cast": {
+        "me": "woman",
+        "other": "woman"
+      },
+      "beats": [
+        {
+          "on": "laughs",
+          "do": "forced_smile",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        3,
+        4
+      ],
+      "role": "feel",
+      "scene": "circle",
+      "cast": {
+        "me": "woman",
+        "f1": "girl",
+        "f3": "woman",
+        "f4": "bob"
+      },
+      "beats": [
+        {
+          "on": "peace",
+          "do": "thread_draw"
+        },
+        {
+          "on": "welcome",
+          "do": "thread_calm",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "split",
+      "cast": {
+        "me": "woman",
+        "other": "woman"
+      },
+      "beats": [
+        {
+          "on": "like",
+          "do": "smile"
+        },
+        {
+          "on": "easy",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "mirror",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "adapts",
+          "do": "fog",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        7,
+        8
+      ],
+      "role": "cost",
+      "scene": "lineup",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "known",
+          "do": "glow",
+          "key": true
+        }
+      ],
+      "options": {
+        "lit": [
+          0
+        ]
+      }
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "remembers",
+          "do": "light_on",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "love",
+          "do": "light_bright"
+        },
+        {
+          "on": "find",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

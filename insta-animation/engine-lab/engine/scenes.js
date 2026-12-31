@@ -10,6 +10,8 @@ import { wall, branch, person, fallingLeaves, dust, heart, disc, birds, foliageB
 import { thread, innerLight, moodCloud, boundaryRing, insetWindow, windowFrame, lamp, table, mug, phone, plant, cafeSet, librarySet, classroomSet, bedroomSet, floor,
   scar, crackedHeart, rainField, books, umbrella, balance, magnifier, benchBack, benchFront, streetLamp } from './core/intuition.js';
 
+import { MIRROR_SCENES } from './scenes_mirror.js';   // 2026-12-22: MIRROR30 wave 1 sets (additive)
+
 // ───────── shared bits ─────────
 const chest = (x, y, s, f = 1) => [x + 62 * s * f, y + 70 * s];
 function patch(x, y, r, k, color) {
@@ -1561,3 +1563,4 @@ SCENES.monster = {
     });
   }
 };
+Object.assign(SCENES, MIRROR_SCENES);

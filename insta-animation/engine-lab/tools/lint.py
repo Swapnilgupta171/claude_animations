@@ -56,6 +56,40 @@ def lint_open_loop(S, lines):
             Wn(f'hook_card "{hc}" repeats the reveal. Make it the question, e.g. "WHY YOU HURT | THE *MOST"' + tip)
 
 
+YOU = {'you', "you're", 'your', 'yourself', "you've", "you'll", "you'd"}
+ORDERS = ('stop ', "don't ", 'you need to', 'you have to', 'you should', "here's the harsh", 'the harsh truth', 'number one')
+FLIP = re.compile(r"\b(not|isn't|wasn't|never|rarely|aren't)\b[^.?!]{0,80}\b(but|it's|it is|because|they're|she's|he's|usually|which)\b"
+                  r"|\bwhich is what makes\b|\bmost people get\b|\bhere's the surprising\b")
+def lint_flip(S, lines):
+    """Verdict-flip method (insta-animation/SCRIPT-RULES.md, 2026-12-19): line 0 names a person in the third person,
+    the verdict turns in lines 1-3, "you" only in the second half, reveal at 40-75 %, a quotable close, no orders."""
+    n = len(lines)
+    if not n: return
+    tip = ' (SCRIPT-RULES.md, verdict flip)'
+    tx = [ln.get('text', '') for ln in lines]
+    w0 = [norm(w) for w in tx[0].split()]
+    if w0 and w0[0] in YOU and not tx[0].strip().endswith('?'):
+        Wn('line 0 starts with "you". Open on a person in the third person ("There\'s a rare kind of person…", "The friend who… is rarely…"); only a question may start with "you"' + tip)
+    if any(t.lower().lstrip().startswith(o) for t in tx[:2] for o in ORDERS):
+        Wn('lines 0-1 open with an order or a lecture ("Stop…", "Here\'s the harsh truth…"). Describe a person instead' + tip)
+    k = max(4, round(n * 0.4))
+    if not FLIP.search(' '.join(tx[:k]).lower()):
+        Wn(f'lines 0-{k - 1}: no verdict turn. Add "It\'s not because X. It\'s because Y." or "…which is what makes it dangerous."' + tip)
+    half = max(1, n // 2)
+    you_lines = sum(1 for t in tx[:half] if YOU & {norm(w) for w in t.split()})
+    if you_lines > max(1, half // 3):
+        Wn(f'{you_lines} of the first {half} lines talk to "you". Stay with they/she/people until about the middle, then turn to "you"' + tip)
+    if not any(YOU & {norm(w) for w in t.split()} for t in tx[half:]):
+        Wn('the second half never turns to "you". Let it land on her ("So you reason your way into staying…")' + tip)
+    rv = S.get('reveal')
+    if not isinstance(rv, int) or not 0 < rv < n:
+        Wn('script.json: add "reveal": <index of the line where the deeper why lands> (the mixer puts the silence and riser there)' + tip)
+    elif not 0.40 <= rv / n <= 0.75:
+        Wn(f'reveal is line {rv} of {n} ({rv / n:.0%}). Put the hidden why at 40-75 % of the lines' + tip)
+    if not any(len(t.split()) <= 14 for t in tx[-3:-1] or tx[-2:]):
+        Wn('no short quotable line before the ending. Close on two mirrored halves, about 12 words' + tip)
+
+
 def lint_script(P):
     p = P / 'script.json'
     if not p.exists(): E('script.json is missing. Run tools/new.py or copy one from examples/.'); return None
@@ -93,9 +127,13 @@ def lint_script(P):
             if b in txt.lower(): E(f'line {i}: avoid "{b}". Frame claims as lived experience or "psychologists think…"')
     if short:
         if not 35 <= total <= (85 if S.get('banner') else 80): E(f'script has {total} words. A "short" reel has 40-70 (about 15-25 s).')
-    elif not 80 <= total <= 140: E(f'script has {total} words. Aim for 95-125 (about 38-48 s).')
-    elif not 95 <= total <= 125: Wn(f'script has {total} words; 95-125 fits a 38-48 s short best')
-    if S.get('script_method') != 'classic': lint_open_loop(S, lines)
+    elif not 80 <= total <= 140: E(f'script has {total} words. Aim for ' + ('95-135 (about 40-55 s).' if S.get('script_method') == 'flip' else '95-125 (about 38-48 s).'))
+    elif S.get('script_method') != 'flip' and not 95 <= total <= 125: Wn(f'script has {total} words; 95-125 fits a 38-48 s short best')
+    sm = S.get('script_method')
+    if sm == 'flip':   # since 2026-12-19
+        if not short and not 95 <= total <= 135: Wn(f'script has {total} words; 95-135 fits a 40-55 s flip reel best')
+        lint_flip(S, lines)
+    elif sm != 'classic': lint_open_loop(S, lines)   # open-loop scripts (29 Nov - 18 Dec) and older ones without the key
     if len(S.get('sources', [])) < 1: E('script.json: add at least one source (a URL or a paper) for every fact you state')
     if 'post' not in S: Wn('script.json: add "post": {"caption": "...", "hashtags": ["empath", ...]} so the publish step writes caption.txt')
     return S
@@ -138,6 +176,7 @@ def lint_kit3(P, S, C, shots):
     if sum(1 for sh in shots if sh.get('transition') == 'leaves') > 2: Wn('more than 2 "leaves" transitions. Delete "transition" on some shots and the director will vary them')
     # series: the look of the series this reel belongs to
     key = (S or {}).get('series')
+    if key == 'none': return   # 2026-12-20 owner: no series for now (TOP20 remakes); series look checks are skipped
     if key not in series: E(f'script.json: add "series": one of {list(series)} ({", ".join(k + " = " + v["name"] for k, v in series.items())})'); return
     se = series[key]
     if C.get('palette') not in se['cool']: Wn(f'series "{key}" opens in {se["cool"]}; "palette" is "{C.get("palette")}"')

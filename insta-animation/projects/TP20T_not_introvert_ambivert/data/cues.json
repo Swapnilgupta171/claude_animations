@@ -1,0 +1,70 @@
+{
+ "duration": 49.027,
+ "cues": [
+  {
+   "t": 1.3,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 1.3,
+   "type": "tap",
+   "gain": 0.35
+  },
+  {
+   "t": 11.64,
+   "type": "tap",
+   "gain": 0.45
+  },
+  {
+   "t": 12.36,
+   "type": "tap",
+   "gain": 0.35
+  },
+  {
+   "t": 13.16,
+   "type": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 15.78,
+   "type": "tap",
+   "gain": 0.35
+  },
+  {
+   "t": 20.66,
+   "type": "thud",
+   "gain": 0.35
+  },
+  {
+   "t": 27.2,
+   "type": "chime",
+   "gain": 0.45
+  },
+  {
+   "t": 30.7,
+   "type": "tap",
+   "gain": 0.35
+  },
+  {
+   "t": 35.1,
+   "type": "chime",
+   "gain": 0.5
+  },
+  {
+   "t": 39.2,
+   "type": "chime",
+   "gain": 0.3
+  },
+  {
+   "t": 42.74,
+   "type": "chime",
+   "gain": 0.45
+  },
+  {
+   "t": 44.74,
+   "type": "chime",
+   "gain": 0.5
+  }
+ ]
+}

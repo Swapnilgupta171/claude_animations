@@ -75,6 +75,7 @@ def apply(img, st):
 def main():
     base, cues_path, audio, out = sys.argv[1:5]
     cfg = json.load(open(cues_path)); cues = cfg['cues']; fps = cfg.get('fps', 30)
+    global W, H; W, H = cfg.get('w', 1920), cfg.get('h', 1080)   # frame size from the cue file (vertical Shorts: 1080x1920)
     preview = None
     if '--preview' in sys.argv: preview = [float(v) for v in sys.argv[sys.argv.index('--preview') + 1].split(',')]
     n = int(float(subprocess.check_output(['ffprobe', '-v', 'error', '-count_packets', '-select_streams', 'v', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', base]).strip()))

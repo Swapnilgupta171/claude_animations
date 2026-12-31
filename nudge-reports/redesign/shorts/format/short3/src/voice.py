@@ -1,0 +1,27 @@
+"""Short 3 script lines: id, exact script words (captions use these), respelling (unused), speed (unused).
+The voice is the owner's ElevenLabs take shorts/voice/03-expedia.mp3; retime.py reads L from here."""
+L = [
+ ('a1', "Expedia sponsored a twelve-hour livestream.", None, 1),
+ ('a2', "And gave him no script.", None, 1),
+ ('b1', "April 2026.", None, 1),
+ ('b2', "They make IShowSpeed their official travel partner,", None, 1),
+ ('b3', "and send him island hopping across the Caribbean.", None, 1),
+ ('b4', "No script.", None, 1),
+ ('b5', "No required product placement.", None, 1),
+ ('b6', "That's from Expedia's own communications boss.", None, 1),
+ ('c1', "Sounds insane, right?", None, 1),
+ ('c2', "You hire a man who's famous for chaos,", None, 1),
+ ('c3', "and you just... let him go?", None, 1),
+ ('d1', "Well.", None, 1),
+ ('d2', "They also built a war room.", None, 1),
+ ('d3', "That's their word.", None, 1),
+ ('d4', "People watching the stream, picking out the safest moments to post on social.", None, 1),
+ ('e1', "So why let him run wild?", None, 1),
+ ('e2', "Because the stream isn't the ad.", None, 1),
+ ('e3', "The stream is the mine.", None, 1),
+ ('e4', "The clips are the gold.", None, 1),
+ ('f1', "He gets to be chaos for twelve hours.", None, 1),
+ ('f2', "They only need the good bits.", None, 1),
+ ('g1', "Old ads said, book now.", None, 1),
+ ('g2', "The new one just looks like a guy having a really good vacation.", None, 1),
+]

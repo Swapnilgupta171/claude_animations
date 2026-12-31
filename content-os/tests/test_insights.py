@@ -138,3 +138,28 @@ def test_stock_test_readout_groups_trials_since_the_start():
     assert by["source"]["reference remake"]["n"] == 1 and by["source"]["original"]["n"] == 4
     assert by["mood"]["afternoon"]["n"] == 3
     assert insights.test_readout(CONFIG, ledger(*items), "felt-sense", insights.DEFAULT_LAB) is None  # no start date, no readout
+
+
+def test_labs_readout_groups_by_lab_and_series_with_targets(tmp_path):
+    """2026-12-20: Insights groups reels by lab (pillar) and series, and checks each series' own target."""
+    items = [reel(f"old{i}", 20 + i, 1000) for i in range(8)]
+    for it in items:
+        it["tags"] = {"series": "why_you"}
+    ni = reel("ni1", 3, 3000, skip=35.0, shares=30)                 # 1% shares = 10 per 1K, skip 35
+    ni["tags"] = {"series": "ni", "pillar": "name_it"}
+    qa = reel("qa1", 2, 1000, saves=40)
+    qa["posts"]["instagram"]["stats"][0]["likes"] = 20             # saves 4% > likes 2%
+    qa["tags"] = {"series": "qa"}                                  # no pillar: worked out from the series
+    led = ledger(*items, ni, qa)
+    led["projects"] = {"felt-sense:CV03": {"channel": "felt-sense", "name": "CV03", "series": "st", "item_id": None}}
+    out = insights.build(CONFIG, led, NOW, "felt-sense", 72, lab_dir=tmp_path)
+    labs = {l["lab"]: l for l in out["labs"]}
+    assert list(labs) == ["name_it", "door", "sort", "lab", "before"]
+    s_ni = labs["name_it"]["series"][0]
+    assert s_ni["n"] == 1 and [t["met"] for t in s_ni["targets"]] == [True, True]
+    door = {s["code"]: s for s in labs["door"]["series"]}
+    assert door["qa"]["n"] == 1 and door["qa"]["targets"][0]["met"] is True
+    assert door["st"]["n"] == 0 and door["st"]["scripted"] == 1 and door["st"]["targets"][0]["met"] is None
+    assert labs["before"]["series"][0]["code"] == "why_you" and labs["before"]["n"] == 8
+    # "What's working" only shows a dimension once two of its values have 2+ reels each; one reel per lab isn't enough
+    assert not any(g["dim"] == "pillar" for g in out["groups"])

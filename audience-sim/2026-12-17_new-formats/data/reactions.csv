@@ -1,0 +1,176 @@
+round,viewer,mood,reel,stopped,swipe_sec,watch_sec,like,save,share,share_to,comment,profile_visit,follow,already_following,rank
+1,amira,Calm,A,y,,end,?,?,n,,,?,n,n,3
+1,amira,Calm,B,y,,end,y,y,n,,,y,y,n,1
+1,amira,Calm,C,y,,end,?,?,?,,,?,n,n,5
+1,amira,Calm,D,y,20,20,n,n,n,,,n,n,y,6
+1,amira,Calm,E,y,,end,y,?,?,,,?,n,n,2
+1,amira,Calm,F,y,,end,?,y,n,,,?,n,y,4
+1,amira,Calm,G,y,9,9,n,n,n,,,n,n,n,7
+1,jess,Irritated,A,y,,end,?,y,n,,,?,n,n,3
+1,jess,Irritated,B,y,,end,y,?,y,the girls,,?,n,n,2
+1,jess,Irritated,C,y,19,19,n,n,n,,,n,n,n,4
+1,jess,Irritated,D,y,5,5,n,n,n,,,n,n,n,6
+1,jess,Irritated,E,y,15,15,n,n,n,,,n,n,n,5
+1,jess,Irritated,F,y,,end,?,y,?,,,?,n,n,1
+1,jess,Irritated,G,n,2,2,n,n,n,,,n,n,n,7
+1,meera,Just hurt,A,y,,end,?,y,y,Ritu,,y,n,n,1
+1,meera,Just hurt,B,y,,end,y,y,n,,,?,n,n,4
+1,meera,Just hurt,C,y,,end,?,y,?,,,?,n,n,6
+1,meera,Just hurt,D,y,,end,?,y,y,Ritu,,y,n,n,2
+1,meera,Just hurt,E,y,,end,?,y,n,,,?,n,n,3
+1,meera,Just hurt,F,y,,end,?,y,n,,,?,n,n,5
+1,meera,Just hurt,G,y,9,9,n,n,n,,,n,n,n,7
+1,nadia,Drained,A,y,,end,?,y,?,,,y,n,n,2
+1,nadia,Drained,B,y,,end,?,y,y,younger sister via WhatsApp,,?,n,n,1
+1,nadia,Drained,C,y,5,5,n,n,n,,,n,n,n,5
+1,nadia,Drained,D,y,4,4,n,n,n,,,n,n,n,6
+1,nadia,Drained,E,y,,end,?,n,?,,,?,n,n,4
+1,nadia,Drained,F,y,,end,?,y,n,,,?,n,n,3
+1,nadia,Drained,G,n,3,3,n,n,n,,,n,n,n,7
+1,zoya,Lonely 1 AM,A,y,,end,?,y,n,,,?,n,n,3
+1,zoya,Lonely 1 AM,B,y,12,12,n,n,n,,,n,n,n,6
+1,zoya,Lonely 1 AM,C,y,,end,?,?,y,Hira,✉️😭,?,n,n,2
+1,zoya,Lonely 1 AM,D,y,,end,?,y,y,Hira,,y,y,n,1
+1,zoya,Lonely 1 AM,E,y,,end,y,?,?,,,?,n,n,4
+1,zoya,Lonely 1 AM,F,y,18,18,?,y,?,,,?,n,n,5
+1,zoya,Lonely 1 AM,G,n,2,2,n,n,n,,,n,n,n,7
+2,amira,Irritated,A,y,25,25,n,n,?,,,?,n,y,4
+2,amira,Irritated,B,y,,end,?,y,n,,,?,n,y,1
+2,amira,Irritated,C,y,12,12,n,?,n,,,n,n,y,5
+2,amira,Irritated,D,y,16,16,n,n,n,,,n,n,y,6
+2,amira,Irritated,E,y,18,18,n,n,?,,,?,n,y,3
+2,amira,Irritated,F,y,,end,?,y,n,,,?,n,y,2
+2,amira,Irritated,G,n,3,3,n,n,n,,,n,n,y,7
+2,jess,Just hurt,A,y,,end,?,y,n,,,?,n,y,3
+2,jess,Just hurt,B,y,,end,y,?,n,,,?,n,y,4
+2,jess,Just hurt,C,y,22,22,n,n,n,,,n,n,y,6
+2,jess,Just hurt,D,y,,end,?,y,?,,,y,y,n,1
+2,jess,Just hurt,E,y,,end,y,?,n,,,?,n,n,2
+2,jess,Just hurt,F,y,17,17,n,y,n,,,n,n,y,5
+2,jess,Just hurt,G,y,3,3,n,n,n,,,n,n,n,7
+2,meera,Drained,A,y,20,20,n,y,n,,,n,n,n,2
+2,meera,Drained,B,y,15,15,n,y,n,,,n,n,n,3
+2,meera,Drained,C,y,5,5,n,y,n,,,n,n,n,5
+2,meera,Drained,D,y,18,18,n,y,n,,,n,n,n,4
+2,meera,Drained,E,y,4,4,n,n,n,,,n,n,n,6
+2,meera,Drained,F,y,,end,y,y,n,,,n,n,n,1
+2,meera,Drained,G,y,2,2,n,n,n,,,n,n,n,7
+2,nadia,Lonely 1 AM,A,y,,end,?,y,n,,,y,n,y,4
+2,nadia,Lonely 1 AM,B,y,,end,?,y,n,,,?,n,y,2
+2,nadia,Lonely 1 AM,C,y,,end,y,?,n,,,?,n,y,5
+2,nadia,Lonely 1 AM,D,y,,end,?,y,n,,,y,y,n,1
+2,nadia,Lonely 1 AM,E,y,,end,y,y,?,,,?,n,n,3
+2,nadia,Lonely 1 AM,F,y,,end,n,y,n,,,n,n,y,6
+2,nadia,Lonely 1 AM,G,y,20,20,n,n,n,,,n,n,n,7
+2,zoya,Calm,A,y,20,20,y,n,n,,,?,n,y,4
+2,zoya,Calm,B,y,10,10,n,n,n,,,n,n,y,6
+2,zoya,Calm,C,y,,end,?,?,y,Hira,✉️😭,?,n,y,1
+2,zoya,Calm,D,y,22,22,?,n,y,Hira,,?,n,y,3
+2,zoya,Calm,E,y,15,15,n,n,n,,,n,n,y,5
+2,zoya,Calm,F,y,,end,?,y,y,Hira,,?,n,y,2
+2,zoya,Calm,G,n,1,1,n,n,n,,,n,n,y,7
+3,amira,Just hurt,A,y,,end,?,y,n,,,?,n,y,2
+3,amira,Just hurt,B,y,,end,?,y,n,,,?,n,y,1
+3,amira,Just hurt,C,y,,end,?,?,n,,,?,n,y,5
+3,amira,Just hurt,D,y,,end,?,?,n,,,?,n,y,4
+3,amira,Just hurt,E,y,,end,?,?,?,,,?,n,y,3
+3,amira,Just hurt,F,y,,end,?,y,n,,,?,n,y,6
+3,amira,Just hurt,G,y,5,5,n,n,n,,,n,n,y,7
+3,jess,Drained,A,y,15,15,n,y,n,,,n,n,y,4
+3,jess,Drained,B,y,12,12,n,?,n,,,n,n,y,3
+3,jess,Drained,C,y,6,6,n,n,n,,,n,n,y,5
+3,jess,Drained,D,y,4,4,n,y,n,,,n,n,y,6
+3,jess,Drained,E,y,12,12,y,?,?,,,n,n,y,2
+3,jess,Drained,F,y,,end,?,y,n,,,n,n,y,1
+3,jess,Drained,G,n,2,2,n,n,n,,,n,n,y,7
+3,meera,Lonely 1 AM,A,y,,end,y,y,n,,,y,n,n,2
+3,meera,Lonely 1 AM,B,y,,end,y,y,n,,,n,n,n,5
+3,meera,Lonely 1 AM,C,y,,end,n,y,n,,,n,n,n,4
+3,meera,Lonely 1 AM,D,y,,end,y,y,n,,,n,n,n,3
+3,meera,Lonely 1 AM,E,y,,end,y,y,n,,,n,y,n,1
+3,meera,Lonely 1 AM,F,y,,end,y,y,n,,,n,n,y,6
+3,meera,Lonely 1 AM,G,y,17,17,n,n,n,,,n,n,n,7
+3,nadia,Calm,A,y,,end,?,y,n,,,?,n,y,4
+3,nadia,Calm,B,y,,end,?,y,n,,"The pause is helpful, though I wonder if we can always tell from the outside whether someone is responding to feeling unsafe or just choosing their moment.",?,n,y,3
+3,nadia,Calm,C,y,,end,y,?,n,,,?,n,y,6
+3,nadia,Calm,D,y,,end,n,y,n,,,n,n,y,5
+3,nadia,Calm,E,y,,end,?,y,?,,,?,n,y,2
+3,nadia,Calm,F,y,,end,?,y,y,sister via WhatsApp,,?,n,y,1
+3,nadia,Calm,G,y,18,18,n,n,n,,,n,n,y,7
+3,zoya,Irritated,A,y,18,18,?,n,n,,,?,n,y,3
+3,zoya,Irritated,B,y,7,7,n,n,n,,,?,n,y,5
+3,zoya,Irritated,C,y,18,18,?,?,y,Hira,,?,n,y,2
+3,zoya,Irritated,D,y,16,16,n,?,n,,,n,n,y,4
+3,zoya,Irritated,E,y,3,3,n,n,n,,,?,n,y,6
+3,zoya,Irritated,F,y,,end,?,y,y,Hira,,?,n,y,1
+3,zoya,Irritated,G,n,1,1,n,n,n,,,n,n,y,7
+4,amira,Drained,A,y,18,18,?,y,n,,,?,n,y,4
+4,amira,Drained,B,y,,end,?,y,n,,,?,n,y,2
+4,amira,Drained,C,y,8,8,n,?,n,,,n,n,y,5
+4,amira,Drained,D,y,7,7,n,n,n,,,n,n,y,6
+4,amira,Drained,E,y,20,20,n,n,n,,,n,n,y,3
+4,amira,Drained,F,y,,end,n,y,n,,,n,n,y,1
+4,amira,Drained,G,n,2,2,n,n,n,,,?,n,y,7
+4,jess,Lonely 1 AM,A,y,,end,?,y,n,,,?,n,y,4
+4,jess,Lonely 1 AM,B,y,,end,y,?,n,,,?,n,y,5
+4,jess,Lonely 1 AM,C,y,,end,y,?,?,,,?,n,y,1
+4,jess,Lonely 1 AM,D,y,,end,?,y,n,,,?,n,y,2
+4,jess,Lonely 1 AM,E,y,,end,y,?,n,,,n,n,y,3
+4,jess,Lonely 1 AM,F,y,,end,n,y,n,,,n,n,y,6
+4,jess,Lonely 1 AM,G,y,15,15,n,n,n,,,n,n,y,7
+4,meera,Calm,A,y,,end,y,y,n,,,n,n,y,3
+4,meera,Calm,B,y,,end,y,y,n,,,n,n,y,5
+4,meera,Calm,C,y,,end,?,y,y,Ritu,,n,n,y,1
+4,meera,Calm,D,y,,end,y,y,n,,,n,n,y,6
+4,meera,Calm,E,y,,end,y,y,n,,,n,n,y,4
+4,meera,Calm,F,y,,end,y,y,n,,,?,n,y,2
+4,meera,Calm,G,y,25,25,n,n,n,,,n,n,y,7
+4,nadia,Irritated,A,y,,end,?,y,n,,,n,n,y,1
+4,nadia,Irritated,B,y,,end,?,y,n,,,?,n,y,2
+4,nadia,Irritated,C,y,3,3,y,?,n,,,n,n,y,5
+4,nadia,Irritated,D,y,25,25,?,n,n,,,?,n,y,6
+4,nadia,Irritated,E,y,,end,n,y,n,,,n,n,y,3
+4,nadia,Irritated,F,y,20,20,n,y,n,,,n,n,y,4
+4,nadia,Irritated,G,n,2,2,n,n,n,,,n,n,y,7
+4,zoya,Just hurt,A,y,,end,y,y,n,,,?,n,y,2
+4,zoya,Just hurt,B,y,20,20,n,n,n,,,n,n,y,6
+4,zoya,Just hurt,C,y,,end,?,?,y,Hira,,?,n,y,4
+4,zoya,Just hurt,D,y,,end,?,y,y,Hira,,?,n,y,1
+4,zoya,Just hurt,E,y,,end,y,y,n,,,?,n,y,3
+4,zoya,Just hurt,F,y,,end,y,y,n,,,?,n,y,5
+4,zoya,Just hurt,G,n,2,2,n,n,n,,,?,n,y,7
+5,amira,Lonely 1 AM,A,y,,end,?,y,n,,,?,n,y,3
+5,amira,Lonely 1 AM,B,y,,end,?,y,n,,,?,n,y,1
+5,amira,Lonely 1 AM,C,y,,end,?,?,?,,,?,n,y,5
+5,amira,Lonely 1 AM,D,y,,end,?,?,n,,,?,n,y,4
+5,amira,Lonely 1 AM,E,y,,end,?,?,?,,,?,n,y,2
+5,amira,Lonely 1 AM,F,y,,end,?,y,n,,,?,n,y,6
+5,amira,Lonely 1 AM,G,y,6,6,n,n,n,,,n,n,y,7
+5,jess,Calm,A,y,,end,?,y,n,,,?,n,y,3
+5,jess,Calm,B,y,,end,y,?,n,,,?,n,y,2
+5,jess,Calm,C,y,,end,y,?,y,nurse chat,,?,n,y,5
+5,jess,Calm,D,y,,end,?,y,n,,,?,n,y,6
+5,jess,Calm,E,y,,end,y,?,n,,,?,n,y,4
+5,jess,Calm,F,y,,end,?,y,n,,,?,n,y,1
+5,jess,Calm,G,y,18,18,n,n,n,,,n,n,y,7
+5,meera,Irritated,A,y,25,25,y,y,n,,,y,n,y,3
+5,meera,Irritated,B,y,25,25,y,y,n,,,n,n,y,4
+5,meera,Irritated,C,y,4,4,?,y,n,,,n,n,y,6
+5,meera,Irritated,D,y,18,18,y,y,n,,,n,n,y,5
+5,meera,Irritated,E,y,,end,y,y,n,,,n,n,n,1
+5,meera,Irritated,F,y,,end,y,y,n,,,n,n,y,2
+5,meera,Irritated,G,y,2,2,n,n,n,,,y,n,y,7
+5,nadia,Just hurt,A,y,,end,?,y,n,,,y,n,y,2
+5,nadia,Just hurt,B,y,,end,?,y,n,,,?,n,y,3
+5,nadia,Just hurt,C,y,5,5,n,n,n,,,n,n,y,6
+5,nadia,Just hurt,D,y,,end,n,n,n,,,?,n,y,4
+5,nadia,Just hurt,E,y,,end,?,y,?,,,?,n,y,1
+5,nadia,Just hurt,F,y,,end,?,y,n,,,?,n,y,5
+5,nadia,Just hurt,G,y,10,10,n,n,n,,,n,n,y,7
+5,zoya,Drained,A,y,10,10,n,y,n,,,n,n,y,5
+5,zoya,Drained,B,y,3,3,n,n,n,,,?,n,y,6
+5,zoya,Drained,C,y,4,4,n,?,n,,,?,n,y,4
+5,zoya,Drained,D,y,8,8,n,y,n,,,?,n,y,2
+5,zoya,Drained,E,y,7,7,?,?,n,,,?,n,y,3
+5,zoya,Drained,F,y,,end,?,y,y,Hira,,?,n,y,1
+5,zoya,Drained,G,n,1,1,n,n,n,,,?,n,y,7

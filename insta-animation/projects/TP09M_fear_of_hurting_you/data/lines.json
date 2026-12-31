@@ -1,0 +1,73 @@
+{
+ "duration": 42.193,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Some people love her. Others love how she makes them feel, and they fear different things.",
+   "start": 0.15,
+   "end": 5.191
+  },
+  {
+   "i": 1,
+   "text": "Someone who loves her is afraid of hurting her.",
+   "start": 5.591,
+   "end": 8.115
+  },
+  {
+   "i": 2,
+   "text": "Someone who loves the feeling is afraid of losing her.",
+   "start": 8.415,
+   "end": 11.285
+  },
+  {
+   "i": 3,
+   "text": "One checks if she's okay. The other checks where she is.",
+   "start": 11.585,
+   "end": 14.492
+  },
+  {
+   "i": 4,
+   "text": "One gives her room. The other keeps score.",
+   "start": 14.792,
+   "end": 17.091
+  },
+  {
+   "i": 5,
+   "text": "Because fear of losing her is really fear of losing what she gives them.",
+   "start": 17.841,
+   "end": 22.037
+  },
+  {
+   "i": 6,
+   "text": "Empaths often mistake that grip for devotion.",
+   "start": 22.487,
+   "end": 25.106
+  },
+  {
+   "i": 7,
+   "text": "But real love gets careful, not controlling.",
+   "start": 25.456,
+   "end": 28.018
+  },
+  {
+   "i": 8,
+   "text": "It's afraid to hurt her, not afraid to be without her.",
+   "start": 28.368,
+   "end": 31.233
+  },
+  {
+   "i": 9,
+   "text": "What someone fears shows what they really love.",
+   "start": 31.583,
+   "end": 34.525
+  },
+  {
+   "i": 10,
+   "text": "A woman who has known the second kind deserves the first.",
+   "start": 35.125,
+   "end": 38.593
+  }
+ ]
+}

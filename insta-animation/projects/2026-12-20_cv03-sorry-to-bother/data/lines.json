@@ -1,0 +1,43 @@
+{
+ "duration": 28.232,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lines": [
+  {
+   "i": 0,
+   "text": "She starts every work message with an apology.",
+   "start": 1.7,
+   "end": 4.205
+  },
+  {
+   "i": 1,
+   "text": "Sorry to bother you. Sorry, quick question.",
+   "start": 4.655,
+   "end": 7.097
+  },
+  {
+   "i": 2,
+   "text": "It sounds polite. It also makes her smaller before she's asked anything.",
+   "start": 7.597,
+   "end": 11.584
+  },
+  {
+   "i": 3,
+   "text": "You could try this instead.",
+   "start": 12.284,
+   "end": 13.67
+  },
+  {
+   "i": 4,
+   "text": "Thanks for making time.",
+   "start": 14.27,
+   "end": 15.701
+  },
+  {
+   "i": 5,
+   "text": "Same kindness, less shrinking. Save this for tomorrow's first email.",
+   "start": 20.701,
+   "end": 25.132
+  }
+ ]
+}

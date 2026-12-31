@@ -1,0 +1,469 @@
+{
+ "title": "The most well-mannered streamer on earth",
+ "total": 43.51,
+ "shots": [
+  {
+   "id": "n01",
+   "t0": 0,
+   "d": 3.7667,
+   "voice": [
+    "a1",
+    "a2"
+   ],
+   "line": "IShowSpeed. The most well-mannered streamer on earth.",
+   "shows": "Nudge in a top hat presents a gold-framed BEST MANNERS award with his photo.",
+   "cues": {
+    "name": 0.12,
+    "well": 1.54
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "key": "host"
+   }
+  },
+  {
+   "id": "n02",
+   "t0": 3.7667,
+   "d": 1.5666,
+   "voice": [
+    "a3"
+   ],
+   "line": "Okay, nobody said that.",
+   "shows": "Closer: NOPE stamp on the plate; Nudge shrugs.",
+   "cues": {
+    "nobody": 0.41
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "key": "oops"
+   }
+  },
+  {
+   "id": "n03",
+   "t0": 5.3333,
+   "d": 5.3667,
+   "voice": [
+    "b1"
+   ],
+   "line": "But Expedia did say they picked him for his \"extreme curiosity\" about other cultures.",
+   "shows": "Globe, lens, his photo as a pin; the two quoted words on a clipping.",
+   "cues": {
+    "extreme": 2.2,
+    "cult": 4.16
+   },
+   "source": "MARKETING BREW, APR 2026",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "n04",
+   "t0": 10.7,
+   "d": 1.1333,
+   "voice": [
+    "b2"
+   ],
+   "line": "This guy.",
+   "shows": "His face, big, with bolts.",
+   "cues": {
+    "guy": 0.21
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s04",
+   "t0": 11.8333,
+   "d": 2.3667,
+   "voice": [
+    "c1"
+   ],
+   "line": "So they make him their official travel partner,",
+   "shows": "Suitcase and luggage tag, OFFICIAL stamp.",
+   "cues": {
+    "speed": 0.42,
+    "official": 0.88,
+    "travel": 1.22,
+    "partner": 1.68
+   },
+   "source": "HOTEL DIVE, MAY 2026",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s05",
+   "t0": 14.2,
+   "d": 2.5,
+   "voice": [
+    "c2"
+   ],
+   "line": "and send him island hopping across the Caribbean,",
+   "shows": "Island hopping map.",
+   "cues": {
+    "send": 0.13,
+    "island": 0.45,
+    "hop": 0.75,
+    "across": 1.15,
+    "carib": 1.79
+   },
+   "source": "HOTEL DIVE, MAY 2026",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s01",
+   "t0": 16.7,
+   "d": 1.4667,
+   "voice": [
+    "c3"
+   ],
+   "line": "live, for twelve hours.",
+   "shows": "Phone, LIVE, the 12-hour timer.",
+   "cues": {
+    "spons": 0,
+    "twelve": 0.44,
+    "live": 0.64
+   },
+   "source": "HOTEL DIVE, MAY 2026",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s02",
+   "t0": 18.1667,
+   "d": 1.3,
+   "voice": [
+    "c4"
+   ],
+   "line": "With no script.",
+   "shows": "Script into the shredder.",
+   "cues": {
+    "gave": 0.06,
+    "no": 0.15,
+    "script": 0.29
+   },
+   "source": "DIGIDAY, MAY 2026",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "w08",
+   "t0": 19.4667,
+   "d": 1.1333,
+   "voice": [
+    "d1"
+   ],
+   "line": "Were they worried?",
+   "shows": "Worry-o-meter; small ghost goes wide-eyed.",
+   "cues": {
+    "worried": 0.25
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "key": "insane"
+   }
+  },
+  {
+   "id": "s07",
+   "t0": 20.6,
+   "d": 3.5667,
+   "voice": [
+    "d2"
+   ],
+   "line": "Their communications boss said, quote, \"We know who he is.\"",
+   "shows": "Podium, communications boss.",
+   "cues": {
+    "frm": 0.08,
+    "comms": 0.15,
+    "boss": 0.49,
+    "know": 2.07
+   },
+   "source": "MARKETING BREW, APR 2026",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s11",
+   "t0": 24.1667,
+   "d": 2.6666,
+   "voice": [
+    "e1",
+    "e2"
+   ],
+   "line": "They also built a war room. That's their word.",
+   "shows": "War room, ghost whispers.",
+   "cues": {
+    "they": 0.07,
+    "built": 0.32,
+    "war": 0.8,
+    "room": 1.0,
+    "their": 1.83,
+    "word": 1.95
+   },
+   "source": "DIGIDAY, MAY 2026",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "key": "well"
+   }
+  },
+  {
+   "id": "s12",
+   "t0": 26.8333,
+   "d": 3.9,
+   "voice": [
+    "e3"
+   ],
+   "line": "People watching the stream, picking out the safest moments to post.",
+   "shows": "Crew picks the SAFE clip.",
+   "cues": {
+    "people": 0.06,
+    "watch": 0.28,
+    "stream": 0.84,
+    "pick": 1.52,
+    "safe": 2.0,
+    "moments": 2.24,
+    "post": 3.04,
+    "social": 3.39
+   },
+   "source": "DIGIDAY, MAY 2026",
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s14",
+   "t0": 30.7333,
+   "d": 1.6334,
+   "voice": [
+    "f1"
+   ],
+   "line": "Because the stream isn't the ad.",
+   "shows": "Film river, THE AD sign turns away.",
+   "cues": {
+    "because": 0.09,
+    "stream": 0.38,
+    "isnt": 0.58,
+    "ad": 1.06
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s15",
+   "t0": 32.3667,
+   "d": 1.2,
+   "voice": [
+    "f2"
+   ],
+   "line": "The stream is the mine.",
+   "shows": "Mine entrance.",
+   "cues": {
+    "stream": 0.09,
+    "mine": 0.61
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s16",
+   "t0": 33.5667,
+   "d": 1.4666,
+   "voice": [
+    "f3"
+   ],
+   "line": "The clips are the gold.",
+   "shows": "Gold pan.",
+   "cues": {
+    "clips": 0.11,
+    "gold": 0.61
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s17",
+   "t0": 35.0333,
+   "d": 2.0667,
+   "voice": [
+    "g1"
+   ],
+   "line": "He gets to be chaos for twelve hours.",
+   "shows": "12-hour clock.",
+   "cues": {
+    "chaos": 0.44,
+    "twelve": 1.04,
+    "hours": 1.22
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s18",
+   "t0": 37.1,
+   "d": 1.8667,
+   "voice": [
+    "g2"
+   ],
+   "line": "They only need the good bits.",
+   "shows": "Timeline, scissors.",
+   "cues": {
+    "only": 0.14,
+    "need": 0.3,
+    "good": 0.76,
+    "bits": 0.92
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "absent": true
+   }
+  },
+  {
+   "id": "s20",
+   "t0": 38.9667,
+   "d": 2.2,
+   "voice": [
+    "h1"
+   ],
+   "line": "So that clip of him on vacation?",
+   "shows": "Beach, big ghost shows the clip on the phone.",
+   "cues": {
+    "new": 0.08,
+    "looks": 0.28,
+    "guy": 0.64,
+    "really": 0.76,
+    "vac": 0.88
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1610,
+    "size": 104
+   },
+   "mascot": {
+    "key": "vac"
+   }
+  },
+  {
+   "id": "n19",
+   "t0": 41.1667,
+   "d": 2.3433,
+   "voice": [
+    "h2"
+   ],
+   "line": "That was the ad.",
+   "shows": "The clip close up; AD label lands; ghost smug.",
+   "cues": {
+    "was": 0.19,
+    "ad": 0.43
+   },
+   "source": null,
+   "caption": {
+    "x": 540,
+    "y": 1150,
+    "size": 104
+   },
+   "mascot": {
+    "key": "smug"
+   }
+  }
+ ]
+}

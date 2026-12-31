@@ -1,0 +1,17 @@
+{
+ "note": "h1/h2 are sentences from the ElevenLabs clip that are NOT in the reference, for A/B; n1 is new.",
+ "lines": [
+  {
+   "id": "h1",
+   "text": "Then another account did it. Then another. They're called clippers, and this can be a paid job."
+  },
+  {
+   "id": "h2",
+   "text": "Because you never see a campaign. You see one face on five different accounts before lunch, and your brain goes, huh, everyone's watching this guy."
+  },
+  {
+   "id": "n1",
+   "text": "Your cart already knows what you want. You just haven't noticed yet."
+  }
+ ]
+}

@@ -42,9 +42,16 @@ def header(ws, cols, widths):
 
 wb = Workbook(); summ = wb.active; summ.title = 'Summary'
 summary = load(os.path.join(ROOT, 'notes', 'summary.json'), {})
-cols = ['Creator', 'Followers', 'Reels pulled', 'Median views', 'Top reel views', 'Problem they solve', 'Why people follow',
+play = load(os.path.join(ROOT, 'notes', 'playbook.json'), [])
+if play:  # cross-creator lessons: what Felt Sense should do
+    pb = wb.create_sheet('Playbook for Felt Sense')
+    header(pb, ['#', 'Finding (true across creators)', 'Evidence (reel, x median)', 'What Felt Sense should do'], [4, 50, 60, 60])
+    for i, r in enumerate(play, 1):
+        pb.append([i, r['finding'], r['evidence'], r['do']])
+        for c in pb[pb.max_row]: c.alignment = Alignment(wrap_text=True, vertical='top')
+cols = ['Creator', 'Followers', 'Reels pulled', 'Median views', 'Top reel views', 'Funnel mix (tagged reels)', 'Problem they solve', 'Why people follow',
         'TOFU (reach)', 'MOFU (trust)', 'BOFU (the ask)', 'Best hook patterns', 'Best reel to learn from (fits our page)', 'Lessons for Felt Sense']
-header(summ, cols, [18, 10, 8, 12, 12, 40, 40, 40, 40, 40, 45, 45, 45])
+header(summ, cols, [18, 10, 8, 12, 12, 16, 40, 40, 40, 40, 40, 45, 45, 45])
 
 for h in CREATORS:
     d = os.path.join(ROOT, 'reels', h)
@@ -61,7 +68,7 @@ for h in CREATORS:
         sc = g['shortcode']; m = meta.get(sc, {}); t = tags.get(sc, {})
         cap = (m.get('description') or '').strip()
         first = cap.split('\n')[0][:200] if cap else ''
-        ts = m.get('timestamp'); date = datetime.datetime.utcfromtimestamp(ts).strftime('%Y-%m-%d') if ts else ''
+        ts = m.get('timestamp'); date = datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).strftime('%Y-%m-%d') if ts else ''
         hook, dur, full = spoken(d, sc)
         ratio = round(g['views'] / med, 2) if g['views'] and med else None
         ws.append([rank, sc, date, g['views'], m.get('like_count'), m.get('comment_count'), ratio, 'yes' if sc in pinned else '', dur, hook,
@@ -72,7 +79,8 @@ for h in CREATORS:
         if t.get('funnel') in FUNNEL_FILL: ws.cell(row=r, column=16).fill = PatternFill('solid', fgColor=FUNNEL_FILL[t['funnel']])
         if ratio and ratio >= 3: ws.cell(row=r, column=7).fill = PatternFill('solid', fgColor='C6EFCE')
     s = summary.get(h, {})
-    summ.append([h, prof.get('followers'), len(grid), int(med), (max(views) if views else 0)] + [s.get(k, '') for k in
+    mix = ' / '.join(f"{sum(1 for t in tags.values() if t.get('funnel') == k)} {k}" for k in ('TOFU', 'MOFU', 'BOFU')) if tags else ''
+    summ.append([h, prof.get('followers'), len(grid), int(med), (max(views) if views else 0), mix] + [s.get(k, '') for k in
                  ('problem', 'why_follow', 'tofu', 'mofu', 'bofu', 'hooks', 'best_reel', 'lessons')])
 for row in summ.iter_rows(min_row=2):
     for c in row: c.alignment = Alignment(wrap_text=True, vertical='top')

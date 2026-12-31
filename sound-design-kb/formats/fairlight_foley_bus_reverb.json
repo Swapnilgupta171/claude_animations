@@ -1,0 +1,39 @@
+{
+  "_source": "v1 07:24-08:04 (said) + DaVinci Resolve Fairlight mixer read from screen 07:52-08:04 (stills analysis/v1/checks/t_000756.jpg, t_000758.jpg, t_000800.jpg, t_000802.jpg). The presenter states the method (one reverb on a Foley submix/bus); he states none of the values below.",
+  "routing": {
+    "strips": {
+      "A4": {"name": "Ambience 1", "bus_out": "Bus 1"},
+      "A5": {"name": "Ambience 2", "bus_out": "Bus 1"},
+      "A6": {"name": "Foley 1", "bus_out": "Bus 2"},
+      "A7": {"name": "Foley 2", "bus_out": "Bus 2"},
+      "A8": {"name": "Foley 3", "bus_out": "Bus 2"},
+      "A9": {"name": "Foley 4", "bus_out": "Bus 2"},
+      "A10-A17": {"name": "Audio 10-17", "bus_out": "Bus 1"}
+    },
+    "Bus 2": {"output": "Bus 1", "role": "Foley submix with the reverb"},
+    "faders_db": 0.0,
+    "how": "Bus Outputs dropdown on each Foley strip -> Bus 2"
+  },
+  "reverb_insert": {
+    "where": "Bus 2 Effects '+' slot (not on clips)",
+    "menu_path": "Reverb > Fairlight FX",
+    "slot_name": "Bus 2 - Slot 1",
+    "preset_list": ["Default", "Bathroom", "Cathedral", "Concert Hall", "Plate", "Small Theatre", "Studio1", "Studio2", "Vocal Width"],
+    "preset_seen": {"value": "Small Theatre", "ts": "about 08:02", "note": "seen in one frame; final choice unverified"},
+    "default_view_values_on_screen": {
+      "room": {"height": 4.0, "length": 20.11, "width": 12.43, "room_size_m2": 250},
+      "reverb": {"pre_delay": 0, "reverb_time_ms": 950, "distance": 4.0, "brightness": 50.0, "modulation": 2.0},
+      "early_reflection_tone": {"lo_freq_hz": 300, "hi_freq_hz": 10000, "lo_gain_db": 0.0, "hi_gain_db": 0.0},
+      "reverb_tone": {"lo_freq_hz": 300, "hi_freq_hz": 10000, "lo_gain_db": 0.0, "hi_gain_db": 0.0},
+      "output": {"dry_wet_pct": 100.0, "direct_db": 0.0, "er_db": 0.0, "reverb_db": 0.0},
+      "_note": "Default preset view only; the presenter does not use or state these numbers"
+    }
+  },
+  "choose_preset": "match the room in the picture (a small boxy office in the example); derived from v1 07:24-07:37 + the preset list",
+  "measured_effect": {
+    "_source": "Earshot/RMS on v1 7:42-7:49 (analysis/v1/NOTES.md 4.2)",
+    "dry": {"event_ms": "27-48", "median_dbfs": -52, "frames_below_minus90_pct": 33},
+    "wet": {"event_ms": "63-116", "median_dbfs": -38, "frames_below_minus90_pct": 0}
+  },
+  "rules": ["SPC-01", "SPC-02", "SPC-03", "SPC-04"]
+}

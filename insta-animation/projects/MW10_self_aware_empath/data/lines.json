@@ -1,0 +1,79 @@
+{
+ "duration": 45.314,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "There's a rare kind of person: the self-aware empath.",
+   "start": 0.15,
+   "end": 3.076
+  },
+  {
+   "i": 1,
+   "text": "She can explain exactly why she does it, and then she does it again.",
+   "start": 3.476,
+   "end": 7.077
+  },
+  {
+   "i": 2,
+   "text": "I know I'm overthinking. I know he's not worth it.",
+   "start": 7.377,
+   "end": 10.055
+  },
+  {
+   "i": 3,
+   "text": "She gives herself better advice than her friends do.",
+   "start": 10.355,
+   "end": 12.961
+  },
+  {
+   "i": 4,
+   "text": "She's not in denial, she's watching it happen in full detail.",
+   "start": 13.261,
+   "end": 16.667
+  },
+  {
+   "i": 5,
+   "text": "And that's a lonely place to stand.",
+   "start": 16.967,
+   "end": 18.822
+  },
+  {
+   "i": 6,
+   "text": "Because knowing why it hurts was never the same as being held through it.",
+   "start": 19.572,
+   "end": 23.546
+  },
+  {
+   "i": 7,
+   "text": "So you became your own therapist, your own patient, and your own judge.",
+   "start": 23.996,
+   "end": 27.999
+  },
+  {
+   "i": 8,
+   "text": "You explain pain so well that nobody thinks to comfort you.",
+   "start": 28.349,
+   "end": 31.709
+  },
+  {
+   "i": 9,
+   "text": "Your mind was never the problem.",
+   "start": 32.059,
+   "end": 34.002
+  },
+  {
+   "i": 10,
+   "text": "You understood the wound, and forgot to be gentle with it.",
+   "start": 34.352,
+   "end": 37.75
+  },
+  {
+   "i": 11,
+   "text": "If this is you, welcome. You just found your people.",
+   "start": 38.35,
+   "end": 41.714
+  }
+ ]
+}

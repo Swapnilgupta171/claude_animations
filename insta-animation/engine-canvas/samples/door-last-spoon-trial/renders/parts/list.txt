@@ -1,0 +1,4 @@
+file 'D:/cluade-animations/insta-animation/engine-canvas/samples/door-last-spoon-trial/renders/parts/part00.mp4'
+file 'D:/cluade-animations/insta-animation/engine-canvas/samples/door-last-spoon-trial/renders/parts/part01.mp4'
+file 'D:/cluade-animations/insta-animation/engine-canvas/samples/door-last-spoon-trial/renders/parts/part02.mp4'
+file 'D:/cluade-animations/insta-animation/engine-canvas/samples/door-last-spoon-trial/renders/parts/part03.mp4'

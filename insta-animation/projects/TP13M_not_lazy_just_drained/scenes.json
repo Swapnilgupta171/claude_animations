@@ -1,0 +1,290 @@
+{
+  "kit": 3,
+  "direction": "world",
+  "palette": "terracotta",
+  "warm_turn": {
+    "from_line": 9,
+    "to": "amber",
+    "over_lines": 2
+  },
+  "shots": [
+    {
+      "lines": [
+        0
+      ],
+      "role": "hook",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "cancels",
+          "do": "type_delete",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "6:40",
+          "from": "PM · Ana",
+          "in": [
+            "still on for tonight?",
+            ""
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "so sorry, something came up"
+        }
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "cancels",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        1
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "reads",
+          "do": "look_down",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        2
+      ],
+      "role": "feel",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "plans",
+          "do": "days_pass",
+          "key": true
+        }
+      ],
+      "options": {
+        "blanket": true
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        }
+      ]
+    },
+    {
+      "lines": [
+        3
+      ],
+      "role": "feel",
+      "scene": "room",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "heavy",
+          "do": "cloud_heavy",
+          "key": true
+        }
+      ]
+    },
+    {
+      "lines": [
+        4
+      ],
+      "role": "feel",
+      "scene": "stage",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "rest",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "battery",
+          "on": "rest",
+          "to": 0.15
+        }
+      ]
+    },
+    {
+      "lines": [
+        5
+      ],
+      "role": "feel",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "mind",
+          "do": "look_down",
+          "key": true
+        }
+      ],
+      "options": {
+        "night": true
+      }
+    },
+    {
+      "lines": [
+        6
+      ],
+      "role": "fact",
+      "scene": "peel",
+      "cast": {
+        "other": "woman"
+      },
+      "beats": [
+        {
+          "on": "inside",
+          "do": "peel",
+          "key": true
+        }
+      ],
+      "options": {
+        "inside": "cloud"
+      }
+    },
+    {
+      "lines": [
+        7
+      ],
+      "role": "cost",
+      "scene": "wide",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "failing",
+          "do": "slump",
+          "key": true
+        }
+      ],
+      "options": {
+        "frost": true
+      }
+    },
+    {
+      "lines": [
+        8
+      ],
+      "role": "help",
+      "scene": "room",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "recovery",
+          "do": "look_up",
+          "key": true
+        }
+      ],
+      "symbols": [
+        {
+          "show": "flower",
+          "on": "thing"
+        }
+      ]
+    },
+    {
+      "lines": [
+        9
+      ],
+      "role": "help",
+      "scene": "home",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "text",
+          "do": "reply",
+          "key": true
+        }
+      ],
+      "options": {
+        "mode": "call",
+        "chat": {
+          "time": "5:02",
+          "from": "PM · Mom",
+          "in": [
+            "call me when free",
+            ""
+          ],
+          "out": [
+            "",
+            ""
+          ],
+          "typed": "hi mumma, call in 10?"
+        }
+      },
+      "path": [
+        {
+          "at": "me",
+          "size": "mid"
+        },
+        {
+          "on": "text",
+          "at": "phone",
+          "size": "detail",
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "lines": [
+        10
+      ],
+      "role": "warm",
+      "scene": "portrait",
+      "cast": {
+        "me": "woman"
+      },
+      "beats": [
+        {
+          "on": "lazy",
+          "do": "light_bright"
+        },
+        {
+          "on": "sleep",
+          "do": "halo",
+          "key": true
+        }
+      ]
+    }
+  ]
+}

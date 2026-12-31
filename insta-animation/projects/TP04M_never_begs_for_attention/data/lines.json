@@ -1,0 +1,73 @@
+{
+ "duration": 39.816,
+ "voice": "af_bella",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "People call her proud, because she never asks twice.",
+   "start": 0.15,
+   "end": 3.21
+  },
+  {
+   "i": 1,
+   "text": "She won't send three texts in a row.",
+   "start": 3.61,
+   "end": 5.438
+  },
+  {
+   "i": 2,
+   "text": "She won't check who has seen her story.",
+   "start": 5.738,
+   "end": 7.464
+  },
+  {
+   "i": 3,
+   "text": "She won't compete for a place in his day.",
+   "start": 7.764,
+   "end": 9.744
+  },
+  {
+   "i": 4,
+   "text": "It looks like pride. It's memory.",
+   "start": 10.044,
+   "end": 12.173
+  },
+  {
+   "i": 5,
+   "text": "Because women like this have usually begged before, and watched it change nothing.",
+   "start": 12.923,
+   "end": 18.186
+  },
+  {
+   "i": 6,
+   "text": "So now she gives her attention once, and then she watches what they do with it.",
+   "start": 18.636,
+   "end": 23.197
+  },
+  {
+   "i": 7,
+   "text": "If they meet her there, she gives them everything.",
+   "start": 23.547,
+   "end": 26.206
+  },
+  {
+   "i": 8,
+   "text": "If they don't, she leaves quietly.",
+   "start": 26.556,
+   "end": 28.644
+  },
+  {
+   "i": 9,
+   "text": "Love she has to beg for was never really hers.",
+   "start": 28.994,
+   "end": 32.522
+  },
+  {
+   "i": 10,
+   "text": "She isn't too proud. She's just done asking.",
+   "start": 33.122,
+   "end": 36.216
+  }
+ ]
+}
